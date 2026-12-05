@@ -1,0 +1,372 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#080808"
+      },
+      {
+        "count": 4,
+        "value": "#101010"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffa6"
+      },
+      {
+        "count": 2,
+        "value": "#858585"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:08:28.488Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 27,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 15,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in C2Jz69yQ.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in C2Jz69yQ.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in C2Jz69yQ.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in P5Hj5Up3.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in D4Y-Rd17.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in C2Jz69yQ.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-d098d69d\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {
+      "--i1": "cubic-bezier(.12,0,.39,0)",
+      "--i2": "cubic-bezier(.11,0,.5,0)",
+      "--i3": "cubic-bezier(.32,0,.67,0)",
+      "--i4": "cubic-bezier(.5,0,.75,0)",
+      "--i5": "cubic-bezier(.64,0,.78,0)",
+      "--i6": "cubic-bezier(.7,0,.84,0)",
+      "--io1": "cubic-bezier(.37,0,.63,1)",
+      "--io2": "cubic-bezier(.45,0,.55,1)",
+      "--io23": "cubic-bezier(.48,0,.52,1)",
+      "--io3": "cubic-bezier(.65,0,.35,1)",
+      "--io4": "cubic-bezier(.76,0,.24,1)",
+      "--io5": "cubic-bezier(.83,0,.17,1)",
+      "--io6": "cubic-bezier(.87,0,.13,1)",
+      "--o1": "cubic-bezier(.65,1,.9,1)",
+      "--o2": "cubic-bezier(.5,1,.89,1)",
+      "--o3": "cubic-bezier(.33,1,.68,1)",
+      "--o4": "cubic-bezier(.25,1,.5,1)",
+      "--o5": "cubic-bezier(.22,1,.36,1)",
+      "--o6": "cubic-bezier(.19,1,.22,1)"
+    },
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "will_change": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 4,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 9737,
+    "css_files": 2,
+    "inline_css_bytes": 10630,
+    "js_bytes": 569995,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Twice",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "BL Melody"
+      },
+      {
+        "count": 7,
+        "value": "HK Grotesk"
+      },
+      {
+        "count": 2,
+        "value": "Times Now"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "BL Melody",
+        "files": [
+          "BLMelody-Regular.woff2",
+          "BLMelody-SemiBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "Times Now",
+        "files": [
+          "TimesNow-Light.woff2",
+          "TimesNow-LightItalic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "HK Grotesk",
+        "files": [
+          "HKGrotesk-Black.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "800"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": ".85rem"
+      },
+      {
+        "count": 2,
+        "value": ".65rem"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.1111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "4.0712468193vw"
+      },
+      {
+        "count": 1,
+        "value": "37.5rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.15rem"
+      },
+      {
+        "count": 2,
+        "value": ".085rem"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "-.015rem"
+      },
+      {
+        "count": 2,
+        "value": "-.01rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "110%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://www.twicetwice.tv/"
+}

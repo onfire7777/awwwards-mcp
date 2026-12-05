@@ -1,0 +1,336 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "overlay"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--badge-bg": "#2e240d",
+      "--badge-text": "#eceae5",
+      "--cursor-bg": "#2e240d",
+      "--cursor-text": "#eceae5",
+      "--main-bg": "#eceae5",
+      "--main-text": "#2e240d",
+      "--secondary-text": "rgba(0, 0, 0, .6)"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "#2369ff"
+      },
+      {
+        "count": 3,
+        "value": "#121f3a"
+      },
+      {
+        "count": 3,
+        "value": "#eceae5"
+      },
+      {
+        "count": 3,
+        "value": "#2e240d"
+      },
+      {
+        "count": 2,
+        "value": "#2369ff03"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#2369ff4d"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, .6)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, .5)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, .6)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(var(--main-bg-rgb)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:17:57.110Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 23,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--gap": "40px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in index.DDlvirwQ.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.DDlvirwQ.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in three.module.D-zprTbf.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in ImageTransition.astro_astro_type_script_index_0_lang.C0BESCSk.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in router.BRjOBFNg.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": "1.2s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": "1.8s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      },
+      {
+        "count": 1,
+        "value": "1.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.25,.1,.25,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "css_has_selector": 2,
+      "filter": 2,
+      "will_change": 1
+    },
+    "keyframes": [
+      "astroFadeInOut",
+      "astroFadeIn",
+      "astroFadeOut",
+      "astroSlideFromRight",
+      "astroSlideFromLeft",
+      "astroSlideToRight",
+      "astroSlideToLeft"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 20,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 16201,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 589729,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Clément Arzoumanian",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "Switzer"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Switzer",
+        "files": [
+          "6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff2",
+          "6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff",
+          "6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.ttf",
+          "6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff2",
+          "6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff",
+          "6XPIMU23OJVRY676OG5YVJMWEHWICATX.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "14px (--text-sm)"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://arzoumanian.fr/"
+}

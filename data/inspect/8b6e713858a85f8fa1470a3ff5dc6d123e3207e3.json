@@ -1,0 +1,429 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-black-coffee": "#1a120f",
+      "--color-coffee": "#674a3c",
+      "--color-cream": "#e1d3cb",
+      "--color-dark-coffee": "#271b16",
+      "--color-green": "#44c45e",
+      "--color-mocha": "#a47864",
+      "--color-off-white": "#f7f4f2",
+      "--color-orange": "#e46024",
+      "--color-red": "#c44446",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#f7f4f2"
+      },
+      {
+        "count": 1,
+        "value": "#e1d3cb"
+      },
+      {
+        "count": 1,
+        "value": "#a47864"
+      },
+      {
+        "count": 1,
+        "value": "#674a3c"
+      },
+      {
+        "count": 1,
+        "value": "#271b16"
+      },
+      {
+        "count": 1,
+        "value": "#1a120f"
+      },
+      {
+        "count": 1,
+        "value": "#44c45e"
+      },
+      {
+        "count": 1,
+        "value": "#e46024"
+      },
+      {
+        "count": 1,
+        "value": "#c44446"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.12)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:53:12.523Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1.7777777778"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 33,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:320px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 21,
+    "grid_rules": 14,
+    "spacing_tokens": {
+      "--grid-column-width": "calc((min(100vw, 1920px) - var(--grid-padding)*2 - var(--grid-gap)*(var(--grid-columns) - 1))/var(--grid-columns))",
+      "--grid-columns": "4",
+      "--grid-gap": "8px",
+      "--grid-padding": "32px",
+      "--section-grid-padding-y": "48px",
+      "--section-grid-row-gap": "1dvh"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in RY8wtkUC.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in RY8wtkUC.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in RY8wtkUC.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in RY8wtkUC.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in RY8wtkUC.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in RY8wtkUC.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-20a8e717\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in script URLs",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 6,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".33s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "cubic-bezier(.39,.575,.565,1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.075,.82,.165,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.785,.135,.15,.86)"
+      }
+    ],
+    "effects": {
+      "transform_3d": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "blink-0a6ae7df"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 580 KB of JavaScript read, 17 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 28075,
+    "css_files": 8,
+    "inline_css_bytes": 17478,
+    "js_bytes": 593619,
+    "js_files": 10,
+    "skipped": [
+      "https://arnaudrocca.fr/_nuxt/CG2uzJAj.js",
+      "https://arnaudrocca.fr/_nuxt/r4jIJDX9.js",
+      "https://arnaudrocca.fr/_nuxt/hMJ6j5H8.js",
+      "https://arnaudrocca.fr/_nuxt/DMkq85Ng.js",
+      "https://arnaudrocca.fr/_nuxt/Biv1uQNX.js",
+      "https://arnaudrocca.fr/_nuxt/B-dtaMTO.js"
+    ]
+  },
+  "title": "Arnaud Rocca — Design engineer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 25,
+        "value": "ABCArizonaSans"
+      },
+      {
+        "count": 18,
+        "value": "ABCArizonaFlare"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 36,
+      "viewport_units": 36
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABCArizonaFlare",
+        "files": [
+          "ABCArizonaFlare-Light.E3z_cIpz.woff",
+          "ABCArizonaFlare-Light.D1oPIuWZ.woff2",
+          "ABCArizonaFlare-LightItalic.Buz8jM6x.woff",
+          "ABCArizonaFlare-LightItalic.CWS-Zyk6.woff2",
+          "ABCArizonaFlare-Regular.DQ6sN96B.woff",
+          "ABCArizonaFlare-Regular.CMlHvJ_4.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ABCArizonaSans",
+        "files": [
+          "ABCArizonaSans-Regular.BAlHzuRa.woff",
+          "ABCArizonaSans-Regular.BGJLagDo.woff2",
+          "ABCArizonaSans-RegularItalic.BIBOIVyV.woff",
+          "ABCArizonaSans-RegularItalic.eJc-KpAx.woff2",
+          "ABCArizonaSans-Medium.ChCfmXQF.woff",
+          "ABCArizonaSans-Medium.Cg-J6OcO.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 13,
+        "value": "clamp(14px,.8333333333vw,16px)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(12px,.7291666667vw,14px)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(20px,1.25vw,24px)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(56px,5vw,96px)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(48px,3.3333333333vw,64px)"
+      },
+      {
+        "count": 2,
+        "value": "min(16vw,24dvh,308px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(28px,1.6666666667vw,32px)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(64px,6.6666666667vw,128px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 21,
+        "value": "-.02em"
+      },
+      {
+        "count": 12,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "1.618"
+      },
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "120%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 19,
+    "variable_font_axes": []
+  },
+  "url": "https://arnaudrocca.fr/"
+}

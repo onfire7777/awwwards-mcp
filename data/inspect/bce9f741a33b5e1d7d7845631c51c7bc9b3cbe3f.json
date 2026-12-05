@@ -1,0 +1,631 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--090909": "#090909",
+      "--3a3a3a": "#3a3a3a",
+      "--aib-border": "#E4E4E4",
+      "--aib-border-hover": "#BDBDBD",
+      "--aib-icon": "#111",
+      "--aib-label": "#6B6B6B",
+      "--aib-tile": "#FFFFFF",
+      "--aib-tile-hover": "#F4F4F4",
+      "--aib-tip-bg": "#111",
+      "--aib-tip-fg": "#fff",
+      "--all-colors--black-color-secondary": "#090909",
+      "--all-colors--blue-color": "#3f2fee",
+      "--all-colors--gary-color-24": "#242424",
+      "--all-colors--gray-color-81": "#7e7e81",
+      "--all-colors--red-color": "#ff531a",
+      "--all-colors--text-color": "#1b1b1b",
+      "--all-colors--text-gray": "#b9b9b9",
+      "--all-colors--yellow-color-2": "#ffd500",
+      "--black": "#000",
+      "--black-500": "#242424",
+      "--black-600": "#1b1b1b",
+      "--blue-600": "#3f2fee",
+      "--gray-100": "#f0f0f0",
+      "--gray-200": "#101010",
+      "--ws-accent": "#3b3aff",
+      "--ws-accent-hover": "#2d2cf5",
+      "--ws-quote-bg": "#FFFFFFE5",
+      "--ws-text": "#0a0a0a",
+      "--ws-text-muted": "#777777",
+      "--wsc-blue": "#3f2fee",
+      "--wsc-blue-dark": "#2a1ad4",
+      "--yellow-600": "#ebfe5b"
+    },
+    "top_colors": [
+      {
+        "count": 66,
+        "value": "#fff"
+      },
+      {
+        "count": 24,
+        "value": "#090909"
+      },
+      {
+        "count": 24,
+        "value": "#0000001a"
+      },
+      {
+        "count": 21,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#1b1b1b"
+      },
+      {
+        "count": 14,
+        "value": "#7e7e81"
+      },
+      {
+        "count": 14,
+        "value": "#3a3a3a"
+      },
+      {
+        "count": 14,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 13,
+        "value": "#b9b9b9"
+      },
+      {
+        "count": 12,
+        "value": "#3f2fee"
+      },
+      {
+        "count": 11,
+        "value": "#000000a6"
+      },
+      {
+        "count": 10,
+        "value": "#ffffffa6"
+      },
+      {
+        "count": 9,
+        "value": "#ffffff"
+      },
+      {
+        "count": 9,
+        "value": "#001027"
+      },
+      {
+        "count": 7,
+        "value": "#1a1a1a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:12:06.014Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:360px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1500px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1279px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 247,
+    "grid_rules": 27,
+    "spacing_tokens": {
+      "--aib-radius": "10px",
+      "--aib-size": "38px",
+      "--border-radius--100px": "100px",
+      "--border-radius--radius-full": "100%"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 15,
+    "images": 346,
+    "lottie_or_rive": false,
+    "svg_inline": 91,
+    "video": 4
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".3s"
+      },
+      {
+        "count": 13,
+        "value": "200ms"
+      },
+      {
+        "count": 12,
+        "value": "250ms"
+      },
+      {
+        "count": 6,
+        "value": "0.3s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".18s"
+      },
+      {
+        "count": 5,
+        "value": "300ms"
+      },
+      {
+        "count": 5,
+        "value": ".22s"
+      },
+      {
+        "count": 5,
+        "value": ".25s"
+      },
+      {
+        "count": 4,
+        "value": "0.45s"
+      }
+    ],
+    "easing_tokens": {
+      "--ws-ease": "cubic-bezier(0.65, 0, 0.35, 1)"
+    },
+    "easings": [
+      {
+        "count": 48,
+        "value": "ease"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.22,.8,.28,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.33, 1, 0.68, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 1,
+      "css_has_selector": 12,
+      "custom_cursor": 1,
+      "filter": 5,
+      "gradient_text": 2,
+      "transform_3d": 6,
+      "will_change": 1
+    },
+    "keyframes": [
+      "ws-spin",
+      "spin"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 66,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 244730,
+    "css_files": 2,
+    "inline_css_bytes": 45779,
+    "js_bytes": 130220,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Wavespace | Global UI/UX Design Agency for Startups & Enterprises",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "Guminert New"
+      },
+      {
+        "count": 4,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Guminert New",
+        "files": [
+          "67626531bc95cecba443919c_Guminert.woff2",
+          "67626531fb5e8b27555dbb6b_Guminert-SemiBold.woff2",
+          "6762653101916a00791a9b63_Guminert-ExtraBold.woff2",
+          "6a27c2a1199a8083bd380d87_Guminert%20New.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "6a27b9c470fc1b306de4ad3f_inter-v20-latin-700.woff2",
+          "6a27b9c4cdcc9f90b04d1b3b_inter-v20-latin-500.woff2",
+          "6a27b9c4b3754712055ec4d9_inter-v20-latin-600.woff2",
+          "6a27b9c4e3fe8e978b560697_inter-v20-latin-regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "500",
+          "600",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 57,
+        "value": "14px"
+      },
+      {
+        "count": 51,
+        "value": "15px"
+      },
+      {
+        "count": 40,
+        "value": "1rem"
+      },
+      {
+        "count": 38,
+        "value": "16px"
+      },
+      {
+        "count": 25,
+        "value": "12px"
+      },
+      {
+        "count": 24,
+        "value": "18px"
+      },
+      {
+        "count": 22,
+        "value": "13px"
+      },
+      {
+        "count": 18,
+        "value": "17px"
+      },
+      {
+        "count": 13,
+        "value": "1.125rem"
+      },
+      {
+        "count": 9,
+        "value": "1.5rem"
+      },
+      {
+        "count": 9,
+        "value": ".9rem"
+      },
+      {
+        "count": 9,
+        "value": ".9375rem"
+      },
+      {
+        "count": 8,
+        "value": "28px"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 8,
+        "value": ".75rem"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "11px"
+      },
+      {
+        "count": 6,
+        "value": "32px"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "10px"
+      },
+      {
+        "count": 5,
+        "value": "19px"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 5,
+        "value": "36px"
+      },
+      {
+        "count": 4,
+        "value": "14.5px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 67,
+        "value": "600"
+      },
+      {
+        "count": 54,
+        "value": "500"
+      },
+      {
+        "count": 42,
+        "value": "700"
+      },
+      {
+        "count": 24,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 27,
+        "value": "0"
+      },
+      {
+        "count": 23,
+        "value": "1px"
+      },
+      {
+        "count": 3,
+        "value": ".4px"
+      },
+      {
+        "count": 2,
+        "value": "1.5px"
+      },
+      {
+        "count": 2,
+        "value": ".22px"
+      },
+      {
+        "count": 2,
+        "value": "3px"
+      },
+      {
+        "count": 1,
+        "value": "0.2px"
+      },
+      {
+        "count": 1,
+        "value": "-0.15px"
+      },
+      {
+        "count": 1,
+        "value": ".14em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "1.4"
+      },
+      {
+        "count": 13,
+        "value": "1.5"
+      },
+      {
+        "count": 12,
+        "value": "20px"
+      },
+      {
+        "count": 10,
+        "value": "22px"
+      },
+      {
+        "count": 10,
+        "value": "1.3"
+      },
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 8,
+        "value": "1.55"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "130%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 15,
+    "variable_font_axes": []
+  },
+  "url": "https://www.wavespace.agency/"
+}

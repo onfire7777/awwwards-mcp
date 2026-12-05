@@ -1,0 +1,554 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "overlay"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--txt-color": "#2f2e2e"
+    },
+    "top_colors": [
+      {
+        "count": 22,
+        "value": "#2f2e2e"
+      },
+      {
+        "count": 13,
+        "value": "#ece6e6"
+      },
+      {
+        "count": 9,
+        "value": "#2f2f2d"
+      },
+      {
+        "count": 6,
+        "value": "#ebe6e6"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#1d1d1d"
+      },
+      {
+        "count": 2,
+        "value": "#e1dcdc"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#232323"
+      },
+      {
+        "count": 2,
+        "value": "#e6dede"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,0.7)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,0.6)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.5)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.35)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.45)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.55)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:55:59.298Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "16 / 9"
+      },
+      {
+        "count": 4,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "2 / 1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "min-width:3000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:901px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:560px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 33,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--arrow-size": "clamp(56px, 4.6vw, 140px)",
+      "--body-size": "clamp(14px, calc(14px + (100vw - 1920px) * 0.0109375), 30px)",
+      "--title-size": "clamp(20px, calc(20px + (100vw - 1920px) * 0.01875), 50px)",
+      "--vrm-caption-gap": "7vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in index.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.min.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.min.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 16,
+    "images": 28,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 3
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 17,
+        "value": "0.3s"
+      },
+      {
+        "count": 12,
+        "value": "0.2s"
+      },
+      {
+        "count": 9,
+        "value": "700ms"
+      },
+      {
+        "count": 5,
+        "value": "0.6s"
+      },
+      {
+        "count": 4,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "0.8s"
+      },
+      {
+        "count": 1,
+        "value": "0.5s"
+      },
+      {
+        "count": 1,
+        "value": "420ms"
+      }
+    ],
+    "easing_tokens": {
+      "--exhibition-ease": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "--vrm-move-ease": "cubic-bezier(.22,.61,.36,1)"
+    },
+    "easings": [
+      {
+        "count": 44,
+        "value": "ease"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.25, 0.8, 0.25, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 7,
+      "css_has_selector": 1,
+      "filter": 10,
+      "mask": 2,
+      "transform_3d": 7,
+      "will_change": 19
+    },
+    "keyframes": [
+      "rotateY",
+      "slideIn",
+      "vrm-spin",
+      "scrolldown-bounce",
+      "reflection-sheen-vertical"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 53,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 64119,
+    "css_files": 3,
+    "inline_css_bytes": 141,
+    "js_bytes": 942559,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Guillaume Nicollet - Art Director | 3D Artist",
+  "typography": {
+    "families_used": [
+      {
+        "count": 26,
+        "value": "CreatoDisplay"
+      },
+      {
+        "count": 20,
+        "value": "Creato Display"
+      },
+      {
+        "count": 2,
+        "value": "Montserrat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 35,
+      "viewport_units": 35
+    },
+    "font_faces": [
+      {
+        "family": "CreatoDisplay",
+        "files": [
+          "CreatoDisplay-Thin.woff2",
+          "CreatoDisplay-Light.woff2",
+          "CreatoDisplay-Regular.woff2",
+          "CreatoDisplay-Medium.woff2",
+          "CreatoDisplay-Bold.woff2",
+          "CreatoDisplay-ExtraBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "Montserrat",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "clamp(80px, 4.5vw, 180px)"
+      },
+      {
+        "count": 2,
+        "value": "13pt"
+      },
+      {
+        "count": 2,
+        "value": "clamp(9px, 0.7vw, 18px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(20px, 2vw, 36px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(90px, 4.6875vw, 180px)"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "11pt"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(30px, 0.6vw, 120px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 0.5208vw, 20px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(20px, calc(20px + (100vw - 1920px) * 0.01875), 50px) (--title-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px, calc(14px + (100vw - 1920px) * 0.0109375), 30px) (--body-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(7px, 0.54vw, 14px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(20px, 2.5vw, 70px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(64px, 4vw, 140px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 0.8vw, 20px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(120px, 6vw, 260px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(60px, 6vw, 260px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(9px, 0.46875vw, 18px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(11px, 0.8vw, 22px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(11px, 1vw, 33px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(80px, 1vw, 160px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 1vw, 40px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 9,
+        "value": "100"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "200"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0px"
+      },
+      {
+        "count": 2,
+        "value": "0.02em"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0.7"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "clamp(11px, 1vw, 20px)"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(33px, 0.8vw, 132px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(22px, calc(22px + (100vw - 1920px) * 0.01875), 54px) (--title-line)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, calc(16px + (100vw - 1920px) * 0.0109375), 34px) (--body-line)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(22px, 2.5vw, 70px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(60px, 3.8vw, 132px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 0.8vw, 20px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(100px, 5vw, 220px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(50px, 5vw, 220px)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 25,
+    "variable_font_axes": []
+  },
+  "url": "https://www.guillaumenicollet.com/"
+}

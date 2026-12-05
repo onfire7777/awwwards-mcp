@@ -1,0 +1,733 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--ash-color": "#0000002a",
+      "--blog-border": "#D9D9D9",
+      "--border-color": "#B78C57",
+      "--site-primary-color": "#FEFEFE",
+      "--site-secondary-color": "#000000",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--tw-ring-color": "rgb(59 130 246 / 0.5)",
+      "--tw-ring-offset-color": "#fff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#000000"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#dc3232"
+      },
+      {
+        "count": 3,
+        "value": "#b78c57"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#9ca3af"
+      },
+      {
+        "count": 2,
+        "value": "rgb(59 130 246 / 0.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(0 0 0 / 0.1)"
+      },
+      {
+        "count": 2,
+        "value": "#525252"
+      },
+      {
+        "count": 2,
+        "value": "#111010"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff33"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-05T21:49:56.637Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:2500px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1536px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:650px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1700px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1366px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 26,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px",
+      "--tw-border-spacing-x": "0",
+      "--tw-border-spacing-y": "0",
+      "--tw-shadow-colored": "0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color)",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "animation",
+      "evidence": "\"animejs\" in script URLs",
+      "name": "Anime.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-content:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 9,
+    "images": 49,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 3
+  },
+  "motion": {
+    "animations": 85,
+    "durations": [
+      {
+        "count": 28,
+        "value": ".3s"
+      },
+      {
+        "count": 15,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": ".75s"
+      },
+      {
+        "count": 5,
+        "value": ".8s"
+      },
+      {
+        "count": 4,
+        "value": "1.5s"
+      },
+      {
+        "count": 4,
+        "value": "3s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 16,
+        "value": "ease-in"
+      },
+      {
+        "count": 12,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.175,.885,.32,1)"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.755,.05,.855,.06)"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      }
+    ],
+    "effects": {
+      "clip_path": 15,
+      "custom_cursor": 2,
+      "filter": 12,
+      "gradient_text": 4,
+      "mask": 8,
+      "transform_3d": 606,
+      "will_change": 4
+    },
+    "keyframes": [
+      "bounce",
+      "flash",
+      "pulse",
+      "rubberBand",
+      "shake",
+      "headShake",
+      "swing",
+      "tada",
+      "wobble",
+      "jello",
+      "bounceIn",
+      "bounceInDown",
+      "bounceInLeft",
+      "bounceInRight",
+      "bounceInUp",
+      "bounceOut",
+      "bounceOutDown",
+      "bounceOutLeft",
+      "bounceOutRight",
+      "bounceOutUp",
+      "fadeIn",
+      "fadeInDown",
+      "fadeInDownBig",
+      "fadeInLeft",
+      "fadeInLeftBig",
+      "fadeInRight",
+      "fadeInRightBig",
+      "fadeInUp",
+      "fadeInUpBig",
+      "fadeOut",
+      "fadeOutDown",
+      "fadeOutDownBig",
+      "fadeOutLeft",
+      "fadeOutLeftBig",
+      "fadeOutRight",
+      "fadeOutRightBig",
+      "fadeOutUp",
+      "fadeOutUpBig",
+      "flip",
+      "flipInX"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 69,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 298 KB of JavaScript read, 16 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "22 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 212743,
+    "css_files": 8,
+    "inline_css_bytes": 13485,
+    "js_bytes": 305417,
+    "js_files": 10,
+    "skipped": [
+      "https://jfvegancafe.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+      "https://jfvegancafe.com/wp-content/uploads/elementor/css/post-20.css?ver=1796364417",
+      "https://jfvegancafe.com/wp-content/uploads/elementor/css/post-7.css?ver=1796364417",
+      "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "https://jfvegancafe.com/wp-content/plugins/ays-popup-box/public/css/ays-pb-public-min.css?ver=6.5.0",
+      "https://jfvegancafe.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.2.6",
+      "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js?ver=2.3.4"
+    ]
+  },
+  "title": "Just Falafel - Vegan Restaurant in Houston",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Montserrat"
+      },
+      {
+        "count": 6,
+        "value": "Bodoni Moda"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Montserrat",
+        "files": [
+          "montserrat-v26-latin-regular.woff2",
+          "montserrat-v26-latin-500.woff2",
+          "montserrat-v26-latin-600.woff2",
+          "montserrat-v26-latin-700.woff2",
+          "montserrat-v26-latin-800.woff2",
+          "montserrat-v26-latin-900.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bodoni Moda",
+        "files": [
+          "bodoni-moda-v23-latin-regular.woff2",
+          "bodoni-moda-v23-latin-500.woff2",
+          "bodoni-moda-v23-latin-600.woff2",
+          "bodoni-moda-v23-latin-700.woff2",
+          "bodoni-moda-v23-latin-800.woff2",
+          "bodoni-moda-v23-latin-900.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Roboto",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Roboto Slab",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "15px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "33px"
+      },
+      {
+        "count": 2,
+        "value": "35px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "27px"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "3.125rem"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "2px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "0.1em"
+      },
+      {
+        "count": 1,
+        "value": "5px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "30px"
+      },
+      {
+        "count": 6,
+        "value": "25px"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "17.07px"
+      },
+      {
+        "count": 3,
+        "value": "48.8px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "78px"
+      },
+      {
+        "count": 2,
+        "value": "36.6px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://jfvegancafe.com/"
+}

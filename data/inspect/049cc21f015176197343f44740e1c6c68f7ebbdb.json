@@ -1,0 +1,531 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--base-color-brand--accent": "#f1ff50",
+      "--base-color-brand--dark-pink-text": "#ffa7f9",
+      "--base-color-brand--pink-text": "#fee1ff",
+      "--base-color-brand--primary": "#6e1ede",
+      "--base-color-brand--primary-light": "#caa4f9",
+      "--base-color-brand--purple-text": "#babeff",
+      "--base-color-neutral--neutral": "#666",
+      "--base-color-neutral--neutral-dark": "#444",
+      "--base-color-neutral--neutral-darker": "#222",
+      "--base-color-neutral--neutral-darkest": "#111",
+      "--base-color-neutral--neutral-light": "#aaa",
+      "--base-color-neutral--neutral-lighter": "#ccc",
+      "--base-color-neutral--neutral-lightest": "#eee",
+      "--base-color-system--error-red": "#b42318",
+      "--base-color-system--error-red-light": "#fef3f2",
+      "--base-color-system--success-green": "#027a48",
+      "--base-color-system--success-green-light": "#ecfdf3"
+    },
+    "top_colors": [
+      {
+        "count": 25,
+        "value": "#fff"
+      },
+      {
+        "count": 16,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#ccc"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#caa4f9"
+      },
+      {
+        "count": 3,
+        "value": "#ffa7f9"
+      },
+      {
+        "count": 3,
+        "value": "#fff3"
+      },
+      {
+        "count": 3,
+        "value": "#282c32"
+      },
+      {
+        "count": 3,
+        "value": "#282c32b3"
+      },
+      {
+        "count": 3,
+        "value": "#9edcec"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:35:31.293Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "2 / 3"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "3 / 2"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 131,
+    "grid_rules": 23,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in runtime.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"prod.spline.design\" in page HTML",
+      "name": "Spline"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 22,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 14,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "custom_cursor": 8,
+      "text_stroke": 18,
+      "transform_3d": 6
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 14,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 150297,
+    "css_files": 1,
+    "inline_css_bytes": 5225,
+    "js_bytes": 563245,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Homepage",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "Astloch"
+      },
+      {
+        "count": 5,
+        "value": "Bizud Gothic"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Louise"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bizud Gothic",
+        "files": [
+          "67504c1bcdf5c38d92b59ba2_Bizud%20Gothic%20Bold.woff2",
+          "67504c1bcdf5c38d92b59b9f_BIZUDGothic%20Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Louise",
+        "files": [
+          "67504c1bcdf5c38d92b59b9a_Louise-Regular.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": "1.125rem"
+      },
+      {
+        "count": 16,
+        "value": "1rem"
+      },
+      {
+        "count": 14,
+        "value": ".75rem"
+      },
+      {
+        "count": 12,
+        "value": ".875rem"
+      },
+      {
+        "count": 11,
+        "value": "1.25rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.5rem"
+      },
+      {
+        "count": 6,
+        "value": "1.375rem"
+      },
+      {
+        "count": 6,
+        "value": "3.75rem"
+      },
+      {
+        "count": 6,
+        "value": "1.75rem"
+      },
+      {
+        "count": 5,
+        "value": "2.25rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "6.375rem"
+      },
+      {
+        "count": 4,
+        "value": ".9375rem"
+      },
+      {
+        "count": 3,
+        "value": "3.375rem"
+      },
+      {
+        "count": 2,
+        "value": "calc(-0.00222717149220486rem + 1.1135857461024499vw)"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.875rem"
+      },
+      {
+        "count": 2,
+        "value": "2.75rem"
+      },
+      {
+        "count": 2,
+        "value": ".8rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(-0.005831473214285454rem + 2.098214285714285vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 31,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.3rem"
+      },
+      {
+        "count": 4,
+        "value": "-.1rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".02rem"
+      },
+      {
+        "count": 1,
+        "value": ".01rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "120%"
+      },
+      {
+        "count": 8,
+        "value": "135%"
+      },
+      {
+        "count": 7,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "88%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://www.claravenice.com/"
+}

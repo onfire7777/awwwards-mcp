@@ -1,0 +1,687 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--btn-border-color": "#000",
+      "--btn-text-color": "#000",
+      "--color-black": "#000",
+      "--color-blue": "#1f3138",
+      "--color-bordeau": "#6b1e1c",
+      "--color-bordeau-dark": "#512520",
+      "--color-bordeau-light": "#863b32",
+      "--color-brown": "#331613",
+      "--color-ivory": "#ebe6dd",
+      "--color-laiton": "#816729",
+      "--color-nude": "#edd0c6",
+      "--color-orange": "#ff682c",
+      "--color-primary": "#202020",
+      "--color-secondary": "#816729",
+      "--color-white": "#fff",
+      "--gray-100": "#f5f5f5",
+      "--gray-200": "#efefef",
+      "--gray-300": "#e4e4e4",
+      "--gray-400": "#828282",
+      "--gray-700": "#4d4d4d",
+      "--gray-900": "#202020",
+      "--logo-bg": "#0064b5",
+      "--swiper-pagination-bullet-inactive-color": "#3c1e1a",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 26,
+        "value": "#816729"
+      },
+      {
+        "count": 22,
+        "value": "#000"
+      },
+      {
+        "count": 16,
+        "value": "#202020"
+      },
+      {
+        "count": 11,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#ff682c"
+      },
+      {
+        "count": 8,
+        "value": "#828282"
+      },
+      {
+        "count": 5,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 5,
+        "value": "#efefef"
+      },
+      {
+        "count": 5,
+        "value": "#e4e4e4"
+      },
+      {
+        "count": 5,
+        "value": "#4d4d4d"
+      },
+      {
+        "count": 4,
+        "value": "#007aff"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#ebe6dd"
+      },
+      {
+        "count": 3,
+        "value": "#331613"
+      },
+      {
+        "count": 3,
+        "value": "#1f3138"
+      },
+      {
+        "count": 3,
+        "value": "#edd0c6"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:42:19.975Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "var(--ratio)"
+      },
+      {
+        "count": 2,
+        "value": "100/57"
+      },
+      {
+        "count": 1,
+        "value": "1.7777777778"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": ".75"
+      },
+      {
+        "count": 1,
+        "value": "var(--ratio-sm,var(--ratio))"
+      },
+      {
+        "count": 1,
+        "value": "650/630"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 191,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 130,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 20,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:575.98px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1441px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 25,
+    "grid_rules": 20,
+    "spacing_tokens": {
+      "--border-radius": "4px",
+      "--btn-margin-bottom": "2px",
+      "--btn-padding": "14px",
+      "--btn-radius": "15px",
+      "--container-fluid-margin": "120px",
+      "--container-inner-padding": "55px",
+      "--default-column-count": "12",
+      "--default-column-gap": "20px",
+      "--default-column-width": "calc((100vw - var(--scrollbar-width) - var(--container-fluid-margin)*2 - (var(--default-column-count) - 1)*var(--default-column-gap))/var(--default-column-count))",
+      "--inner-x-padding": "30px",
+      "--inner-y-padding": "30px",
+      "--padding": "20px",
+      "--site-header-spacer-height": "calc(var(--site-header-height) + var(--site-osedea-banner-height))",
+      "--swiper-pagination-bullet-border-radius": "3px",
+      "--swiper-pagination-bullet-gap": "10px",
+      "--swiper-pagination-bullet-size": "6px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"anime.timeline(\" in app-shared.bundle-Cw8G8XtS.js",
+      "name": "Anime.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@rive-app\" in page HTML",
+      "name": "Rive"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in page HTML",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 29,
+    "css_background_images": 12,
+    "images": 45,
+    "lottie_or_rive": true,
+    "svg_inline": 20,
+    "video": 0
+  },
+  "motion": {
+    "animations": 139,
+    "durations": [
+      {
+        "count": 80,
+        "value": "250ms"
+      },
+      {
+        "count": 56,
+        "value": "140ms"
+      },
+      {
+        "count": 54,
+        "value": "900ms"
+      },
+      {
+        "count": 34,
+        "value": "1.2s"
+      },
+      {
+        "count": 26,
+        "value": "200ms"
+      },
+      {
+        "count": 21,
+        "value": "150ms"
+      },
+      {
+        "count": 20,
+        "value": "300ms"
+      },
+      {
+        "count": 14,
+        "value": "100ms"
+      },
+      {
+        "count": 14,
+        "value": "450ms"
+      },
+      {
+        "count": 9,
+        "value": "1.4s"
+      }
+    ],
+    "easing_tokens": {
+      "--easing": "cubic-bezier(0.55,0.21,0.07,0.87)"
+    },
+    "easings": [
+      {
+        "count": 122,
+        "value": "linear"
+      },
+      {
+        "count": 56,
+        "value": "cubic-bezier(.075,.82,.165,1)"
+      },
+      {
+        "count": 28,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 27,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 21,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 4,
+        "value": "linear(0,.255,.4449,.6018,.7355,.8513,.9525,1.0413,1.1195,1.1881,1.2484,1.3011,1.3468,1.3862,1.4198,1.4479,1.4709,1.4892,1.503,1.5126,1.5182,1.52,1.5189,1.5156,1.5101,1.5025,1.4929,1.4817,1.469,1.4552,1.4406,1.4254,1.4099,1.3943,1.3787,1.3633,1.3481,1.3333,1.3188,1.3048,1.2912,1.278,1.2653,1.253,1.2412,1.2298,1.2188,1.2083,1.1981,1.1883,1.1789,1.1698,1.1611,1.1528,1.1447,1.137,1.1296,1.1225,1.1156,1.1091,1.1028,1.0967,1.0909,1.0854,1.0801,1.075,1.0701,1.0654,1.061,1.0567,1.0526,1.0488,1.0451,1.0415,1.0382,1.035,1.032,1.0292,1.0265,1.0239,1.0215,1.0193,1.0172,1.0152,1.0134,1.0117,1.0101,1.0086,1.0073,1.0061,1.005,1.004,1.0032,1.0024,1.0018,1.0012,1.0008,1.0004,1.0002,1,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "clip_path": 3,
+      "css_has_selector": 146,
+      "filter": 1,
+      "transform_3d": 14,
+      "will_change": 8
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "linkIconBounce",
+      "btnLinkOver",
+      "tickerText",
+      "tickerTextReversed",
+      "AccordionArrowDownEnter",
+      "AccordionArrowDownLeave",
+      "AccordionArrowUpEnter",
+      "AccordionArrowUpLeave",
+      "AccordionContentOpen",
+      "color",
+      "fadeIn",
+      "fadeOut",
+      "translate",
+      "scale",
+      "clipPath",
+      "linkRedraw",
+      "linkUndraw",
+      "blink",
+      "slideBurgerLine",
+      "siteHeaderNavSecondLevelArrowOver",
+      "siteHeaderNavSecondLevelArrowOut",
+      "siteHeaderNavSecondLevelBackground",
+      "gdprInputUnchecked",
+      "gdprInputChecked",
+      "SlideInTextAnimation",
+      "ScaleXUnderline",
+      "titleHighlightsUnderline",
+      "BlogChecklist",
+      "notFoundStripe"
+    ],
+    "reduced_motion_rules": 109,
+    "transitions": 77,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 481 KB of JavaScript read, 15 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "15 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 4,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "6 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 282586,
+    "css_files": 3,
+    "inline_css_bytes": 560,
+    "js_bytes": 492366,
+    "js_files": 10,
+    "skipped": [
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-features-D84TsCzx.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-horizontal-scroller-BWBq0I_y.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-partners-fC2Y15OH.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-services-C5mvIm2c.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-stats-BxUzgNyk.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-team-grid-bXqcomKP.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-pb-row-testimonials-CdWxwsA4.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-post-single-Bof086So.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-rive-animation-CH6Pn1oM.js",
+      "https://ventriloc.ca/wp-content/themes/ventriloc/dist/theme/assets/modules-scrolling-animated-text-DBwMBm_S.js"
+    ]
+  },
+  "title": "ventriloc | Experts certifiés en Power BI, Fabric et Azure",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "PolySans"
+      },
+      {
+        "count": 11,
+        "value": "Inter"
+      },
+      {
+        "count": 3,
+        "value": "DM Mono"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PolySans",
+        "files": [
+          "PolySans-Neutral-DA-NG_2S.woff2",
+          "PolySans-Neutral-ek7E2_5X.woff",
+          "PolySans-NeutralItalic-DFCu0L5t.woff2",
+          "PolySans-NeutralItalic-C065oaRJ.woff",
+          "PolySans-Median-CjiRA2nM.woff2",
+          "PolySans-Median-BFsSDMwe.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Mono",
+        "files": [
+          "DMMono-Italic-BnZq7cDj.woff2",
+          "DMMono-Italic-CKuCOJwT.woff",
+          "DMMono-Regular-C7YPiAfV.woff2",
+          "DMMono-Regular-wsXznwdZ.woff"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "16px"
+      },
+      {
+        "count": 11,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 9,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "32px"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "48px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "6.4vw"
+      },
+      {
+        "count": 1,
+        "value": "8.5333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "6.3414634146vw"
+      },
+      {
+        "count": 1,
+        "value": "52px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "1.25"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://ventriloc.ca/"
+}

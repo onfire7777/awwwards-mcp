@@ -1,0 +1,607 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background-color1": "#f6f6f4",
+      "--big_button_hover_color": "#3c3c3c",
+      "--dark-shade": "#686155",
+      "--lazy_bg": "#eee",
+      "--page_bg_color": "#fff",
+      "--soft-grey-60": "#e2e4d799",
+      "--soft-grey0": "#f6f6f4",
+      "--soft-grey1": "#e2e4d7",
+      "--soft-grey2": "#d7d7cc",
+      "--submenu_hover_color": "#88837a",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--yellow": "#f7f788"
+    },
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#000"
+      },
+      {
+        "count": 31,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#f6f6f4"
+      },
+      {
+        "count": 3,
+        "value": "#ffffffb3"
+      },
+      {
+        "count": 3,
+        "value": "#0009"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#787573"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      },
+      {
+        "count": 2,
+        "value": "#00000038"
+      },
+      {
+        "count": 2,
+        "value": "#00ff0080"
+      },
+      {
+        "count": 2,
+        "value": "#ff09"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f78da7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:57:42.541Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "4/3"
+      },
+      {
+        "count": 3,
+        "value": "var(--lottie_aspect)"
+      },
+      {
+        "count": 3,
+        "value": "var(--mobile_header_aspect)"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "117/71"
+      },
+      {
+        "count": 1,
+        "value": "160/23"
+      },
+      {
+        "count": 1,
+        "value": "9/16"
+      },
+      {
+        "count": 1,
+        "value": "4/2.6"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 104,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--badge__name_space": "30px",
+      "--body_top_margin": "8px",
+      "--col": "calc(100% / 7)",
+      "--eyebrow_bottom_margin": "38px",
+      "--gap": "clamp(28px, 3vw, 55px)",
+      "--grid_gap": "20px",
+      "--inner_padding_l": "clamp(80px, 14.5833vw, 210px)",
+      "--inner_padding_m": "clamp(40px, 12vw, 84px)",
+      "--inner_padding_s": "clamp(20px, 2.9167vw, 42px)",
+      "--left_padding": "20px",
+      "--margin_copytext": "16px",
+      "--margin_headline": "clamp(25px, 3.54167vw, 51px)",
+      "--margin_headline_copytext": "27px",
+      "--margin_l": "110px",
+      "--margin_m": "calc(2 * var(--type__body_copy_lh))",
+      "--margin_xl": "146px",
+      "--menu_padding_x": "30px",
+      "--notification_gap": "14px",
+      "--swiper-navigation-size": "44px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"anime.js\" in anime.iife.min.js",
+      "name": "Anime.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.min.js\" in lottie_svg.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 76,
+    "lottie_or_rive": true,
+    "svg_inline": 20,
+    "video": 0
+  },
+  "motion": {
+    "animations": 13,
+    "durations": [
+      {
+        "count": 54,
+        "value": ".3s"
+      },
+      {
+        "count": 17,
+        "value": ".2s"
+      },
+      {
+        "count": 14,
+        "value": ".6s"
+      },
+      {
+        "count": 12,
+        "value": ".5s"
+      },
+      {
+        "count": 11,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "35s"
+      },
+      {
+        "count": 2,
+        "value": "2.8s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {
+      "--ani_ease": "cubic-bezier(.19, 1, .22, 1)",
+      "--easing": "cubic-bezier(.19, 1, .22, 1)"
+    },
+    "easings": [
+      {
+        "count": 25,
+        "value": "linear"
+      },
+      {
+        "count": 16,
+        "value": "ease-out"
+      },
+      {
+        "count": 9,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.19, 1, .22, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.36,.07,.19,.97)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.61,0,.17,.99)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "filter": 2,
+      "transform_3d": 9,
+      "will_change": 3
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "spin",
+      "ani__link_ul_appear",
+      "ani__link_ul_disappear",
+      "team_ticker_to_left",
+      "team_ticker_to_right",
+      "logo_ticker_to_left",
+      "logo_ticker_to_right",
+      "bounce_left",
+      "bounce_right",
+      "ani__inverselink_ul_disappear",
+      "ani__inverselink_ul_appear",
+      "ani__rb_circle_spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 94,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "7 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 132330,
+    "css_files": 2,
+    "inline_css_bytes": 9335,
+    "js_bytes": 918977,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Kümmerlein – Make it simple, but significant",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "ABC Monument Grotesk Regular"
+      },
+      {
+        "count": 9,
+        "value": "Rhymes Display Light"
+      },
+      {
+        "count": 5,
+        "value": "ABC Monument Grotesk Semi-Mono Regular"
+      },
+      {
+        "count": 5,
+        "value": "ABC Monument Grotesk Bold"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ABC Monument Grotesk Regular",
+        "files": [
+          "ABCMonumentGrotesk-Regular.woff2",
+          "ABCMonumentGrotesk-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ABC Monument Grotesk Semi-Mono Regular",
+        "files": [
+          "ABCMonumentGroteskSemi-Mono-Regular.woff2",
+          "ABCMonumentGroteskSemi-Mono-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ABC Monument Grotesk Bold",
+        "files": [
+          "ABCMonumentGrotesk-Bold.woff2",
+          "ABCMonumentGrotesk-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Rhymes Display Light",
+        "files": [
+          "Rhymes_Display_Light.woff2",
+          "Rhymes_Display_Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "18px (--type__body_copy)"
+      },
+      {
+        "count": 3,
+        "value": "50px (--type__headline)"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "30px (--type__headline_smaller)"
+      },
+      {
+        "count": 3,
+        "value": "14px (--type__tags)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "16px (--type__smaller_copy)"
+      },
+      {
+        "count": 2,
+        "value": "14px (--type__tiny_text_regular)"
+      },
+      {
+        "count": 2,
+        "value": "80%"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px, 3.73333vw, 30px)"
+      },
+      {
+        "count": 1,
+        "value": "74px (--type__header_big)"
+      },
+      {
+        "count": 1,
+        "value": "25px (--type__headline_tiles)"
+      },
+      {
+        "count": 1,
+        "value": "12px (--type__tiny_text_uc)"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "calc(30px / 1.2)"
+      },
+      {
+        "count": 1,
+        "value": "var(--rechtsgebiete_font_size)"
+      },
+      {
+        "count": 1,
+        "value": "calc(var(--rechtsgebiete_font_size) * .8)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "21px (--type__body_copy_lh)"
+      },
+      {
+        "count": 3,
+        "value": "33px (--type__headline_smaller_lh)"
+      },
+      {
+        "count": 3,
+        "value": "16px (--type__tags_lh)"
+      },
+      {
+        "count": 2,
+        "value": "22px (--type__smaller_copy_lh)"
+      },
+      {
+        "count": 2,
+        "value": "56px (--type__headline_lh)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://www.kuemmerlein.de/"
+}

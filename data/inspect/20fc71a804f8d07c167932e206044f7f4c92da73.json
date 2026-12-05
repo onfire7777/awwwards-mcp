@@ -1,0 +1,625 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_backdrop-color": "rgba(0, 0, 0, 0.5)",
+      "--_color---coastal-mist": "#a9f0e8",
+      "--_color---eucalyptus": "#62d3ad",
+      "--_color---ghost-gum": "#eeece8",
+      "--_color---grey-dark": "#c2b4b4",
+      "--_color---night-sky": "#181934",
+      "--_color---wild-violet": "#4e19a5",
+      "--_theme---button-primary--background-hover": "#00ffe6",
+      "--_theme---button-secondary--background-hover": "#00ffe6",
+      "--_theme---states--error-bg": "#fef3f2",
+      "--_theme---states--error-text": "#b42318",
+      "--_theme---states--success-bg": "#ecfdf3",
+      "--_theme---states--success-text": "#027a48"
+    },
+    "top_colors": [
+      {
+        "count": 31,
+        "value": "#00ffe6"
+      },
+      {
+        "count": 24,
+        "value": "#ecfdf3"
+      },
+      {
+        "count": 24,
+        "value": "#027a48"
+      },
+      {
+        "count": 24,
+        "value": "#fef3f2"
+      },
+      {
+        "count": 24,
+        "value": "#b42318"
+      },
+      {
+        "count": 21,
+        "value": "#fff"
+      },
+      {
+        "count": 15,
+        "value": "#7b4dc7"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T21:22:23.860Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "1200/553.13"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "var(--ratio)"
+      },
+      {
+        "count": 1,
+        "value": "5/4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 2,
+    "flex_rules": 60,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--_grid---column-count": "12",
+      "--_grid---column-total-gap": "calc( var(--_grid---column-gap) * (var(--_grid---column-count) - 1) )",
+      "--_grid---column-width": "calc((min(var(--container--large), (100vw - (var(--page-padding) * 2))) - (var(--_grid---column-count) - 1) * var(--_grid---column-gap)) / var(--_grid---column-count))",
+      "--_helper---custom-size": "0px",
+      "--_helper---inherit-size": "0px",
+      "--_icon---social--size": "0px",
+      "--_space---0": "0rem",
+      "--_space---0-125": ".125rem",
+      "--_space---0-25": ".25rem",
+      "--_space---0-5": "clamp(0.49rem, calc(0.49rem + (0.01 * ((100vw - 320px) / 100))), 0.5rem)",
+      "--_space---0-75": "clamp(0.7209rem, calc(0.7209rem + (0.0291 * ((100vw - 320px) / 100))), 0.75rem)",
+      "--_space---1": "clamp(0.9426rem, calc(0.9426rem + (0.0574 * ((100vw - 320px) / 100))), 1rem)",
+      "--_space---1-25": "clamp(1.1554rem, calc(1.1554rem + (0.0946 * ((100vw - 320px) / 100))), 1.25rem)",
+      "--_space---1-5": "clamp(1.3594rem, calc(1.3594rem + (0.1406 * ((100vw - 320px) / 100))), 1.5rem)",
+      "--_space---1-75": "clamp(1.5548rem, calc(1.5548rem + (0.1952 * ((100vw - 320px) / 100))), 1.75rem)",
+      "--_space---10": "clamp(5rem, calc(5rem + (5 * ((100vw - 320px) / 100))), 10rem)",
+      "--_space---2": "clamp(1.7419rem, calc(1.7419rem + (0.2581 * ((100vw - 320px) / 100))), 2rem)",
+      "--_space---2-5": "clamp(2.0918rem, calc(2.0918rem + (0.4082 * ((100vw - 320px) / 100))), 2.5rem)",
+      "--_space---3": "clamp(2.4108rem, calc(2.4108rem + (0.5892 * ((100vw - 320px) / 100))), 3rem)",
+      "--_space---3-5": "clamp(2.7008rem, calc(2.7008rem + (0.7992 * ((100vw - 320px) / 100))), 3.5rem)",
+      "--_space---4": "clamp(2.9637rem, calc(2.9637rem + (1.0363 * ((100vw - 320px) / 100))), 4rem)",
+      "--_space---5": "clamp(3.4164rem, calc(3.4164rem + (1.5836 * ((100vw - 320px) / 100))), 5rem)",
+      "--_space---6": "clamp(3.7869rem, calc(3.7869rem + (2.2131 * ((100vw - 320px) / 100))), 6rem)",
+      "--_space---7": "clamp(4.0963rem, calc(4.0963rem + (2.9037 * ((100vw - 320px) / 100))), 7rem)",
+      "--_space---8": "clamp(4.3709rem, calc(4.3709rem + (3.6291 * ((100vw - 320px) / 100))), 8rem)",
+      "--_space---9": "clamp(4.6475rem, calc(4.6475rem + (4.3525 * ((100vw - 320px) / 100))), 9rem)",
+      "--page-padding": "5vw",
+      "--radius--cta": "min(var(--radius--medium),calc(50cqb - var(--_space---2)))",
+      "--radius--max": "20rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 9,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": "2s"
+      },
+      {
+        "count": 6,
+        "value": "0.4s"
+      },
+      {
+        "count": 6,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": "600ms"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.86, 0, 0.24, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.04,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 5,
+      "clip_path": 9,
+      "css_has_selector": 19,
+      "mask": 126,
+      "transform_3d": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "loaderLine",
+      "marquee",
+      "show-hide",
+      "section-fill",
+      "amplify-logo-layer1",
+      "amplify-logo-layer2",
+      "amplify-logo-layer3",
+      "spin"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 30,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 137 KB of JavaScript read, 37 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "37 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 2,
+    "parallax_attributes": 4,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "CSS scroll-driven animations (2 animation-timeline / view-timeline uses)",
+      "4 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 161899,
+    "css_files": 2,
+    "inline_css_bytes": 36572,
+    "js_bytes": 140625,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-OF4NI3Y7.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-N2ZCN6XY.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-L4B2V5MO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-CB6LZ537.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-XRTLPMPO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-ZI7TAH2K.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-GGDEANQW.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-K46K3RI5.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-PNWKI3M6.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-ZM4YP3DK.js"
+    ]
+  },
+  "title": "Fighting for a better future | AMPLIFY",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Cairo"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cairo",
+        "files": [
+          "6ab359c16e7750fc93a454d1_Cairo-Light.ttf",
+          "6ab359c148b1fb78ac722f1c_Cairo-Regular.ttf",
+          "6ab359c183848e09f60d1811_Cairo-Medium.ttf",
+          "6ab359c15bc3afc85801d16e_Cairo-ExtraBold.ttf",
+          "6ab359c16769d789b913a81d_Cairo-Bold.ttf",
+          "6ab359c16e7750fc93a454c7_Cairo-Black.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700",
+          "900",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "calc( ((var(--t0-min) / 16) * 1rem) + (var(--t0-max) - var(--t0-min)) * var(--type-bp) )"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "0.7em"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "calc( ((var(--type-min-font) / 16) * 1rem) + (var(--type-max-font) - var(--type-min-font)) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) )"
+      },
+      {
+        "count": 2,
+        "value": "max(calc( ((calc(var(--t5-min) * var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--t5-max) * var(--type-max-ratio)) - calc(var(--t5-min) * var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) ),min(16.5cqw,13cqh))"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 1rem, 18px)"
+      },
+      {
+        "count": 1,
+        "value": "0.9em"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "calc( ((calc(var(--t3-min) * var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--t3-max) * var(--type-max-ratio)) - calc(var(--t3-min) * var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) )"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 13,
+        "value": "600"
+      },
+      {
+        "count": 11,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "500 (--_text-style---weight)"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-.02em (--_text-style---letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.5 (--_text-style---line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.amplifyaus.org/"
+}

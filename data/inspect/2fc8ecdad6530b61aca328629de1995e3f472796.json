@@ -1,0 +1,623 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_color---absolute--white": "#fff",
+      "--_color---brand-purple--100": "#d7c4ff",
+      "--_color---brand-purple--200": "#b38fff",
+      "--_color---brand-purple--300": "#63f",
+      "--_color---brand-purple--400": "#3d1f99",
+      "--_color---brand-yellow--100": "#fffcd3",
+      "--_color---brand-yellow--200": "#fff675",
+      "--_color---brand-yellow--300": "#e1ff00",
+      "--_color---brand-yellow--400": "#879900",
+      "--_color---dark--200": "#0000008f",
+      "--_color---dark--300": "#00000047",
+      "--_color---dark--400": "#00000029",
+      "--_color---light--200": "#ffffff8f",
+      "--_color---light--300": "#ffffff47",
+      "--_color---light--400": "#ffffff29",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--theme-colour": "#7A6200"
+    },
+    "top_colors": [
+      {
+        "count": 27,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#7a0000"
+      },
+      {
+        "count": 4,
+        "value": "#10523c"
+      },
+      {
+        "count": 4,
+        "value": "#00547a"
+      },
+      {
+        "count": 4,
+        "value": "#181a7a"
+      },
+      {
+        "count": 4,
+        "value": "#7a0068"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#7a3f00"
+      },
+      {
+        "count": 3,
+        "value": "#7a6200"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:21:07.648Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "40/15"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "40/12"
+      },
+      {
+        "count": 1,
+        "value": "40/20"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 10,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:240px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 66,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--_responsive---font-size--h1": "9.75em",
+      "--_responsive---font-size--h2": "8.25em",
+      "--_responsive---font-size--h3": "5em",
+      "--_responsive---font-size--h4": "3.25em",
+      "--_responsive---font-size--h5": "2.25em",
+      "--_responsive---font-size--h6": "1em",
+      "--_typography---h3--letter-spacing": "0em",
+      "--_typography---h4--bottom-margin": ".5em",
+      "--_typography---h4--letter-spacing": "0em",
+      "--_typography---h5--bottom-margin": ".6em",
+      "--_typography---h5--letter-spacing": "0em",
+      "--_typography---h6--bottom-margin": ".6em",
+      "--_typography---h6--letter-spacing": "0em",
+      "--_typography---paragraph-body--bottom-margin": "1em",
+      "--_typography---paragraph-body--letter-spacing": "0em",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "375",
+      "--size-container-max": "479px",
+      "--size-container-min": "320px",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-unit": "16"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in runtime.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"prod.spline.design\" in page HTML",
+      "name": "Spline"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 1,
+    "css_background_images": 3,
+    "images": 49,
+    "lottie_or_rive": false,
+    "svg_inline": 36,
+    "video": 2
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 10,
+        "value": "0.3s"
+      },
+      {
+        "count": 9,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": "0.525s"
+      },
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": "0.2s"
+      },
+      {
+        "count": 4,
+        "value": "0.4s"
+      },
+      {
+        "count": 2,
+        "value": "0.735s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      }
+    ],
+    "easing_tokens": {
+      "--cta-transition-timing": "cubic-bezier(0.625, 0.05, 0, 1)"
+    },
+    "easings": [
+      {
+        "count": 20,
+        "value": "ease"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.2,.8,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(1, 0, 0.25, 0.995)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "clip_path": 3,
+      "css_has_selector": 16,
+      "filter": 2,
+      "transform_3d": 5,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 61,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 100917,
+    "css_files": 3,
+    "inline_css_bytes": 38743,
+    "js_bytes": 946291,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Lugano Living Lab | Citta di Lugano",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "neue-haas-grotesk-display"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 7,
+      "viewport_units": 9
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "calc(clamp(var(--size-container-min), 100vw, var(--size-container-max)) / (1440 / 16))"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "9.75em (--_responsive---font-size--h1)"
+      },
+      {
+        "count": 3,
+        "value": "5em (--_responsive---font-size--h3)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "2.25em (--_responsive---font-size--h5)"
+      },
+      {
+        "count": 2,
+        "value": "var(--_typography---type-paragraph-lg--font-size-md\\<deleted\\|variable-cdbe9950-9272-2284-ccf6-60cab96acd5f\\>)"
+      },
+      {
+        "count": 2,
+        "value": "var(--_typography---type-paragraph-lg--font-size-sm\\<deleted\\|variable-841c9cf1-74b8-7850-db1d-b82cdc8d3013\\>)"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "var(--_typography---type-paragraph-lg--font-size-xs\\<deleted\\|variable-dab72a89-1875-a2f7-1d85-bd05f81dd817\\>)"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "1.6em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0em (--_typography---h3--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "-.02em (--_typography---h1--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---paragraph-body--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-.02em (--_typography---h2--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h4--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h5--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h6--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "1 (--_typography---h3--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "1.1 (--_typography---h1--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "var(--_components---button--line-height\\<deleted\\|variable-f89e2bd0-6367-4699-75fe-f96143170bf6\\>)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://luganolivinglab.ch/"
+}

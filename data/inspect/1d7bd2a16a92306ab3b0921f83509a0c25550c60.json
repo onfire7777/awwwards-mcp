@@ -1,0 +1,571 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-amber-100": "oklch(.962 .059 95.617)",
+      "--color-amber-200": "oklch(.924 .12 95.746)",
+      "--color-amber-300": "oklch(.879 .169 91.605)",
+      "--color-amber-400": "oklch(.828 .189 84.429)",
+      "--color-amber-50": "oklch(.987 .022 95.277)",
+      "--color-amber-500": "oklch(.769 .188 70.08)",
+      "--color-amber-600": "oklch(.666 .179 58.318)",
+      "--color-amber-700": "oklch(.555 .163 48.998)",
+      "--color-amber-800": "oklch(.473 .137 46.201)",
+      "--color-amber-900": "oklch(.414 .112 45.904)",
+      "--color-amber-950": "oklch(.279 .077 45.635)",
+      "--color-orange-100": "#fef3cd",
+      "--color-orange-200": "#fbc504",
+      "--color-orange-300": "#fe9807",
+      "--color-orange-400": "#f44318",
+      "--color-orange-50": "oklch(.98 .016 73.684)",
+      "--color-orange-500": "oklch(.705 .213 47.604)",
+      "--color-orange-600": "oklch(.646 .222 41.116)",
+      "--color-orange-700": "oklch(.553 .195 38.402)",
+      "--color-orange-800": "oklch(.47 .157 37.304)",
+      "--color-orange-900": "oklch(.408 .123 38.172)",
+      "--color-orange-950": "oklch(.266 .079 36.259)",
+      "--color-red-100": "oklch(.936 .032 17.717)",
+      "--color-red-200": "oklch(.885 .062 18.334)",
+      "--color-red-300": "oklch(.808 .114 19.571)",
+      "--color-red-400": "oklch(.704 .191 22.216)",
+      "--color-red-50": "oklch(.971 .013 17.38)",
+      "--color-red-500": "oklch(.637 .237 25.331)",
+      "--color-red-600": "oklch(.577 .245 27.325)",
+      "--color-red-700": "oklch(.505 .213 27.518)",
+      "--color-red-800": "oklch(.444 .177 26.899)",
+      "--color-red-900": "oklch(.396 .141 25.723)",
+      "--color-red-950": "oklch(.258 .092 26.042)",
+      "--color-yellow-100": "oklch(.973 .071 103.193)",
+      "--color-yellow-200": "oklch(.945 .129 101.54)",
+      "--color-yellow-300": "oklch(.905 .182 98.111)",
+      "--color-yellow-400": "oklch(.852 .199 91.936)",
+      "--color-yellow-50": "oklch(.987 .026 102.212)",
+      "--color-yellow-500": "oklch(.795 .184 86.047)",
+      "--color-yellow-600": "oklch(.681 .162 75.834)"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#0000001a"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#0000000d"
+      },
+      {
+        "count": 3,
+        "value": "#f44318"
+      },
+      {
+        "count": 3,
+        "value": "#008c5f"
+      },
+      {
+        "count": 3,
+        "value": "#01c2ff"
+      },
+      {
+        "count": 3,
+        "value": "#087eee"
+      },
+      {
+        "count": 3,
+        "value": "#0e3bdd"
+      },
+      {
+        "count": 3,
+        "value": "#5900ff"
+      },
+      {
+        "count": 3,
+        "value": "#00000026"
+      },
+      {
+        "count": 2,
+        "value": "oklch(.985 0 0)"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "oklch(.971 .013 17.38)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(.936 .032 17.717)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(.885 .062 18.334)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(.808 .114 19.571)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:39:39.775Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "var(--aspect-video)"
+      },
+      {
+        "count": 1,
+        "value": "9/16"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-portrait-video)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 1,
+    "flex_rules": 6,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--column-width": "calc(calc(100vw - var(--margin))/var(--grid-columns))",
+      "--grid-columns": "2",
+      "--grid-gap": "16px",
+      "--margin": "20px",
+      "--radius-2xl": "1rem",
+      "--radius-3xl": "1.5rem",
+      "--radius-4xl": "2rem",
+      "--radius-lg": ".5rem",
+      "--radius-md": ".375rem",
+      "--radius-sm": ".25rem",
+      "--radius-xl": ".75rem",
+      "--radius-xs": ".125rem",
+      "--spacing": "1px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in c15bf2b0-692dfc0413eeddfe.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c15bf2b0-692dfc0413eeddfe.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in bd904a5c-cab5f9269c52c989.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in bd904a5c-cab5f9269c52c989.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 4bd1b696-c72df2e0df1f0ff5.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 15,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--ease-in": "cubic-bezier(.4,0,1,1)",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+      "--ease-out": "cubic-bezier(0,0,.2,1)"
+    },
+    "easings": [
+      {
+        "count": 7,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.8,0,1,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "css_nesting_or_layers": 4,
+      "custom_cursor": 4,
+      "filter": 5,
+      "transform_3d": 2,
+      "will_change": 2
+    },
+    "keyframes": [
+      "spin",
+      "ping",
+      "pulse",
+      "bounce"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1737 KB of JavaScript read, 16 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "16 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 67851,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1778531,
+    "js_files": 10,
+    "skipped": [
+      "https://lineage.agency/_next/static/chunks/5908-02c388b566c2d067.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/3417-6b8e8a220cc8459c.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/1247-0466bf710a00b606.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/50-54f782d707cb907a.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/9371-22a0a6c567337e15.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/2489-5e3c098c06c83cd3.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/2009-bccd894ad5e02529.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/4410-9f4b47b3d4ea2411.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/3263-cb981ba02b2d1bdd.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S",
+      "https://lineage.agency/_next/static/chunks/6601-da4c67b8644d3b0f.js?dpl=dpl_JBZdLBB67czS6ECUxv6YT3Zr3u7S"
+    ]
+  },
+  "title": "Lineage",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "PPNeueMontreal"
+      },
+      {
+        "count": 6,
+        "value": "IBM Plex Mono"
+      },
+      {
+        "count": 1,
+        "value": "PPNeueMontreal Fallback"
+      },
+      {
+        "count": 1,
+        "value": "IBM Plex Mono Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PPNeueMontreal",
+        "files": [
+          "9833b24c2989974b-s.p.woff",
+          "607b770d42167660-s.p.woff2",
+          "d24c35c228e83fbd-s.p.woff",
+          "ba351f76896ccc05-s.p.woff2",
+          "142b26a2204f75c0-s.p.woff",
+          "eb0b6447daad5399-s.p.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "PPNeueMontreal Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "IBM Plex Mono",
+        "files": [
+          "ebec2867f40f78ec-s.woff2",
+          "d607327a37a507c7-s.woff2",
+          "2e1b830192b7974a-s.woff2",
+          "3aa27b2eb5f698f7-s.woff2",
+          "3478b6abef19b3b3-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "IBM Plex Mono Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "36px (--text-36)"
+      },
+      {
+        "count": 4,
+        "value": "41px (--text-41)"
+      },
+      {
+        "count": 3,
+        "value": "20px (--text-20)"
+      },
+      {
+        "count": 2,
+        "value": "18px (--text-18)"
+      },
+      {
+        "count": 2,
+        "value": "26px (--text-26)"
+      },
+      {
+        "count": 2,
+        "value": "32px (--text-32)"
+      },
+      {
+        "count": 2,
+        "value": "29px (--text-29)"
+      },
+      {
+        "count": 2,
+        "value": "52px (--text-52)"
+      },
+      {
+        "count": 2,
+        "value": "58px (--text-58)"
+      },
+      {
+        "count": 2,
+        "value": "83px (--text-83)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "14px (--text-14)"
+      },
+      {
+        "count": 1,
+        "value": "16px (--text-16)"
+      },
+      {
+        "count": 1,
+        "value": "46px (--text-46)"
+      },
+      {
+        "count": 1,
+        "value": "23px (--text-23)"
+      },
+      {
+        "count": 1,
+        "value": "93px (--text-case-title)"
+      },
+      {
+        "count": 1,
+        "value": "66px (--text-66)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "400 (--font-weight-normal)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 21,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "var(--leading-100)"
+      },
+      {
+        "count": 6,
+        "value": "110% (--leading-110)"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "130% (--leading-130)"
+      },
+      {
+        "count": 1,
+        "value": "140%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://lineage.agency/"
+}

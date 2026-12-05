@@ -1,0 +1,620 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "soft-light"
+      },
+      {
+        "count": 3,
+        "value": "multiply"
+      },
+      {
+        "count": 3,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 157,
+        "value": "#fff"
+      },
+      {
+        "count": 74,
+        "value": "#0000b9"
+      },
+      {
+        "count": 17,
+        "value": "#8a8a8a"
+      },
+      {
+        "count": 16,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#ddd"
+      },
+      {
+        "count": 7,
+        "value": "rgba(255,255,255,.15)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255,255,255,.2)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 3,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255,255,255,.5)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 3,
+        "value": "#000095"
+      },
+      {
+        "count": 2,
+        "value": "#00d084"
+      },
+      {
+        "count": 2,
+        "value": "#0693e3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:08:05.562Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 75,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 20,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:2530px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2531px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 104,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in lower.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.min.css\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in app.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 4,
+    "css_background_images": 120,
+    "images": 8,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 21,
+    "durations": [
+      {
+        "count": 52,
+        "value": ".1s"
+      },
+      {
+        "count": 45,
+        "value": ".4s"
+      },
+      {
+        "count": 40,
+        "value": ".5s"
+      },
+      {
+        "count": 34,
+        "value": ".3s"
+      },
+      {
+        "count": 19,
+        "value": ".2s"
+      },
+      {
+        "count": 15,
+        "value": ".6s"
+      },
+      {
+        "count": 14,
+        "value": "1s"
+      },
+      {
+        "count": 9,
+        "value": ".8s"
+      },
+      {
+        "count": 8,
+        "value": "1.5s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 90,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 73,
+        "value": "linear"
+      },
+      {
+        "count": 24,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 21,
+        "value": "ease-out"
+      },
+      {
+        "count": 14,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.55, 0.055, 0.675, 0.19)"
+      }
+    ],
+    "effects": {
+      "clip_path": 26,
+      "filter": 3,
+      "transform_3d": 5,
+      "will_change": 17
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "line",
+      "line2",
+      "fadeIn",
+      "fadeOut",
+      "fadeInContainer",
+      "fadeInContainerSP",
+      "fadeOutContainer",
+      "fadeOutContainerSP",
+      "loading-blink",
+      "underline"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 145,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 177263,
+    "css_files": 3,
+    "inline_css_bytes": 14084,
+    "js_bytes": 1763608,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "株式会社 米",
+  "typography": {
+    "families_used": [
+      {
+        "count": 91,
+        "value": "neue-haas-unica"
+      },
+      {
+        "count": 21,
+        "value": "freightbigcmp-pro"
+      },
+      {
+        "count": 8,
+        "value": "YakuHanJP_Noto"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "YakuHanJP_Noto",
+        "files": [
+          "YakuHanJP-Thin.eot",
+          "YakuHanJP-Light.eot",
+          "YakuHanJP-Regular.eot",
+          "YakuHanJP-Medium.eot",
+          "YakuHanJP-Bold.eot",
+          "YakuHanJP-Black.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "300",
+          "400",
+          "500",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 71,
+        "value": "1.4rem"
+      },
+      {
+        "count": 51,
+        "value": "1.2rem"
+      },
+      {
+        "count": 30,
+        "value": "1rem"
+      },
+      {
+        "count": 26,
+        "value": "1.6rem"
+      },
+      {
+        "count": 17,
+        "value": "1.8rem"
+      },
+      {
+        "count": 11,
+        "value": "2rem"
+      },
+      {
+        "count": 9,
+        "value": "3rem"
+      },
+      {
+        "count": 9,
+        "value": "2.2rem"
+      },
+      {
+        "count": 8,
+        "value": "2.6rem"
+      },
+      {
+        "count": 7,
+        "value": "11.5rem"
+      },
+      {
+        "count": 4,
+        "value": "4.4rem"
+      },
+      {
+        "count": 4,
+        "value": "2.8rem"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "11rem"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "3.2rem"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "1.3333333333svh"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "6.6rem"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 141,
+        "value": "500"
+      },
+      {
+        "count": 27,
+        "value": "600"
+      },
+      {
+        "count": 14,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 95,
+        "value": "-0.02em"
+      },
+      {
+        "count": 43,
+        "value": ".05em"
+      },
+      {
+        "count": 28,
+        "value": "-0.01em"
+      },
+      {
+        "count": 7,
+        "value": ".06em"
+      },
+      {
+        "count": 5,
+        "value": ".06rem"
+      },
+      {
+        "count": 2,
+        "value": "-0.02rem"
+      },
+      {
+        "count": 2,
+        "value": "-0.03em"
+      },
+      {
+        "count": 2,
+        "value": ".05rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".4rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 137,
+        "value": "1"
+      },
+      {
+        "count": 38,
+        "value": "2.4rem"
+      },
+      {
+        "count": 10,
+        "value": "2.8rem"
+      },
+      {
+        "count": 7,
+        "value": "1.4rem"
+      },
+      {
+        "count": 6,
+        "value": "3.4rem"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "1.2rem"
+      },
+      {
+        "count": 4,
+        "value": "2.2rem"
+      },
+      {
+        "count": 4,
+        "value": "1.8rem"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 7,
+        "value": "\"liga\""
+      },
+      {
+        "count": 7,
+        "value": "palt"
+      },
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://komeinc.com/"
+}

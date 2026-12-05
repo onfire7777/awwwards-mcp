@@ -1,0 +1,495 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 97,
+        "value": "#fff"
+      },
+      {
+        "count": 26,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "rgb(0 0 0 / .5)"
+      },
+      {
+        "count": 5,
+        "value": "rgb(255 255 255 / .2)"
+      },
+      {
+        "count": 4,
+        "value": "rgb(0 0 0)"
+      },
+      {
+        "count": 3,
+        "value": "#d1d1d1"
+      },
+      {
+        "count": 3,
+        "value": "#0c0c0c"
+      },
+      {
+        "count": 2,
+        "value": "rgb(0 0 0 / .1)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(255 255 255 / .384)"
+      },
+      {
+        "count": 2,
+        "value": "#181818"
+      },
+      {
+        "count": 2,
+        "value": "#0003"
+      },
+      {
+        "count": 2,
+        "value": "rgb(0 0 0 / .3)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(43 43 43 / .3)"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffe7"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "#ff8975"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:14:23.892Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1 / 1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:35.5em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:50em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1001px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 73,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in app.min.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 11,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 9,
+    "durations": [
+      {
+        "count": 24,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": "0.3s"
+      },
+      {
+        "count": 5,
+        "value": "200ms"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": "0.5s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "20s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 13,
+      "filter": 14,
+      "mask": 2,
+      "transform_3d": 16,
+      "will_change": 7
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "slideText",
+      "dash-flow",
+      "autoScroll",
+      "reverseScroll",
+      "upin",
+      "pulsate"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 51,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 scroll-snap containers",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 76322,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 360629,
+    "js_files": 4,
+    "skipped": [
+      "https://www.federicomenegoi.it/js/classes/js/cat.js (Not found: /js/classes/js/cat.js. Check the slug; awwwards_list_sites and awwwar)"
+    ]
+  },
+  "title": "FEDERICO MENEGOI | PORTFOLIO",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "jost"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Protest Strike"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica"
+      },
+      {
+        "count": 1,
+        "value": "Montserrat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 11
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "jost",
+        "files": [
+          "Jost-Regular.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.2rem, 3vw, 2.2rem)"
+      },
+      {
+        "count": 3,
+        "value": "30px"
+      },
+      {
+        "count": 3,
+        "value": "10vw"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "80px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.7rem, 3vw, 1rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "lighter"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "2px"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "80px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "25px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "10vw"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.federicomenegoi.it/"
+}

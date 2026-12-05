@@ -1,0 +1,700 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--f-button-active-bg": "rgba(24, 24, 27, 0.5)",
+      "--f-button-bg": "rgba(24, 24, 27, 0.65)",
+      "--f-button-color": "#fff",
+      "--f-button-hover-bg": "rgba(70, 70, 73, 0.65)",
+      "--f-button-hover-color": "#fff",
+      "--f-button-outline-color": "#000",
+      "--f-spinner-color-1": "rgba(255, 255, 255, 0.1)",
+      "--f-spinner-color-2": "#bbb",
+      "--f-thumb-outline-color": "#ededed",
+      "--fancybox-bg": "rgba(24, 24, 27, 0.98)",
+      "--fancybox-color": "#dbdbdb",
+      "--fancybox-hover-color": "#fff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 18,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 5,
+        "value": "#bbb"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.6)"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "rgba(90,90,90,.25)"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#dc3232"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 0.1)"
+      },
+      {
+        "count": 2,
+        "value": "#ddd"
+      },
+      {
+        "count": 2,
+        "value": "#313131"
+      },
+      {
+        "count": 2,
+        "value": "#00d084"
+      },
+      {
+        "count": 2,
+        "value": "#0693e3"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-05T21:25:39.651Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "min-width:782px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:781px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 27,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--f-button-border-radius": "50%",
+      "--f-thumb-border-radius": "2px",
+      "--f-thumb-extra-gap": "16px",
+      "--f-thumb-gap": "4px",
+      "--fancybox-slide-gap": "10px",
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in script URLs",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 6,
+    "canvas": 1,
+    "css_background_images": 1,
+    "images": 19,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 6
+  },
+  "motion": {
+    "animations": 48,
+    "durations": [
+      {
+        "count": 8,
+        "value": "0.85s"
+      },
+      {
+        "count": 7,
+        "value": ".35s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": "0.2s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": "0.15s"
+      },
+      {
+        "count": 2,
+        "value": ".33s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.5,1,.89,1)"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 17,
+      "css_has_selector": 5,
+      "filter": 3,
+      "mask": 2,
+      "transform_3d": 18,
+      "will_change": 3
+    },
+    "keyframes": [
+      "show-content-image",
+      "turn-on-visibility",
+      "turn-off-visibility",
+      "lightbox-zoom-in",
+      "lightbox-zoom-out",
+      "spin",
+      "blink",
+      "f-spinner-rotate",
+      "f-spinner-dash",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-fadeFastIn",
+      "f-fadeFastOut",
+      "f-fadeSlowIn",
+      "f-fadeSlowOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrev",
+      "f-slideInNext",
+      "f-slideOutNext",
+      "f-slideOutPrev",
+      "f-classicInNext",
+      "f-classicInPrev",
+      "f-classicOutNext",
+      "f-classicOutPrev",
+      "fadeOut",
+      "pw-sotd-spin"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 20,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 289 KB of JavaScript read, 11 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "17 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 57411,
+    "css_files": 8,
+    "inline_css_bytes": 29399,
+    "js_bytes": 295440,
+    "js_files": 10,
+    "skipped": [
+      "https://www.proweb.gr/wp-content/themes/proweb/styles/default.css?ver=1.0",
+      "https://www.proweb.gr/wp-content/themes/proweb/styles/main.css?ver=1792598410",
+      "https://www.proweb.gr/wp-content/themes/proweb/blocks/block-code/title-block.css?ver=6.8.12",
+      "https://www.proweb.gr/wp-content/themes/proweb/blocks/block-code/project-block.css?ver=6.8.12",
+      "https://www.proweb.gr/wp-content/themes/proweb/blocks/block-code/image-with-text-block.css?ver=1.2.4",
+      "https://cdn-cookieyes.com/client_data/36e5252ee8b909bce3071a89/script.js (cdn-cookieyes.com refused the request (HTTP 403). It may block automated clients)",
+      "https://www.proweb.gr/wp-content/themes/proweb/js/owl.carousel.min.js?ver=1.0.9",
+      "https://www.proweb.gr/wp-content/themes/proweb/js/gsap/gsap.min.js?ver=1.0.9",
+      "https://www.proweb.gr/wp-content/themes/proweb/js/gsap/ScrambleTextPlugin.min.js?ver=1.0.9",
+      "https://www.proweb.gr/wp-content/themes/proweb/js/gsap/ScrollTrigger.min.js?ver=1.0.9"
+    ]
+  },
+  "title": "Digital Agency Αθήνα — Κατασκευή Ιστοσελίδων & SEO | PROWEB",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Aeonik Pro Regular"
+      },
+      {
+        "count": 1,
+        "value": "Aeonik Pro Black"
+      },
+      {
+        "count": 1,
+        "value": "Aeonik Pro Bold"
+      },
+      {
+        "count": 1,
+        "value": "Aeonik Pro Light"
+      },
+      {
+        "count": 1,
+        "value": "Aeonik Pro Medium"
+      },
+      {
+        "count": 1,
+        "value": "Aeonik Pro Regular Italic"
+      },
+      {
+        "count": 1,
+        "value": "Courier 10 Pitch"
+      },
+      {
+        "count": 1,
+        "value": "monaco"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "Aeonik Pro Black",
+        "files": [
+          "Aeonik-Pro-Black.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "family": "Aeonik Pro Bold",
+        "files": [
+          "AeonikPro-Bold.woff2",
+          "AeonikPro-Bold.woff",
+          "AeonikPro-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "bold"
+        ]
+      },
+      {
+        "family": "Aeonik Pro Light",
+        "files": [
+          "AeonikPro-Light.woff2",
+          "AeonikPro-Light.woff",
+          "AeonikPro-Light.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "family": "Aeonik Pro Medium",
+        "files": [
+          "AeonikPro-Medium.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "Aeonik Pro Regular",
+        "files": [
+          "AeonikPro-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "Aeonik Pro Regular Italic",
+        "files": [
+          "AeonikPro-RegularItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "2.625em"
+      },
+      {
+        "count": 1,
+        "value": "16px (--wp--preset--font-size--normal)"
+      },
+      {
+        "count": 1,
+        "value": "42px (--wp--preset--font-size--huge)"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "2.25em"
+      },
+      {
+        "count": 1,
+        "value": "3em"
+      },
+      {
+        "count": 1,
+        "value": "8.4em"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(22px, 2.8vw, 40px)"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.05em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": "0.01em"
+      },
+      {
+        "count": 1,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": ".06em"
+      },
+      {
+        "count": 1,
+        "value": ".3em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": ".85"
+      },
+      {
+        "count": 1,
+        "value": ".68"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "1.375"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.proweb.gr/"
+}

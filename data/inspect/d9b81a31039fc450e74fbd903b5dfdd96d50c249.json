@@ -1,0 +1,706 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--acc": "#E5735F",
+      "--color-kit-black": "#0B0F16",
+      "--color-kit-dark": "#0B0F16",
+      "--color-kit-key1": "#186FF3",
+      "--color-kit-key2": "#5B9BFF",
+      "--color-kit-light": "#1C2330",
+      "--color-kit-white": "#F3F5F8",
+      "--eb-a": "#E5735F",
+      "--eb-b": "#F0A090",
+      "--eb-glow": "#E5735F40",
+      "--glow": "#E5735F55",
+      "--title-hl": "#E5735F"
+    },
+    "top_colors": [
+      {
+        "count": 270,
+        "value": "rgba(var(--color-text)"
+      },
+      {
+        "count": 68,
+        "value": "#ffffff"
+      },
+      {
+        "count": 50,
+        "value": "#000"
+      },
+      {
+        "count": 28,
+        "value": "rgba(var(--color-bg)"
+      },
+      {
+        "count": 23,
+        "value": "rgba(var(--color-border)"
+      },
+      {
+        "count": 20,
+        "value": "#186ff3"
+      },
+      {
+        "count": 18,
+        "value": "#e5735f"
+      },
+      {
+        "count": 17,
+        "value": "#5b9bff"
+      },
+      {
+        "count": 15,
+        "value": "rgba(var(--color-wrapper-text)"
+      },
+      {
+        "count": 15,
+        "value": "#186ff333"
+      },
+      {
+        "count": 14,
+        "value": "#ececec"
+      },
+      {
+        "count": 11,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#f3f5f8"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff1f"
+      },
+      {
+        "count": 11,
+        "value": "#202124"
+      },
+      {
+        "count": 10,
+        "value": "#ffffff1a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:01:01.060Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "4 / 3"
+      },
+      {
+        "count": 2,
+        "value": "4 / 5"
+      },
+      {
+        "count": 1,
+        "value": "7/1"
+      },
+      {
+        "count": 1,
+        "value": "9 / 18.5"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "16/10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 44,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 21,
+        "value": "max-width:620px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:680px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:860px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:450px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1100px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 400,
+    "grid_rules": 60,
+    "spacing_tokens": {
+      "--__mfs-cols_with": "calc(var(--base-container-width) / 24 * var(--grid-row__cols))",
+      "--__mfs-not_use_cols_width": "calc(((var(--base-container-width) / 24) * (24 - var(--grid-row__cols))))",
+      "--__mfs-space_between_window": "calc(var(--con-kit-window-width-override, var(--con-kit-window-width, 100vw)) - var(--grid-container__width-override, var(--grid-container__width)))",
+      "--__mfs-space_col_window": "calc(var(--organism-bg-padding))",
+      "--atom-fullsize-bottom": "calc(var(--base-bottom))",
+      "--atom-fullsize-left": "24px!important",
+      "--atom-fullsize-min-height": "100vh",
+      "--atom-fullsize-right": "24px!important",
+      "--atom-fullsize-top": "calc(var(--base-top))",
+      "--one-column-width": "calc(var(--grid-container__width-override, var(--grid-container__width)) / 24 * var(--grid-col-current))",
+      "--one-kit-radius": "0",
+      "--one-kit-radius-bottom-left": "0px",
+      "--one-kit-radius-bottom-right": "0px",
+      "--one-kit-radius-top-left": "0px",
+      "--one-kit-radius-top-right": "0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in main.bundle.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"framer-motion\" in page HTML",
+      "name": "Motion / Framer Motion"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"embla__\" in page HTML",
+      "name": "Embla Carousel"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in script URLs",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in main.bundle.js",
+      "name": "Framer"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 22,
+    "lottie_or_rive": false,
+    "svg_inline": 168,
+    "video": 0
+  },
+  "motion": {
+    "animations": 51,
+    "durations": [
+      {
+        "count": 60,
+        "value": ".3s"
+      },
+      {
+        "count": 16,
+        "value": ".2s"
+      },
+      {
+        "count": 11,
+        "value": "2.5s"
+      },
+      {
+        "count": 8,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".25s"
+      },
+      {
+        "count": 6,
+        "value": "1.2s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": "0.25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 96,
+        "value": "ease"
+      },
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "steps(1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,0,.4,1.8)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22, 1, .36, 1)"
+      },
+      {
+        "count": 2,
+        "value": "steps(2)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2, .6, .3, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2, .7, .2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.6, 0, .4, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 15,
+      "clip_path": 6,
+      "css_has_selector": 57,
+      "filter": 21,
+      "gradient_text": 18,
+      "mask": 21,
+      "transform_3d": 15,
+      "will_change": 2
+    },
+    "keyframes": [
+      "con-kit-atom__effects",
+      "con-kit-react-shimmer",
+      "con-kit-react-status-snake",
+      "pulsate",
+      "pulsate-infinite",
+      "ripple-infinite",
+      "pulsate-ripple-infinite",
+      "pulsate-ripple-before-infinite",
+      "blink-infinite",
+      "hard-blink-infinite",
+      "bounce-infinite",
+      "flash-infinite",
+      "tada",
+      "tada-infinte",
+      "wobble",
+      "wobble-infinite",
+      "breathe-infinite",
+      "breathe-ripple-infinite",
+      "floating-infinite",
+      "one-cms-grid-spin",
+      "styles_op_35eif2_fwDrift",
+      "styles_op_qjn0bv_ping",
+      "styles_op_qjn0bv_shine",
+      "styles_op_t0gm85_blink",
+      "styles_op_2kp5yq_videoEmbedPulse",
+      "styles_op_16xnstu_blink",
+      "styles_op_16xnstu_titleIn",
+      "styles_op_16xnstu_hlFlow",
+      "styles_op_1ljxvlt_dBlink",
+      "styles_op_1ljxvlt_shimA",
+      "styles_op_1r1ojwv_blink",
+      "styles_op_1r1ojwv_focus",
+      "styles_op_1brlkfe_pulse",
+      "styles_op_f64j1o_mq",
+      "styles_op_1k1uilr_blink",
+      "styles_op_1k1uilr_pulse",
+      "styles_op_1k1uilr_beam"
+    ],
+    "reduced_motion_rules": 19,
+    "transitions": 97,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "5 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 6849,
+    "css_files": 1,
+    "inline_css_bytes": 508782,
+    "js_bytes": 2080269,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "VISIBLO | Professionelles Marketing für Handwerksbetriebe",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Figtree"
+      },
+      {
+        "count": 7,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Source Code Pro"
+      },
+      {
+        "count": 1,
+        "value": "Xing"
+      },
+      {
+        "count": 1,
+        "value": "Circular"
+      },
+      {
+        "count": 1,
+        "value": "Source Serif 4"
+      },
+      {
+        "count": 1,
+        "value": "Comic Sans MS"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 50,
+      "viewport_units": 67
+    },
+    "font_faces": [
+      {
+        "family": "Xing",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Figtree",
+        "files": [
+          "figtree-300.woff2",
+          "figtree-300.woff",
+          "figtree-300.ttf",
+          "figtree-300.svg",
+          "figtree-300italic.woff2",
+          "figtree-300italic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Source Serif 4",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 45,
+        "value": ".75rem"
+      },
+      {
+        "count": 34,
+        "value": ".8125rem"
+      },
+      {
+        "count": 28,
+        "value": "1rem"
+      },
+      {
+        "count": 27,
+        "value": ".875rem"
+      },
+      {
+        "count": 27,
+        "value": ".6875rem"
+      },
+      {
+        "count": 19,
+        "value": "calc(calc(var(--font-kit-base-font) + var(--font-kit-scale) * var(--font-kit-contrast)) * 1px + (calc(16 + 5 * 2) - calc(var(--font-kit-base-font) + var(--font-kit-scale) * var(--font-kit-contrast))) * ((100vw - 450px) / 318))"
+      },
+      {
+        "count": 17,
+        "value": "1.0625rem"
+      },
+      {
+        "count": 15,
+        "value": "1.125rem"
+      },
+      {
+        "count": 15,
+        "value": ".625rem"
+      },
+      {
+        "count": 14,
+        "value": ".9375rem"
+      },
+      {
+        "count": 10,
+        "value": "calc(calc(16 + 5 * 2) * 1px)"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": ".5625rem"
+      },
+      {
+        "count": 6,
+        "value": "1em"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "1.375rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": ".72rem"
+      },
+      {
+        "count": 3,
+        "value": ".9em"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(.8125rem, .75rem + .3vw, 1rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 65,
+        "value": "700"
+      },
+      {
+        "count": 52,
+        "value": "600"
+      },
+      {
+        "count": 34,
+        "value": "800"
+      },
+      {
+        "count": 17,
+        "value": "700 (--font-kit-weight)"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "700 (--font-kit-header-font-weight)"
+      },
+      {
+        "count": 2,
+        "value": "700 (--font-kit-text-font-weight-bold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 12,
+        "value": "0px (--font-kit-letter-spacing)"
+      },
+      {
+        "count": 9,
+        "value": ".08em"
+      },
+      {
+        "count": 6,
+        "value": "-0.02em"
+      },
+      {
+        "count": 6,
+        "value": "-0.03em"
+      },
+      {
+        "count": 5,
+        "value": "-0.04em"
+      },
+      {
+        "count": 5,
+        "value": "-0.01em"
+      },
+      {
+        "count": 5,
+        "value": ".06em"
+      },
+      {
+        "count": 4,
+        "value": "0px (--font-kit-header-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": ".04em"
+      },
+      {
+        "count": 4,
+        "value": ".14em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 14,
+        "value": "1.6"
+      },
+      {
+        "count": 13,
+        "value": "1.5 (--font-kit-line-height)"
+      },
+      {
+        "count": 13,
+        "value": "1.2"
+      },
+      {
+        "count": 11,
+        "value": "1.4"
+      },
+      {
+        "count": 11,
+        "value": "1.3"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 8,
+        "value": "1.65"
+      },
+      {
+        "count": 8,
+        "value": "1.45"
+      },
+      {
+        "count": 7,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 30,
+    "variable_font_axes": []
+  },
+  "url": "https://rups-digital-solutions.de/"
+}

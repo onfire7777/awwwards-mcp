@@ -1,6 +1,6 @@
 # Awwwards index by award
 
-18869 sites indexed · 8723 with details · 6092 inspected · data as of 2026-12-05T20:51:40.816Z
+18869 sites indexed · 11723 with details · 8502 inspected · data as of 2026-12-05T23:54:06.017Z
 
 Totals: [Site of the Year](by-award/site-of-the-year/README.md) 52 · [Site of the Month](by-award/site-of-the-month/README.md) 206 · [Site of the Day](by-award/site-of-the-day/README.md) 6332 · [Developer Award](by-award/developer-award/README.md) 3103 · [Honorable Mention](by-award/honorable-mention/README.md) 9946 · [Nominee](by-award/nominee/README.md) 9949
 

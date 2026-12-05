@@ -1,0 +1,636 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "luminosity"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--__brand-colors--green": "#6ef35a",
+      "--__brand-colors--green-2": "#b7eaaf",
+      "--__brand-colors--grey": "#343434",
+      "--__brand-colors--grey-2": "#2b2b2b",
+      "--__brand-colors--orange": "#ff6c2e",
+      "--__brand-colors--orange-2": "#f1b59d",
+      "--__brand-colors--purple": "#690ddc",
+      "--__brand-colors--purple-2": "#b58fe2",
+      "--__brand-colors--yellow": "#faee4a",
+      "--__brand-colors--yellow-2": "#eeeba8",
+      "--__neutral-colors--neutral": "#666",
+      "--__neutral-colors--neutral-dark": "#343434",
+      "--__neutral-colors--neutral-darker": "#222",
+      "--__neutral-colors--neutral-darkest": "#0b0b0b",
+      "--__neutral-colors--neutral-light": "#9f9f9f",
+      "--__neutral-colors--neutral-lighter": "#efeeee",
+      "--__neutral-colors--neutral-lightest": "#fafafa",
+      "--__system-colors--error": "#ffcaca",
+      "--__system-colors--error-dark": "#960000",
+      "--__system-colors--focus": "#24b4d8",
+      "--__system-colors--success": "#d5f0d8",
+      "--__system-colors--success-dark": "#15550a",
+      "--__system-colors--warning": "#f8facd",
+      "--__system-colors--warning-dark": "#553f0c"
+    },
+    "top_colors": [
+      {
+        "count": 46,
+        "value": "#fff"
+      },
+      {
+        "count": 25,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "#0000001a"
+      },
+      {
+        "count": 12,
+        "value": "#1a164a"
+      },
+      {
+        "count": 10,
+        "value": "#222"
+      },
+      {
+        "count": 9,
+        "value": "#343434"
+      },
+      {
+        "count": 8,
+        "value": "#333"
+      },
+      {
+        "count": 8,
+        "value": "#0000000d"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#fafafa"
+      },
+      {
+        "count": 7,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 7,
+        "value": "#fc7322"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#00000026"
+      },
+      {
+        "count": 6,
+        "value": "#c8dd5e"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:54:17.037Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 11,
+        "value": "16/9"
+      },
+      {
+        "count": 4,
+        "value": "3/2"
+      },
+      {
+        "count": 3,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 438,
+    "grid_rules": 46,
+    "spacing_tokens": {
+      "--sizes--base": ".8rem",
+      "--sizes--base-plus": "1.25rem",
+      "--sizes--buttons-height": "45px",
+      "--sizes--buttons-icon-width": "25px",
+      "--sizes--huge": "5rem",
+      "--sizes--large": "3rem",
+      "--sizes--logo-frontpage": "120px",
+      "--sizes--medium": "1.75rem",
+      "--sizes--null": "0rem",
+      "--sizes--play-buttons": "60px",
+      "--sizes--play-buttons-icons": "30px",
+      "--sizes--small": ".75rem",
+      "--sizes--smaller": ".85rem",
+      "--sizes--tiny": ".125rem",
+      "--sizes--xhuge": "8rem",
+      "--sizes--xlarge": "4rem",
+      "--sizes--xsmall": ".5rem",
+      "--sizes--xxhuge": "12rem",
+      "--sizes--xxlarge": "4rem",
+      "--sizes--xxsmall": ".25rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 12,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 13,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".22s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 4,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 28,
+      "clip_path": 1,
+      "custom_cursor": 2,
+      "filter": 13
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 30,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "28 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 28
+  },
+  "sources": {
+    "css_bytes": 298948,
+    "css_files": 1,
+    "inline_css_bytes": 6329,
+    "js_bytes": 1520514,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Welcome to StoryLab",
+  "typography": {
+    "families_used": [
+      {
+        "count": 66,
+        "value": "Herison Brushes"
+      },
+      {
+        "count": 9,
+        "value": "Beausite Classic"
+      },
+      {
+        "count": 8,
+        "value": "Have Heart One"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 151
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Beausite Classic",
+        "files": [
+          "692d894b5d57d7742331b5e7_BeausiteClassicLight.ttf",
+          "692d894b5d57d7742331b5e8_BeausiteClassicBlack.ttf",
+          "692d894b5d57d7742331b5ee_BeausiteClassicUltrablack.ttf",
+          "692d894b5d57d7742331b5ea_BeausiteClassicBold.ttf",
+          "692d894b5d57d7742331b5e9_BeausiteClassicThin.ttf",
+          "692d894b5d57d7742331b5ec_BeausiteClassicSemibold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "900",
+          "700",
+          "100",
+          "600",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Herison Brushes",
+        "files": [
+          "692d894b5d57d7742331b5f0_Herison%20Brushes.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Have Heart One",
+        "files": [
+          "692d894b5d57d7742331b5ef_Have%20Heart%20One.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 50,
+        "value": "1.1rem (--_fonts--base)"
+      },
+      {
+        "count": 32,
+        "value": "1.25rem (--_fonts--medium)"
+      },
+      {
+        "count": 29,
+        "value": "20vh"
+      },
+      {
+        "count": 26,
+        "value": ".875rem (--_fonts--smaller)"
+      },
+      {
+        "count": 26,
+        "value": "1.5rem (--_fonts--large)"
+      },
+      {
+        "count": 19,
+        "value": "12vw"
+      },
+      {
+        "count": 14,
+        "value": "1rem (--sizes--base)"
+      },
+      {
+        "count": 13,
+        "value": "3.5rem (--_fonts--h2)"
+      },
+      {
+        "count": 13,
+        "value": "14vw"
+      },
+      {
+        "count": 12,
+        "value": ".8rem (--_fonts--small)"
+      },
+      {
+        "count": 10,
+        "value": ".75rem (--sizes--small)"
+      },
+      {
+        "count": 9,
+        "value": "15vw"
+      },
+      {
+        "count": 8,
+        "value": "1.8rem (--_fonts--h3)"
+      },
+      {
+        "count": 8,
+        "value": ".85rem (--sizes--smaller)"
+      },
+      {
+        "count": 8,
+        "value": "10vw"
+      },
+      {
+        "count": 8,
+        "value": "9vw"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "1rem"
+      },
+      {
+        "count": 7,
+        "value": "8vw"
+      },
+      {
+        "count": 6,
+        "value": "21.5vw"
+      },
+      {
+        "count": 6,
+        "value": "21vw"
+      },
+      {
+        "count": 6,
+        "value": "16vw"
+      },
+      {
+        "count": 5,
+        "value": "5rem (--_fonts--h2-mid)"
+      },
+      {
+        "count": 5,
+        "value": ".75rem (--_fonts--tiny)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 101,
+        "value": "400"
+      },
+      {
+        "count": 45,
+        "value": "600"
+      },
+      {
+        "count": 45,
+        "value": "500"
+      },
+      {
+        "count": 38,
+        "value": "700"
+      },
+      {
+        "count": 30,
+        "value": "900"
+      },
+      {
+        "count": 8,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 34,
+        "value": "-.05em"
+      },
+      {
+        "count": 25,
+        "value": "-.08em"
+      },
+      {
+        "count": 22,
+        "value": "-.02em"
+      },
+      {
+        "count": 15,
+        "value": "-.03em"
+      },
+      {
+        "count": 11,
+        "value": "-.01em"
+      },
+      {
+        "count": 10,
+        "value": "0"
+      },
+      {
+        "count": 8,
+        "value": "-.04em"
+      },
+      {
+        "count": 4,
+        "value": "-.06em"
+      },
+      {
+        "count": 3,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 35,
+        "value": "1"
+      },
+      {
+        "count": 24,
+        "value": "1.3"
+      },
+      {
+        "count": 24,
+        "value": ".4"
+      },
+      {
+        "count": 19,
+        "value": "1.4"
+      },
+      {
+        "count": 17,
+        "value": "1.2"
+      },
+      {
+        "count": 16,
+        "value": ".6"
+      },
+      {
+        "count": 11,
+        "value": ".75"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 8,
+        "value": "1.1"
+      },
+      {
+        "count": 8,
+        "value": ".3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 48,
+    "variable_font_axes": []
+  },
+  "url": "https://storylab.defineamerican.com/"
+}

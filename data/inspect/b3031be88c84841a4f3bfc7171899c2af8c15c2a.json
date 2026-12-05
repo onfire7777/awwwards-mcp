@@ -1,0 +1,455 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black-background": "#171716",
+      "--color-black-background-dark": "#0d0d0d",
+      "--color-black-basic": "#282828",
+      "--color-black-pure": "#000",
+      "--color-white": "#fff",
+      "--color-white-current": "#d7d7d7",
+      "--color-white-on-black": "#dbdbdb"
+    },
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "rgba(40,40,40,.1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(217,217,217,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#282828"
+      },
+      {
+        "count": 1,
+        "value": "#171716"
+      },
+      {
+        "count": 1,
+        "value": "#0d0d0d"
+      },
+      {
+        "count": 1,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#d7d7d7"
+      },
+      {
+        "count": 1,
+        "value": "rgba(28,28,28,.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(23,23,22,.05)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:36:40.405Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "80/122"
+      },
+      {
+        "count": 1,
+        "value": "80/159"
+      },
+      {
+        "count": 1,
+        "value": "80/179"
+      },
+      {
+        "count": 1,
+        "value": "80/129"
+      },
+      {
+        "count": 1,
+        "value": "72/35"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:47.938em"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 21,
+    "grid_rules": 98,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index.51a9502c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.51a9502c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in index.51a9502c.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index.51a9502c.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"id=\"swup\"\" in page HTML",
+      "name": "Swup"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in index.51a9502c.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in index.51a9502c.js",
+      "name": "Lottie"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 6,
+    "css_background_images": 4,
+    "images": 90,
+    "lottie_or_rive": true,
+    "svg_inline": 25,
+    "video": 2
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".9s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "css_has_selector": 9,
+      "mask": 2,
+      "will_change": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 10,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 52209,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1107101,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "WORK with ART",
+  "typography": {
+    "families_used": [
+      {
+        "count": 34,
+        "value": "Noto Sans JP"
+      },
+      {
+        "count": 26,
+        "value": "Switzer"
+      },
+      {
+        "count": 10,
+        "value": "Barlow Condensed"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 36,
+      "viewport_units": 2
+    },
+    "font_faces": [],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "1.3rem"
+      },
+      {
+        "count": 8,
+        "value": "1.1rem"
+      },
+      {
+        "count": 7,
+        "value": "clamp(16.2px,1.8rem,20.25px)"
+      },
+      {
+        "count": 7,
+        "value": "clamp(14.4px,1.6rem,18px)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(12.6px,1.4rem,15.75px)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(19.8px,2.2rem,24.75px)"
+      },
+      {
+        "count": 5,
+        "value": "1.6rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.4rem"
+      },
+      {
+        "count": 4,
+        "value": "clamp(21.6px,2.4rem,27px)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(27px,3rem,33.75px)"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(32.4px,3.6rem,40.5px)"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": ".625vw"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(18px,2rem,22.5px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px,2rem,22.5px)"
+      },
+      {
+        "count": 1,
+        "value": "2.6667vw"
+      },
+      {
+        "count": 1,
+        "value": "1.8rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 40,
+        "value": "500"
+      },
+      {
+        "count": 34,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".54px"
+      },
+      {
+        "count": 1,
+        "value": ".6px"
+      },
+      {
+        "count": 1,
+        "value": ".48px"
+      },
+      {
+        "count": 1,
+        "value": ".42px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 29,
+        "value": "2"
+      },
+      {
+        "count": 16,
+        "value": "1.8"
+      },
+      {
+        "count": 15,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "200%"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "180%"
+      },
+      {
+        "count": 1,
+        "value": "150%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://work-with-art.museumtower-kyobashi.com/"
+}

@@ -1,0 +1,407 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 7,
+        "value": "var(--tweak-text-block-blend )"
+      },
+      {
+        "count": 4,
+        "value": "var(--tweak-marquee-block-blend)"
+      },
+      {
+        "count": 1,
+        "value": "var(--tweak-summary-block-blend)"
+      },
+      {
+        "count": 1,
+        "value": "var(--form-block-blend-mode )"
+      },
+      {
+        "count": 1,
+        "value": "var(--image-component-overlay-blend-mode)"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--tweak-marquee-block-background-color": "hsla(60, 93%, 72%, 1)"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "hsla(var(--darkaccent-hsl)"
+      },
+      {
+        "count": 3,
+        "value": "#ffffffb3"
+      },
+      {
+        "count": 2,
+        "value": "hsla(var(--black-hsl)"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 1,
+        "value": "hsla(60, 93%, 72%, 1)"
+      },
+      {
+        "count": 1,
+        "value": "#f0e42b"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#0000004d"
+      },
+      {
+        "count": 1,
+        "value": "#222"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:30:34.136Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--image-component-native-aspect-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 63,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 33,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:700px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 12,
+    "grid_rules": 9,
+    "spacing_tokens": {
+      "--body-font-size-value": "0.9",
+      "--button-font-size-value": "0.8",
+      "--grid-gutter": "calc(var(--sqs-site-gutter, 4vw) - 11.0px)",
+      "--inset-padding": "0vw",
+      "--marquee-font-size-value": "1.5",
+      "--marquee-item-spacing": "2.9em",
+      "--title-font-size-value": "5.9",
+      "--tweak-marquee-block-padding": "3% 0% 3% 0%",
+      "--tweak-marquee-block-radius": "0px 0px 0px 0px",
+      "--tweak-text-block-padding": "6% 6% 6% 6%",
+      "--tweak-text-block-radius": "0px 0px 0px 0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in common-ae45a4e8a2be466d-min.en-US.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 21,
+    "lottie_or_rive": false,
+    "svg_inline": 17,
+    "video": 0
+  },
+  "motion": {
+    "animations": 9,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "cubic-bezier(.175,.885,.32,1.275)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 14,
+      "filter": 1,
+      "mask": 9,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "fonts-loading",
+      "shiver",
+      "shimmy",
+      "spin",
+      "bounceIn",
+      "pulseBadgeOpacity",
+      "fadeout",
+      "riseandfadein"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 2,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 3099 KB of JavaScript read, 31 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "36 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 34524,
+    "css_files": 8,
+    "inline_css_bytes": 64187,
+    "js_bytes": 3173291,
+    "js_files": 10,
+    "skipped": [
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.form/5ad8316a-58ec-4cd2-92ef-e4db5c6f1cbc_1259/website.components.form.styles.css",
+      "https://static1.squarespace.com/static/versioned-site-css/68796bd40c029079041c001c/75/5c5a519771c10ba3470d8101/68796bd50c029079041c0041/1860/site.css?nocustom=true",
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/versioned-assets/1796314645933-P1LX388GC1EH9KYPH1IK/static.css",
+      "https://static1.squarespace.com/static/custom-css/68796bd40c029079041c001c/68796bd50c029079041c0041/48/custom.css",
+      "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.code/64035452-49fb-4c0c-aee8-99b5820cb447_1132/website.components.code.visitor.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/c0da6867-f0e9-43a8-9424-62e719060104_1087/website.components.html.visitor.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.imageFluid/a170bdda-ed7f-4b62-ba1d-3b6d9a6f2863_1074/39882.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.summary/192eed3d-5ad0-4f57-9f95-a6fbe82feee9_805/gallery-layout-slideshow.js",
+      "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.shape/1c28ec9e-b7ac-4045-9099-ee7b6b8132f6_1482/website.components.shape.visitor.js"
+    ]
+  },
+  "title": "everlinestudio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "BenchNine"
+      },
+      {
+        "count": 2,
+        "value": "Archivo Black"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "BenchNine",
+        "files": [
+          "latin-ext.woff2",
+          "latin.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Archivo Black",
+        "files": [
+          "latin.woff2",
+          "latin-ext.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "calc(1.5*1rem)"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "0.9rem"
+      },
+      {
+        "count": 2,
+        "value": "0.8rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "5.9rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "20px (--summary-title-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "14px (--summary-excerpt-font-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "1.4em"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "1.2em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://everlinestudio.squarespace.com/?password=demo"
+}

@@ -1,0 +1,421 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "screen"
+      },
+      {
+        "count": 1,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#ffffff"
+      },
+      {
+        "count": 16,
+        "value": "#000000"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#9b9b9b"
+      },
+      {
+        "count": 3,
+        "value": "#636363"
+      },
+      {
+        "count": 2,
+        "value": "#ffe082"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 1,
+        "value": "rgba(184, 184, 184, 0.6)"
+      },
+      {
+        "count": 1,
+        "value": "rgb(184, 184, 184)"
+      },
+      {
+        "count": 1,
+        "value": "rgb(255, 255, 255)"
+      },
+      {
+        "count": 1,
+        "value": "#222222"
+      },
+      {
+        "count": 1,
+        "value": "rgba(42, 42, 42, 0.5)"
+      },
+      {
+        "count": 1,
+        "value": "#4a4a4a"
+      },
+      {
+        "count": 1,
+        "value": "#6e6e6e"
+      },
+      {
+        "count": 1,
+        "value": "rgba(211, 211, 211, 0.3137254902)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:10:12.325Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 32,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--spotlight-radius": "150px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in bundle.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in bundle.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother.create(\" in bundle.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in bundle.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"Flip.getState(\" in bundle.js",
+      "name": "GSAP Flip"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.js\" in bundle.js",
+      "name": "Howler.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "filter": 1,
+      "gradient_text": 6,
+      "mask": 2,
+      "will_change": 6
+    },
+    "keyframes": [
+      "flicker",
+      "flickerAnimation"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 1,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 34684,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1376341,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Diego Stevens",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Canopee"
+      },
+      {
+        "count": 3,
+        "value": "GT America"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 43
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Canopee",
+        "files": [
+          "Canopee-Regular.woff2",
+          "Canopee-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GT America",
+        "files": [
+          "GT-America-Standard-Regular.woff2",
+          "GT-America-Standard-Regular.woff",
+          "GT-America-Standard-Bold.woff2",
+          "GT-America-Standard-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal",
+          "bold"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "0.7vw"
+      },
+      {
+        "count": 4,
+        "value": "1vw"
+      },
+      {
+        "count": 3,
+        "value": "1.4vw"
+      },
+      {
+        "count": 3,
+        "value": "3.5vw"
+      },
+      {
+        "count": 2,
+        "value": "7vw"
+      },
+      {
+        "count": 2,
+        "value": "50vw"
+      },
+      {
+        "count": 2,
+        "value": "2.5vw"
+      },
+      {
+        "count": 2,
+        "value": "13vw"
+      },
+      {
+        "count": 2,
+        "value": "5.5vw"
+      },
+      {
+        "count": 2,
+        "value": "2.7vw"
+      },
+      {
+        "count": 2,
+        "value": "3vw"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "0.5vw"
+      },
+      {
+        "count": 1,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "4.8vw"
+      },
+      {
+        "count": 1,
+        "value": "4vw"
+      },
+      {
+        "count": 1,
+        "value": "6vw"
+      },
+      {
+        "count": 1,
+        "value": "15vw"
+      },
+      {
+        "count": 1,
+        "value": "3.2vw"
+      },
+      {
+        "count": 1,
+        "value": "7.5vw"
+      },
+      {
+        "count": 1,
+        "value": "8vw"
+      },
+      {
+        "count": 1,
+        "value": "3.4vw"
+      },
+      {
+        "count": 1,
+        "value": "1.1vw"
+      },
+      {
+        "count": 1,
+        "value": "2vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "bold"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "0.05vw"
+      },
+      {
+        "count": 1,
+        "value": "0.2vw"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "9vw"
+      },
+      {
+        "count": 2,
+        "value": "1.85vw"
+      },
+      {
+        "count": 2,
+        "value": "3.2vw"
+      },
+      {
+        "count": 2,
+        "value": "14vw"
+      },
+      {
+        "count": 2,
+        "value": "7.2vw"
+      },
+      {
+        "count": 2,
+        "value": "7.5vw"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "0.85vw"
+      },
+      {
+        "count": 1,
+        "value": "7.4vw"
+      },
+      {
+        "count": 1,
+        "value": "9.2vw"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"kern\""
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://diegostevens.com/"
+}

@@ -1,0 +1,550 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--header-color": "#e9e2d2",
+      "--header-color-reverse": "#414a47",
+      "--tw-ring-color": "rgb(59 130 246 / 0.5)",
+      "--tw-ring-offset-color": "#fff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 10,
+        "value": "rgba(0,0,0,0.2)"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0,0,0,0.9)"
+      },
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "rgb(14,25,21,0.3)"
+      },
+      {
+        "count": 3,
+        "value": "#dc3232"
+      },
+      {
+        "count": 3,
+        "value": "rgb(65 74 71 / var(--tw-text-opacity, 1)"
+      },
+      {
+        "count": 2,
+        "value": "#ddd"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      },
+      {
+        "count": 2,
+        "value": "#313131"
+      },
+      {
+        "count": 2,
+        "value": "#32373c"
+      },
+      {
+        "count": 2,
+        "value": "rgb(59 130 246 / 0.5)"
+      },
+      {
+        "count": 2,
+        "value": "#9ca3af"
+      },
+      {
+        "count": 2,
+        "value": "rgb(231 226 215 / var(--tw-bg-opacity, 1)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(171 16 16 / var(--tw-text-opacity, 1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,0.1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:58:51.658Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "278/358"
+      },
+      {
+        "count": 1,
+        "value": "358/219"
+      },
+      {
+        "count": 1,
+        "value": "39/32"
+      },
+      {
+        "count": 1,
+        "value": "390/430"
+      },
+      {
+        "count": 1,
+        "value": "390/520"
+      },
+      {
+        "count": 1,
+        "value": "390/845"
+      },
+      {
+        "count": 1,
+        "value": "85/47"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 30,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 7,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--grid-start-2": "calc(var(--space-side) + (var(--space-grid-w) + var(--space-gutter)) * 1)",
+      "--grid-start-3": "calc(var(--space-side) + (var(--space-grid-w) + var(--space-gutter)) * 2)",
+      "--grid-start-4": "calc(var(--space-side) + (var(--space-grid-w) + var(--space-gutter)) * 3)",
+      "--grid-start-5": "calc(var(--space-side) + (var(--space-grid-w) + var(--space-gutter)) * 4)",
+      "--grid-width-1": "calc(var(--space-grid-w) * 1)",
+      "--grid-width-2": "calc(var(--space-grid-w) * 2 + var(--space-gutter) * 1)",
+      "--grid-width-3": "calc(var(--space-grid-w) * 3 + var(--space-gutter) * 2)",
+      "--grid-width-4": "calc(var(--space-grid-w) * 4 + var(--space-gutter) * 3)",
+      "--grid-width-5": "calc(var(--space-grid-w) * 5 + var(--space-gutter) * 4)",
+      "--space-grid-number": "12",
+      "--space-grid-w": "calc(var(--space-grid-w-all) / var(--space-grid-number))",
+      "--space-grid-w-all": "calc( 100% - (var(--space-side) * 2) - (var(--space-gutter) * var(--space-gutter-number)) )",
+      "--space-gutter": "calc(100% * 20 / var(--base-width))",
+      "--space-gutter-number": "11",
+      "--space-side": "calc(100% * 46 / var(--base-width))",
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in main.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-border-spacing-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 55,
+    "lottie_or_rive": false,
+    "svg_inline": 53,
+    "video": 1
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 11,
+        "value": "150ms"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": "1000ms"
+      },
+      {
+        "count": 2,
+        "value": "300ms"
+      },
+      {
+        "count": 2,
+        "value": "500ms"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "200ms"
+      },
+      {
+        "count": 1,
+        "value": "0.75s"
+      },
+      {
+        "count": 1,
+        "value": "0.7s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(0.09, 0.45, 0.29, 1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.15,.55,.96)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.65,.24,.21,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 3,
+      "filter": 2,
+      "mask": 18,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin",
+      "blink",
+      "fadeIn",
+      "ani-text-mask-hover",
+      "moveFrom0to100",
+      "moveFrom100to200",
+      "moveFrom-100to0",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 80121,
+    "css_files": 3,
+    "inline_css_bytes": 4900,
+    "js_bytes": 407481,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "ZINEN | 福岡県那珂川市 一棟貸しのサウナ付きリバーサイドヴィラ",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "ten-mincho-text"
+      },
+      {
+        "count": 8,
+        "value": "tt-commons-pro"
+      },
+      {
+        "count": 5,
+        "value": "minerva-modern"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "2.625em"
+      },
+      {
+        "count": 1,
+        "value": "16px (--wp--preset--font-size--normal)"
+      },
+      {
+        "count": 1,
+        "value": "42px (--wp--preset--font-size--huge)"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "70px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 16,
+        "value": "0.12em"
+      },
+      {
+        "count": 8,
+        "value": "0.03em"
+      },
+      {
+        "count": 3,
+        "value": "0.1em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0.04em"
+      },
+      {
+        "count": 1,
+        "value": "0.5em"
+      },
+      {
+        "count": 1,
+        "value": "0.3em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "1.55em"
+      },
+      {
+        "count": 16,
+        "value": "1.9000000000000001em"
+      },
+      {
+        "count": 7,
+        "value": "0.9em"
+      },
+      {
+        "count": 5,
+        "value": "2.2em"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://naturehood-pj.com/zinen/"
+}

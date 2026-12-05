@@ -1,0 +1,509 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cc-bg": "#121212",
+      "--cc-block-text": "#bac9cf",
+      "--cc-btn-floating-bg": "#e8e4d9",
+      "--cc-btn-floating-hover-bg": "#cdcac0",
+      "--cc-btn-floating-hover-icon": "#000",
+      "--cc-btn-floating-icon": "#000",
+      "--cc-btn-primary-bg": "#e8e4d9",
+      "--cc-btn-primary-hover-bg": "#cdcac0",
+      "--cc-btn-primary-hover-text": "#000",
+      "--cc-btn-primary-text": "#000",
+      "--cc-btn-secondary-bg": "#242c31",
+      "--cc-btn-secondary-hover-bg": "#2b353c",
+      "--cc-btn-secondary-hover-text": "#d8e5ea",
+      "--cc-btn-secondary-text": "#d8e5ea",
+      "--cc-cookie-category-block-bg": "#1e2428",
+      "--cc-cookie-category-block-bg-hover": "#242c31",
+      "--cc-cookie-table-border": "#2b3035",
+      "--cc-overlay-bg": "rgba(4, 6, 8, .85)",
+      "--cc-section-border": "#222a30",
+      "--cc-text": "#d8e5ea",
+      "--cc-toggle-bg-off": "#737373",
+      "--cc-toggle-bg-on": "#e8e4d9",
+      "--cc-toggle-bg-readonly": "#3a3a3a",
+      "--cc-toggle-knob-bg": "#1e2428",
+      "--cc-toggle-knob-icon-color": "#161a1c",
+      "--cc-webkit-scrollbar-bg": "#2c343a",
+      "--cc-webkit-scrollbar-bg-hover": "#384148",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--color-1": "#f5f5f5",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#e8e4d9"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "#d8e5ea"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 2,
+        "value": "#cdcac0"
+      },
+      {
+        "count": 2,
+        "value": "#242c31"
+      },
+      {
+        "count": 2,
+        "value": "#1e2428"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#252527"
+      },
+      {
+        "count": 1,
+        "value": "#121212"
+      },
+      {
+        "count": 1,
+        "value": "#2b353c"
+      },
+      {
+        "count": 1,
+        "value": "#737373"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:11:56.690Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:390px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1366px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 42,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--anim-menu-btn-icon-size": "calc(var(--burguer-dimensions) * 0.6666)",
+      "--colortransition": "800ms",
+      "--colortransition-ida": "800ms",
+      "--gap": "10px",
+      "--hamburger-border-radius": "4px",
+      "--hamburger-layer-spacing": "6px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in bc_gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in bc_scrolltrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 24,
+    "lottie_or_rive": false,
+    "svg_inline": 11,
+    "video": 0
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 348,
+        "value": "250ms"
+      },
+      {
+        "count": 10,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": "800ms"
+      }
+    ],
+    "easing_tokens": {
+      "--burguer-easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "--custom": "linear())",
+      "--ease": "cubic-bezier(0.19, 1, 0.22, 1)",
+      "--easing": "cubic-bezier(0.2, 0.4, 0.2, 1.1)",
+      "--elastic-in-out": "linear(\n    0, 0.0009 8.51%, -0.0047 19.22%,\n    0.0016 22.39%, 0.023 27.81%,\n    0.0237 30.08%, 0.0144 31.81%,\n    -0.0051 33.48%, -0.1116 39.25%,\n    -0.1181 40.59%, -0.1058 41.79%, -0.0455,\n    0.0701 45.34%, 0.9702 55.19%,\n    1.0696 56.97%, 1.0987 57.88%,\n    1.1146 58.82%, 1.1181 59.83%,\n    1.1092 60.95%, 1.0057 66.48%,\n    0.986 68.14%, 0.9765 69.84%,\n    0.9769 72.16%, 0.9984 77.61%,\n    1.0047 80.79%, 0.9991 91.48%, 1\n    )",
+      "--elastic-out": "linear(\n    0, 0.2178 2.1%, 1.1144 8.49%,\n    1.2959 10.7%, 1.3463 11.81%,\n    1.3705 12.94%, 1.3726, 1.3643 14.48%,\n    1.3151 16.2%, 1.0317 21.81%,\n    0.941 24.01%, 0.8912 25.91%,\n    0.8694 27.84%, 0.8698 29.21%,\n    0.8824 30.71%, 1.0122 38.33%, 1.0357,\n    1.046 42.71%, 1.0416 45.7%,\n    0.9961 53.26%, 0.9839 57.54%,\n    0.9853 60.71%, 1.0012 68.14%,\n    1.0056 72.24%, 0.9981 86.66%, 1\n    )"
+    },
+    "easings": [
+      {
+        "count": 260,
+        "value": "ease"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 6,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear( 0, 0.2178 2.1%, 1.1144 8.49%, 1.2959 10.7%, 1.3463 11.81%, 1.3705 12.94%, 1.3726, 1.3643 14.48%, 1.3151 16.2%, 1.0317 21.81%, 0.941 24.01%, 0.8912 25.91%, 0.8694 27.84%, 0.8698 29.21%, 0.8824 30.71%, 1.0122 38.33%, 1.0357, 1.046 42.71%, 1.0416 45.7%, 0.9961 53.26%, 0.9839 57.54%, 0.9853 60.71%, 1.0012 68.14%, 1.0056 72.24%, 0.9981 86.66%, 1 )"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 9,
+      "mask": 1,
+      "transform_3d": 50,
+      "will_change": 19
+    },
+    "keyframes": [
+      "stroke-animation",
+      "stroke-animation-reverse",
+      "blink",
+      "animate"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 162,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 527 KB of JavaScript read, 13 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "24 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 103071,
+    "css_files": 8,
+    "inline_css_bytes": 29756,
+    "js_bytes": 539731,
+    "js_files": 10,
+    "skipped": [
+      "https://nueve.gr/wp-content/litespeed/css/1b5565a259ba944b8a5a51a233aed7e9.css?ver=f7278",
+      "https://nueve.gr/wp-content/litespeed/css/85c43baed894bb0af7464f6490e3492f.css?ver=868dd",
+      "https://nueve.gr/wp-content/litespeed/css/bc7e4400f26da4d2241cc79385fa34c0.css?ver=2dcc5",
+      "https://nueve.gr/wp-content/litespeed/css/6850a19ee8f3078710327ab189e5b2a9.css?ver=11b52",
+      "https://nueve.gr/wp-content/litespeed/css/950b3b5ba9665599a828cb22bce0c85d.css?ver=dcd86",
+      "https://nueve.gr/wp-content/litespeed/css/6dec7298ce48d134debf5c517bc3f7b0.css?ver=151c1",
+      "https://nueve.gr/wp-content/litespeed/css/776c9bf3256a207be03566824e8bd3af.css?ver=b1401",
+      "https://nueve.gr/wp-content/litespeed/css/3d1992e3574ba4b2e606c22aff693973.css?ver=2840a",
+      "https://nueve.gr/wp-content/litespeed/css/97ec033c3bb623bb0863ef45c104d3e1.css?ver=6df06",
+      "https://nueve.gr/wp-content/litespeed/css/bd09492766e39c7a8ac89a84d55c4e8f.css?ver=019fb"
+    ]
+  },
+  "title": "Nueve Residences • Επιλεγμένα ξεχωριστά καταλύματα",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Manrope"
+      },
+      {
+        "count": 8,
+        "value": "Melodrama"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Melodrama",
+        "files": [
+          "Melodrama-Light.woff2",
+          "Melodrama-Light.woff",
+          "Melodrama-Regular.woff2",
+          "Melodrama-Regular.woff",
+          "Melodrama-Medium.woff2",
+          "Melodrama-Medium.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Manrope",
+        "files": [
+          "Manrope-ExtraLight.ttf",
+          "Manrope-Light.ttf",
+          "Manrope-Regular.ttf",
+          "Manrope-Medium.ttf",
+          "Manrope-SemiBold.ttf",
+          "Manrope-Bold.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "42px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "45px"
+      },
+      {
+        "count": 1,
+        "value": "240px"
+      },
+      {
+        "count": 1,
+        "value": "140px"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "75px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "calc(55px * 0.6666) (--anim-menu-btn-icon-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://nueve.gr/"
+}

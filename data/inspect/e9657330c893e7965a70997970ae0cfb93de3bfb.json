@@ -1,0 +1,669 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--brand-ai-1": "#8470ff",
+      "--brand-oscar-gold": "#ba9e5e",
+      "--brand-tako-1": "#00b5ee",
+      "--color-background-3-base": "#f4f4f4",
+      "--color-background-4-base": "#fafafa",
+      "--color-background-danger": "rgba(255,76,58,.09)",
+      "--color-background-info": "rgba(0,117,220,.1)",
+      "--color-background-selected": "rgba(0,0,0,.05)",
+      "--color-background-success": "rgba(11,224,155,.12)",
+      "--color-background-warning": "rgba(254,124,2,.12)",
+      "--color-black": "#000",
+      "--color-blue": "#0075db",
+      "--color-border": "rgba(0,0,0,.25)",
+      "--color-brown": "#edd4b2",
+      "--color-cyan": "#c6f4f0",
+      "--color-dark_brown": "#430c09",
+      "--color-dark_cyan": "#65c9d1",
+      "--color-dark_green": "#033624",
+      "--color-dark_pink": "#e5bde5",
+      "--color-green": "#00c39b",
+      "--color-grey": "#f8f8f8",
+      "--color-orange": "#ff9500",
+      "--color-overlay": "rgba(0,0,0,.15)",
+      "--color-primary": "#fe2c55",
+      "--color-primary-active": "#e0274b",
+      "--color-primary-hover": "#ea284e",
+      "--color-red": "#ff4c3a",
+      "--color-secondary": "#008192",
+      "--color-shadow": "rgba(0,0,0,.1)",
+      "--color-text-2-base": "rgba(0,0,0,.65)",
+      "--color-text-3-base": "rgba(0,0,0,.48)",
+      "--color-text-4-base": "rgba(0,0,0,.23)",
+      "--color-text-danger": "#da3123",
+      "--color-text-info": "#2b5db9",
+      "--color-text-success": "#008568",
+      "--color-text-warning": "#b85801",
+      "--color-white": "#fff",
+      "--color-yellow": "#f8ec5d",
+      "--component_developer_tools-color": "rgba(0,0,0,.65)",
+      "--component_divider-color": "rgba(0,0,0,.1)"
+    },
+    "top_colors": [
+      {
+        "count": 65,
+        "value": "#fff"
+      },
+      {
+        "count": 43,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 12,
+        "value": "#20d5ec"
+      },
+      {
+        "count": 11,
+        "value": "#fe2c55"
+      },
+      {
+        "count": 10,
+        "value": "rgba(255,255,255,.5)"
+      },
+      {
+        "count": 10,
+        "value": "rgba(255,255,255,.063)"
+      },
+      {
+        "count": 9,
+        "value": "#ff9500"
+      },
+      {
+        "count": 9,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,.48)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.65)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(255,255,255,.6)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.12)"
+      },
+      {
+        "count": 8,
+        "value": "#0be09b"
+      },
+      {
+        "count": 8,
+        "value": "#1e1e1e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:31:02.506Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1240px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1080px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 194,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--border_radius-base": ".3125rem",
+      "--border_radius-capsule": "999px",
+      "--border_radius-circle": "50%",
+      "--border_radius-extra_large": "calc(var(--border_radius-base)*2)",
+      "--border_radius-large": "calc(var(--border_radius-base)*1.6)",
+      "--border_radius-medium": "calc(var(--border_radius-base)*1.2)",
+      "--border_radius-none": "0px",
+      "--border_radius-small": "calc(var(--border_radius-base)*.8)",
+      "--border_radius-super_large": "calc(var(--border_radius-base)*2.4)",
+      "--font-size-base": "14px",
+      "--font-size-base_desktop": "16px",
+      "--font-size-base_tablet": "14px",
+      "--font-size-heading_1": "4.5rem",
+      "--font-size-heading_2": "3.5rem",
+      "--font-size-heading_3": "3rem",
+      "--font-size-heading_4": "2.5rem",
+      "--font-size-heading_5": "2rem",
+      "--font-size-heading_6": "1.5rem",
+      "--font-size-large": "1.25rem",
+      "--spacing-base": "1rem",
+      "--spacing-extra_loose": "calc(var(--spacing-base)*2)",
+      "--spacing-extra_tight": "calc(var(--spacing-base)*.25)",
+      "--spacing-extreme_loose": "calc(var(--spacing-base)*3)",
+      "--spacing-loose": "calc(var(--spacing-base)*1.5)",
+      "--spacing-none": "0px",
+      "--spacing-semi_loose": "calc(var(--spacing-base)*1.25)",
+      "--spacing-semi_tight": "calc(var(--spacing-base)*.75)",
+      "--spacing-super_loose": "calc(var(--spacing-base)*2.5)",
+      "--spacing-super_tight": "calc(var(--spacing-base)*.125)",
+      "--spacing-tight": "calc(var(--spacing-base)*.5)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 324-1797db180893062b-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 324-1797db180893062b-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 10,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 11
+  },
+  "motion": {
+    "animations": 16,
+    "durations": [
+      {
+        "count": 13,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".22s"
+      },
+      {
+        "count": 4,
+        "value": "5000s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": ".91s"
+      },
+      {
+        "count": 2,
+        "value": ".36s"
+      },
+      {
+        "count": 2,
+        "value": ".12s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "linear"
+      },
+      {
+        "count": 10,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.33,.86,.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,.8,.25,1)"
+      }
+    ],
+    "effects": {
+      "mask": 2,
+      "text_stroke": 2,
+      "will_change": 4
+    },
+    "keyframes": [
+      "spin_UijDw",
+      "TUXToast-top-enter",
+      "TUXToast-bottom-enter",
+      "TUXToast-center-enter",
+      "TUXToast-center-exit",
+      "TUXFloatingNotice-enter",
+      "greenAnimation",
+      "redAnimation",
+      "spinner_rotation",
+      "spin",
+      "TUXSkeleton--background--animation",
+      "tux-base-dialog-animation",
+      "ticker_uCekj"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 31,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.tiktok.com/font (plain http); inspected https://www.tiktok.com/font instead.",
+    "Library detection is likely incomplete: 1212 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "9 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "24 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 24
+  },
+  "sources": {
+    "css_bytes": 209936,
+    "css_files": 4,
+    "inline_css_bytes": 0,
+    "js_bytes": 1240852,
+    "js_files": 10,
+    "skipped": [
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/_assets/styles-a5bff2e542158206-74c43bd7d506acff148aab14e3a22481571a15dc.css (Not found: /obj/tiktok-web-tx/tiktok/marketing/typesite/build/_assets/styles-a5b)",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/_assets/index-7b8c9c6a7711d409-74c43bd7d506acff148aab14e3a22481571a15dc.css (Not found: /obj/tiktok-web-tx/tiktok/marketing/typesite/build/_assets/index-7b8c)",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/vendors/464-8fa52fae7f5b3e92-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/vendors/997-7b2c082588c06c6c-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/root-3985a0ac848aee5f-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/routes/_app-b6e8051a06041961-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/argus-builder-strategy-2e6f261efb3958d2-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/vendors/109-6b85d5dd0778852d-74c43bd7d506acff148aab14e3a22481571a15dc.js",
+      "https://lf16-tiktok-web.tiktokcdn-us.com/obj/tiktok-web-tx/tiktok/marketing/typesite/build/routes/_app.font-16caf9a991420572-74c43bd7d506acff148aab14e3a22481571a15dc.js"
+    ]
+  },
+  "title": "TikTok Sans || Open Source Font",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "TikTokSans"
+      },
+      {
+        "count": 5,
+        "value": "TikTokFont"
+      },
+      {
+        "count": 5,
+        "value": "TikTokDisplayFont"
+      },
+      {
+        "count": 2,
+        "value": "TikTok Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 12
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "TikTokSans",
+        "files": [
+          "TikTokVFFont.woff2",
+          "TikTokVFFont.ttf",
+          "TikTok-VF-bbe454e49f10fd49-74c43bd7d506acff148aab14e3a22481571a15dc.woff2"
+        ],
+        "styles": [
+          "oblique 0deg 6deg"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "fallback",
+        "family": "TikTokFont",
+        "files": [
+          "TikTokFont-Regular.woff2",
+          "TikTokFont-Regular.woff",
+          "TikTokFont-Regular.otf",
+          "TikTokFont-Semibold.woff2",
+          "TikTokDisplayFont-Semibold.woff",
+          "TikTokFont-Semibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "fallback",
+        "family": "TikTokDisplayFont",
+        "files": [
+          "TikTokDisplayFont-Regular.woff2",
+          "TikTokDisplayFont-Regular.woff",
+          "TikTokDisplayFont-Regular.otf",
+          "TikTokDisplayFont-Semibold.woff2",
+          "TikTokDisplayFont-Semibold.woff",
+          "TikTokDisplayFont-Semibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "TikTok Sans",
+        "files": [
+          "TikTok-VF-bbe454e49f10fd49-74c43bd7d506acff148aab14e3a22481571a15dc.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 26,
+        "value": "16px"
+      },
+      {
+        "count": 15,
+        "value": "20px"
+      },
+      {
+        "count": 14,
+        "value": "14px"
+      },
+      {
+        "count": 13,
+        "value": "13px"
+      },
+      {
+        "count": 10,
+        "value": "17px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": ".875rem (--font-size-small)"
+      },
+      {
+        "count": 4,
+        "value": "1.125rem (--font-size-medium)"
+      },
+      {
+        "count": 4,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem (--font-size-heading_6)"
+      },
+      {
+        "count": 3,
+        "value": "20vw"
+      },
+      {
+        "count": 2,
+        "value": ".75rem (--font-size-super_small)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem (--font-size-large)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--font-size-default)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "25vw"
+      },
+      {
+        "count": 1,
+        "value": "14px (--font-size-base)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "400"
+      },
+      {
+        "count": 23,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "100 900"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "400 (--font-weight-regular)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0rem (--font-letter_spacing-super_small)"
+      },
+      {
+        "count": 2,
+        "value": "0rem (--font-letter_spacing-small)"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": ".0125rem (--font-letter_spacing-default)"
+      },
+      {
+        "count": 1,
+        "value": ".0125rem (--font-letter_spacing-medium)"
+      },
+      {
+        "count": 1,
+        "value": ".0125rem (--font-letter_spacing-large)"
+      },
+      {
+        "count": 1,
+        "value": ".075rem (--font-letter_spacing-heading_1)"
+      },
+      {
+        "count": 1,
+        "value": ".05rem (--font-letter_spacing-heading_2)"
+      },
+      {
+        "count": 1,
+        "value": ".05rem (--font-letter_spacing-heading_3)"
+      },
+      {
+        "count": 1,
+        "value": ".05rem (--font-letter_spacing-heading_4)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1.3em"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--font-line_height-super_small)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem (--font-line_height-small)"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.25em"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem (--font-line_height-default)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem (--font-line_height-medium)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.tiktok.com/font"
+}

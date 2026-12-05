@@ -1,0 +1,631 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 9,
+        "value": "darken"
+      },
+      {
+        "count": 5,
+        "value": "multiply"
+      },
+      {
+        "count": 5,
+        "value": "color-burn"
+      },
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "luminosity"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--darkgray": "#434343",
+      "--color--green": "#a7d2b5",
+      "--color--grey": "#d1d1d1",
+      "--color--no-black": "#171a0e",
+      "--color--rust": "#bb4f3a",
+      "--extra-colors--border-dynamic": "#fff6",
+      "--extra-colors--shadow-dynamic": "#d1d1d1"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#fff6"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#d1d1d1"
+      },
+      {
+        "count": 2,
+        "value": "#171a0e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:45:30.573Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "3/2"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "1102/2160"
+      },
+      {
+        "count": 1,
+        "value": "10/14"
+      },
+      {
+        "count": 1,
+        "value": "10/16"
+      },
+      {
+        "count": 1,
+        "value": "9.5/16"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:478px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 121,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--_sizes---borders--border-radius-max": "3px",
+      "--_sizes---borders--border-radius-min": "1.5px",
+      "--_sizes---borders--border-size": ".5px",
+      "--_sizes---element-sizes--contact-foil": "clamp(25rem,103rem + -65vw,90rem)",
+      "--_sizes---type-sizes--txt-l": "1.6rem",
+      "--_sizes---type-sizes--type-base": ".8125rem",
+      "--_sizes---type-sizes--type-hero": "clamp(2*1rem,((2 - ((3.75 - 2)/(120 - 20)*20))*1rem + ((3.75 - 2)/(120 - 20))*100vw),3.75*1rem)",
+      "--_sizes---type-sizes--type-m": ".75rem",
+      "--_sizes---type-sizes--type-xl": "clamp(1.6*1rem,((1.6 - ((3.75 - 1.6)/(120 - 20)*20))*1rem + ((3.75 - 1.6)/(120 - 20))*100vw),3.75*1rem)",
+      "--_sizes---type-sizes--type-xs": ".69rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"barba.umd.js\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 24,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "cubic-bezier(.445,.05,.55,.95)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "clip_path": 2,
+      "filter": 8,
+      "mask": 8,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 999 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 90217,
+    "css_files": 1,
+    "inline_css_bytes": 3553,
+    "js_bytes": 1022513,
+    "js_files": 10,
+    "skipped": [
+      "https://ebd26.b-cdn.net/js/barba.umd.js",
+      "https://ebd26.b-cdn.net/js/ebd-min-global.js?v=1",
+      "https://ebd26.b-cdn.net/js/ebd-min-home.js?v=1"
+    ]
+  },
+  "title": "Eloy B / Experimental UI Designer & Webflow Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 18,
+        "value": "Papermono"
+      },
+      {
+        "count": 11,
+        "value": "Helonik"
+      },
+      {
+        "count": 3,
+        "value": "Betrayed Sick"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Papermono",
+        "files": [
+          "6acfc91a8b0dcbe60aa6365b_PaperMono-Regular.woff2",
+          "6acfc92417b40fbc786d1855_PaperMono-Medium.woff2",
+          "6acfc94088069f60f61222d6_PaperMono-SemiBold.woff2",
+          "6acfc94c82af380e89ef914c_PaperMono-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helonik",
+        "files": [
+          "6a7b9e05174c04f69f66c65b_helonik-heavy.otf",
+          "6a7b9e05f08723bcd5adac0b_helonik-demibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Betrayed Sick",
+        "files": [
+          "6a7ba1b7756d01907cfdac96_BETRAYED-Sick.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": ".69rem (--_sizes---type-sizes--type-xs)"
+      },
+      {
+        "count": 9,
+        "value": ".9em"
+      },
+      {
+        "count": 8,
+        "value": ".75rem (--_sizes---type-sizes--type-m)"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".75em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(2*1rem,((2 - ((3.75 - 2)/(120 - 20)*20))*1rem + ((3.75 - 2)/(120 - 20))*100vw),3.75*1rem) (--_sizes---type-sizes--type-hero)"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.6*1rem,((1.6 - ((3.75 - 1.6)/(120 - 20)*20))*1rem + ((3.75 - 1.6)/(120 - 20))*100vw),3.75*1rem) (--_sizes---type-sizes--type-xl)"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem (--_sizes---type-sizes--txt-l)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "700"
+      },
+      {
+        "count": 20,
+        "value": "600"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "-.05em"
+      },
+      {
+        "count": 2,
+        "value": "-.06em"
+      },
+      {
+        "count": 2,
+        "value": "-.035em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".25em"
+      },
+      {
+        "count": 1,
+        "value": "-.25em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".75em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": ".69rem (--_sizes---type-sizes--type-xs)"
+      },
+      {
+        "count": 2,
+        "value": ".5em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 11,
+    "variable_font_axes": []
+  },
+  "url": "https://eloyb.design/"
+}

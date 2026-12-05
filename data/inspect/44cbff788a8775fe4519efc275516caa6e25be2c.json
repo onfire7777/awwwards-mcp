@@ -1,0 +1,571 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "lighten"
+      },
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 61,
+        "value": "#ece7e2"
+      },
+      {
+        "count": 44,
+        "value": "#3e3a33"
+      },
+      {
+        "count": 35,
+        "value": "#1b170f"
+      },
+      {
+        "count": 29,
+        "value": "#d96833"
+      },
+      {
+        "count": 18,
+        "value": "#c2bcb5"
+      },
+      {
+        "count": 8,
+        "value": "#7b756a"
+      },
+      {
+        "count": 7,
+        "value": "#2e281e"
+      },
+      {
+        "count": 6,
+        "value": "#f74b4b"
+      },
+      {
+        "count": 3,
+        "value": "#ede8e366"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#d9683366"
+      },
+      {
+        "count": 2,
+        "value": "#1b170fcc"
+      },
+      {
+        "count": 2,
+        "value": "#1b170fe6"
+      },
+      {
+        "count": 1,
+        "value": "#ffc0cb4d"
+      },
+      {
+        "count": 1,
+        "value": "#1b170fb3"
+      },
+      {
+        "count": 1,
+        "value": "#eaeaea"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:31:52.015Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "750/850"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 148,
+        "value": "max-width:939px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:766px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 45,
+    "grid_rules": 32,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in iRqBkARq.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in iRqBkARq.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in iRqBkARq.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in iRqBkARq.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-4f808f94\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 14,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 0
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".35s"
+      },
+      {
+        "count": 17,
+        "value": ".15s"
+      },
+      {
+        "count": 6,
+        "value": ".55s"
+      },
+      {
+        "count": 5,
+        "value": ".45s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".65s"
+      },
+      {
+        "count": 1,
+        "value": "1.25s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 18,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.445,.05,.55,.95)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.175,.885,.32,1.275)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 7,
+      "css_has_selector": 12,
+      "filter": 3,
+      "transform_3d": 9,
+      "will_change": 9
+    },
+    "keyframes": [
+      "hover",
+      "hoverOut"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 40,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 575 KB of JavaScript read, 52 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "17 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 28439,
+    "css_files": 3,
+    "inline_css_bytes": 87529,
+    "js_bytes": 588537,
+    "js_files": 10,
+    "skipped": [
+      "https://sunmetalon.com/_nuxt/B0QNMX7R.js",
+      "https://sunmetalon.com/_nuxt/DJ3Z9hoN.js",
+      "https://sunmetalon.com/_nuxt/DVZBXbHf.js",
+      "https://sunmetalon.com/_nuxt/BthDTazj.js",
+      "https://sunmetalon.com/_nuxt/Bn86-69v.js",
+      "https://sunmetalon.com/_nuxt/Dt20_bGX.js",
+      "https://sunmetalon.com/_nuxt/oXfbrBra.js",
+      "https://sunmetalon.com/_nuxt/BAK1YvK3.js",
+      "https://sunmetalon.com/_nuxt/CPP2G1rF.js",
+      "https://sunmetalon.com/_nuxt/Dk7bKpht.js"
+    ]
+  },
+  "title": "Turn your metal waste into revenue – Sun Metalon",
+  "typography": {
+    "families_used": [
+      {
+        "count": 57,
+        "value": "Bastardo"
+      },
+      {
+        "count": 31,
+        "value": "Rector"
+      },
+      {
+        "count": 28,
+        "value": "Noto Sans JP"
+      },
+      {
+        "count": 5,
+        "value": "object-fit: contain"
+      },
+      {
+        "count": 5,
+        "value": "object-fit: cover"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 102
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Bastardo",
+        "files": [
+          "BastardoGrotesk-Semibold.D-NqeHWI.woff2",
+          "BastardoGrotesk-Semibold.DWNXjkGw.woff",
+          "BastardoGrotesk-Regular.JeyGXnXz.woff2",
+          "BastardoGrotesk-Regular.Di8mNB_E.woff",
+          "BastardoGrotesk-Light.BSgzhQcO.woff2",
+          "BastardoGrotesk-Light._HomxPyq.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600",
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Rector",
+        "files": [
+          "RectorWeb-Light.DhskHCZY.woff2",
+          "RectorWeb-Light.CcAeg80D.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Noto Sans JP",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 34,
+        "value": ".7272727273rem"
+      },
+      {
+        "count": 23,
+        "value": ".6363636364rem"
+      },
+      {
+        "count": 21,
+        "value": ".8181818182rem"
+      },
+      {
+        "count": 7,
+        "value": "22px"
+      },
+      {
+        "count": 7,
+        "value": "1rem"
+      },
+      {
+        "count": 7,
+        "value": "5.5555555556vw"
+      },
+      {
+        "count": 7,
+        "value": "10.6666666667vw"
+      },
+      {
+        "count": 7,
+        "value": "3.6111111111vw"
+      },
+      {
+        "count": 7,
+        "value": "2.9166666667vw"
+      },
+      {
+        "count": 7,
+        "value": "6.4vw"
+      },
+      {
+        "count": 7,
+        "value": "2.3611111111vw"
+      },
+      {
+        "count": 7,
+        "value": "5.8666666667vw"
+      },
+      {
+        "count": 7,
+        "value": "1.8055555556vw"
+      },
+      {
+        "count": 7,
+        "value": "2.4615384615vw"
+      },
+      {
+        "count": 7,
+        "value": "1.5454545455rem"
+      },
+      {
+        "count": 7,
+        "value": "4.8vw"
+      },
+      {
+        "count": 7,
+        "value": "12.5vw"
+      },
+      {
+        "count": 7,
+        "value": "12.8vw"
+      },
+      {
+        "count": 7,
+        "value": "15.2777777778vw"
+      },
+      {
+        "count": 7,
+        "value": "21.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "38.1944444444vw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 38,
+        "value": "400"
+      },
+      {
+        "count": 31,
+        "value": "300"
+      },
+      {
+        "count": 19,
+        "value": "600"
+      },
+      {
+        "count": 15,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 22,
+        "value": "-.16px"
+      },
+      {
+        "count": 21,
+        "value": "-.36px"
+      },
+      {
+        "count": 16,
+        "value": "-1.6px"
+      },
+      {
+        "count": 14,
+        "value": "-.8px"
+      },
+      {
+        "count": 14,
+        "value": "-1.04px"
+      },
+      {
+        "count": 7,
+        "value": "-.22px"
+      },
+      {
+        "count": 7,
+        "value": "-.18px"
+      },
+      {
+        "count": 7,
+        "value": "-.48px"
+      },
+      {
+        "count": 7,
+        "value": "-.52px"
+      },
+      {
+        "count": 7,
+        "value": "-4.4px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 30,
+        "value": "110%"
+      },
+      {
+        "count": 28,
+        "value": "140%"
+      },
+      {
+        "count": 20,
+        "value": "120%"
+      },
+      {
+        "count": 14,
+        "value": "100%"
+      },
+      {
+        "count": 7,
+        "value": "90%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://sunmetalon.com/"
+}

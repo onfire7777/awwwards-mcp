@@ -1,0 +1,599 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background": "#FFF",
+      "--background-color": "#fff",
+      "--color-bg-light": "#f9f8f5",
+      "--color-error": "#f65d42",
+      "--color-gray-3": "#dbd8d2",
+      "--color-light": "#fff",
+      "--color-primary": "#090909",
+      "--color-primary-contrast": "#fff",
+      "--color-secondary-200": "#fed7e3",
+      "--color-secondary-50": "hsl(342, 100%, 66%)",
+      "--color-secondary-500": "#fff4f8",
+      "--color-success": "#298f5b",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#00000080"
+      },
+      {
+        "count": 5,
+        "value": "rgba(var(--color-primary-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#007aff"
+      },
+      {
+        "count": 2,
+        "value": "#00000026"
+      },
+      {
+        "count": 1,
+        "value": "#090909"
+      },
+      {
+        "count": 1,
+        "value": "#fff4f8"
+      },
+      {
+        "count": 1,
+        "value": "#fed7e3"
+      },
+      {
+        "count": 1,
+        "value": "hsl(342, 100%, 66%)"
+      },
+      {
+        "count": 1,
+        "value": "#dbd8d2"
+      },
+      {
+        "count": 1,
+        "value": "#f9f8f5"
+      },
+      {
+        "count": 1,
+        "value": "#f65d42"
+      },
+      {
+        "count": 1,
+        "value": "#298f5b"
+      },
+      {
+        "count": 1,
+        "value": "#4a4a4a"
+      }
+    ]
+  },
+  "generator": "Astro v5.18.2",
+  "inspected_at": "2026-12-05T21:33:26.253Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "686/440"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio, var(--picture-width)/var(--picture-height))"
+      },
+      {
+        "count": 1,
+        "value": "calc(var(--picture-width) / (var(--picture-height) - var(--picture-height) * var(--picture-parallax-offset)))"
+      },
+      {
+        "count": 1,
+        "value": "309/200"
+      },
+      {
+        "count": 1,
+        "value": "65/50"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 177,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 81,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 19,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:575px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 64,
+    "grid_rules": 43,
+    "spacing_tokens": {
+      "--ac-column": "32em",
+      "--block-vpadding": "clamp(2.5rem, 100 * var(--html-font-size-v) * 3.75 / 1440 * 1vw, 3.75rem)",
+      "--border-radius": ".25rem",
+      "--chatbot-launcher-size": "6.0625rem",
+      "--color-primary-rgb": "9, 9, 9",
+      "--cols": "12",
+      "--first-slide-margin-left": "0",
+      "--gap": "clamp(.75rem, 100 * var(--html-font-size-v) * 1.25 / 1440 * 1vw, 1.25rem)",
+      "--gutter": "calc(var(--gap) / 2)",
+      "--hero-default-padding-top": "calc( calc(100vw - calc(var(--safe-area) * 2)) / 12 )",
+      "--html-font-size": "calc(var(--html-font-size-v) * 1px)",
+      "--html-font-size-v": "16",
+      "--last-slide-margin-right": "0",
+      "--margin": "0",
+      "--p-after-heading-margin-top": "1.5em",
+      "--padding": "0",
+      "--radius": ".25rem",
+      "--size": ".6em",
+      "--vcol1": "calc((100vw - calc(var(--safe-area) * 2)) / 12)",
+      "--vcolHalf": "calc((100vw - calc(var(--safe-area) * 2)) / 24)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in Layout.astro_astro_type_script_index_0_lang.BuKFs-DU.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in ClientRouter.astro_astro_type_script_index_0_lang.CDGfc0hd.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 160,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 2
+  },
+  "motion": {
+    "animations": 8,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".3s"
+      },
+      {
+        "count": 8,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {
+      "--motion-curve-expresive": "cubic-bezier(.4, 0, .2, 1)",
+      "--motion-curve-productive": "cubic-bezier(.2, 0, .4, 1)"
+    },
+    "easings": [
+      {
+        "count": 13,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.2, 0, .4, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.175,.885,.32,1.275)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 3,
+      "css_has_selector": 10,
+      "custom_cursor": 2,
+      "filter": 2,
+      "gradient_text": 1,
+      "transform_3d": 4
+    },
+    "keyframes": [
+      "fadeIn",
+      "opacity",
+      "marquee-move",
+      "expand",
+      "collapse",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 32,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 19 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 6,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "7 position: sticky rules (pinned sections or headers)",
+      "6 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 137769,
+    "css_files": 6,
+    "inline_css_bytes": 19941,
+    "js_bytes": 18964,
+    "js_files": 3,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "WORKOHOLICS | Agencia digital en Bilbao",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Workoholics"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 68,
+      "viewport_units": 70
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Workoholics",
+        "files": [
+          "workoholics.woff2",
+          "workoholics-italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100 900",
+          "normal"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 23,
+        "value": "clamp(1.25rem, 100 * 16 * 1.375 / 1440 * 1vw, 1.375rem) (--fs-md)"
+      },
+      {
+        "count": 21,
+        "value": "1rem (--fs-base)"
+      },
+      {
+        "count": 13,
+        "value": "clamp(1.625rem, 100 * 16 * 2.5 / 1440 * 1vw, 2.5rem) (--fs-lg)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(2.375rem, 100 * 16 * 3.5 / 1440 * 1vw, 3.5rem) (--fs-xl)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(3.375rem, 100 * 16 * 6.375 / 1440 * 1vw, 6.375rem) (--fs-hg)"
+      },
+      {
+        "count": 5,
+        "value": ".875rem (--fs-xs)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(2.875rem, 100 * 16 * 5.375 / 1440 * 1vw, 5.375rem) (--fs-xxl)"
+      },
+      {
+        "count": 3,
+        "value": ".75rem (--fs-xxs)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.25rem, 100 * 16 * 2.5 / 1440 * 1vw, 2.5rem) (--fs-heading-agency-people)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.625rem, 100 * 16 * 3.875 / 1440 * 1vw, 3.875rem) (--fs-home-featured)"
+      },
+      {
+        "count": 2,
+        "value": "20dvh"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.875rem, 100 * 16 * 1 / 1440 * 1vw, 1rem) (--fs-heading-postlist-secondary)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10rem, 100 * 16 * 18.75 / 1440 * 1vw, 18.75rem) (--fs-headline-fractured)"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "calc(16 * 1px) (--html-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(calc(16 * 1px),16 * 100 / 1440 * 1vw,100vw)"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--fs-button-menu)"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem (--fs-menu-item-mobile)"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem (--fs-sm)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.375rem, 100 * 16 * 6.0625 / 1440 * 1vw, 6.0625rem) (--fs-home-service)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, 100 * 16 * 1.125 / 1440 * 1vw, 1.125rem) (--fs-home-service-index)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16rem, 100 * 16 * 18.75 / 1440 * 1vw, 18.75rem) (--fs-marquee)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 23,
+        "value": "var(--ls-md)"
+      },
+      {
+        "count": 21,
+        "value": "var(--ls-base)"
+      },
+      {
+        "count": 13,
+        "value": "var(--ls-lg)"
+      },
+      {
+        "count": 7,
+        "value": "var(--ls-xl)"
+      },
+      {
+        "count": 6,
+        "value": "var(--ls-hg)"
+      },
+      {
+        "count": 5,
+        "value": "var(--ls-xs)"
+      },
+      {
+        "count": 4,
+        "value": "var(--ls-xxl)"
+      },
+      {
+        "count": 3,
+        "value": "var(--ls-xxs)"
+      },
+      {
+        "count": 3,
+        "value": "var(--ls-heading-agency-people)"
+      },
+      {
+        "count": 3,
+        "value": "var(--ls-home-featured)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "1.25 (--lh-base)"
+      },
+      {
+        "count": 23,
+        "value": "1.15 (--lh-md)"
+      },
+      {
+        "count": 13,
+        "value": "1.1538461538 (--lh-lg)"
+      },
+      {
+        "count": 7,
+        "value": "1.0921052632 (--lh-xl)"
+      },
+      {
+        "count": 6,
+        "value": "1 (--lh-hg)"
+      },
+      {
+        "count": 5,
+        "value": "1.2857142857 (--lh-xs)"
+      },
+      {
+        "count": 4,
+        "value": "1.05 (--lh-xxl)"
+      },
+      {
+        "count": 3,
+        "value": "1.3333333333 (--lh-xxs)"
+      },
+      {
+        "count": 3,
+        "value": "1 (--lh-heading-agency-people)"
+      },
+      {
+        "count": 3,
+        "value": "1.165 (--lh-home-featured)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 6,
+    "variable_font_axes": [
+      {
+        "count": 98,
+        "value": "\"wght\" var(--heading-font-variation-settings, 400)"
+      },
+      {
+        "count": 2,
+        "value": "\"wght\" 300"
+      },
+      {
+        "count": 2,
+        "value": "\"wght\" 600"
+      },
+      {
+        "count": 1,
+        "value": "\"ital\" 300"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 600,\"ital\" 300"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 540"
+      }
+    ]
+  },
+  "url": "https://workoholics.es/"
+}

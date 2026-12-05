@@ -1,0 +1,655 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "difference"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-auriga--blue": "#00caff",
+      "--c-auriga--off-black": "#080809",
+      "--c-auriga--orange": "#ff4e0d",
+      "--c-auriga--space-gray": "#797d80",
+      "--c-auriga--white": "#fff",
+      "--c-black--20p": "#0003",
+      "--c-black--30p": "#0000004d",
+      "--c-black--40p": "#0006",
+      "--c-black--50p": "#00000080",
+      "--c-black--60p": "#0009",
+      "--c-black--70p": "#000000b3",
+      "--c-black--80p": "#000c",
+      "--c-gray--900": "#1c1c1c"
+    },
+    "top_colors": [
+      {
+        "count": 76,
+        "value": "#fff"
+      },
+      {
+        "count": 34,
+        "value": "#000"
+      },
+      {
+        "count": 19,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 18,
+        "value": "#00b2ff"
+      },
+      {
+        "count": 18,
+        "value": "#23282f26"
+      },
+      {
+        "count": 18,
+        "value": "#23282f33"
+      },
+      {
+        "count": 14,
+        "value": "#fff3"
+      },
+      {
+        "count": 10,
+        "value": "#4a5464"
+      },
+      {
+        "count": 10,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 10,
+        "value": "#c1c8d199"
+      },
+      {
+        "count": 8,
+        "value": "#ddd"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#0000001a"
+      },
+      {
+        "count": 7,
+        "value": "#00000026"
+      },
+      {
+        "count": 7,
+        "value": "#23282f1a"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T21:26:54.516Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 12,
+        "value": "16 / 9"
+      },
+      {
+        "count": 5,
+        "value": "3 / 2"
+      },
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "4 / 5"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "2.39"
+      },
+      {
+        "count": 1,
+        "value": "9 / 10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 9,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 301,
+    "grid_rules": 42,
+    "spacing_tokens": {
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "390",
+      "--size-container-max": "479px",
+      "--size-container-min": "320px",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-unit": "16"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 10,
+    "canvas": 0,
+    "css_background_images": 14,
+    "images": 38,
+    "lottie_or_rive": false,
+    "svg_inline": 125,
+    "video": 12
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 23,
+        "value": ".2s"
+      },
+      {
+        "count": 15,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".1s"
+      },
+      {
+        "count": 5,
+        "value": "0.1s"
+      },
+      {
+        "count": 3,
+        "value": ".35s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "0.735s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 33,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 2,
+      "filter": 12,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "flicker",
+      "translateX",
+      "spin",
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 49,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1137 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 53,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "19 position: sticky rules (pinned sections or headers)",
+      "53 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 19
+  },
+  "sources": {
+    "css_bytes": 294805,
+    "css_files": 2,
+    "inline_css_bytes": 12071,
+    "js_bytes": 1164191,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.prod.website-files.com/68f63cda624e53d40fdb3bf5/js/webflow.2ba5dcf0.71af30055a147c32.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/plyr@3.7.8/dist/plyr.polyfilled.min.js",
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.23/bundled/lenis.min.js",
+      "https://cdn.prod.website-files.com/68f63cda624e53d40fdb3bf5%2F68f796fd18ce825170803482%2F6903726ff8d63a876eaa8ac9%2Fgfluojssite-1.0.1761833583510.js"
+    ]
+  },
+  "title": "Auriga - Electromagnetic Launch for Space and Defense",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "Univers LT"
+      },
+      {
+        "count": 8,
+        "value": "Spline Sans Mono"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Spline Sans Mono",
+        "files": [
+          "68f90f2bbe19846b9e2184c8_SplineSansMono-VariableFont_wght.ttf",
+          "68f90f2b80be3204cd60fc9e_SplineSansMono-Italic-VariableFont_wght.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300 700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Univers LT",
+        "files": [
+          "68f9147aa6e2ed7def34d8f0_UniversLTStd.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 25,
+        "value": ".75rem"
+      },
+      {
+        "count": 12,
+        "value": "1.25rem"
+      },
+      {
+        "count": 10,
+        "value": "1rem"
+      },
+      {
+        "count": 10,
+        "value": "1.5rem"
+      },
+      {
+        "count": 10,
+        "value": ".875rem"
+      },
+      {
+        "count": 8,
+        "value": "1.125rem"
+      },
+      {
+        "count": 8,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      },
+      {
+        "count": 3,
+        "value": "2.5rem"
+      },
+      {
+        "count": 3,
+        "value": "1.3125em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.1875rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25em"
+      },
+      {
+        "count": 2,
+        "value": "4em"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": "2.25rem"
+      },
+      {
+        "count": 2,
+        "value": "3em"
+      },
+      {
+        "count": 2,
+        "value": "13px (--plyr-font-size-small)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "400"
+      },
+      {
+        "count": 14,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "400 (--plyr-font-weight-regular)"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": "-.04em"
+      },
+      {
+        "count": 4,
+        "value": ".01em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": ".025rem"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 18,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "1.3"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": [
+      {
+        "count": 2,
+        "value": "\"wght\" 670"
+      }
+    ]
+  },
+  "url": "https://www.aurigaspace.com/"
+}

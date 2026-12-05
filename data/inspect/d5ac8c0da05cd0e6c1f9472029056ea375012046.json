@@ -1,0 +1,669 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--gray": "#c9c7c5",
+      "--swatch--brand": "#f3cd76",
+      "--swatch--brand-alt": "#231300",
+      "--swatch--brand-secondary": "#d27329",
+      "--swatch--brand-teriary": "#c3cbcf",
+      "--swatch--dark": "#0c172a",
+      "--swatch--dark-alt": "#172132",
+      "--swatch--dark-faded": "#0c172a1a",
+      "--swatch--gold-alt": "#f4cd76",
+      "--swatch--light": "#f1ecda",
+      "--swatch--light-faded": "#f1ecda1a",
+      "--swatch--tan": "#e2cab1",
+      "--swatch--transparent": "#fff0",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 24,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#f3cd76"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 9,
+        "value": "#d27329"
+      },
+      {
+        "count": 7,
+        "value": "#50565f"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#d49e41"
+      },
+      {
+        "count": 6,
+        "value": "#f1ecda"
+      },
+      {
+        "count": 6,
+        "value": "#dddddd"
+      },
+      {
+        "count": 5,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#cccccc"
+      },
+      {
+        "count": 4,
+        "value": "#222222"
+      },
+      {
+        "count": 4,
+        "value": "#b69572"
+      },
+      {
+        "count": 3,
+        "value": "#2b0100"
+      },
+      {
+        "count": 3,
+        "value": "#231300"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:54:00.317Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 8,
+        "value": "16 / 9"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "2 / 3"
+      },
+      {
+        "count": 2,
+        "value": "3 / 2"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "3 / 1.5"
+      },
+      {
+        "count": 1,
+        "value": "9 / 16"
+      },
+      {
+        "count": 1,
+        "value": "13 / 20"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1180px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1100px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1080px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:320px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1300px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 228,
+    "grid_rules": 15,
+    "spacing_tokens": {
+      "--column-margin--1": "calc(var(--column-width--plus-gutter) * 1)",
+      "--column-margin--10": "calc(var(--column-width--plus-gutter) * 10)",
+      "--column-margin--11": "calc(var(--column-width--plus-gutter) * 11)",
+      "--column-margin--12": "calc(var(--column-width--plus-gutter) * 12)",
+      "--column-margin--2": "calc(var(--column-width--plus-gutter) * 2)",
+      "--column-margin--3": "calc(var(--column-width--plus-gutter) * 3)",
+      "--column-margin--4": "calc(var(--column-width--plus-gutter) * 4)",
+      "--column-margin--5": "calc(var(--column-width--plus-gutter) * 5)",
+      "--column-margin--6": "calc(var(--column-width--plus-gutter) * 6)",
+      "--column-margin--7": "calc(var(--column-width--plus-gutter) * 7)",
+      "--column-margin--8": "calc(var(--column-width--plus-gutter) * 8)",
+      "--column-margin--9": "calc(var(--column-width--plus-gutter) * 9)",
+      "--column-width--1": "calc((var(--container--main) - var(--site--gutter-total)) / var(--site--column-count))",
+      "--column-width--10": "calc(var(--column-width--plus-gutter) * 10 - var(--site--gutter))",
+      "--column-width--11": "calc(var(--column-width--plus-gutter) * 11 - var(--site--gutter))",
+      "--column-width--12": "calc(var(--column-width--plus-gutter) * 12 - var(--site--gutter))",
+      "--column-width--2": "calc(var(--column-width--plus-gutter) * 2 - var(--site--gutter))",
+      "--column-width--3": "calc(var(--column-width--plus-gutter) * 3 - var(--site--gutter))",
+      "--column-width--4": "calc(var(--column-width--plus-gutter) * 4 - var(--site--gutter))",
+      "--column-width--5": "calc(var(--column-width--plus-gutter) * 5 - var(--site--gutter))",
+      "--column-width--6": "calc(var(--column-width--plus-gutter) * 6 - var(--site--gutter))",
+      "--column-width--7": "calc(var(--column-width--plus-gutter) * 7 - var(--site--gutter))",
+      "--column-width--8": "calc(var(--column-width--plus-gutter) * 8 - var(--site--gutter))",
+      "--column-width--9": "calc(var(--column-width--plus-gutter) * 9 - var(--site--gutter))",
+      "--column-width--plus-gutter": "calc(var(--column-width--1) + var(--site--gutter))",
+      "--gap": "0",
+      "--gap-y": "0",
+      "--site--gutter-total": "calc(var(--site--gutter) * (var(--site--column-count) - 1))",
+      "--site--margin": "clamp(1rem, 0.428rem + 2.86vw, 3rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in kcd2-4up.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-wf-site\" in page HTML",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 30,
+    "images": 348,
+    "lottie_or_rive": true,
+    "svg_inline": 28,
+    "video": 3
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 25,
+        "value": ".2s"
+      },
+      {
+        "count": 9,
+        "value": "0.3s"
+      },
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "0.6s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "100ms"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "0.15s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 11,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.327, -.011, .936, .188)"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "css_has_selector": 5,
+      "filter": 17,
+      "mask": 2,
+      "text_stroke": 1,
+      "transform_3d": 22,
+      "will_change": 4
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 60,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 5,
+    "signals": [
+      "5 position: sticky rules (pinned sections or headers)",
+      "5 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 244239,
+    "css_files": 6,
+    "inline_css_bytes": 26265,
+    "js_bytes": 947136,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Kingdom Come: Deliverance II - IGN",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "Pp Pangaia"
+      },
+      {
+        "count": 4,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Osgard"
+      },
+      {
+        "count": 2,
+        "value": "Osgard Alt"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Inter"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 17,
+      "viewport_units": 17
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Osgard",
+        "files": [
+          "osgard-stencil.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Pp Pangaia",
+        "files": [
+          "PPPangaia-Bold-BF654c530cc27f8.woff2",
+          "PPPangaia-Ultralight-BF654c530cd00f1.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "200"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Osgard Alt",
+        "files": [
+          "Osgard-1.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "1.25rem"
+      },
+      {
+        "count": 11,
+        "value": "1.25rem (--size--1-25rem)"
+      },
+      {
+        "count": 9,
+        "value": "1rem"
+      },
+      {
+        "count": 8,
+        "value": ".875rem"
+      },
+      {
+        "count": 8,
+        "value": "1.5rem (--size--1-5rem)"
+      },
+      {
+        "count": 8,
+        "value": "1.125rem"
+      },
+      {
+        "count": 7,
+        "value": "1.5rem"
+      },
+      {
+        "count": 7,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1rem (--size--1rem)"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.75rem, 1.678rem + 0.36vw, 2rem) (--h4--font-size)"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem (--h5--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".75rem"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem (--text-main--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "1rem (--h6--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "1.75rem (--text-large--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "1.75rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(3rem, 2.428rem + 2.86vw, 5rem) (--h1--font-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "var(--font--primary-bold)"
+      },
+      {
+        "count": 12,
+        "value": "normal"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "700 (--font--primary-bold)"
+      },
+      {
+        "count": 7,
+        "value": "bold"
+      },
+      {
+        "count": 7,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 3,
+        "value": "400 (--text-main--font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0em (--text-main--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".64px"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "var(--letter-spacing--0-03em)"
+      },
+      {
+        "count": 2,
+        "value": ".03em (--h2--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h4--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h5--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h6--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--text-large--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".3em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "var(--line-height--95)"
+      },
+      {
+        "count": 4,
+        "value": "1 (--line-height--1)"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 17,
+    "variable_font_axes": []
+  },
+  "url": "https://www.ign.com/special/kingdom-come-deliverance-2/"
+}

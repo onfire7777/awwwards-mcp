@@ -1,0 +1,514 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-dark": "#41453D",
+      "--color-error": "#a94442",
+      "--color-light": "#F4F1E5",
+      "--color-primary": "#FEFADB",
+      "--color-secondary": "#8C957D",
+      "--color-text-link-hover": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#fff4f4"
+      },
+      {
+        "count": 1,
+        "value": "#f4f1e5"
+      },
+      {
+        "count": 1,
+        "value": "#41453d"
+      },
+      {
+        "count": 1,
+        "value": "#fefadb"
+      },
+      {
+        "count": 1,
+        "value": "#8c957d"
+      },
+      {
+        "count": 1,
+        "value": "#a94442"
+      },
+      {
+        "count": 1,
+        "value": "#383d41"
+      },
+      {
+        "count": 1,
+        "value": "#e2e3e5"
+      },
+      {
+        "count": 1,
+        "value": "#d6d8db"
+      },
+      {
+        "count": 1,
+        "value": "#856404"
+      },
+      {
+        "count": 1,
+        "value": "#fff3cd"
+      },
+      {
+        "count": 1,
+        "value": "#ffeeba"
+      },
+      {
+        "count": 1,
+        "value": "#721c24"
+      },
+      {
+        "count": 1,
+        "value": "#f8d7da"
+      },
+      {
+        "count": 1,
+        "value": "#f5c6cb"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:45:39.620Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1920/1212"
+      },
+      {
+        "count": 1,
+        "value": "2250/844"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 80,
+        "value": "min-width:61.25em"
+      },
+      {
+        "count": 40,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 19,
+        "value": "min-width:100em"
+      },
+      {
+        "count": 18,
+        "value": "min-width:46em"
+      },
+      {
+        "count": 10,
+        "value": "min-width:71.875em"
+      },
+      {
+        "count": 7,
+        "value": "min-width:120em"
+      },
+      {
+        "count": 7,
+        "value": "min-width:30em"
+      },
+      {
+        "count": 4,
+        "value": "min-width:137.5em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2000px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 26,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--font-size-base": "16px",
+      "--font-size-base-line-height": "1.5",
+      "--grid-gutter": "0",
+      "--grid-offset": "0",
+      "--grid-total-columns": "40",
+      "--grid-width": "2400px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in c-schedule.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in chunk-ZYCDMC6Y.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in chunk-ZYCDMC6Y.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in main.js",
+      "name": "GSAP SplitText"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 22,
+    "images": 59,
+    "lottie_or_rive": false,
+    "svg_inline": 6,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 15,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 5
+    },
+    "keyframes": [
+      "link-hover-animation",
+      "soft-pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 23,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 5,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 66234,
+    "css_files": 5,
+    "inline_css_bytes": 0,
+    "js_bytes": 245610,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Kaat DM | European elopement & wedding photographer for the fearless, the open—minded & the adventurous",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Open Sans"
+      },
+      {
+        "count": 4,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "PP Editorial Old"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Open Sans",
+        "files": [
+          "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVc.ttf",
+          "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVc.ttf",
+          "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4gaVc.ttf",
+          "memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4gaVc.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Montreal",
+        "files": [
+          "PPNeueMontreal-Thin.woff2",
+          "PPNeueMontreal-Thin.woff",
+          "PPNeueMontreal-Light.woff2",
+          "PPNeueMontreal-Light.woff",
+          "PPNeueMontreal-Medium.woff2",
+          "PPNeueMontreal-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "300",
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Editorial Old",
+        "files": [
+          "PPEditorialOld-UltralightItalic.woff2",
+          "PPEditorialOld-UltralightItalic.woff",
+          "PPEditorialOld-Ultralight.woff2",
+          "PPEditorialOld-Ultralight.woff"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "200"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "1.875rem"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "6.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "3.125rem"
+      },
+      {
+        "count": 2,
+        "value": "3.4375rem"
+      },
+      {
+        "count": 2,
+        "value": "3.75rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "4.375rem"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "4.0625rem"
+      },
+      {
+        "count": 1,
+        "value": "4.6875rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5625rem"
+      },
+      {
+        "count": 1,
+        "value": "2.0625rem"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "70px"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "43px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "72px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "400 (--font-weight-regular)"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "200 (--font-weight-ultralight)"
+      },
+      {
+        "count": 2,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 2,
+        "value": "600 (--font-weight-semibold)"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5 (--font-size-base-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.13"
+      },
+      {
+        "count": 1,
+        "value": "1.49"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://kaatdm.com/"
+}

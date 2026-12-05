@@ -1,0 +1,551 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent": "#2997ff",
+      "--color-accent-active": "#147ce5",
+      "--color-accent-hover": "#409cff",
+      "--color-bg-contrast": "#ffffff",
+      "--color-bg-elevated": "#1c1c1e",
+      "--color-bg-primary": "#000000",
+      "--color-bg-quaternary": "#161618",
+      "--color-bg-secondary": "#1c1c1e",
+      "--color-bg-tertiary": "#2c2c2e",
+      "--color-border": "#38383a",
+      "--color-border-light": "#2c2c2e",
+      "--color-btn-primary": "#2997ff",
+      "--color-btn-primary-hover": "#0077ed",
+      "--color-btn-primary-text": "#ffffff",
+      "--color-btn-secondary": "rgba(0, 0, 0, 0.06)",
+      "--color-btn-secondary-hover": "rgba(0, 0, 0, 0.10)",
+      "--color-btn-secondary-text": "#1d1d1f",
+      "--color-skeleton-base": "#f0f0f0",
+      "--color-skeleton-shimmer": "#e0e0e0",
+      "--color-text-inverse": "#1d1d1f",
+      "--color-text-on-accent": "#ffffff",
+      "--color-text-primary": "#f5f5f7",
+      "--color-text-secondary": "#a1a1a6",
+      "--color-text-tertiary": "#86868b"
+    },
+    "top_colors": [
+      {
+        "count": 7,
+        "value": "#ffffff"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "count": 5,
+        "value": "#ef4444"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, 0.6)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(255, 255, 255, 0.08)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, 0.9)"
+      },
+      {
+        "count": 4,
+        "value": "#f5f5f7"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.08)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.12)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--color-accent-rgb)"
+      },
+      {
+        "count": 4,
+        "value": "#10b981"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.25)"
+      },
+      {
+        "count": 3,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "#1d1d1f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:34:11.438Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16 / 10"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 13,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 81,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--color-accent-rgb": "41, 151, 255",
+      "--font-size-2xl": "40px",
+      "--font-size-3xl": "56px",
+      "--font-size-base": "17px",
+      "--font-size-lg": "21px",
+      "--font-size-sm": "14px",
+      "--font-size-xl": "28px",
+      "--font-size-xs": "12px",
+      "--radius-lg": "18px",
+      "--radius-md": "12px",
+      "--radius-sm": "6px",
+      "--radius-xl": "24px",
+      "--spacing-2xl": "48px",
+      "--spacing-3xl": "64px",
+      "--spacing-lg": "24px",
+      "--spacing-md": "16px",
+      "--spacing-sm": "8px",
+      "--spacing-xl": "32px",
+      "--spacing-xs": "4px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.min.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 26,
+    "durations": [
+      {
+        "count": 47,
+        "value": "150ms"
+      },
+      {
+        "count": 23,
+        "value": "0.3s"
+      },
+      {
+        "count": 15,
+        "value": "300ms"
+      },
+      {
+        "count": 14,
+        "value": "1.5s"
+      },
+      {
+        "count": 11,
+        "value": "250ms"
+      },
+      {
+        "count": 8,
+        "value": "0.1s"
+      },
+      {
+        "count": 5,
+        "value": "0.2s"
+      },
+      {
+        "count": 3,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": "0.22s"
+      },
+      {
+        "count": 2,
+        "value": "0.25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 64,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 42,
+        "value": "ease"
+      },
+      {
+        "count": 14,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease-in"
+      },
+      {
+        "count": 4,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.55, 0.055, 0.675, 0.19)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "clip_path": 2,
+      "filter": 2,
+      "transform_3d": 1,
+      "will_change": 2
+    },
+    "keyframes": [
+      "spin",
+      "burst",
+      "flashing",
+      "fade-left",
+      "fade-right",
+      "fade-up",
+      "fade-down",
+      "tada",
+      "loadingRing",
+      "fadeIn",
+      "fadeInUp",
+      "scaleIn",
+      "pulse-line",
+      "blink"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 78,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 778 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 168094,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 796724,
+    "js_files": 10,
+    "skipped": [
+      "https://motiongrammar.com/styles/ui-layer.css",
+      "https://motiongrammar.com/styles/experiences.css",
+      "https://motiongrammar.com/styles/pages/case-studies.css",
+      "https://motiongrammar.com/styles/pages/contact.css"
+    ]
+  },
+  "title": "Motion Grammar - Portfolio for Jon Ruppel",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "boxicons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "boxicons",
+        "files": [
+          "boxicons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 24,
+        "value": "14px (--font-size-sm)"
+      },
+      {
+        "count": 12,
+        "value": "17px (--font-size-base)"
+      },
+      {
+        "count": 9,
+        "value": "21px (--font-size-lg)"
+      },
+      {
+        "count": 8,
+        "value": "12px (--font-size-xs)"
+      },
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "40px (--font-size-2xl)"
+      },
+      {
+        "count": 5,
+        "value": "28px (--font-size-xl)"
+      },
+      {
+        "count": 5,
+        "value": "var(--font-size-md)"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.5 * 21px)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.55rem"
+      },
+      {
+        "count": 1,
+        "value": "2.25rem"
+      },
+      {
+        "count": 1,
+        "value": "3rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "600 (--font-weight-semibold)"
+      },
+      {
+        "count": 12,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 7,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "400 (--font-weight-regular)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-0.03em"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.6 (--line-height-relaxed)"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".8em"
+      },
+      {
+        "count": 1,
+        "value": "1.4 (--line-height-normal)"
+      },
+      {
+        "count": 1,
+        "value": "1.1 (--line-height-tight)"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://motiongrammar.com/"
+}

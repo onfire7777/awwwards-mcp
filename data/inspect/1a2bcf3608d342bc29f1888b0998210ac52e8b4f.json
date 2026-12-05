@@ -1,0 +1,699 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--body-alternate-background": "#f1f1f1",
+      "--body-background": "#ffffff",
+      "--body-background-gradient": "#ffffff",
+      "--body-background-spotlight": "#808080",
+      "--border-color": "#dddddd",
+      "--button-background": "#ffffff",
+      "--button-background-hover": "#000000",
+      "--button-border": "#000000",
+      "--button-secondary-background": "#000000",
+      "--button-secondary-border": "#ffffff",
+      "--button-secondary-text": "#ffffff",
+      "--button-text": "#000000",
+      "--button-text-hover": "#ffffff",
+      "--corners-bottom-background": "#ffffff",
+      "--corners-top-background": "#ffffff",
+      "--custom-badge-background": "#000080",
+      "--custom-badge-text": "#ffffff",
+      "--discount-badge-background": "#e50000",
+      "--discount-badge-text": "#ffffff",
+      "--error-color": "#FF0000",
+      "--form-input-background": "#f5f5f5",
+      "--form-input-border": "#dddddd",
+      "--form-input-color": "#000000",
+      "--heading-color": "#000000",
+      "--image-background-gradient": "#a9a3a3",
+      "--image-bg": "#a9a3a3",
+      "--link-color": "#000000",
+      "--link-hover-color": "#5e5e5e",
+      "--media-overlay-heading": "#ffffff",
+      "--media-overlay-text": "#ffffff",
+      "--preorder-badge-background": "#8F00FF",
+      "--preorder-badge-text": "#ffffff",
+      "--sale-badge-background": "#ffffff",
+      "--sale-badge-text": "#000000",
+      "--slider-icon-border": "#fff",
+      "--soldout-badge-background": "#000000",
+      "--soldout-badge-text": "#ffffff",
+      "--success-color": "#496716",
+      "--text-color": "#000000",
+      "--text-stroke-color": "#000000"
+    },
+    "top_colors": [
+      {
+        "count": 239,
+        "value": "#ffffff"
+      },
+      {
+        "count": 201,
+        "value": "#000000"
+      },
+      {
+        "count": 35,
+        "value": "#dddddd"
+      },
+      {
+        "count": 20,
+        "value": "#a9a3a3"
+      },
+      {
+        "count": 18,
+        "value": "rgba(255, 255, 255, 1)"
+      },
+      {
+        "count": 16,
+        "value": "rgba(237, 220, 255, 1)"
+      },
+      {
+        "count": 11,
+        "value": "#808080"
+      },
+      {
+        "count": 11,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 11,
+        "value": "#8d8989"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#0bf"
+      },
+      {
+        "count": 10,
+        "value": "#d2d2d2"
+      },
+      {
+        "count": 7,
+        "value": "#f1f1f1"
+      },
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, .5)"
+      },
+      {
+        "count": 4,
+        "value": "#c4c4c4"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:36:04.586Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 13,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 28,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:575px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:750px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 113,
+    "grid_rules": 31,
+    "spacing_tokens": {
+      "--accent-letter-spacing": "0.0px",
+      "--body-letter-spacing": "0.0px",
+      "--border-size": "calc(var(--body-font-scale) * 1px)",
+      "--button-radius": "100px",
+      "--card-radius": "25px",
+      "--form-input-radius": "40px",
+      "--heading-letter-spacing": "0.0px",
+      "--heading-overlay-radius": "8px",
+      "--highlight-color": "0, 0, 0",
+      "--product-card-radius": "25px",
+      "--section-radius": "50px",
+      "--slider-arrow-radius": "48px",
+      "--slider-arrow-size": "34px",
+      "--spacer-height": "100px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in foundation.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in foundation.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in foundation.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in foundation.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.css\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 115,
+    "lottie_or_rive": false,
+    "svg_inline": 134,
+    "video": 0
+  },
+  "motion": {
+    "animations": 34,
+    "durations": [
+      {
+        "count": 43,
+        "value": ".4s"
+      },
+      {
+        "count": 20,
+        "value": ".3s"
+      },
+      {
+        "count": 19,
+        "value": ".5s"
+      },
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 6,
+        "value": ".8s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "2s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": "0.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 40,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 35,
+        "value": "ease"
+      },
+      {
+        "count": 17,
+        "value": "linear"
+      },
+      {
+        "count": 16,
+        "value": "ease-out"
+      },
+      {
+        "count": 10,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.87,0,.13,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.3,1,.3,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 7,
+      "css_has_selector": 49,
+      "custom_cursor": 1,
+      "filter": 1,
+      "gradient_text": 2,
+      "mask": 2,
+      "text_stroke": 2,
+      "transform_3d": 31,
+      "will_change": 11
+    },
+    "keyframes": [
+      "splide-loading",
+      "swiper-preloader-spin",
+      "marqueAnimationX",
+      "marqueAnimationY",
+      "mover1",
+      "mover2",
+      "mover3",
+      "rotator",
+      "dash",
+      "fadeIn",
+      "fadeOut",
+      "slideInLeft",
+      "slideOutLeft",
+      "slideInRight",
+      "slideOutRight",
+      "slideInTop",
+      "slideOutTop",
+      "slideInBottom",
+      "slideOutBottom",
+      "rotateInfinite",
+      "blink",
+      "noise-animation",
+      "scalePulseEffect",
+      "scaleInBounce",
+      "scaleOutBounce",
+      "scaleDown",
+      "scaleUp",
+      "displayOut",
+      "preloader-nojs"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 78,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 529 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "33 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 6,
+    "scroll_snap": 4,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "6 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 150974,
+    "css_files": 8,
+    "inline_css_bytes": 63383,
+    "js_bytes": 541438,
+    "js_files": 10,
+    "skipped": [
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/model-viewer.css?v=176860623884804114281746162548",
+      "https://cdn.shopify.com/shopifycloud/model-viewer-ui/assets/v1.0/model-viewer-ui.css",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/model-viewer-ui.css?v=167196006740991357591746162548",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/mobile-action-dock.css?v=119516062743640943051746162548",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/cart.css?v=183071245701045620231749447817",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/announcement.css?v=6137199885185892901746162548",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/header.css?v=68816459965732429371750072567",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/search.css?v=36926483947746082421749447817",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/header-navigation-mobile.css?v=79284847983084624671749037619",
+      "https://maya-theme-empower.myshopify.com/cdn/shop/t/8/assets/banner-slider.css?v=115640304451716854281749447822"
+    ]
+  },
+  "title": "Maya Shopify theme",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Inter"
+      },
+      {
+        "count": 4,
+        "value": "Rubik"
+      },
+      {
+        "count": 2,
+        "value": "Bricolage Grotesque"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2",
+          "inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff",
+          "inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2",
+          "inter_n7.6dab87426f6b8813070abd79972ceaf2f8d3b012.woff",
+          "inter_i4.feae1981dda792ab80d117249d9c7e0f1017e5b3.woff2",
+          "inter_i4.62773b7113d5e5f02c71486623cf828884c85c6e.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Rubik",
+        "files": [
+          "rubik_n5.46f1bf0063ef6b3840ba0b9b71e86033a15b4466.woff2",
+          "rubik_n5.c73c6e4dcc7dfb4852265eb6e0e59860278f8b84.woff",
+          "rubik_n7.9ddb1ff19ac4667369e1c444a6663062e115e651.woff2",
+          "rubik_n7.2f2815a4763d5118fdb49ad25ccceea3eafcae92.woff",
+          "rubik_i5.19a99c8c803a7eb25104a980b664bd43b48a64b8.woff2",
+          "rubik_i5.db4b713e0bbf7f5de357c310adbf9d63fefcef30.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bricolage Grotesque",
+        "files": [
+          "bricolagegrotesque_n4.3c051773a9f927cd8737c10568a7e4175690f7d9.woff2",
+          "bricolagegrotesque_n4.58698d726495f44d45631b33dcda62f474c467fc.woff",
+          "bricolagegrotesque_n7.de5675dd7a8e145fdc4cb2cfe67a16cb085528d0.woff2",
+          "bricolagegrotesque_n7.d701b766b46c76aceb10c78473f491dff9b09e5e.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "calc(1 * 14px) (--text-xs)"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "calc(1 * 12px) (--text-xxs)"
+      },
+      {
+        "count": 3,
+        "value": "calc(1 * 16px) (--text-sm)"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "calc(1 * 22px) (--text-lg)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1 * 14px)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1 * 20px) (--text-md)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1 * 28px) (--h6)"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 18px) (--text)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 26px) (--text-xl)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 16px)"
+      },
+      {
+        "count": 1,
+        "value": "95%"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 100px) (--h1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 70px) (--h2)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 60px) (--h3)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 50px) (--h4)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 40px) (--h5)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 120px) (--h1-large)"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "400 (--body-font-weight)"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "500 (--heading-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "400 (--accent-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "0.0px (--heading-letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0.0px (--body-letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.5 (--body-line-height)"
+      },
+      {
+        "count": 3,
+        "value": "initial"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "1.1 (--heading-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.1 (--accent-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://maya-theme-empower.myshopify.com/"
+}

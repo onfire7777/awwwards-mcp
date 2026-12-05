@@ -1,0 +1,943 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "overlay"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cc-bg": "#fff",
+      "--fire": "#ff552a",
+      "--fire-dark": "#e6492a",
+      "--green": "#95e72c",
+      "--green-120": "#5c9c07",
+      "--nav--bg": "#ffffffe6",
+      "--nav--btn-bg": "#637BFF33",
+      "--nebula-0": "#0000",
+      "--nebula-10": "#f9fafe",
+      "--nebula-100": "#b5baf6",
+      "--nebula-12": "#637bff1f",
+      "--nebula-20": "#f0f2fd",
+      "--nebula-24": "#637bff40",
+      "--nebula-30": "#e9ecfc",
+      "--nebula-40": "#e1e6fb",
+      "--nebula-50": "#dadffb",
+      "--nebula-60": "#d3d9fa",
+      "--nebula-70": "#cbd3f9",
+      "--nebula-80": "#c4cdf8",
+      "--nebula-81": "#637bffcf",
+      "--nebula-90": "#bcc6f7",
+      "--nebula-max": "#5c62ff",
+      "--nebula-super": "#8799ff",
+      "--nebula-ultra": "#637bff",
+      "--orange": "#ed810c",
+      "--red": "#df0101",
+      "--twilight-10": "#eef0f4",
+      "--twilight-100": "#020c13",
+      "--twilight-2": "#f8f8f8",
+      "--twilight-20": "#e5e9ef",
+      "--twilight-30": "#d4dae4",
+      "--twilight-40": "#b3b8c2",
+      "--twilight-5": "#f2f3f3",
+      "--twilight-50": "#9a9eaa",
+      "--twilight-60": "#676d71",
+      "--twilight-70": "#353d42",
+      "--twilight-80": "#262c30",
+      "--twilight-90": "#181c1f"
+    },
+    "top_colors": [
+      {
+        "count": 146,
+        "value": "#fff"
+      },
+      {
+        "count": 48,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 37,
+        "value": "#020c13"
+      },
+      {
+        "count": 37,
+        "value": "#e5e9ef"
+      },
+      {
+        "count": 31,
+        "value": "#000"
+      },
+      {
+        "count": 31,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 19,
+        "value": "#637bff"
+      },
+      {
+        "count": 17,
+        "value": "#2d4156"
+      },
+      {
+        "count": 16,
+        "value": "#696c6f"
+      },
+      {
+        "count": 13,
+        "value": "#676d71"
+      },
+      {
+        "count": 13,
+        "value": "#878dff"
+      },
+      {
+        "count": 13,
+        "value": "#b6b8bb"
+      },
+      {
+        "count": 13,
+        "value": "#3a3b3d"
+      },
+      {
+        "count": 11,
+        "value": "#15122e"
+      },
+      {
+        "count": 9,
+        "value": "#00000014"
+      },
+      {
+        "count": 9,
+        "value": "#e5e5ea"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:31:32.008Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 102,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "auto"
+      },
+      {
+        "count": 5,
+        "value": "16 / 9"
+      },
+      {
+        "count": 5,
+        "value": "350 / 480"
+      },
+      {
+        "count": 3,
+        "value": "1200 / 675"
+      },
+      {
+        "count": 3,
+        "value": "2 / 3"
+      },
+      {
+        "count": 2,
+        "value": "387 / 180"
+      },
+      {
+        "count": 2,
+        "value": "1200 / 580"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:688px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:688px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 882,
+    "grid_rules": 89,
+    "spacing_tokens": {
+      "--_spacers---spacer-desktop": "18rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.min.js\" in script URLs",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 9,
+    "canvas": 0,
+    "css_background_images": 41,
+    "images": 48,
+    "lottie_or_rive": true,
+    "svg_inline": 28,
+    "video": 9
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 38,
+        "value": ".45s"
+      },
+      {
+        "count": 25,
+        "value": ".2s"
+      },
+      {
+        "count": 22,
+        "value": ".35s"
+      },
+      {
+        "count": 13,
+        "value": ".25s"
+      },
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 50,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 14,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.2, 0, 0, 1)"
+      },
+      {
+        "count": 7,
+        "value": "ease-out"
+      },
+      {
+        "count": 7,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(1, -.005, .17, 1.036)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.165, .84, .44, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.6,0,0.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23, 1, .32, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 46,
+      "clip_path": 2,
+      "css_has_selector": 16,
+      "filter": 1,
+      "gradient_text": 2,
+      "mask": 10,
+      "transform_3d": 220
+    },
+    "keyframes": [
+      "pg-spin",
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 111,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1568 KB of JavaScript read, 10 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "10 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "19 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 19
+  },
+  "sources": {
+    "css_bytes": 540244,
+    "css_files": 4,
+    "inline_css_bytes": 27290,
+    "js_bytes": 1605844,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/InertiaPlugin.min.js",
+      "https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/gsap.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.3/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@0.2.28/bundled/lenis.js",
+      "https://cdn.prod.website-files.com/68c9c3107effc2ea46e1a81f%2F689e5ba67671442434f3ca35%2F6b070e01f36c00408cdca6bf%2Fpriceformatter-1.0.0.js"
+    ]
+  },
+  "title": "Modular: How we use Generative AI at Modular",
+  "typography": {
+    "families_used": [
+      {
+        "count": 65,
+        "value": "Inter"
+      },
+      {
+        "count": 62,
+        "value": "TT Hoves"
+      },
+      {
+        "count": 23,
+        "value": "RobotoMono"
+      },
+      {
+        "count": 8,
+        "value": "KaTeX_Main"
+      },
+      {
+        "count": 7,
+        "value": "KaTeX_SansSerif"
+      },
+      {
+        "count": 4,
+        "value": "KaTeX_Fraktur"
+      },
+      {
+        "count": 4,
+        "value": "KaTeX_Math"
+      },
+      {
+        "count": 4,
+        "value": "KaTeX_Size1"
+      },
+      {
+        "count": 3,
+        "value": "KaTeX_Caligraphic"
+      },
+      {
+        "count": 3,
+        "value": "KaTeX_Size2"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 14
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "RobotoMono",
+        "files": [
+          "69126889b8fe1888ccfb6f1f_RobotoMono-Italic-VariableFont_wght.woff2",
+          "691268899a554a0ee950e33e_RobotoMono-VariableFont_wght.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "100 700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "694498f6681fdb9373c6d5e9_Inter-VariableFont_opsz%2Cwght.woff2",
+          "694498f6146f1b361f55c4b3_Inter-Italic-VariableFont_opsz%2Cwght.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TT Hoves",
+        "files": [
+          "6944a9e4ca79b59fd1bee048_TT%20Hoves%20Thin%20Italic.woff2",
+          "6944a9e43ee12c8824cc0b26_TT%20Hoves%20Thin.woff2",
+          "6944a9e41b39246fef6d94cb_TT%20Hoves%20Medium%20Italic.woff2",
+          "6944a9e4593fd5f68542ec6a_TT%20Hoves%20Medium.woff2",
+          "6944a9e401bcca5f90c0019d_TT%20Hoves%20Light.woff2",
+          "6944a9e4507345e6a6e14f16_TT%20Hoves%20Light%20Italic.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "500",
+          "300",
+          "200",
+          "800",
+          "400",
+          "600",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "family": "KaTeX_AMS",
+        "files": [
+          "KaTeX_AMS-Regular.woff2",
+          "KaTeX_AMS-Regular.woff",
+          "KaTeX_AMS-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Caligraphic",
+        "files": [
+          "KaTeX_Caligraphic-Bold.woff2",
+          "KaTeX_Caligraphic-Bold.woff",
+          "KaTeX_Caligraphic-Bold.ttf",
+          "KaTeX_Caligraphic-Regular.woff2",
+          "KaTeX_Caligraphic-Regular.woff",
+          "KaTeX_Caligraphic-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Fraktur",
+        "files": [
+          "KaTeX_Fraktur-Bold.woff2",
+          "KaTeX_Fraktur-Bold.woff",
+          "KaTeX_Fraktur-Bold.ttf",
+          "KaTeX_Fraktur-Regular.woff2",
+          "KaTeX_Fraktur-Regular.woff",
+          "KaTeX_Fraktur-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Main",
+        "files": [
+          "KaTeX_Main-Bold.woff2",
+          "KaTeX_Main-Bold.woff",
+          "KaTeX_Main-Bold.ttf",
+          "KaTeX_Main-BoldItalic.woff2",
+          "KaTeX_Main-BoldItalic.woff",
+          "KaTeX_Main-BoldItalic.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Math",
+        "files": [
+          "KaTeX_Math-BoldItalic.woff2",
+          "KaTeX_Math-BoldItalic.woff",
+          "KaTeX_Math-BoldItalic.ttf",
+          "KaTeX_Math-Italic.woff2",
+          "KaTeX_Math-Italic.woff",
+          "KaTeX_Math-Italic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_SansSerif",
+        "files": [
+          "KaTeX_SansSerif-Bold.woff2",
+          "KaTeX_SansSerif-Bold.woff",
+          "KaTeX_SansSerif-Bold.ttf",
+          "KaTeX_SansSerif-Italic.woff2",
+          "KaTeX_SansSerif-Italic.woff",
+          "KaTeX_SansSerif-Italic.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Script",
+        "files": [
+          "KaTeX_Script-Regular.woff2",
+          "KaTeX_Script-Regular.woff",
+          "KaTeX_Script-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Size1",
+        "files": [
+          "KaTeX_Size1-Regular.woff2",
+          "KaTeX_Size1-Regular.woff",
+          "KaTeX_Size1-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Size2",
+        "files": [
+          "KaTeX_Size2-Regular.woff2",
+          "KaTeX_Size2-Regular.woff",
+          "KaTeX_Size2-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Size3",
+        "files": [
+          "KaTeX_Size3-Regular.woff2",
+          "KaTeX_Size3-Regular.woff",
+          "KaTeX_Size3-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Size4",
+        "files": [
+          "KaTeX_Size4-Regular.woff2",
+          "KaTeX_Size4-Regular.woff",
+          "KaTeX_Size4-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "KaTeX_Typewriter",
+        "files": [
+          "KaTeX_Typewriter-Regular.woff2",
+          "KaTeX_Typewriter-Regular.woff",
+          "KaTeX_Typewriter-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 40,
+        "value": "14px"
+      },
+      {
+        "count": 38,
+        "value": "1.4rem"
+      },
+      {
+        "count": 29,
+        "value": "16px"
+      },
+      {
+        "count": 27,
+        "value": "1.6rem"
+      },
+      {
+        "count": 22,
+        "value": "1.2rem"
+      },
+      {
+        "count": 21,
+        "value": "12px"
+      },
+      {
+        "count": 18,
+        "value": "1.8rem"
+      },
+      {
+        "count": 14,
+        "value": "1em"
+      },
+      {
+        "count": 12,
+        "value": "18px"
+      },
+      {
+        "count": 12,
+        "value": "11px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 10,
+        "value": "17px"
+      },
+      {
+        "count": 10,
+        "value": "4rem"
+      },
+      {
+        "count": 10,
+        "value": "2rem"
+      },
+      {
+        "count": 10,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "1rem"
+      },
+      {
+        "count": 9,
+        "value": "10.5px"
+      },
+      {
+        "count": 8,
+        "value": "32px"
+      },
+      {
+        "count": 8,
+        "value": "6rem"
+      },
+      {
+        "count": 8,
+        "value": "2.4rem"
+      },
+      {
+        "count": 7,
+        "value": "26px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 5,
+        "value": ".9em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 99,
+        "value": "500"
+      },
+      {
+        "count": 63,
+        "value": "400"
+      },
+      {
+        "count": 50,
+        "value": "600"
+      },
+      {
+        "count": 25,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 72,
+        "value": "-.02em"
+      },
+      {
+        "count": 28,
+        "value": "-.06em"
+      },
+      {
+        "count": 27,
+        "value": "-.04em"
+      },
+      {
+        "count": 26,
+        "value": "-.03em"
+      },
+      {
+        "count": 7,
+        "value": "1.5px"
+      },
+      {
+        "count": 7,
+        "value": "-.025em"
+      },
+      {
+        "count": 5,
+        "value": "-.01em"
+      },
+      {
+        "count": 4,
+        "value": ".5px"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 22,
+        "value": "22px"
+      },
+      {
+        "count": 19,
+        "value": "1.4"
+      },
+      {
+        "count": 18,
+        "value": "1.5"
+      },
+      {
+        "count": 18,
+        "value": "1.25"
+      },
+      {
+        "count": 18,
+        "value": "1.55"
+      },
+      {
+        "count": 17,
+        "value": "1"
+      },
+      {
+        "count": 17,
+        "value": "1.2"
+      },
+      {
+        "count": 16,
+        "value": "1.6"
+      },
+      {
+        "count": 14,
+        "value": "18px"
+      },
+      {
+        "count": 12,
+        "value": "24px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 40,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "\"wght\" 450"
+      }
+    ]
+  },
+  "url": "https://www.modular.com/design/gen-ai"
+}

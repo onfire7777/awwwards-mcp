@@ -1,0 +1,469 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#222222",
+      "--color-black": "#000",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#0000004d"
+      },
+      {
+        "count": 1,
+        "value": "#222222"
+      },
+      {
+        "count": 1,
+        "value": "#000c"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:11:05.953Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:96rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1680px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 10,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--radius": "12px",
+      "--spacing-double": "120px",
+      "--spacing-huge": "180px",
+      "--spacing-small": "20px",
+      "--spacing-tiny": "12px",
+      "--spacing-unit": "60px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in Layout.astro_astro_type_script_index_1_lang.9cN3ktqJ.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_1_lang.9cN3ktqJ.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in Layout.astro_astro_type_script_index_1_lang.9cN3ktqJ.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in Background.lZtT26Xa.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in Transitions.CSFEVmW3.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--back-in": "cubic-bezier(.6, -.28, .735, .045)",
+      "--back-in-out": "cubic-bezier(.68, -.55, .265, 1.55)",
+      "--back-out": "cubic-bezier(.175, 00.885, .32, 1.275)",
+      "--expo-in": "cubic-bezier(.95, .05, .795, .035)",
+      "--expo-in-out": "cubic-bezier(1, 0, 0, 1)",
+      "--expo-out": "cubic-bezier(.19, 1, .22, 1)",
+      "--power1-in": "cubic-bezier(.55, .085, .68, .53)",
+      "--power1-in-out": "cubic-bezier(.455, .03, .515, .955)",
+      "--power1-out": "cubic-bezier(.25, .46, .45, .94)",
+      "--power2-in": "cubic-bezier(.55, .055, .675, .19)",
+      "--power2-in-out": "cubic-bezier(.645, .045, .355, 1)",
+      "--power2-out": "cubic-bezier(.215, .61, .355, 1)",
+      "--power3-in": "cubic-bezier(.895, .03, .685, .22)",
+      "--power3-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--power3-out": "cubic-bezier(.165, .84, .44, 1)",
+      "--power4-in": "cubic-bezier(.755, .05, .855, .06)",
+      "--power4-in-out": "cubic-bezier(.86, 0, .07, 1)",
+      "--power4-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--sine-in": "cubic-bezier(.47, 0, .745, .715)",
+      "--sine-out": "cubic-bezier(.39, .575, .565, 1)"
+    },
+    "easings": [
+      {
+        "count": 11,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.455, .03, .515, .955)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 9,
+      "css_nesting_or_layers": 15,
+      "filter": 6,
+      "transform_3d": 6,
+      "will_change": 3
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 3,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 45541,
+    "css_files": 1,
+    "inline_css_bytes": 208,
+    "js_bytes": 230482,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Quentin Hocdé - Creative Developer - v26.0",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 1,
+        "value": "Kinetica"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Kinetica",
+        "files": [
+          "Kinetica-Bold.woff2",
+          "Kinetica-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Montreal",
+        "files": [
+          "PPNeueMontreal-Medium.woff2",
+          "PPNeueMontreal-Medium.woff",
+          "PPNeueMontreal-Bold.woff2",
+          "PPNeueMontreal-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "80%"
+      },
+      {
+        "count": 4,
+        "value": "75%"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "13.5vw"
+      },
+      {
+        "count": 1,
+        "value": "13.3vw"
+      },
+      {
+        "count": 1,
+        "value": "6.75vw"
+      },
+      {
+        "count": 1,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "5vw"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "bolder"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": ".99"
+      },
+      {
+        "count": 1,
+        "value": "1.04"
+      },
+      {
+        "count": 1,
+        "value": "1.35"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 3,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 3,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 5,
+    "variable_font_axes": [
+      {
+        "count": 3,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 3,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://quentinhocde.com/"
+}

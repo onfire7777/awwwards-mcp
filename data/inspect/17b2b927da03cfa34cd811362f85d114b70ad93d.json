@@ -1,0 +1,438 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--system-background-color": "#dddddd",
+      "--system-color": "#222222",
+      "--system-white": "#eeeeee"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#111"
+      },
+      {
+        "count": 1,
+        "value": "#1d1d1d"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "#868686"
+      },
+      {
+        "count": 1,
+        "value": "#727272"
+      },
+      {
+        "count": 1,
+        "value": "#515151"
+      },
+      {
+        "count": 1,
+        "value": "#404040"
+      },
+      {
+        "count": 1,
+        "value": "#272727"
+      },
+      {
+        "count": 1,
+        "value": "#393939"
+      },
+      {
+        "count": 1,
+        "value": "#636363"
+      },
+      {
+        "count": 1,
+        "value": "#949494"
+      },
+      {
+        "count": 1,
+        "value": "#cfcfcf"
+      },
+      {
+        "count": 1,
+        "value": "#ababab"
+      },
+      {
+        "count": 1,
+        "value": "#222"
+      }
+    ]
+  },
+  "generator": "Astro v5.7.5",
+  "inspected_at": "2026-12-05T23:16:11.059Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 103,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 20,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1366px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 35,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--app-grid-col": "12",
+      "--app-grid-col-gap": "10px",
+      "--app-grid-padding": "20px",
+      "--app-grid-row": "4",
+      "--app-grid-row-gap": "10px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in Layout.astro_astro_type_script_index_0_lang.IwDcmdGo.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "60s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "filter": 2
+    },
+    "keyframes": [
+      "loop"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 33577,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 627896,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Tomoya Okada - portfolio v7",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "PP Neue Montreal Medium"
+      },
+      {
+        "count": 2,
+        "value": "PP Neue Montreal Book"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "family": "PP Neue Montreal Medium",
+        "files": [
+          "ppneuemontreal-medium.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "PP Neue Montreal Book",
+        "files": [
+          "ppneuemontreal-book.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "2.4rem"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "3.2rem"
+      },
+      {
+        "count": 5,
+        "value": "1.8rem"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "1.3rem"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.4rem"
+      },
+      {
+        "count": 3,
+        "value": "52px"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": ".7320644217vw"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "12.7rem"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 2,
+        "value": "6.4rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "2.6666666667vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 13,
+    "variable_font_axes": []
+  },
+  "url": "https://v7.usestate.org/"
+}

@@ -1,0 +1,605 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_primitives---brand-colors--amber": "#9a6400",
+      "--_primitives---brand-colors--bronze": "#b47f00",
+      "--_primitives---brand-colors--cloud": "#e8e6e2",
+      "--_primitives---brand-colors--dark": "#25282a",
+      "--_primitives---brand-colors--dark-midnight-teal": "#00293c",
+      "--_primitives---brand-colors--dark-ocean-blue": "#001d2a",
+      "--_primitives---brand-colors--dark-olive": "#3e4828",
+      "--_primitives---brand-colors--deep-maroon": "#651c32",
+      "--_primitives---brand-colors--deep-teal": "#02788d",
+      "--_primitives---brand-colors--gold": "#a9924c",
+      "--_primitives---brand-colors--maroon": "#ab2328",
+      "--_primitives---brand-colors--midnight-teal": "#003e51",
+      "--_primitives---brand-colors--navy": "#0d1923",
+      "--_primitives---brand-colors--ocean-blue": "#005583",
+      "--_primitives---brand-colors--olive": "#5d6439",
+      "--_primitives---brand-colors--orange": "#db7c27",
+      "--_primitives---brand-colors--teal": "#3fb8af",
+      "--_primitives---neutral-colors--200": "#f2f2f2",
+      "--_primitives---neutral-colors--300": "#dcdee0",
+      "--_primitives---neutral-colors--400": "#a6aaa9",
+      "--_primitives---neutral-colors--50": "#fafafa",
+      "--_primitives---neutral-colors--500": "#98979d",
+      "--_primitives---neutral-colors--600": "#6b6a6f",
+      "--_primitives---neutral-colors--700": "#4a4a4a",
+      "--_primitives---neutral-colors--800": "#343535",
+      "--_primitives---neutral-colors--900": "#070302",
+      "--_primitives---neutral-colors--almost-black": "#222",
+      "--_primitives---neutral-colors--almost-black-soft": "#1b1b1b",
+      "--_primitives---neutral-colors--white": "#fff",
+      "--_primitives---status-colors--error": "#d51e26",
+      "--_primitives---status-colors--success": "#5d6439",
+      "--_primitives---status-colors--warning": "#db7c27",
+      "--hover--maroon-hover": "#772b3a"
+    },
+    "top_colors": [
+      {
+        "count": 49,
+        "value": "#fff"
+      },
+      {
+        "count": 42,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#3898ec"
+      },
+      {
+        "count": 9,
+        "value": "#ccc"
+      },
+      {
+        "count": 7,
+        "value": "#0000001a"
+      },
+      {
+        "count": 7,
+        "value": "#ddd"
+      },
+      {
+        "count": 7,
+        "value": "#222"
+      },
+      {
+        "count": 7,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 7,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 6,
+        "value": "#070302"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#fafafa"
+      },
+      {
+        "count": 6,
+        "value": "#00000080"
+      },
+      {
+        "count": 6,
+        "value": "#707070"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,0.6)"
+      },
+      {
+        "count": 4,
+        "value": "#ab2328"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T22:19:06.428Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 13,
+        "value": "16 / 9"
+      },
+      {
+        "count": 10,
+        "value": "3 / 2"
+      },
+      {
+        "count": 4,
+        "value": "2"
+      },
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "2 / 3"
+      },
+      {
+        "count": 2,
+        "value": "150 / 91"
+      },
+      {
+        "count": 2,
+        "value": "32 / 23"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:921px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1080px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 332,
+    "grid_rules": 37,
+    "spacing_tokens": {
+      "--_ui-styles---radius--large": "50px",
+      "--_ui-styles---radius--medium": "24px",
+      "--_ui-styles---radius--small": "6px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 41,
+    "images": 67,
+    "lottie_or_rive": false,
+    "svg_inline": 74,
+    "video": 0
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".35s"
+      },
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 9,
+        "value": ".2s"
+      },
+      {
+        "count": 9,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "0.35s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 17,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 15,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47, 0, .745, .715)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 35,
+      "clip_path": 1,
+      "filter": 5,
+      "mask": 7,
+      "transform_3d": 13,
+      "will_change": 2
+    },
+    "keyframes": [
+      "gg-hero-spin",
+      "pulseAnimation",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 62,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 311 KB of JavaScript read, 46 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 277148,
+    "css_files": 2,
+    "inline_css_bytes": 37632,
+    "js_bytes": 317980,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.prod.website-files.com/6978d5f2a9c9b84d0424a948/js/webflow.schunk.d99e7bc33630ec89.js",
+      "https://cdn.prod.website-files.com/6978d5f2a9c9b84d0424a948/js/webflow.a4d147e9.3251527391ba446a.js",
+      "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "https://cdn.jsdelivr.net/npm/lity@2.4.1/dist/lity.min.js"
+    ]
+  },
+  "title": "Transforming Flight - Bell Textron, Inc.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Arial"
+      },
+      {
+        "count": 3,
+        "value": "icomoon"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Icomoon"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Icomoon",
+        "files": [
+          "69fa3b930763823060f3eb7b_icomoon.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": ".875rem"
+      },
+      {
+        "count": 14,
+        "value": "1.125rem"
+      },
+      {
+        "count": 13,
+        "value": "1rem"
+      },
+      {
+        "count": 13,
+        "value": "2rem"
+      },
+      {
+        "count": 13,
+        "value": "1.25rem"
+      },
+      {
+        "count": 12,
+        "value": "1.5rem"
+      },
+      {
+        "count": 11,
+        "value": "14px"
+      },
+      {
+        "count": 9,
+        "value": "2.5rem"
+      },
+      {
+        "count": 8,
+        "value": "2.25rem"
+      },
+      {
+        "count": 8,
+        "value": "1.75rem"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": ".9rem"
+      },
+      {
+        "count": 3,
+        "value": ".8rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "4rem"
+      },
+      {
+        "count": 2,
+        "value": "3.5rem"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": ".5rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "600"
+      },
+      {
+        "count": 16,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "800"
+      },
+      {
+        "count": 6,
+        "value": "900"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.08rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".36px"
+      },
+      {
+        "count": 1,
+        "value": "-.72px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 19,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.3"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 11,
+    "variable_font_axes": []
+  },
+  "url": "https://www.bellflight.com/"
+}

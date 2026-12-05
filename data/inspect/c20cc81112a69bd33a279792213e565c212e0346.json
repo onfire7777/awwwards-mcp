@@ -1,0 +1,599 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--colors--accent": "#961134",
+      "--colors--gray": "#ebeaeb",
+      "--colors--main-color": "#2d2124",
+      "--colors--shadow-main": "#f04",
+      "--colors--shadow-second": "#ff004480",
+      "--colors--shadow-third": "#ff004440",
+      "--colors--tag-bg": "#f5eaee",
+      "--colors--tag-text": "#9b3a55",
+      "--colors--white-gray": "#f9f8f8"
+    },
+    "top_colors": [
+      {
+        "count": 38,
+        "value": "#fff"
+      },
+      {
+        "count": 28,
+        "value": "#2d212433"
+      },
+      {
+        "count": 27,
+        "value": "#000"
+      },
+      {
+        "count": 21,
+        "value": "#f6f1e9"
+      },
+      {
+        "count": 15,
+        "value": "#2d2124"
+      },
+      {
+        "count": 13,
+        "value": "#ff00441a"
+      },
+      {
+        "count": 9,
+        "value": "#2d21241a"
+      },
+      {
+        "count": 7,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 7,
+        "value": "#ff004440"
+      },
+      {
+        "count": 7,
+        "value": "#ebeaeb"
+      },
+      {
+        "count": 7,
+        "value": "#2d212480"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#23294652"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T21:00:18.895Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 13,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:478px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1032px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 350,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--_large-screen---large-screens-font-size--h1": "17.5vw",
+      "--_large-screen---large-screens-font-size--h2": "5.21vw",
+      "--_large-screen---large-screens-font-size--h3": "3.13vw",
+      "--_large-screen---large-screens-font-size--h4": "2.19vw",
+      "--_large-screen---large-screens-font-size--h5": ".94vw",
+      "--_large-screen---large-screens-font-size--h6": ".78vw",
+      "--_large-screen---large-screens-font-size--mob-desk": ".83vw",
+      "--_large-screen---large-screens-font-size--navigation": ".94vw",
+      "--_large-screen---large-screens-font-size--p-lg": "1.35vw",
+      "--_large-screen---large-screens-font-size--p-med": "1.35vw",
+      "--_large-screen---large-screens-font-size--p-sm": ".83vw",
+      "--font-size--h1-252-to-68": "clamp(4.25rem,-.1731rem + 17.6923vw,15.75rem)",
+      "--font-size--h2-75-to-52": "clamp(3.25rem,2.6971rem + 2.2115vw,4.6875rem)",
+      "--font-size--h3-53-to-34": "clamp(2.125rem,1.6683rem + 1.8269vw,3.3125rem)",
+      "--font-size--h4-35-to-18": "clamp(1.125rem,.7163rem + 1.6346vw,2.1875rem)",
+      "--font-size--h5-18": "clamp(1.125rem,1.125rem + 0vw,1.125rem)",
+      "--font-size--h6-15-to-14": "clamp(.875rem,.851rem + .0962vw,.9375rem)",
+      "--font-size--mob-desk-16-to-20": "clamp(1.25rem,1.3462rem + -.3846vw,1rem)",
+      "--font-size--navigation-18-to-14": "clamp(.875rem,.7788rem + .3846vw,1.125rem)",
+      "--font-size--p-lg-24-to-20": "clamp(1.25rem,1.1538rem + .3846vw,1.5rem)",
+      "--font-size--p-med-26-to-14": "clamp(.875rem,.5865rem + 1.1538vw,1.625rem)",
+      "--font-size--p-sm-16-to-14": "clamp(.875rem,.8269rem + .1923vw,1rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in page HTML",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.f2efb3c5440a81cf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-wf-site\" in page HTML",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 13,
+    "images": 188,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 12
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 29,
+        "value": ".2s"
+      },
+      {
+        "count": 25,
+        "value": ".1s"
+      },
+      {
+        "count": 14,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": "0.3s"
+      },
+      {
+        "count": 3,
+        "value": "0.5s"
+      },
+      {
+        "count": 2,
+        "value": "0.1s"
+      },
+      {
+        "count": 2,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "0.7s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 38,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "custom_cursor": 5,
+      "filter": 15,
+      "gradient_text": 2,
+      "text_stroke": 1,
+      "transform_3d": 9,
+      "will_change": 4
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 80,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "25 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 25
+  },
+  "sources": {
+    "css_bytes": 275901,
+    "css_files": 2,
+    "inline_css_bytes": 29661,
+    "js_bytes": 1438738,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Built for PI Planning – Software for SAFe® Teams | piplanning.io",
+  "typography": {
+    "families_used": [
+      {
+        "count": 17,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Vollkorn"
+      },
+      {
+        "count": 1,
+        "value": "Open Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 72,
+      "viewport_units": 85
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Montreal",
+        "files": [
+          "685abb0fcb4d3239ca89291c_ppneuemontreal-bold.otf",
+          "685abb0fa72da8190cabcbac_ppneuemontreal-medium.otf",
+          "685abb0f07f54f6fd099a2ed_ppneuemontreal-thin.otf",
+          "685abb0f08bc4ea32dac85bd_ppneuemontreal-book.otf",
+          "685abb0f9ab9cabc890a0efc_ppneuemontreal-semibolditalic.otf",
+          "685abb1034314634e4672853_ppneuemontreal-italic.otf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "500",
+          "100",
+          "400",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 13,
+        "value": "14px"
+      },
+      {
+        "count": 12,
+        "value": "15px"
+      },
+      {
+        "count": 12,
+        "value": "clamp(.875rem,.7788rem + .3846vw,1.125rem) (--font-size--navigation-18-to-14)"
+      },
+      {
+        "count": 11,
+        "value": "clamp(.875rem,.8269rem + .1923vw,1rem) (--font-size--p-sm-16-to-14)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(1.25rem,1.1538rem + .3846vw,1.5rem) (--font-size--p-lg-24-to-20)"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "clamp(1.125rem,1.125rem + 0vw,1.125rem) (--font-size--h5-18)"
+      },
+      {
+        "count": 7,
+        "value": "clamp(.875rem,.5865rem + 1.1538vw,1.625rem) (--font-size--p-med-26-to-14)"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "clamp(.875rem,.851rem + .0962vw,.9375rem) (--font-size--h6-15-to-14)"
+      },
+      {
+        "count": 4,
+        "value": ".94vw (--_large-screen---large-screens-font-size--navigation)"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": ".83vw (--_large-screen---large-screens-font-size--p-sm)"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "clamp(4.25rem,-.1731rem + 17.6923vw,15.75rem) (--font-size--h1-252-to-68)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.125rem,2.0288rem + .3846vw,2.375rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.875rem,.8586rem + .0658vw,.9375rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.125rem,.4342rem + 2.7632vw,3.75rem)"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.25rem,1.3158rem - .2632vw,1rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.125rem,.5481rem + 2.3077vw,2.625rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 55,
+        "value": "500"
+      },
+      {
+        "count": 38,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.02em (--letter-spacing--letter-spacing-2)"
+      },
+      {
+        "count": 2,
+        "value": "-.02rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.04em (--letter-spacing--letter-spacing-4)"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "100% (--_large-screen---large-screens-line-height--100)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(1.5rem,1.5rem + 0vw,1.5rem) (--line-height--p-sm-24)"
+      },
+      {
+        "count": 9,
+        "value": "clamp(2.125rem,2.125rem + 0vw,2.125rem) (--line-height--h5-34)"
+      },
+      {
+        "count": 8,
+        "value": "22px"
+      },
+      {
+        "count": 8,
+        "value": "16px"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "100%"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.625rem,1.4327rem + .7692vw,2.125rem) (--line-height--p-lg-34-to-26)"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://piplanning.io/"
+}

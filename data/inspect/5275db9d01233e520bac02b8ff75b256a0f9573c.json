@@ -1,0 +1,594 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--tp-base-background-color": "hsla(0, 0%, 10%, .8)",
+      "--tp-base-shadow-color": "hsla(0, 0%, 0%, .2)",
+      "--tp-button-background-color": "hsla(0, 0%, 80%, 1)",
+      "--tp-button-background-color-active": "hsla(0, 0%, 100%, 1)",
+      "--tp-button-background-color-focus": "hsla(0, 0%, 95%, 1)",
+      "--tp-button-background-color-hover": "hsla(0, 0%, 85%, 1)",
+      "--tp-button-foreground-color": "hsla(0, 0%, 0%, .8)",
+      "--tp-container-background-color": "hsla(0, 0%, 0%, .3)",
+      "--tp-container-background-color-active": "hsla(0, 0%, 0%, .6)",
+      "--tp-container-background-color-focus": "hsla(0, 0%, 0%, .5)",
+      "--tp-container-background-color-hover": "hsla(0, 0%, 0%, .4)",
+      "--tp-container-foreground-color": "hsla(0, 0%, 100%, .5)",
+      "--tp-groove-foreground-color": "hsla(0, 0%, 0%, .2)",
+      "--tp-input-background-color": "hsla(0, 0%, 0%, .3)",
+      "--tp-input-background-color-active": "hsla(0, 0%, 0%, .6)",
+      "--tp-input-background-color-focus": "hsla(0, 0%, 0%, .5)",
+      "--tp-input-background-color-hover": "hsla(0, 0%, 0%, .4)",
+      "--tp-input-foreground-color": "hsla(0, 0%, 100%, .5)",
+      "--tp-label-foreground-color": "hsla(0, 0%, 100%, .5)",
+      "--tp-monitor-background-color": "hsla(0, 0%, 0%, .3)",
+      "--tp-monitor-foreground-color": "hsla(0, 0%, 100%, .3)"
+    },
+    "top_colors": [
+      {
+        "count": 61,
+        "value": "#fff"
+      },
+      {
+        "count": 37,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#1a1c22"
+      },
+      {
+        "count": 4,
+        "value": "#f8f9fa"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0, 0%, 0%, .3)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0, 0%, 100%, .5)"
+      },
+      {
+        "count": 3,
+        "value": "#0003"
+      },
+      {
+        "count": 3,
+        "value": "#ecedf0"
+      },
+      {
+        "count": 2,
+        "value": "#ccc"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0, 0%, 0%, .2)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0, 0%, 0%, .6)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0, 0%, 0%, .5)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0, 0%, 0%, .4)"
+      },
+      {
+        "count": 1,
+        "value": "#646464"
+      },
+      {
+        "count": 1,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 1,
+        "value": "rgba(204,204,204,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:32:57.540Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "1920/1080"
+      },
+      {
+        "count": 1,
+        "value": "1080/1920"
+      },
+      {
+        "count": 1,
+        "value": "443/544"
+      },
+      {
+        "count": 1,
+        "value": "179/243"
+      },
+      {
+        "count": 1,
+        "value": "77/51"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 190,
+        "value": "max-width:820.98px"
+      },
+      {
+        "count": 185,
+        "value": "min-width:821px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:1139px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:268px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:976px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:312.5px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:854px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:288.5px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:234.5px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1242px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:911px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1366px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 47,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--variable-size-rate": "1"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in hoisted.BzjQJjOh.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in LanguageButton.astro_astro_type_script_index_0_lang.Bw8qwCtD.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in LanguageButton.astro_astro_type_script_index_0_lang.Bw8qwCtD.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in LanguageButton.astro_astro_type_script_index_0_lang.Bw8qwCtD.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in LanguageButton.astro_astro_type_script_index_0_lang.Bw8qwCtD.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in LanguageButton.astro_astro_type_script_index_0_lang.Bw8qwCtD.js",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 1,
+    "images": 17,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 5
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 44,
+        "value": ".6s"
+      },
+      {
+        "count": 11,
+        "value": ".8s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": ".75s"
+      },
+      {
+        "count": 4,
+        "value": "1.2s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": "3s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 42,
+        "value": "cubic-bezier(.85,0,.15,1)"
+      },
+      {
+        "count": 19,
+        "value": "cubic-bezier(0,.55,.45,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.76,0,.24,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.5,1,.89,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.45,0,.55,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 20,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin",
+      "translate-spin",
+      "sonar-pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 55,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 339963,
+    "css_files": 7,
+    "inline_css_bytes": 4211,
+    "js_bytes": 863038,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "株式会社トヨコー TOYOKOH Inc.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 26,
+        "value": "Cabinet Grotesk"
+      },
+      {
+        "count": 2,
+        "value": "Noto Sans JP"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFCMj75s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 57,
+        "value": "10px"
+      },
+      {
+        "count": 9,
+        "value": ".75rem"
+      },
+      {
+        "count": 9,
+        "value": ".4375rem"
+      },
+      {
+        "count": 8,
+        "value": ".875rem"
+      },
+      {
+        "count": 6,
+        "value": ".375rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 5,
+        "value": ".9375rem"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": ".40625rem"
+      },
+      {
+        "count": 3,
+        "value": ".8125rem"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem"
+      },
+      {
+        "count": 3,
+        "value": ".625rem"
+      },
+      {
+        "count": 3,
+        "value": ".3125rem"
+      },
+      {
+        "count": 3,
+        "value": ".5rem"
+      },
+      {
+        "count": 3,
+        "value": ".6875rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": ".34375rem"
+      },
+      {
+        "count": 2,
+        "value": "7.5rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(.0117130307 * (100vw - 0px))"
+      },
+      {
+        "count": 1,
+        "value": "8.5333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "2.375rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": ".5625rem"
+      },
+      {
+        "count": 1,
+        "value": "1.65625rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "700"
+      },
+      {
+        "count": 19,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": ".06em"
+      },
+      {
+        "count": 5,
+        "value": ".07em"
+      },
+      {
+        "count": 3,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": ".04rem"
+      },
+      {
+        "count": 1,
+        "value": ".12em"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": ".13em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "2"
+      },
+      {
+        "count": 4,
+        "value": "200%"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.8"
+      },
+      {
+        "count": 2,
+        "value": "1.7142857143"
+      },
+      {
+        "count": 2,
+        "value": "180%"
+      },
+      {
+        "count": 2,
+        "value": "82%"
+      },
+      {
+        "count": 2,
+        "value": "190%"
+      },
+      {
+        "count": 1,
+        "value": "1.4473684211"
+      },
+      {
+        "count": 1,
+        "value": "1.45"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://www.toyokoh.com/"
+}

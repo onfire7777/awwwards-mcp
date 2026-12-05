@@ -1,0 +1,593 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 21,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 12,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 10,
+        "value": "hsla(0,0%,100%,.4)"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#c3a7b2"
+      },
+      {
+        "count": 2,
+        "value": "rgb(179,175,198)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(150,194,200)"
+      },
+      {
+        "count": 1,
+        "value": "#ff9"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.35)"
+      },
+      {
+        "count": 1,
+        "value": "rgb(195,167,178)"
+      },
+      {
+        "count": 1,
+        "value": "rgb(156,184,189)"
+      },
+      {
+        "count": 1,
+        "value": "#648d9a"
+      },
+      {
+        "count": 1,
+        "value": "#b08587"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:30:06.359Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 23,
+        "value": "max-width:736px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 63,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 184-1e74d9101fb10234.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in bd904a5c-a74926ed7a038e1f.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in bd904a5c-a74926ed7a038e1f.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in f5e865f6-22ffcd6267ef1aae.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in f5e865f6-22ffcd6267ef1aae.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in 408-cf154a89063e1e46.js",
+      "name": "Framer"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 17,
+    "images": 21,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 44,
+        "value": ".2s"
+      },
+      {
+        "count": 13,
+        "value": ".3s"
+      },
+      {
+        "count": 8,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "10s"
+      },
+      {
+        "count": 1,
+        "value": ".9s"
+      },
+      {
+        "count": 1,
+        "value": "40s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 47,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "filter": 2,
+      "transform_3d": 30,
+      "will_change": 1
+    },
+    "keyframes": [
+      "flowing",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 60,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1167 KB of JavaScript read, 6 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 79906,
+    "css_files": 6,
+    "inline_css_bytes": 0,
+    "js_bytes": 1195060,
+    "js_files": 10,
+    "skipped": [
+      "https://jiii-atelier.com/_next/static/chunks/app/page-7a8b9f4ab5b320fe.js",
+      "https://jiii-atelier.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "https://jiii-atelier.com/_next/static/chunks/webpack-f8bd53b475a8312b.js"
+    ]
+  },
+  "title": "JIII ATELIER（ジーアトリエ）は大阪を拠点に、企業様のニーズに応えるwebホームページ制作の業務委託を承っております。",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Noto Sans JP"
+      },
+      {
+        "count": 7,
+        "value": "Satoshi"
+      },
+      {
+        "count": 6,
+        "value": "Gall"
+      },
+      {
+        "count": 4,
+        "value": "DotGothic16"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 73
+    },
+    "font_faces": [
+      {
+        "family": "Gall",
+        "files": [
+          "Gall.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Satoshi",
+        "files": [
+          "WNDVG7O66ENLOD43GS7FBUCC4KMT5OM2.woff2",
+          "WNDVG7O66ENLOD43GS7FBUCC4KMT5OM2.woff",
+          "WNDVG7O66ENLOD43GS7FBUCC4KMT5OM2.ttf",
+          "KFIAZD4RUMEZIYV6FQ3T3GP5PDBDB6JY.woff2",
+          "KFIAZD4RUMEZIYV6FQ3T3GP5PDBDB6JY.woff",
+          "KFIAZD4RUMEZIYV6FQ3T3GP5PDBDB6JY.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DotGothic16",
+        "files": [
+          "v6-QGYjBJFKgyw5nSoDAGE7L.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEi75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFJEj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFE8j75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFCMj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFM8k75s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "DotGothic16\\u0026family=Noto Sans JP",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "3.2vw"
+      },
+      {
+        "count": 13,
+        "value": ".9722222222vw"
+      },
+      {
+        "count": 7,
+        "value": "2.6666666667vw"
+      },
+      {
+        "count": 5,
+        "value": ".8333333333vw"
+      },
+      {
+        "count": 4,
+        "value": "8.5333333333vw"
+      },
+      {
+        "count": 4,
+        "value": "2.9333333333vw"
+      },
+      {
+        "count": 3,
+        "value": "4.0277777778vw"
+      },
+      {
+        "count": 3,
+        "value": "3.0555555556vw"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "4.1666666667vw"
+      },
+      {
+        "count": 2,
+        "value": "5.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "5.8666666667vw"
+      },
+      {
+        "count": 2,
+        "value": ".9027777778vw"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.1111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "10.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "1.3888888889vw"
+      },
+      {
+        "count": 1,
+        "value": "4.4444444444vw"
+      },
+      {
+        "count": 1,
+        "value": "1.0416666667vw"
+      },
+      {
+        "count": 1,
+        "value": "2.5vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "8vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": ".05em"
+      },
+      {
+        "count": 6,
+        "value": ".02em"
+      },
+      {
+        "count": 4,
+        "value": ".03rem"
+      },
+      {
+        "count": 1,
+        "value": ".13em"
+      },
+      {
+        "count": 1,
+        "value": ".1rem"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 30,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.75"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://jiii-atelier.com/"
+}

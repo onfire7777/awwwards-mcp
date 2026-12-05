@@ -1,0 +1,716 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--bg-color": "#ffffff",
+      "--bg-color-active": "#ffffff",
+      "--bg-color-disabled": "#F9FAFB",
+      "--bg-color-error": "#ffffff",
+      "--border-color": "#D0D5DD",
+      "--border-color-disabled": "#D0D5DD",
+      "--border-color-error": "#F04438",
+      "--button-background-color": "#fff",
+      "--button-border-color": "#fff",
+      "--button-text-color": "#fff",
+      "--description-color": "#667085",
+      "--fieldset-color": "#000000",
+      "--form-desc-color": "#98A2B3",
+      "--label-color": "#344054",
+      "--pill-text-color": "#000",
+      "--required-color": "#F04438",
+      "--section-color": "#344054",
+      "--text-color": "#1D2939",
+      "--text-color-disabled": "#667085",
+      "--text-color-error": "#444444"
+    },
+    "top_colors": [
+      {
+        "count": 146,
+        "value": "#fff"
+      },
+      {
+        "count": 44,
+        "value": "rgba(255,255,255,.2)"
+      },
+      {
+        "count": 18,
+        "value": "#00b2ff"
+      },
+      {
+        "count": 18,
+        "value": "#23282f26"
+      },
+      {
+        "count": 18,
+        "value": "#23282f33"
+      },
+      {
+        "count": 17,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff"
+      },
+      {
+        "count": 10,
+        "value": "#4a5464"
+      },
+      {
+        "count": 10,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 10,
+        "value": "#c1c8d199"
+      },
+      {
+        "count": 9,
+        "value": "rgba(255,255,255,.5)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(255,255,255,.7)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,.4)"
+      },
+      {
+        "count": 7,
+        "value": "#293f66"
+      },
+      {
+        "count": 7,
+        "value": "#091f46"
+      },
+      {
+        "count": 7,
+        "value": "#00000026"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:41:24.424Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "unset"
+      },
+      {
+        "count": 5,
+        "value": "1/1"
+      },
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "215/315"
+      },
+      {
+        "count": 2,
+        "value": "444/628"
+      },
+      {
+        "count": 2,
+        "value": "461/416"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 166,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 54,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 43,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 39,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 35,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 28,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:650px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:595px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1180px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 272,
+    "grid_rules": 29,
+    "spacing_tokens": {
+      "--border-radius": "8px",
+      "--button-border-radius": "40px",
+      "--button-icon-gap": "6px",
+      "--description-font-size": "12px",
+      "--description-margin": "0px",
+      "--error-font-size": "14px",
+      "--field-margin": "20px",
+      "--fieldset-padding": "0px 0px 15px 0px",
+      "--flow-space": "0",
+      "--form-desc-margin-bottom": "25px",
+      "--form-desc-margin-top": "10px",
+      "--form-desc-padding": "0px",
+      "--form-desc-size": "14px",
+      "--icon-size": "54px",
+      "--item-spacing": "0.33em",
+      "--label-padding": "0px 0px var(--space-xs) 0px",
+      "--progress-border-size": "1px",
+      "--section-font-size": "18px",
+      "--submit-border-radius": "8px",
+      "--submit-font-size": "14px",
+      "--submit-margin": "10px",
+      "--submit-padding": "8px 16px",
+      "--success-font-size": "14px",
+      "--title-margin-top": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 4bd1b696-291fb3e011b7bcee.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"dotlottie\" in e6b68d76-2c5acb95984d1314.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 4bd1b696-291fb3e011b7bcee.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 5,
+    "images": 2,
+    "lottie_or_rive": true,
+    "svg_inline": 12,
+    "video": 1
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 57,
+        "value": ".5s"
+      },
+      {
+        "count": 48,
+        "value": ".3s"
+      },
+      {
+        "count": 33,
+        "value": ".25s"
+      },
+      {
+        "count": 32,
+        "value": ".8s"
+      },
+      {
+        "count": 29,
+        "value": ".2s"
+      },
+      {
+        "count": 16,
+        "value": ".4s"
+      },
+      {
+        "count": 14,
+        "value": ".35s"
+      },
+      {
+        "count": 7,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 81,
+        "value": "ease"
+      },
+      {
+        "count": 46,
+        "value": "linear"
+      },
+      {
+        "count": 22,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 12,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.8,-.01,.34,1.01)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.85,0,.15,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.46,0,0,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,.9,.3,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.9,.03,.69,.22)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 46,
+      "clip_path": 4,
+      "css_has_selector": 45,
+      "custom_cursor": 3,
+      "filter": 7,
+      "mask": 46,
+      "transform_3d": 1,
+      "will_change": 11
+    },
+    "keyframes": [
+      "loaderSpin",
+      "search-icon-enter",
+      "search-text-enter",
+      "cascade-menu-close-simple",
+      "cascade-menu-open-simple",
+      "pulse",
+      "fslRevealMaskDown",
+      "fslRevealMaskUp",
+      "PageTransition_slideInFromBottom__mcfgM",
+      "PageTransition_slideOutToTop__N339T",
+      "PageTransition_slideLogoInFromBottom__DD5hq",
+      "PageTransition_slideLogoOutToTop__wtmN8",
+      "ContentShaper_fadeInUp__UjTMC",
+      "ContentShaper_fadeGlow__Xr6cz",
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in",
+      "TouchInteractionHint_fadeInUp__J9Gug"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 183,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 621 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "6 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 543837,
+    "css_files": 5,
+    "inline_css_bytes": 21,
+    "js_bytes": 636234,
+    "js_files": 10,
+    "skipped": [
+      "https://www.westbournegrammar.com/_next/static/chunks/app/page-5fb14709569724a8.js?dpl=dpl_Djj33dJ4Dre4JdqJXfmMeHZzs7k1",
+      "https://www.westbournegrammar.com/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_Djj33dJ4Dre4JdqJXfmMeHZzs7k1",
+      "https://www.westbournegrammar.com/_next/static/chunks/webpack-69457cd578bd965f.js?dpl=dpl_Djj33dJ4Dre4JdqJXfmMeHZzs7k1"
+    ]
+  },
+  "title": "Westbourne Grammar",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "Inter"
+      },
+      {
+        "count": 3,
+        "value": "helvetica-neue-lt-pro"
+      },
+      {
+        "count": 2,
+        "value": "Leitura News"
+      },
+      {
+        "count": 1,
+        "value": "Inter Fallback"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 212,
+      "viewport_units": 212
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "ba9851c3c22cd980-s.woff2",
+          "21350d82a1f187e9-s.woff2",
+          "c5fe6dc8356a8c31-s.woff2",
+          "19cfc7226ec3afaa-s.woff2",
+          "df0a9ae256c0569c-s.woff2",
+          "8e9860b6e62d6359-s.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "Inter Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Leitura News",
+        "files": [
+          "font.e2552bdd.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "helvetica-neue-lt-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 68,
+        "value": "clamp(0.875rem,0.846rem + 0.1242vw,1rem) (--step-0)"
+      },
+      {
+        "count": 35,
+        "value": "clamp(0.7778rem,0.7726rem + 0.0221vw,0.8rem) (--step--1)"
+      },
+      {
+        "count": 18,
+        "value": "clamp(0.9844rem,0.9227rem + 0.264vw,1.25rem) (--step-1)"
+      },
+      {
+        "count": 17,
+        "value": "clamp(1.5768rem,1.2341rem + 1.4658vw,3.0518rem) (--step-5)"
+      },
+      {
+        "count": 14,
+        "value": "clamp(1.2458rem,1.0816rem + 0.7029vw,1.9531rem) (--step-3)"
+      },
+      {
+        "count": 13,
+        "value": "13px"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.4016rem,1.16rem + 1.0334vw,2.4414rem) (--step-4)"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.9956rem,1.3515rem + 2.7555vw,4.7684rem) (--step-7)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(1.7739rem,1.2998rem + 2.0281vw,3.8147rem) (--step-6)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(1.1074rem,1.0017rem + 0.4523vw,1.5625rem) (--step-2)"
+      },
+      {
+        "count": 7,
+        "value": "clamp(0.64rem,0.7033rem + -0.051vw,0.6914rem) (--step--2)"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "clamp(2.2451rem,1.382rem + 3.6923vw,5.9605rem) (--step-8)"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.5257rem,1.3817rem + 4.8943vw,7.4506rem) (--step-9)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--font-size-body-small)"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "13px (--plyr-font-size-small)"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "15px (--plyr-font-size-base)"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 99,
+        "value": "400"
+      },
+      {
+        "count": 32,
+        "value": "500"
+      },
+      {
+        "count": 7,
+        "value": "100 900"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "400 (--plyr-font-weight-regular)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 34,
+        "value": "-.02em"
+      },
+      {
+        "count": 3,
+        "value": ".1em"
+      },
+      {
+        "count": 3,
+        "value": "-1.221px"
+      },
+      {
+        "count": 3,
+        "value": "-.977px"
+      },
+      {
+        "count": 2,
+        "value": "-.568px"
+      },
+      {
+        "count": 2,
+        "value": "-.05em"
+      },
+      {
+        "count": 1,
+        "value": "-.718px"
+      },
+      {
+        "count": 1,
+        "value": "-1.266px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-2.384px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 33,
+        "value": "1.2em"
+      },
+      {
+        "count": 28,
+        "value": "160%"
+      },
+      {
+        "count": 19,
+        "value": "120%"
+      },
+      {
+        "count": 9,
+        "value": "140%"
+      },
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.6"
+      },
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1.6em"
+      },
+      {
+        "count": 4,
+        "value": "1.1em"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.westbournegrammar.com/"
+}

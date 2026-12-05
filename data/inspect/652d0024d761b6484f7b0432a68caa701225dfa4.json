@@ -1,0 +1,468 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 108,
+        "value": "#fff"
+      },
+      {
+        "count": 33,
+        "value": "#4c85ce"
+      },
+      {
+        "count": 27,
+        "value": "#8fadd4"
+      },
+      {
+        "count": 23,
+        "value": "#374293"
+      },
+      {
+        "count": 11,
+        "value": "#b0c5e2"
+      },
+      {
+        "count": 7,
+        "value": "#0b0e23"
+      },
+      {
+        "count": 6,
+        "value": "#181d41"
+      },
+      {
+        "count": 6,
+        "value": "#37944e"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#0d0d0d71"
+      },
+      {
+        "count": 5,
+        "value": "#abd7ed"
+      },
+      {
+        "count": 5,
+        "value": "#12152e62"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(159,131,234,.369)"
+      },
+      {
+        "count": 4,
+        "value": "#dd2c5d"
+      },
+      {
+        "count": 4,
+        "value": "#583edd"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:47:32.827Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 20,
+        "value": "max-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 39,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in lB1TSS7K.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in lB1TSS7K.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in lB1TSS7K.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in lB1TSS7K.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in lB1TSS7K.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-bd55a2bf\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 8
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "15s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "1.8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 5,
+      "gradient_text": 6,
+      "mask": 4,
+      "text_stroke": 8,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "l3-795b6bc1",
+      "tCredits-a6b695fd",
+      "tCredits2-a6b695fd",
+      "move-chevron-cfad86d8",
+      "neon-glow-cfad86d8",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1140 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 47062,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1167265,
+    "js_files": 10,
+    "skipped": [
+      "https://vl-interactif.fr/_nuxt/PfXH8M9_.js"
+    ]
+  },
+  "title": "VL-interactif - Développeur Web - Visites Virtuelles",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Bebas Neue"
+      },
+      {
+        "count": 2,
+        "value": "Sarpanch"
+      },
+      {
+        "count": 2,
+        "value": "Mr Dafoe"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Bebas Neue",
+        "files": [
+          "BebasNeue-Regular.D2CONTwO.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Sarpanch",
+        "files": [
+          "Sarpanch-Regular.C3B6oN7P.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Mr Dafoe",
+        "files": [
+          "MrDafoe-Regular.CZbfFaex.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "1.5em"
+      },
+      {
+        "count": 7,
+        "value": ".8em"
+      },
+      {
+        "count": 6,
+        "value": "1.2em"
+      },
+      {
+        "count": 5,
+        "value": "3em"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 5,
+        "value": ".9em"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "1.8em"
+      },
+      {
+        "count": 3,
+        "value": ".6em"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "1.1em"
+      },
+      {
+        "count": 2,
+        "value": ".65em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "2.5em"
+      },
+      {
+        "count": 2,
+        "value": ".75em"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "1.6em"
+      },
+      {
+        "count": 1,
+        "value": ".55em"
+      },
+      {
+        "count": 1,
+        "value": "1.3em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "6em"
+      },
+      {
+        "count": 1,
+        "value": "1.7em"
+      },
+      {
+        "count": 1,
+        "value": ".5em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "1.8em"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://vl-interactif.fr/"
+}

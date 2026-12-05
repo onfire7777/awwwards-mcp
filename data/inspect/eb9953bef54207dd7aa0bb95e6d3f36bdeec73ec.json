@@ -1,0 +1,757 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background": "#f9f8f4",
+      "--black": "#1F1F1F",
+      "--blue": "#93c9ff",
+      "--border": "#E2E2E2",
+      "--dark-blue": "#001C38",
+      "--dark-grey": "#5C5C65",
+      "--dark-yellow": "#E2AB00",
+      "--grey": "#7C7C7C",
+      "--jdgm-paginate-color": "#108474",
+      "--jdgm-primary-color": "#108474",
+      "--jdgm-reviewer-name-color": "#108474",
+      "--jdgm-secondary-color": "rgba(16,132,116,0.1)",
+      "--jdgm-snippet-arrows-bg-color": "#fff",
+      "--jdgm-snippet-arrows-color": "#000",
+      "--jdgm-snippet-card-color": "#fff",
+      "--jdgm-snippet-lighter-text-color": "#7B7B7B",
+      "--jdgm-snippet-star-color": "#108474",
+      "--jdgm-snippet-text-color": "#000",
+      "--jdgm-star-color": "#F7D170",
+      "--jdgm-write-review-bg-color": "#108474",
+      "--light-blue": "#B2DDF3",
+      "--light-grey": "#F7F7F7",
+      "--light-orange": "#FFB56F",
+      "--light-yellow": "#FBE399",
+      "--red": "#AC1C1C",
+      "--stroke": "#DADADA",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--violet": "#e8a5ea",
+      "--white": "#FFFFFF",
+      "--yellow": "#FFC94A"
+    },
+    "top_colors": [
+      {
+        "count": 33,
+        "value": "#eee"
+      },
+      {
+        "count": 32,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 26,
+        "value": "#ffffff"
+      },
+      {
+        "count": 22,
+        "value": "#0bf"
+      },
+      {
+        "count": 21,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 15,
+        "value": "#ccc"
+      },
+      {
+        "count": 15,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 13,
+        "value": "#f7d170"
+      },
+      {
+        "count": 12,
+        "value": "#7c7c7c"
+      },
+      {
+        "count": 12,
+        "value": "#93c9ff"
+      },
+      {
+        "count": 11,
+        "value": "#108474"
+      },
+      {
+        "count": 11,
+        "value": "#f3f3f3"
+      },
+      {
+        "count": 11,
+        "value": "#ddd"
+      },
+      {
+        "count": 9,
+        "value": "#f9f8f4"
+      },
+      {
+        "count": 9,
+        "value": "#e8a5ea"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:32:42.851Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1440 / 1560"
+      },
+      {
+        "count": 2,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "751 / 681"
+      },
+      {
+        "count": 1,
+        "value": "750 / 680"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 863,
+        "value": "min-width:600px"
+      },
+      {
+        "count": 862,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 107,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 92,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:320px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:991px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 126,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--container_padding": "16px",
+      "--container_padding_d": "32px",
+      "--container_padding_hd": "40px",
+      "--container_padding_hhd": "40px",
+      "--container_padding_t": "20px",
+      "--gutter": "4px",
+      "--gutter_d": "6px",
+      "--gutter_hd": "8px",
+      "--gutter_hhd": "8px",
+      "--gutter_t": "6px",
+      "--jdgm-border-radius": "0",
+      "--jdgm-snippet-border-radius": "8px",
+      "--swiper-navigation-size": "44px",
+      "--swiper-pagination-bullet-size": "6px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"_gsScope\" in vendor.min.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in vendor.min.js",
+      "name": "Vue"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 39,
+    "images": 223,
+    "lottie_or_rive": false,
+    "svg_inline": 265,
+    "video": 0
+  },
+  "motion": {
+    "animations": 48,
+    "durations": [
+      {
+        "count": 41,
+        "value": ".5s"
+      },
+      {
+        "count": 29,
+        "value": ".2s"
+      },
+      {
+        "count": 22,
+        "value": ".3s"
+      },
+      {
+        "count": 16,
+        "value": "0.3s"
+      },
+      {
+        "count": 8,
+        "value": "0.8s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 4,
+        "value": "1.4s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 50,
+        "value": "linear"
+      },
+      {
+        "count": 41,
+        "value": "ease"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(0, 0, .3, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.17, 0.67, 0.83, 0.67)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 56,
+      "filter": 1,
+      "text_stroke": 1,
+      "transform_3d": 4,
+      "will_change": 4
+    },
+    "keyframes": [
+      "kaleidoGwpSpin",
+      "jdgm-spin",
+      "product-slider-template--29831507640452__product_slider_EP8bVc-slide-up-fade",
+      "product-slider-template--29831507640452__product_slider_L4dTDc-slide-up-fade",
+      "grid-banner-template--29831507640452__grid_banner_99aVe9-slide-up-fade",
+      "reviews-template--29831507640452__reviews_fFEt8J-slide-up-fade",
+      "reviews-template--29831507640452__reviews_fFEt8J-slide-up-fade-padding",
+      "product-slider-template--29831507640452__product_slider_b39keD-slide-up-fade",
+      "running-text-marquee",
+      "swiper-preloader-spin",
+      "splide-loading",
+      "fadeIn",
+      "fadeOut",
+      "rotator",
+      "dash",
+      "wobble",
+      "wobble2",
+      "slideUp",
+      "slideDown",
+      "marquee",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 103,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1109 KB of JavaScript read, 22 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 3,
+    "signals": [
+      "7 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 566523,
+    "css_files": 5,
+    "inline_css_bytes": 97312,
+    "js_bytes": 1136054,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.shopify.com/extensions/01a23f68-769d-7d17-806b-33cc5b0f825a/judgeme-891/assets/loader.js",
+      "https://www.kaleidojewellery.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://www.kaleidojewellery.com/cdn/shop/t/34/assets/splide.min.js?v=12103261331729571861796024834",
+      "https://cdn.shopify.com/extensions/01a240dd-727f-7dad-b6c1-342d717d00df/order-delivery-date-time-122/assets/pickeasy-app-widget.esm.js",
+      "https://cdn.shopify.com/storefront/standard-actions.js"
+    ]
+  },
+  "title": "Kaleido | Affordable Hypoallergenic Jewellery Singapore",
+  "typography": {
+    "families_used": [
+      {
+        "count": 19,
+        "value": "Geist"
+      },
+      {
+        "count": 16,
+        "value": "Outfit"
+      },
+      {
+        "count": 12,
+        "value": "JudgemeIcons"
+      },
+      {
+        "count": 3,
+        "value": "JudgemeStar"
+      },
+      {
+        "count": 3,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "Manrope"
+      },
+      {
+        "count": 2,
+        "value": "Helvetica"
+      },
+      {
+        "count": 2,
+        "value": "Nunito Sans"
+      },
+      {
+        "count": 1,
+        "value": "Sentient"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Geist",
+        "files": [
+          "geist-cyrillic-ext.woff2",
+          "geist-cyrillic.woff2",
+          "geist-vietnamese.woff2",
+          "geist-latin-ext.woff2",
+          "geist-latin.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Outfit",
+        "files": [
+          "outfit-latin-ext.woff2",
+          "outfit-latin.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "JudgemeStar",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Sentient",
+        "files": [
+          "Sentient-Regular.woff2",
+          "Sentient-Regular.woff",
+          "Sentient-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Manrope",
+        "files": [
+          "Manrope-Medium.woff2",
+          "Manrope-Medium.woff",
+          "Manrope-Medium.ttf",
+          "Manrope-Bold.woff2",
+          "Manrope-Bold.woff",
+          "Manrope-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "family": "JudgemeIcons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 57,
+        "value": "14px"
+      },
+      {
+        "count": 48,
+        "value": "0.875rem"
+      },
+      {
+        "count": 23,
+        "value": "13px"
+      },
+      {
+        "count": 20,
+        "value": "0.8125rem"
+      },
+      {
+        "count": 17,
+        "value": "12px"
+      },
+      {
+        "count": 12,
+        "value": "16px"
+      },
+      {
+        "count": 12,
+        "value": "10px"
+      },
+      {
+        "count": 11,
+        "value": "15px"
+      },
+      {
+        "count": 11,
+        "value": "0.9375rem"
+      },
+      {
+        "count": 11,
+        "value": "0.75rem"
+      },
+      {
+        "count": 11,
+        "value": "11px"
+      },
+      {
+        "count": 8,
+        "value": "0.6875rem"
+      },
+      {
+        "count": 8,
+        "value": "0.625rem"
+      },
+      {
+        "count": 7,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "48px"
+      },
+      {
+        "count": 6,
+        "value": "0"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "90%"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 3,
+        "value": "9px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "bold"
+      },
+      {
+        "count": 17,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "100 900"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 49,
+        "value": "0px"
+      },
+      {
+        "count": 31,
+        "value": "0.1px"
+      },
+      {
+        "count": 10,
+        "value": "-0.5px"
+      },
+      {
+        "count": 6,
+        "value": "-1px"
+      },
+      {
+        "count": 5,
+        "value": "-0.4px"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".7px"
+      },
+      {
+        "count": 3,
+        "value": ".6px"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0.6px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 70,
+        "value": "1.5"
+      },
+      {
+        "count": 46,
+        "value": "1.2"
+      },
+      {
+        "count": 37,
+        "value": "1"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 6,
+        "value": "0"
+      },
+      {
+        "count": 5,
+        "value": "0.9"
+      },
+      {
+        "count": 5,
+        "value": "2"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://www.kaleidojewellery.com/"
+}

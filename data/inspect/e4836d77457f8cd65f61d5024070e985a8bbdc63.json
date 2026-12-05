@@ -1,0 +1,648 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "color-dodge"
+      },
+      {
+        "count": 1,
+        "value": "lighten"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-gray-200": "oklch(92.8% .006 264.531)",
+      "--color-gray-400": "oklch(70.7% .022 261.325)",
+      "--color-highlight": "#38dcf9",
+      "--color-loader": "#003e4c",
+      "--color-primary": "#1f282e",
+      "--color-primary-dark": "#151b1f",
+      "--color-secondary": "#26383e",
+      "--color-white": "#e4e0db",
+      "--color-zinc-500": "oklch(55.2% .016 285.938)",
+      "--shiny-cta-bg": "#000",
+      "--shiny-cta-bg-subtle": "#1a1818",
+      "--shiny-cta-fg": "#fff",
+      "--tw-gradient-from": "#0000",
+      "--tw-gradient-to": "#0000",
+      "--tw-gradient-via": "#0000",
+      "--tw-mask-bottom-from-color": "#000",
+      "--tw-ring-offset-color": "#fff",
+      "--tw-shadow-color": "#151b1f33"
+    },
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "#0000001a"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#e4e0db33"
+      },
+      {
+        "count": 1,
+        "value": "oklch(92.8% .006 264.531)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(70.7% .022 261.325)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(55.2% .016 285.938)"
+      },
+      {
+        "count": 1,
+        "value": "#e4e0db"
+      },
+      {
+        "count": 1,
+        "value": "#1f282e"
+      },
+      {
+        "count": 1,
+        "value": "#151b1f"
+      },
+      {
+        "count": 1,
+        "value": "#26383e"
+      },
+      {
+        "count": 1,
+        "value": "#003e4c"
+      },
+      {
+        "count": 1,
+        "value": "#38dcf9"
+      },
+      {
+        "count": 1,
+        "value": "#1f282e80"
+      },
+      {
+        "count": 1,
+        "value": "#e4e0db80"
+      },
+      {
+        "count": 1,
+        "value": "#e4e0dbcc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:34:33.424Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "592/695"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:850px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:896px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:96rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 5,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--radius-picture": "30px",
+      "--radius-sm": ".25rem",
+      "--radius-xl": ".75rem",
+      "--shadow-size": "2px",
+      "--size": "calc(100% + 1rem)",
+      "--space": "calc(var(--position) * 2)",
+      "--spacing": ".25rem",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-7791a0b9667997aa.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-7791a0b9667997aa.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-7791a0b9667997aa.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in _app-7791a0b9667997aa.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in _app-7791a0b9667997aa.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in _app-7791a0b9667997aa.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-992750b8ade9d192.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in _app-7791a0b9667997aa.js",
+      "name": "Framer"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 36,
+    "lottie_or_rive": false,
+    "svg_inline": 14,
+    "video": 0
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": "1.5s"
+      },
+      {
+        "count": 4,
+        "value": "2s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "800ms"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--ease-expo-out": "cubic-bezier(.19,1,.22,1)",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+      "--ease-out": "cubic-bezier(0,0,.2,1)",
+      "--ease-power2-inOut": "cubic-bezier(.8,0,.2,1)",
+      "--ease-power3-inOut": "cubic-bezier(.9,0,.1,1)",
+      "--ease-power3-out": "cubic-bezier(0,0,.1,1)"
+    },
+    "easings": [
+      {
+        "count": 10,
+        "value": "ease"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.8,0,.2,1)"
+      },
+      {
+        "count": 7,
+        "value": "linear"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.25,1,0.5,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.9,0,.1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,0,.1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22,0,.41,-.57)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 6,
+      "css_nesting_or_layers": 5,
+      "custom_cursor": 1,
+      "filter": 4,
+      "mask": 4,
+      "will_change": 1
+    },
+    "keyframes": [
+      "move-out-y",
+      "move-in-y",
+      "move-out-x",
+      "move-in-x",
+      "fade-in",
+      "fade-out",
+      "gradient-angle",
+      "shimmer",
+      "breathe",
+      "loading",
+      "FuturisticTree_stroke-array-anim__FIwr6"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 18,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 53096,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 868123,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Creative Developer | Gobinda Das",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Gilroy"
+      },
+      {
+        "count": 2,
+        "value": "scriptin"
+      },
+      {
+        "count": 2,
+        "value": "handycheera"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "scriptin",
+        "files": [
+          "SCRIPTIN.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "handycheera",
+        "files": [
+          "Handycheera-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Gilroy",
+        "files": [
+          "Gilroy-Light.woff",
+          "Gilroy-LightItalic.woff",
+          "Gilroy-Regular.woff",
+          "Gilroy-RegularItalic.woff",
+          "Gilroy-Medium.woff",
+          "Gilroy-Semibold.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1.5rem (--text-2xl)"
+      },
+      {
+        "count": 2,
+        "value": "1.875rem (--text-3xl)"
+      },
+      {
+        "count": 2,
+        "value": "3.75rem (--text-6xl)"
+      },
+      {
+        "count": 2,
+        "value": "4.5rem (--text-7xl)"
+      },
+      {
+        "count": 2,
+        "value": ".875rem (--text-sm)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--text-base)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem (--text-xl)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem (--text-xs)"
+      },
+      {
+        "count": 1,
+        "value": "1.8vw"
+      },
+      {
+        "count": 1,
+        "value": "3vw"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "12vw"
+      },
+      {
+        "count": 1,
+        "value": "15vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6vw"
+      },
+      {
+        "count": 1,
+        "value": "6rem (--text-8xl)"
+      },
+      {
+        "count": 1,
+        "value": "8rem (--text-9xl)"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "300 (--font-weight-light)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "600 (--font-weight-semibold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".025em (--tracking-wide)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "initial"
+      },
+      {
+        "count": 4,
+        "value": "var(--tw-leading,calc(2/1.5))"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(2.25/1.875))"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(1.25/.875))"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(1.5/1))"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,calc(1.75/1.125))"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,calc(1.75/1.25))"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.gobinda-das.dev/"
+}

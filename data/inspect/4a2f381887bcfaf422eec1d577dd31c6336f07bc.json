@@ -1,0 +1,643 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "hard-light"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--base-color-brand--blue": "#2d62ff",
+      "--base-color-brand--blue-dark": "#080331",
+      "--base-color-brand--blue-light": "#d9e5ff",
+      "--base-color-brand--pink": "#dd23bb",
+      "--base-color-brand--pink-dark": "#3c043b",
+      "--base-color-brand--pink-light": "#ffaefe",
+      "--base-color-neutral--black": "#15171a",
+      "--base-color-neutral--neutral": "#666",
+      "--base-color-neutral--neutral-dark": "#444",
+      "--base-color-neutral--neutral-darker": "#222",
+      "--base-color-neutral--neutral-darkest": "#111",
+      "--base-color-neutral--neutral-light": "#aaa",
+      "--base-color-neutral--neutral-lighter": "#ccc",
+      "--base-color-neutral--neutral-lightest": "#eee",
+      "--base-color-neutral--white": "#fff",
+      "--base-color-system--success-green": "#cef5ca",
+      "--base-color-system--success-green-dark": "#114e0b",
+      "--base-color-system--warning-yellow": "#fcf8d8",
+      "--base-color-system--warning-yellow-dark": "#5e5515",
+      "--electric-lime-300": "#f2ffc9",
+      "--electric-lime-400": "#dbff80",
+      "--electric-lime-500": "#bfff33",
+      "--electric-lime-600": "#95ff00",
+      "--electric-lime-700": "#78d600",
+      "--electric-lime-800": "#5eac00",
+      "--electric-lime-900": "#457f00",
+      "--sky-frost-300": "#f2f9ff",
+      "--sky-frost-400": "#daecff",
+      "--sky-frost-500": "#bfddff",
+      "--sky-frost-600": "#a5cdff",
+      "--sky-frost-700": "#86a8d6",
+      "--sky-frost-800": "#6983ad",
+      "--sky-frost-900": "#4e6085",
+      "--violet-flame-300": "#ecdcff",
+      "--violet-flame-400": "#d5b1fb",
+      "--violet-flame-500": "#bb84f8",
+      "--violet-flame-600": "#9542f4",
+      "--violet-flame-700": "#792dd1",
+      "--violet-flame-800": "#5e23a6",
+      "--violet-flame-900": "#451a7a"
+    },
+    "top_colors": [
+      {
+        "count": 28,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#15171a"
+      },
+      {
+        "count": 8,
+        "value": "#467c45"
+      },
+      {
+        "count": 7,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#0000001a"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#3898ec"
+      },
+      {
+        "count": 4,
+        "value": "#fdfbf5"
+      },
+      {
+        "count": 3,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T21:00:41.693Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "3 / 2"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "276 / 461"
+      },
+      {
+        "count": 1,
+        "value": "9 / 18.5"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1450px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 107,
+    "grid_rules": 15,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 35,
+    "lottie_or_rive": false,
+    "svg_inline": 105,
+    "video": 1
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 15,
+        "value": ".25s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.445, .05, .55, .95)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 1,
+      "filter": 7,
+      "transform_3d": 6,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 35,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 146340,
+    "css_files": 4,
+    "inline_css_bytes": 5893,
+    "js_bytes": 449377,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Magic Receipt AI app | Smart receipt scanner & expense tracker",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "Tt Octosquares Condensed"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Almarai"
+      },
+      {
+        "count": 2,
+        "value": "Rock Salt"
+      },
+      {
+        "count": 2,
+        "value": "DM Mono"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Montserrat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Tt Octosquares Condensed",
+        "files": [
+          "680a5b526727cab653fa4d86_TT_Octosquares_Condensed_Bold.woff2",
+          "680a5b4c34816b7800e3d6e0_TT_Octosquares_Condensed_Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1rem"
+      },
+      {
+        "count": 8,
+        "value": "1.25rem"
+      },
+      {
+        "count": 8,
+        "value": "3rem"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "5rem"
+      },
+      {
+        "count": 7,
+        "value": "1.5rem"
+      },
+      {
+        "count": 6,
+        "value": ".875rem"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": ".75rem"
+      },
+      {
+        "count": 3,
+        "value": "6rem"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": ".938rem"
+      },
+      {
+        "count": 3,
+        "value": "3.5rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "7.5rem"
+      },
+      {
+        "count": 2,
+        "value": "6.5rem"
+      },
+      {
+        "count": 2,
+        "value": "5.5rem"
+      },
+      {
+        "count": 2,
+        "value": "4.5rem"
+      },
+      {
+        "count": 2,
+        "value": "8rem"
+      },
+      {
+        "count": 2,
+        "value": "7rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.3rem"
+      },
+      {
+        "count": 1,
+        "value": "-0.03em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.18rem"
+      },
+      {
+        "count": 1,
+        "value": "-.225rem"
+      },
+      {
+        "count": 1,
+        "value": "-.125rem"
+      },
+      {
+        "count": 1,
+        "value": "0.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "1.1"
+      },
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://magic-receipt.ai/"
+}

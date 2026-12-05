@@ -1,0 +1,701 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--adp-background-color": "#fff",
+      "--adp-background-color-active": "#eaeaea",
+      "--adp-background-color-hover": "#f0f0f0",
+      "--f-button-active-bg": "rgba(90, 90, 93, 0.65)",
+      "--f-button-bg": "rgba(24, 24, 27, 0.65)",
+      "--f-button-color": "#fff",
+      "--f-button-hover-bg": "rgba(70, 70, 73, 0.65)",
+      "--f-button-hover-color": "#fff",
+      "--f-button-outline-color": "#000",
+      "--f-spinner-color-1": "rgba(255, 255, 255, 0.1)",
+      "--f-spinner-color-2": "#bbb",
+      "--f-thumb-outline-color": "#ededed",
+      "--fancybox-bg": "rgba(24, 24, 27, 0.98)",
+      "--fancybox-color": "#dbdbdb",
+      "--fancybox-hover-color": "#fff",
+      "--mirai-places-item-background-selected": "#E2726D",
+      "--mirai-places-item-color-selected": "#FFF",
+      "--mirai-ui-accent": "#E2726D",
+      "--mirai-ui-accent-background": "#FAE4E3",
+      "--mirai-ui-accent-border": "#F6DBDA",
+      "--mirai-ui-accent-dark": "#85302B",
+      "--mirai-ui-accent-light": "#F4B0AF",
+      "--mirai-ui-button-background": "#E2726D",
+      "--mirai-ui-button-color": "#000000",
+      "--mirai-ui-button-focus-color": "#E57700",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 91,
+        "value": "#fff"
+      },
+      {
+        "count": 35,
+        "value": "#1e1d1a"
+      },
+      {
+        "count": 21,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "#07272d"
+      },
+      {
+        "count": 17,
+        "value": "#3c3c3c"
+      },
+      {
+        "count": 12,
+        "value": "#ccc"
+      },
+      {
+        "count": 8,
+        "value": "#c6bcde"
+      },
+      {
+        "count": 8,
+        "value": "#9b9b9b"
+      },
+      {
+        "count": 7,
+        "value": "#ffc580"
+      },
+      {
+        "count": 6,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 6,
+        "value": "#e2726d"
+      },
+      {
+        "count": 5,
+        "value": "#69bc81"
+      },
+      {
+        "count": 5,
+        "value": "#ce6768"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,0.2)"
+      },
+      {
+        "count": 4,
+        "value": "#91c1ee"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T21:42:40.689Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1024 / 437"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 65,
+        "value": "min-width:481px"
+      },
+      {
+        "count": 55,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 48,
+        "value": "min-width:834px"
+      },
+      {
+        "count": 41,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:1194px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:1179px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:1180px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:601px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 240,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--adp-border-radius": "4px",
+      "--adp-cell-border-radius": "4px",
+      "--adp-font-size": "14px",
+      "--adp-mobile-font-size": "16px",
+      "--adp-nav-action-size": "32px",
+      "--adp-padding": "4px",
+      "--adp-poiner-border-radius": "2px",
+      "--adp-pointer-size": "10px",
+      "--adp-time-padding-inner": "10px",
+      "--adp-time-thumb-size": "12px",
+      "--f-button-border-radius": "0",
+      "--f-thumb-border-radius": "2px",
+      "--f-thumb-extra-gap": "10px",
+      "--f-thumb-gap": "4px",
+      "--fancybox-slide-gap": "10px",
+      "--gap": "40px",
+      "--mirai-booking-room-image-size": "108px",
+      "--mirai-finder-button-font-size": "16px",
+      "--mirai-ui-input-text-margin-bottom": "0",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 403bc2a3cfb2b43fcf20ec7a294dd934__1776685478.php",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in index.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 10,
+    "images": 124,
+    "lottie_or_rive": false,
+    "svg_inline": 48,
+    "video": 1
+  },
+  "motion": {
+    "animations": 50,
+    "durations": [
+      {
+        "count": 17,
+        "value": "0.2s"
+      },
+      {
+        "count": 15,
+        "value": ".3s"
+      },
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": "0.85s"
+      },
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": "333ms"
+      },
+      {
+        "count": 4,
+        "value": "0.25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 29,
+        "value": "ease"
+      },
+      {
+        "count": 20,
+        "value": "ease-out"
+      },
+      {
+        "count": 15,
+        "value": "linear"
+      },
+      {
+        "count": 8,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.4, 0, 0.22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.68,-.55,.27,1.55)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.1,.1,.25,.9)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "clip_path": 9,
+      "css_has_selector": 7,
+      "filter": 18,
+      "gradient_text": 8,
+      "transform_3d": 17,
+      "will_change": 9
+    },
+    "keyframes": [
+      "scroll-instagram",
+      "_2sja2q_avatarRotate",
+      "_2sja2q_avatarGlow",
+      "_2sja2q_avatarGlowSmall",
+      "_2sja2q_blink",
+      "ex0cka_mirai-button-busy",
+      "ex0cka_mirai-button-secondary-busy",
+      "ex0cka_mirai-button-transparent-busy",
+      "sSDsNG_mirai-progress-indeterminate",
+      "E7ZpTq_skeleton-loading",
+      "ro-b4q_textGradient",
+      "MxoeZa_mirai-message-spinner",
+      "MxoeZa_mirai-message-visible",
+      "ceVvIa_textGradient",
+      "zgYItq_waveform-pulse",
+      "zgYItq_waveform-glow",
+      "capacalendario_titulo",
+      "swiper-preloader-spin",
+      "f-spinner-rotate",
+      "f-spinner-dash",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-fadeFastIn",
+      "f-fadeFastOut",
+      "f-fadeSlowIn",
+      "f-fadeSlowOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrev",
+      "f-slideInNext",
+      "f-slideOutNext",
+      "f-slideOutPrev",
+      "f-classicInNext",
+      "f-classicInPrev",
+      "f-classicOutNext",
+      "f-classicOutPrev"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 117,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 4,
+    "signals": [
+      "24 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 24
+  },
+  "sources": {
+    "css_bytes": 306464,
+    "css_files": 3,
+    "inline_css_bytes": 80707,
+    "js_bytes": 2195638,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "One Shot Hotels | Find Your Hotel in the City Centre & Book Online",
+  "typography": {
+    "families_used": [
+      {
+        "count": 43,
+        "value": "Awesome Serif"
+      },
+      {
+        "count": 42,
+        "value": "Metropolis"
+      },
+      {
+        "count": 3,
+        "value": "Montserrat"
+      },
+      {
+        "count": 2,
+        "value": "Courier New"
+      },
+      {
+        "count": 2,
+        "value": "AbhayaLibre"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Open Sans"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Century Gothic"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Awesome Serif",
+        "files": [
+          "AwesomeSerifVAR-Light.woff2",
+          "AwesomeSerifVAR-Light.woff",
+          "AwesomeSerifItalicVAR-Light.woff2",
+          "AwesomeSerifItalicVAR-Light.woff",
+          "AwesomeSerif-LightRegular.otf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Metropolis",
+        "files": [
+          "metropolis-latin-100-normal.woff2",
+          "metropolis-latin-100-normal.woff",
+          "metropolis-latin-100-italic.woff2",
+          "metropolis-latin-100-italic.woff",
+          "metropolis-latin-200-normal.woff2",
+          "metropolis-latin-200-normal.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 29,
+        "value": "16px"
+      },
+      {
+        "count": 21,
+        "value": "14px"
+      },
+      {
+        "count": 12,
+        "value": "40px"
+      },
+      {
+        "count": 11,
+        "value": "var(--mirai-ui-font-size-action)"
+      },
+      {
+        "count": 10,
+        "value": "var(--mirai-ui-font-size-small)"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 8,
+        "value": "30px"
+      },
+      {
+        "count": 8,
+        "value": "35px"
+      },
+      {
+        "count": 8,
+        "value": "15px"
+      },
+      {
+        "count": 7,
+        "value": "28px"
+      },
+      {
+        "count": 7,
+        "value": "25px"
+      },
+      {
+        "count": 7,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "45px"
+      },
+      {
+        "count": 7,
+        "value": "65px"
+      },
+      {
+        "count": 7,
+        "value": "var(--mirai-ui-input-font-size)"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "38px"
+      },
+      {
+        "count": 6,
+        "value": "55px"
+      },
+      {
+        "count": 5,
+        "value": "27px"
+      },
+      {
+        "count": 5,
+        "value": "60px"
+      },
+      {
+        "count": 5,
+        "value": "50px"
+      },
+      {
+        "count": 4,
+        "value": "var(--mirai-ui-font-size-paragraph)"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 39,
+        "value": "300"
+      },
+      {
+        "count": 23,
+        "value": "600"
+      },
+      {
+        "count": 17,
+        "value": "500"
+      },
+      {
+        "count": 7,
+        "value": "var(--mirai-ui-font-bold-weight)"
+      },
+      {
+        "count": 6,
+        "value": "100"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 29,
+        "value": "-0.2px"
+      },
+      {
+        "count": 5,
+        "value": "0.4px"
+      },
+      {
+        "count": 5,
+        "value": ".5px"
+      },
+      {
+        "count": 4,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": "0.3px"
+      },
+      {
+        "count": 2,
+        "value": ".6px"
+      },
+      {
+        "count": 2,
+        "value": "5.4px"
+      },
+      {
+        "count": 2,
+        "value": "0.5px"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": ".4px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 29,
+        "value": "22px"
+      },
+      {
+        "count": 19,
+        "value": "1"
+      },
+      {
+        "count": 15,
+        "value": "20px"
+      },
+      {
+        "count": 12,
+        "value": "50px"
+      },
+      {
+        "count": 10,
+        "value": "35px"
+      },
+      {
+        "count": 10,
+        "value": "1em"
+      },
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "75px"
+      },
+      {
+        "count": 7,
+        "value": "80px"
+      },
+      {
+        "count": 6,
+        "value": "42px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://www.oneshothotels.com/en/"
+}

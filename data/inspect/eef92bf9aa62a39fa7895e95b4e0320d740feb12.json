@@ -1,0 +1,673 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "luminosity"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 23,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#fcfbfc"
+      },
+      {
+        "count": 7,
+        "value": "#0b0c0d"
+      },
+      {
+        "count": 6,
+        "value": "#312b22"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--work-flash)"
+      },
+      {
+        "count": 6,
+        "value": "#0000008c"
+      },
+      {
+        "count": 5,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 4,
+        "value": "#eaeaea"
+      },
+      {
+        "count": 4,
+        "value": "#0b0c0d1c"
+      },
+      {
+        "count": 3,
+        "value": "#edeeef"
+      },
+      {
+        "count": 3,
+        "value": "#40352f"
+      },
+      {
+        "count": 3,
+        "value": "#98a2b3"
+      },
+      {
+        "count": 2,
+        "value": "#3d3b3b"
+      },
+      {
+        "count": 2,
+        "value": "#514f4f"
+      },
+      {
+        "count": 2,
+        "value": "#0000000d"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:04:40.028Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "376/393"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 153,
+        "value": "max-width:759px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:760px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 35,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--rail-tick-col": "calc(1.4rem + 2rem + 1.2rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in page HTML",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 33,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 13,
+        "value": ".25s"
+      },
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": ".45s"
+      },
+      {
+        "count": 6,
+        "value": ".35s"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".22s"
+      },
+      {
+        "count": 1,
+        "value": ".16s"
+      }
+    ],
+    "easing_tokens": {
+      "--rail-ease": "cubic-bezier(.23,1,.32,1)"
+    },
+    "easings": [
+      {
+        "count": 34,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 21,
+      "clip_path": 5,
+      "css_has_selector": 26,
+      "filter": 14
+    },
+    "keyframes": [
+      "eq-bounce",
+      "work-section-flash"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 35,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 67687,
+    "js_bytes": 232902,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Lotachi Anidi | 0 – 1 Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "Tiempos Headline"
+      },
+      {
+        "count": 20,
+        "value": "EB Garamond"
+      },
+      {
+        "count": 15,
+        "value": "SFProRounded"
+      },
+      {
+        "count": 12,
+        "value": "OpenRunde"
+      },
+      {
+        "count": 7,
+        "value": "Futura"
+      },
+      {
+        "count": 3,
+        "value": "BDScript"
+      },
+      {
+        "count": 2,
+        "value": "FuturaAlt"
+      },
+      {
+        "count": 2,
+        "value": "Adobe Caslon Pro"
+      },
+      {
+        "count": 1,
+        "value": "Euclid Circular A"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "BDScript",
+        "files": [
+          "BDScript-Bold.woff2",
+          "BDScript-Bold.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "EB Garamond",
+        "files": [
+          "subset-EBGaramond-SemiBold.woff2",
+          "subset-EBGaramond-SemiBold.woff",
+          "subset-EBGaramond-Regular.woff2",
+          "subset-EBGaramond-Regular.woff",
+          "subset-EBGaramond-Italic.woff2",
+          "subset-EBGaramond-Italic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "600",
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Tiempos Headline",
+        "files": [
+          "subset-TiemposHeadline-Regular.woff2",
+          "subset-TiemposHeadline-Regular.woff",
+          "subset-TiemposHeadline-Semibold.woff2",
+          "subset-TiemposHeadline-Semibold.woff",
+          "subset-TiemposHeadline-RegularItalic.woff2",
+          "subset-TiemposHeadline-RegularItalic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "normal",
+          "600",
+          "500",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Futura",
+        "files": [
+          "Futura-Medium.woff2",
+          "Futura-Medium.woff",
+          "Futura-Bold.woff2",
+          "Futura-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "bold"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "FuturaAlt",
+        "files": [
+          "FuturaLT-CondensedExtraBold.woff2",
+          "FuturaLT-CondensedExtraBold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "bold"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Adobe Caslon Pro",
+        "files": [
+          "subset-ACaslonPro-Regular.woff2",
+          "subset-ACaslonPro-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SFProRounded",
+        "files": [
+          "subset-SFRounded-Bold.woff2",
+          "subset-SFRounded-Bold.woff",
+          "subset-SFRounded-Medium.woff2",
+          "subset-SFRounded-Medium.woff",
+          "subset-SFRounded-Semibold.woff2",
+          "subset-SFRounded-Semibold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "bold",
+          "500",
+          "600",
+          "100"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "OpenRunde",
+        "files": [
+          "OpenRunde-Regular.woff2",
+          "OpenRunde-Regular.woff",
+          "OpenRunde-Medium.woff2",
+          "OpenRunde-Medium.woff",
+          "OpenRunde-Semibold.woff2",
+          "OpenRunde-Semibold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "2rem"
+      },
+      {
+        "count": 16,
+        "value": "1.6rem"
+      },
+      {
+        "count": 12,
+        "value": "2.4rem"
+      },
+      {
+        "count": 9,
+        "value": "unset"
+      },
+      {
+        "count": 7,
+        "value": "1.8rem"
+      },
+      {
+        "count": 7,
+        "value": "2.2rem"
+      },
+      {
+        "count": 5,
+        "value": "1.4rem"
+      },
+      {
+        "count": 4,
+        "value": "1.3rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "3.4rem"
+      },
+      {
+        "count": 2,
+        "value": "1.1rem"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "1.2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.94925rem"
+      },
+      {
+        "count": 2,
+        "value": "1.148rem"
+      },
+      {
+        "count": 2,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": ".625vw"
+      },
+      {
+        "count": 1,
+        "value": "2.66667vw"
+      },
+      {
+        "count": 1,
+        "value": "1.485rem"
+      },
+      {
+        "count": 1,
+        "value": "3.654rem"
+      },
+      {
+        "count": 1,
+        "value": "1.15rem"
+      },
+      {
+        "count": 1,
+        "value": "2.22rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 30,
+        "value": "500"
+      },
+      {
+        "count": 22,
+        "value": "400"
+      },
+      {
+        "count": 18,
+        "value": "600"
+      },
+      {
+        "count": 11,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 23,
+        "value": "-.02em"
+      },
+      {
+        "count": 13,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "-.05em"
+      },
+      {
+        "count": 2,
+        "value": "-.011em"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "-.3rem"
+      },
+      {
+        "count": 1,
+        "value": "-.05rem"
+      },
+      {
+        "count": 1,
+        "value": "-.151rem"
+      },
+      {
+        "count": 1,
+        "value": "-.14rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.25"
+      },
+      {
+        "count": 9,
+        "value": "unset"
+      },
+      {
+        "count": 6,
+        "value": ".8"
+      },
+      {
+        "count": 6,
+        "value": "1.63636"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "1.6"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "1.91667"
+      },
+      {
+        "count": 3,
+        "value": "1.55"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://www.lottabydesign.xyz/"
+}

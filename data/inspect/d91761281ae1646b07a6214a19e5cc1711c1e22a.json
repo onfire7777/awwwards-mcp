@@ -1,0 +1,413 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 21,
+        "value": "#fff"
+      },
+      {
+        "count": 19,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 2,
+        "value": "#e6e6e6"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.15)"
+      },
+      {
+        "count": 1,
+        "value": "#a9a9a9"
+      },
+      {
+        "count": 1,
+        "value": "#a2a2a2"
+      },
+      {
+        "count": 1,
+        "value": "#0000002a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:16:46.424Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "9 / 16"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:1300px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1150px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1075px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 43,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in script.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.min.js\" in script URLs",
+      "name": "Lottie"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 32,
+    "lottie_or_rive": true,
+    "svg_inline": 5,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.645, 0.045, 0.355, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 2,
+      "filter": 2,
+      "transform_3d": 5,
+      "will_change": 3
+    },
+    "keyframes": [
+      "link-hoverstate"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 7,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 26975,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 508671,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Mr Reward",
+  "typography": {
+    "families_used": [
+      {
+        "count": 16,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 3,
+        "value": "TWKEverett"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "family": "Helvetica Neue",
+        "files": [
+          "HelveticaNeueBlack.otf",
+          "HelveticaNeueBlackItalic.otf",
+          "HelveticaNeueBold.otf",
+          "HelveticaNeueBoldItalic.otf",
+          "HelveticaNeueHeavy.otf",
+          "HelveticaNeueHeavyItalic.otf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "900",
+          "700",
+          "800",
+          "400",
+          "300",
+          "500",
+          "100",
+          "200"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TWKEverett",
+        "files": [
+          "TWKEverett-Regular.ttf",
+          "TWKEverett-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "72px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "min(48px,4.5vw)"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "25px"
+      },
+      {
+        "count": 1,
+        "value": "min(48px,5vh)"
+      },
+      {
+        "count": 1,
+        "value": "min(22px,2.5vh)"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "min(48px,5.5vw)"
+      },
+      {
+        "count": 1,
+        "value": "min(22px,3.5vw)"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "35px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 29,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 20,
+        "value": "-0.3px"
+      },
+      {
+        "count": 7,
+        "value": "-1.4px"
+      },
+      {
+        "count": 1,
+        "value": "-.3px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "3"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://mrreward.com/"
+}

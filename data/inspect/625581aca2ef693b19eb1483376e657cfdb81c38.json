@@ -1,0 +1,490 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--btn-wipe": "#ffffff29",
+      "--neutral-0": "#fff",
+      "--neutral-1000": "#1b1b1b",
+      "--neutral-200": "#d0cfcd",
+      "--neutral-800": "#443f37",
+      "--overlay-20": "#0003",
+      "--overlay-48": "#0000007a",
+      "--overlay-8": "#00000014",
+      "--twine-100": "#f5eedf",
+      "--twine-200": "#eadabe",
+      "--twine-300": "#ddbf94",
+      "--twine-400": "#cfa16d",
+      "--twine-50": "#fbf8f1",
+      "--twine-500": "#c3874c",
+      "--twine-600": "#b57241",
+      "--twine-700": "#975b37",
+      "--twine-800": "#7a4a32",
+      "--twine-900": "#633d2b",
+      "--white-16": "#ffffff29",
+      "--white-48": "#ffffff7a"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#00000014"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff29"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff14"
+      },
+      {
+        "count": 2,
+        "value": "#00000052"
+      },
+      {
+        "count": 2,
+        "value": "#fff3"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff0a"
+      },
+      {
+        "count": 2,
+        "value": "#0000000a"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffe6"
+      },
+      {
+        "count": 1,
+        "value": "#fbf8f1"
+      },
+      {
+        "count": 1,
+        "value": "#f5eedf"
+      },
+      {
+        "count": 1,
+        "value": "#eadabe"
+      },
+      {
+        "count": 1,
+        "value": "#ddbf94"
+      },
+      {
+        "count": 1,
+        "value": "#cfa16d"
+      },
+      {
+        "count": 1,
+        "value": "#c3874c"
+      },
+      {
+        "count": 1,
+        "value": "#b57241"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:34:13.015Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "3/2"
+      },
+      {
+        "count": 2,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "540/960"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 40,
+    "grid_rules": 23,
+    "spacing_tokens": {
+      "--site-gutter": "calc(var(--size-font) * 2)",
+      "--site-margin": "calc(var(--size-font) * 3)",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "390",
+      "--size-container-max": "1920px",
+      "--size-container-min": "320px",
+      "--size-font": "max(14px, calc(min(var(--size-container), var(--size-type-max)) / (var(--size-container-ideal) / var(--size-unit))))",
+      "--size-media": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-type-max": "1920px",
+      "--size-unit": "16",
+      "--space-1": "calc(var(--size-font) * .5)",
+      "--space-2": "calc(var(--size-font) * .75)",
+      "--space-3": "calc(var(--size-font) * 1)",
+      "--space-4": "calc(var(--size-font) * 1.5)",
+      "--space-5": "calc(var(--size-font) * 2.5)",
+      "--space-6": "calc(var(--size-font) * 3)",
+      "--space-7": "calc(var(--size-font) * 4)",
+      "--space-8": "calc(var(--size-font) * 6)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in Base.astro_astro_type_script_index_0_lang.DHJvwW7U.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Base.astro_astro_type_script_index_0_lang.DHJvwW7U.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Base.astro_astro_type_script_index_0_lang.DHJvwW7U.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 31,
+    "lottie_or_rive": false,
+    "svg_inline": 59,
+    "video": 4
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".525s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".01ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".735s"
+      },
+      {
+        "count": 1,
+        "value": ".55s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-osmo": "cubic-bezier(.625, .05, 0, 1)",
+      "--ease-out": "cubic-bezier(.16, 1, .3, 1)"
+    },
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.625,.05,0,1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.625, .05, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16, 1, .3, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.65,.05,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 2,
+      "mask": 12,
+      "transform_3d": 1,
+      "will_change": 5
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 5,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 45,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "45 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 42674,
+    "css_files": 2,
+    "inline_css_bytes": 6500,
+    "js_bytes": 178815,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Całoroczny domek z jacuzzi nad zalewem Chańcza | Domek w brzozach",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Arsenica"
+      },
+      {
+        "count": 1,
+        "value": "DM Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Arsenica",
+        "files": [
+          "arsenica-variable-subset.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "50 120"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Sans",
+        "files": [
+          "dm-sans-variable-subset.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300 700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 1.25)"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 1.0625)"
+      },
+      {
+        "count": 4,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * .875)"
+      },
+      {
+        "count": 3,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 4.75)"
+      },
+      {
+        "count": 3,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 1.938)"
+      },
+      {
+        "count": 2,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 3.75)"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 1.66)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(var(--size-container-min), 100vw, var(--size-container-max)) / (1440 / 16))"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * 1.5)"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit))) * .75)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "500 (--weight-medium)"
+      },
+      {
+        "count": 2,
+        "value": "72 (--display-weight-book)"
+      },
+      {
+        "count": 2,
+        "value": "80 (--display-weight)"
+      },
+      {
+        "count": 1,
+        "value": "90 (--display-weight-regular)"
+      },
+      {
+        "count": 1,
+        "value": "50 120"
+      },
+      {
+        "count": 1,
+        "value": "300 700"
+      },
+      {
+        "count": 1,
+        "value": "600 (--weight-semibold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.01em (--tracking-display)"
+      },
+      {
+        "count": 1,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.1 (--leading-heading)"
+      },
+      {
+        "count": 1,
+        "value": ".98"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.5 (--leading-body)"
+      },
+      {
+        "count": 1,
+        "value": "1.05 (--leading-display)"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": [
+      {
+        "count": 2,
+        "value": "\"wght\" var(--display-weight-book)"
+      },
+      {
+        "count": 2,
+        "value": "\"wght\" var(--display-weight)"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" var(--display-weight-regular)"
+      }
+    ]
+  },
+  "url": "https://domekwbrzozach.pl/"
+}

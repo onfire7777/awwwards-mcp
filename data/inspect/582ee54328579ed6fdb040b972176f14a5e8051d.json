@@ -1,0 +1,582 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_primitives---colors--apple-darkest": "#0f3d0f",
+      "--_primitives---colors--gold-dark": "#ccac00",
+      "--_primitives---colors--gold-darker": "#665600",
+      "--_primitives---colors--gold-darkest": "#4c4000",
+      "--_primitives---colors--gold-light": "#ffe34c",
+      "--_primitives---colors--gold-lighter": "#fff7cc",
+      "--_primitives---colors--gold-lightest": "#fffbe5",
+      "--_primitives---colors--neutral": "#818481",
+      "--_primitives---colors--neutral-dark": "#4e534e",
+      "--_primitives---colors--neutral-darker": "#1c221c",
+      "--_primitives---colors--neutral-darkest": "#030a03",
+      "--_primitives---colors--neutral-light": "#b3b5b3",
+      "--_primitives---colors--neutral-lighter": "#d9dad9",
+      "--_primitives---colors--neutral-lightest": "#f2f2f2",
+      "--_primitives---colors--teal-dark": "#066",
+      "--_primitives---colors--teal-darker": "#033",
+      "--_primitives---colors--teal-darkest": "#002626",
+      "--_primitives---colors--teal-light": "#4ca6a6",
+      "--_primitives---colors--teal-lighter": "#cce5e5",
+      "--_primitives---colors--teal-lightest": "#e5f2f2",
+      "--_primitives---colors--vermilion-lightest": "#ffece5",
+      "--_primitives---colors--white": "#fff",
+      "--_primitives---opacity--neutral-darkest-10": "#030a031a",
+      "--_primitives---opacity--neutral-darkest-15": "#030a0326",
+      "--_primitives---opacity--neutral-darkest-20": "#030a0333",
+      "--_primitives---opacity--neutral-darkest-30": "#030a034d",
+      "--_primitives---opacity--neutral-darkest-40": "#030a0366",
+      "--_primitives---opacity--neutral-darkest-5": "#030a030d",
+      "--_primitives---opacity--neutral-darkest-50": "#030a0380",
+      "--_primitives---opacity--neutral-darkest-60": "#030a0399",
+      "--_primitives---opacity--white-10": "#ffffff1a",
+      "--_primitives---opacity--white-15": "#ffffff26",
+      "--_primitives---opacity--white-20": "#fff3",
+      "--_primitives---opacity--white-30": "#ffffff4d",
+      "--_primitives---opacity--white-40": "#fff6",
+      "--_primitives---opacity--white-5": "#ffffff0d",
+      "--_primitives---opacity--white-50": "#ffffff80",
+      "--_primitives---opacity--white-60": "#fff9",
+      "--color-scheme-1--black": "#000",
+      "--doorzichtig": "#000c"
+    },
+    "top_colors": [
+      {
+        "count": 29,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#131313"
+      },
+      {
+        "count": 4,
+        "value": "#ff4c24"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#fff6"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#00000080"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T21:46:14.939Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 25,
+        "value": "1"
+      },
+      {
+        "count": 14,
+        "value": "16 / 9"
+      },
+      {
+        "count": 5,
+        "value": "3 / 4"
+      },
+      {
+        "count": 3,
+        "value": "2 / 3"
+      },
+      {
+        "count": 3,
+        "value": "3 / 2"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 128,
+    "grid_rules": 63,
+    "spacing_tokens": {
+      "--_ui-styles---radius--large": "16px",
+      "--_ui-styles---radius--medium": "16px",
+      "--_ui-styles---radius--small": "16px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 8,
+    "images": 33,
+    "lottie_or_rive": false,
+    "svg_inline": 34,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 12,
+        "value": "0.735s"
+      },
+      {
+        "count": 8,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".55s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.65, 0, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.65, .05, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "filter": 1,
+      "transform_3d": 3,
+      "will_change": 4
+    },
+    "keyframes": [
+      "bounce",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 28,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 171195,
+    "css_files": 2,
+    "inline_css_bytes": 11437,
+    "js_bytes": 668691,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Roel Schoonderbeek — Festival & Event Photographer / Capturing Energy & Emotion",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Archivo"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "Space Mono",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Montserrat",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "1rem"
+      },
+      {
+        "count": 11,
+        "value": "1.125rem"
+      },
+      {
+        "count": 9,
+        "value": "1.25rem"
+      },
+      {
+        "count": 8,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "2.5rem"
+      },
+      {
+        "count": 7,
+        "value": ".875rem"
+      },
+      {
+        "count": 6,
+        "value": ".75rem"
+      },
+      {
+        "count": 6,
+        "value": ".5rem"
+      },
+      {
+        "count": 6,
+        "value": "2.75rem"
+      },
+      {
+        "count": 5,
+        "value": "3.75rem"
+      },
+      {
+        "count": 5,
+        "value": "2.25rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "3.5rem"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "3.25rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "1.625rem"
+      },
+      {
+        "count": 3,
+        "value": ".7em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 24,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.0375rem"
+      },
+      {
+        "count": 2,
+        "value": "-.03rem"
+      },
+      {
+        "count": 2,
+        "value": "-.02rem"
+      },
+      {
+        "count": 2,
+        "value": "-.01625rem"
+      },
+      {
+        "count": 2,
+        "value": "-.0525rem"
+      },
+      {
+        "count": 2,
+        "value": "-.025rem"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://roelschoonderbeek.nl/"
+}

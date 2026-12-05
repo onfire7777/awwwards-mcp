@@ -1,0 +1,391 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--back": "#fff",
+      "--blue": "#398dcb",
+      "--dark-blue": "#253366",
+      "--dark-orange": "#d04b26",
+      "--front": "#fff",
+      "--icon": "#000",
+      "--purple": "#bdabdd"
+    },
+    "top_colors": [
+      {
+        "count": 49,
+        "value": "#fff"
+      },
+      {
+        "count": 19,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 8,
+        "value": "#2b2a35"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "hsla(0,0%,100%,.8)"
+      },
+      {
+        "count": 8,
+        "value": "hsla(0,0%,100%,.7)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 6,
+        "value": "hsla(0,0%,100%,.6)"
+      },
+      {
+        "count": 4,
+        "value": "#101010"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 4,
+        "value": "#111"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.05)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.7)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:36:34.138Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:961px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:581px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:580px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 17,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"splinetool\" in app.js",
+      "name": "Spline"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in app.js",
+      "name": "Lottie"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 3,
+    "images": 4,
+    "lottie_or_rive": true,
+    "svg_inline": 50,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 15,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.64,.48,1.24)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 3,
+      "filter": 1,
+      "text_stroke": 2,
+      "transform_3d": 4,
+      "will_change": 20
+    },
+    "keyframes": [
+      "xfade",
+      "rotateSpinner"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 11,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 17,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "17 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 73624,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1506617,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Digital Lifestyle Financial Services - Tiqmo",
+  "typography": {
+    "families_used": [],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "3em"
+      },
+      {
+        "count": 2,
+        "value": "1.2em"
+      },
+      {
+        "count": 2,
+        "value": ".722em"
+      },
+      {
+        "count": 2,
+        "value": "2.5em"
+      },
+      {
+        "count": 2,
+        "value": "1.8em"
+      },
+      {
+        "count": 1,
+        "value": ".9375vw"
+      },
+      {
+        "count": 1,
+        "value": "5.5em"
+      },
+      {
+        "count": 1,
+        "value": "4.167em"
+      },
+      {
+        "count": 1,
+        "value": "1.4em"
+      },
+      {
+        "count": 1,
+        "value": "1.1em"
+      },
+      {
+        "count": 1,
+        "value": ".8em"
+      },
+      {
+        "count": 1,
+        "value": ".889em"
+      },
+      {
+        "count": 1,
+        "value": "1.3vw"
+      },
+      {
+        "count": 1,
+        "value": "2vw"
+      },
+      {
+        "count": 1,
+        "value": "3.3vw"
+      },
+      {
+        "count": 1,
+        "value": "1.3em"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": ".85em"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "140%"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 2,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "150%"
+      },
+      {
+        "count": 2,
+        "value": "130%"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "125%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://tiqmo.origin.global/"
+}

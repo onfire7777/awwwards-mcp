@@ -1,0 +1,525 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-black-8": "#00000014",
+      "--color-dark": "#131313",
+      "--color-gray": "#2e2e2e",
+      "--color-green": "#2a5437",
+      "--color-red": "#682a2b",
+      "--color-white": "#fff",
+      "--color-white-12": "#ffffff1f",
+      "--color-white-4": "#ffffff0a",
+      "--color-white-8": "#ffffff14",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#32373c"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f78da7"
+      },
+      {
+        "count": 1,
+        "value": "#cf2e2e"
+      },
+      {
+        "count": 1,
+        "value": "#ff6900"
+      },
+      {
+        "count": 1,
+        "value": "#fcb900"
+      },
+      {
+        "count": 1,
+        "value": "#7bdcb5"
+      },
+      {
+        "count": 1,
+        "value": "#00d084"
+      },
+      {
+        "count": 1,
+        "value": "#8ed1fc"
+      },
+      {
+        "count": 1,
+        "value": "#0693e3"
+      },
+      {
+        "count": 1,
+        "value": "#9b51e0"
+      },
+      {
+        "count": 1,
+        "value": "rgb(6,147,227)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:55:48.329Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1/1"
+      },
+      {
+        "count": 3,
+        "value": "7/5"
+      },
+      {
+        "count": 3,
+        "value": "5/4"
+      },
+      {
+        "count": 2,
+        "value": "2/3"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "1.8"
+      },
+      {
+        "count": 1,
+        "value": "16/10"
+      },
+      {
+        "count": 1,
+        "value": "13/15"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 214,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1367px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1025px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 78,
+    "grid_rules": 13,
+    "spacing_tokens": {
+      "--grid-column-1": "calc( (var(--grid-inner-size) - var(--grid-gutter) * (var(--grid-columns-number) - 1)) / var(--grid-columns-number) )",
+      "--grid-column-10": "calc(var(--grid-column-1) * 10 + var(--grid-gutter) * 9)",
+      "--grid-column-11": "calc(var(--grid-column-1) * 11 + var(--grid-gutter) * 10)",
+      "--grid-column-12": "calc(var(--grid-column-1) * 12 + var(--grid-gutter) * 11)",
+      "--grid-column-2": "calc(var(--grid-column-1) * 2 + var(--grid-gutter) * 1)",
+      "--grid-column-3": "calc(var(--grid-column-1) * 3 + var(--grid-gutter) * 2)",
+      "--grid-column-4": "calc(var(--grid-column-1) * 4 + var(--grid-gutter) * 3)",
+      "--grid-column-5": "calc(var(--grid-column-1) * 5 + var(--grid-gutter) * 4)",
+      "--grid-column-6": "calc(var(--grid-column-1) * 6 + var(--grid-gutter) * 5)",
+      "--grid-column-7": "calc(var(--grid-column-1) * 7 + var(--grid-gutter) * 6)",
+      "--grid-column-8": "calc(var(--grid-column-1) * 8 + var(--grid-gutter) * 7)",
+      "--grid-column-9": "calc(var(--grid-column-1) * 9 + var(--grid-gutter) * 8)",
+      "--grid-columns-number": "6",
+      "--grid-gutter": "20rem",
+      "--grid-inner-size": "calc(100vw - var(--grid-margin) * 2)",
+      "--grid-inner-small-size": "calc( var(--grid-inner-size) - var(--grid-column-1) * 2 - var(--grid-gutter) * 2 )",
+      "--grid-margin": "max(32rem, 2.22vw)",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index-legacy-B__7A60_.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index-legacy-B__7A60_.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index-legacy-B__7A60_.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index-legacy-B__7A60_.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 74,
+    "lottie_or_rive": false,
+    "svg_inline": 15,
+    "video": 1
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".25s"
+      },
+      {
+        "count": 17,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-circ-in": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-circ-in-out": "cubic-bezier(.785, .135, .15, .86)",
+      "--ease-circ-out": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-expo-in": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-expo-in-out": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-expo-out": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-power1-in": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-power1-in-out": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-power1-out": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-power2-in": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-power2-in-out": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-power2-out": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-power3-in": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-power3-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-power3-out": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-power4-in": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-power4-in-out": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-power4-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--ease-sine-in": "cubic-bezier(.47, 0, .745, .715)",
+      "--ease-sine-out": "cubic-bezier(.39, .575, .565, 1)"
+    },
+    "easings": [
+      {
+        "count": 34,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 15,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 5,
+      "filter": 1,
+      "will_change": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 46,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 91190,
+    "css_files": 2,
+    "inline_css_bytes": 10589,
+    "js_bytes": 517930,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Connecting inspiring people, ideas and brands with purpose  | AVEC Paris",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "literata"
+      },
+      {
+        "count": 3,
+        "value": "ronzino"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "ronzino",
+        "files": [
+          "Ronzino-Regular-B0CLrRLJ.woff2",
+          "Ronzino-Regular-C5ht2KuC.woff",
+          "Ronzino-Bold-CjcztFTp.woff2",
+          "Ronzino-Bold-Cm5bZ0lz.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "literata",
+        "files": [
+          "Literata-Light-MYT-aF_W.woff2",
+          "Literata-Light-Dw8PUvc2.woff",
+          "Literata-ExtraLight-CGqqgB67.woff2",
+          "Literata-ExtraLight-BHj0izCs.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "200"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 33,
+        "value": "14rem"
+      },
+      {
+        "count": 26,
+        "value": "13rem"
+      },
+      {
+        "count": 21,
+        "value": "20rem"
+      },
+      {
+        "count": 12,
+        "value": "32rem"
+      },
+      {
+        "count": 11,
+        "value": "48rem"
+      },
+      {
+        "count": 10,
+        "value": "16rem"
+      },
+      {
+        "count": 7,
+        "value": "1em"
+      },
+      {
+        "count": 6,
+        "value": "18rem"
+      },
+      {
+        "count": 5,
+        "value": "24rem"
+      },
+      {
+        "count": 2,
+        "value": ".3125vw (--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "28rem"
+      },
+      {
+        "count": 2,
+        "value": "80rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "calc(.3125vw * .8)"
+      },
+      {
+        "count": 1,
+        "value": "225rem"
+      },
+      {
+        "count": 1,
+        "value": "450rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "200"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 33,
+        "value": "120%"
+      },
+      {
+        "count": 26,
+        "value": "100%"
+      },
+      {
+        "count": 11,
+        "value": "128%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "calc(100% + 4rem)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 27,
+    "variable_font_axes": []
+  },
+  "url": "https://avec-paris.com/"
+}

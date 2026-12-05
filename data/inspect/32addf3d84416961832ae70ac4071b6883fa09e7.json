@@ -1,0 +1,912 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--blue-10": "#dcf3fe",
+      "--blue-100": "#abe1fd",
+      "--blue-200": "#9cdbfc",
+      "--blue-300": "#009cee",
+      "--blue-400": "#00597d",
+      "--blue-500": "#003a52",
+      "--brown-10": "#fff6e3",
+      "--brown-100": "#f7e8cb",
+      "--brown-200": "#ebd6ad",
+      "--brown-300": "#d0b787",
+      "--brown-400": "#594e3a",
+      "--brown-500": "#453c2c",
+      "--food-10": "#f1f9dd",
+      "--food-100": "#e4f3be",
+      "--food-200": "#b8df53",
+      "--food-300": "#85ac20",
+      "--food-400": "#567015",
+      "--food-500": "#435610",
+      "--gold-100": "#f0e2c2",
+      "--gold-200": "#e8d4a5",
+      "--gold-300": "#d9be7d",
+      "--gold-400": "#806e44",
+      "--gold-500": "#6b5d39",
+      "--green-10": "#f1f9dd",
+      "--green-100": "#e7ff8f",
+      "--green-200": "#d7ff50",
+      "--green-300": "#b3e633",
+      "--green-350": "#57bb32",
+      "--green-400": "#4e8000",
+      "--green-500": "#375900",
+      "--red-10": "#fff4f3",
+      "--red-100": "#ff8680",
+      "--red-200": "#ff3d34",
+      "--red-300": "#e0221f",
+      "--red-400": "#cf1a17",
+      "--red-500": "#b80800",
+      "--sport-10": "#ceecce",
+      "--yellow-200": "#ffec61",
+      "--yellow-300": "#ffe100",
+      "--yellow-400": "#f0d300"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#f1f9dd"
+      },
+      {
+        "count": 2,
+        "value": "#2f3438"
+      },
+      {
+        "count": 2,
+        "value": "#0b0d0f"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#00000080"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#0000009e"
+      },
+      {
+        "count": 1,
+        "value": "#e4f3be"
+      },
+      {
+        "count": 1,
+        "value": "#b8df53"
+      },
+      {
+        "count": 1,
+        "value": "#85ac20"
+      },
+      {
+        "count": 1,
+        "value": "#567015"
+      },
+      {
+        "count": 1,
+        "value": "#435610"
+      },
+      {
+        "count": 1,
+        "value": "#dcf3fe"
+      },
+      {
+        "count": 1,
+        "value": "#abe1fd"
+      },
+      {
+        "count": 1,
+        "value": "#9cdbfc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T22:46:07.352Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "16/9"
+      },
+      {
+        "count": 4,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio-image-wrapper,16/9)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio,16/9)"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 5,
+    "flex_rules": 132,
+    "grid_rules": 18,
+    "spacing_tokens": {
+      "--base-font-size-px": "18",
+      "--border-radius-medium": "8px",
+      "--border-radius-small": "4px",
+      "--border-radius-xsmall": "2px",
+      "--max-grid-width": "1440px",
+      "--space-0-25": "calc(var(--space-base)*.25)",
+      "--space-0-5": "calc(var(--space-base)*.5)",
+      "--space-0-75": "calc(var(--space-base)*.75)",
+      "--space-1": "calc(var(--space-base)*1)",
+      "--space-1-25": "calc(var(--space-base)*1.25)",
+      "--space-1-5": "calc(var(--space-base)*1.5)",
+      "--space-1-75": "calc(var(--space-base)*1.75)",
+      "--space-10": "calc(var(--space-base)*10)",
+      "--space-12": "calc(var(--space-base)*12)",
+      "--space-14": "calc(var(--space-base)*14)",
+      "--space-2": "calc(var(--space-base)*2)",
+      "--space-2-5": "calc(var(--space-base)*2.5)",
+      "--space-3": "calc(var(--space-base)*3)",
+      "--space-3-5": "calc(var(--space-base)*3.5)",
+      "--space-4": "calc(var(--space-base)*4)",
+      "--space-4-5": "calc(var(--space-base)*4.5)",
+      "--space-5": "calc(var(--space-base)*5)",
+      "--space-5-5": "calc(var(--space-base)*5.5)",
+      "--space-6": "calc(var(--space-base)*6)",
+      "--space-6-5": "calc(var(--space-base)*6.5)",
+      "--space-7": "calc(var(--space-base)*7)",
+      "--space-7-5": "calc(var(--space-base)*7.5)",
+      "--space-8": "calc(var(--space-base)*8)",
+      "--space-9": "calc(var(--space-base)*9)",
+      "--space-base": "8px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in c16efd9677d8c131.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 8,
+    "lottie_or_rive": false,
+    "svg_inline": 50,
+    "video": 0
+  },
+  "motion": {
+    "animations": 13,
+    "durations": [
+      {
+        "count": 18,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".12s"
+      },
+      {
+        "count": 1,
+        "value": ".225s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease-in"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 1,
+      "css_has_selector": 5,
+      "css_nesting_or_layers": 16,
+      "filter": 2
+    },
+    "keyframes": [
+      "SocialShareSection-module__qe0nXW__slideUp",
+      "SocialShareSection-module__qe0nXW__slideDown",
+      "SocialShareSection-module__qe0nXW__fadeIn",
+      "SocialShareSection-module__qe0nXW__fadeOut",
+      "LocalTime-module__xICJra__reveal",
+      "EmbeddedOnDemandCard-module__46mHqq__pulse",
+      "PlayerStatusButton-module__omXZ4q__spin",
+      "HeaderCarouselProgressBar-module__BBI6Fq__fill",
+      "DesktopDropdown-module__Ndr2TW__scaleIn",
+      "LiveDot-module__JFMoXa__pulse",
+      "Pulse-module__ty1ShG__pulse-me",
+      "EmbedContainer-module__-GtaLq__pulse",
+      "LiveBroadcastLozenge-module__K3FMeW__pulse"
+    ],
+    "reduced_motion_rules": 6,
+    "transitions": 29,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 485 KB of JavaScript read, 21 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "27 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 600346,
+    "css_files": 8,
+    "inline_css_bytes": 155,
+    "js_bytes": 496237,
+    "js_files": 10,
+    "skipped": [
+      "https://www.sbs.com.au/_next/static/chunks/360ff5bba3525f9e.css",
+      "https://www.sbs.com.au/_next/static/chunks/e116bd98b324647e.css",
+      "https://www.sbs.com.au/_next/static/chunks/a199e3317cdae7c0.css",
+      "https://www.sbs.com.au/_next/static/chunks/167d547f1102712c.css",
+      "https://www.sbs.com.au/_next/static/chunks/a4e574df4c9762e5.css",
+      "https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700&family=Ubuntu:wght@400;600;700&display=swap",
+      "https://www.sbs.com.au/_next/static/chunks/f735010aa16df4c9.js",
+      "https://www.sbs.com.au/_next/static/chunks/72bef44489a36b60.js",
+      "https://www.sbs.com.au/_next/static/chunks/796d23f2f35bdae0.js",
+      "https://www.sbs.com.au/_next/static/chunks/4d294ae9e4c90f45.js"
+    ]
+  },
+  "title": "Refugees, foreign students and 'boat people': What it's really like to migrate to Australia | SBS News",
+  "typography": {
+    "families_used": [
+      {
+        "count": 125,
+        "value": "Noto Sans JP"
+      },
+      {
+        "count": 125,
+        "value": "Noto Sans KR"
+      },
+      {
+        "count": 109,
+        "value": "Noto Sans TC"
+      },
+      {
+        "count": 102,
+        "value": "Noto Sans SC"
+      },
+      {
+        "count": 37,
+        "value": "Roboto"
+      },
+      {
+        "count": 29,
+        "value": "Noto Sans Mongolian"
+      },
+      {
+        "count": 17,
+        "value": "Noto Sans"
+      },
+      {
+        "count": 13,
+        "value": "Noto Sans Ethiopic"
+      },
+      {
+        "count": 13,
+        "value": "Noto Sans Myanmar"
+      },
+      {
+        "count": 13,
+        "value": "Noto Sans Syriac Eastern"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Roboto",
+        "files": [
+          "572c13468b8cff87.974b4bc2.woff2",
+          "62d4b50592542c9f.9e30d041.woff2",
+          "38772d1e0cde909c.62d745bb.woff2",
+          "a0ffaa6a9384d9d3.a34f6310.woff2",
+          "fad568eea626db0e.479744c5.woff2",
+          "ccee61546c0358b7.83a2e280.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Ubuntu",
+        "files": [
+          "893ae83aca20c19d.f2a25c27.woff2",
+          "c02ac0fa909c6aa5.45fd84f3.woff2",
+          "dd1c5fae9520065d.615e019b.woff2",
+          "ae8db9675a5da745.efbc8724.woff2",
+          "798f80a4b3a62ae7.p.b091ed37.woff2",
+          "1bc7fc94203521e3.p.888a2ca8.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Anek Devanagari",
+        "files": [
+          "d648759c261e1553.cab3d55a.woff2",
+          "f86775a54ce5d837.8b6d6063.woff2",
+          "c7efa499f6b5d977.d1a738c1.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Anek Tamil",
+        "files": [
+          "386e6bf3c6e06a7b.be7d2a1a.woff2",
+          "5e50401f0327a0bf.ff9a7912.woff2",
+          "d99fdd2d536b1ad6.80bf9ea6.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Kufi Arabic",
+        "files": [
+          "744885950b1fe0ff.aa165a4d.woff2",
+          "e7be13e0732bd6dc.b0a0e105.woff2",
+          "98fc1f0b00398dc4.f7df5ccb.woff2",
+          "e23f8683e762f841.31ec38d0.woff2",
+          "4641603b8553767b.5bb30e1c.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans",
+        "files": [
+          "d0daeb77ad486505.53fd57f3.woff2",
+          "13c8bea787795a91.3c7372c0.woff2",
+          "fb34704f4f4f68ab.ce643c06.woff2",
+          "26229c3b890d5b41.d2027bdc.woff2",
+          "ec173da4e4ac482c.6e8c23fe.woff2",
+          "eca1cc1e672884b5.080cd8a2.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Armenian",
+        "files": [
+          "2dfa23f74893c739.3ca22f0f.woff2",
+          "c4d46e3000713a2a.d8d9735a.woff2",
+          "3c3a7e34b0535193.2a713802.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Bengali",
+        "files": [
+          "6ea8d1bb8ea4af7a.524499be.woff2",
+          "c389de3e93f2f431.53d670cc.woff2",
+          "70c15719a04fff13.60137cfa.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Devanagari",
+        "files": [
+          "e92fa6abd9c612ef.13107612.woff2",
+          "89b349c86e2966c0.b493bd82.woff2",
+          "8b8596bd16cf8eee.e1b4113d.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Ethiopic",
+        "files": [
+          "276ff8de80749a43.4d1156d7.woff2",
+          "6349e7b7c711f919.67d38c56.woff2",
+          "b2c92c038ad6af88.177c4abd.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Gujarati",
+        "files": [
+          "c1bab3a3f48d75c0.11e5a134.woff2",
+          "3aa7694fd7797f3d.07c659f5.woff2",
+          "2bc631d81146e848.2a8a4df8.woff2",
+          "c2bc16c683c14cd0.2a8a50cb.woff2",
+          "9b58125f854cffe0.92a76692.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Gurmukhi",
+        "files": [
+          "8488462fcb6e6108.d38cbeae.woff2",
+          "6083f20baa2a60f8.f901a031.woff2",
+          "beb4bb68d3ecc8bd.e5b685b5.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "4bebc6b2128cde3f.152339a2.woff2",
+          "e74b39ad968bb614.e5619770.woff2",
+          "7cb2ced69ed99fb6.2a29b7ac.woff2",
+          "a6d1a7870e140f0a.3725d559.woff2",
+          "09a6e9f728cc1598.fcb0a688.woff2",
+          "7f0db2599a5e4325.6e0d013e.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Khmer",
+        "files": [
+          "bacc7a251336505f.6dc5d617.woff2",
+          "c883cf971cc4e4ad.f6adeecb.woff2",
+          "5556e6a7e42d4507.8e50b2ee.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans KR",
+        "files": [
+          "55f6cad3babd214a.94d5d393.woff2",
+          "f07b9573fd58c87a.2ebe33f6.woff2",
+          "5989c81e7a9c7e38.23f8c60a.woff2",
+          "3473c266598a9a86.9ccc9cc1.woff2",
+          "8f8ce4796c61bc37.8a2fe9d3.woff2",
+          "f221a5c8cde4c418.90ebaf5a.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Lao",
+        "files": [
+          "88a013264a4e85f3.fd8c3646.woff2",
+          "59e3947e472c47fa.c8a305cd.woff2",
+          "0705d5f655c6cf46.cf27527f.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Malayalam",
+        "files": [
+          "529bf25d88d26fed.f6c98b40.woff2",
+          "455a847678785394.ad3fb016.woff2",
+          "928b4fe0340f04e9.072e3369.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Mongolian",
+        "files": [
+          "2b8c5195f0ef8019.8c224245.woff2",
+          "f146c5cfbb77409a.03d260d0.woff2",
+          "be43f22bc421b58f.4d35402b.woff2",
+          "0622446dc980b3e2.9a5db454.woff2",
+          "8b69cc4669e31402.2db9b476.woff2",
+          "23d1a77432ee147f.f4f227cd.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Myanmar",
+        "files": [
+          "ed42b8cb63a209d1.c0302c58.woff2",
+          "55ea2d2fa665b895.1fb9f82d.woff2",
+          "765f8965ab802bf9.c4b29932.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans Sinhala",
+        "files": [
+          "e54d28ae7628a2cb.c7edae6d.woff2",
+          "edc08ccd95e8777e.57fcbc01.woff2",
+          "b3610800d6799a3e.3a421376.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "Raleway",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "calc(12/18*1rem) (--fs-100)"
+      },
+      {
+        "count": 11,
+        "value": "calc(14/18*1rem) (--fs-200)"
+      },
+      {
+        "count": 9,
+        "value": "calc(12/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 8,
+        "value": "calc(16/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 5,
+        "value": "calc(18/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 5,
+        "value": "calc(14/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 4,
+        "value": "calc(16/18*1rem) (--fs-300)"
+      },
+      {
+        "count": 3,
+        "value": "calc(24/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(18*1px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(36/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(32/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(28/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(22/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(20/var(--base-font-size-px)*1rem)"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "calc(20/18*1rem) (--fs-500)"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size-card-title,calc(16/var(--base-font-size-px)*1rem))"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size-checkbox,calc(14/18*1rem))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 494,
+        "value": "100 900"
+      },
+      {
+        "count": 60,
+        "value": "400"
+      },
+      {
+        "count": 33,
+        "value": "700"
+      },
+      {
+        "count": 21,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 18,
+        "value": "300"
+      },
+      {
+        "count": 18,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "400 (--font-weight-normal)"
+      },
+      {
+        "count": 6,
+        "value": "500 (--font-weight-medium)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "calc(-.8/36*1em) (--letter-spacing-heading-1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(-.6/32*1em) (--letter-spacing-heading-2)"
+      },
+      {
+        "count": 1,
+        "value": "calc(-.4/28*1em) (--letter-spacing-heading-3)"
+      },
+      {
+        "count": 1,
+        "value": "calc(-.2/24*1em) (--letter-spacing-heading-4)"
+      },
+      {
+        "count": 1,
+        "value": "calc(-.2/24*1em) (--letter-spacing-subheading-1)"
+      },
+      {
+        "count": 1,
+        "value": "normal (--letter-spacing-heading-5)"
+      },
+      {
+        "count": 1,
+        "value": "normal (--letter-spacing-heading-6)"
+      },
+      {
+        "count": 1,
+        "value": "normal (--letter-spacing-body-1)"
+      },
+      {
+        "count": 1,
+        "value": "normal (--letter-spacing-subtitle-1)"
+      },
+      {
+        "count": 1,
+        "value": "normal (--letter-spacing-subtitle-2)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "calc(20/12) (--line-height-body-2)"
+      },
+      {
+        "count": 3,
+        "value": "calc(24/16) (--line-height-subtitle-1)"
+      },
+      {
+        "count": 3,
+        "value": "calc(20/14) (--line-height-subtitle-2)"
+      },
+      {
+        "count": 3,
+        "value": "calc(20/14) (--lh-800)"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "calc(28/18) (--line-height-body-1)"
+      },
+      {
+        "count": 2,
+        "value": "calc(64/52) (--lh-200)"
+      },
+      {
+        "count": 2,
+        "value": "calc(20/12) (--lh-1100)"
+      },
+      {
+        "count": 1,
+        "value": "calc(44/36) (--line-height-heading-1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(40/32) (--line-height-heading-2)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 12,
+    "variable_font_axes": []
+  },
+  "url": "https://www.sbs.com.au/news/creative/sbs50-across-the-seas/4gh2wywnc"
+}
