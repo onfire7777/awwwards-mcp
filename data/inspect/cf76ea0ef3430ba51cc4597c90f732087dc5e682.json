@@ -1,0 +1,518 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accent": "#f47920",
+      "--gray": "#e0e0e0",
+      "--light-green": "#ebf0ed",
+      "--primary": "#151515"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#15151580"
+      },
+      {
+        "count": 7,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 4,
+        "value": "#3898ec"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#fff3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:27:49.219Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "auto"
+      },
+      {
+        "count": 5,
+        "value": "2/2.5"
+      },
+      {
+        "count": 4,
+        "value": "600/970"
+      },
+      {
+        "count": 3,
+        "value": "600/965"
+      },
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "179/220"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 248,
+    "grid_rules": 39,
+    "spacing_tokens": {
+      "--_spacings---site-margin": "1em",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "390",
+      "--size-container-max": "479px",
+      "--size-container-min": "320px",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-unit": "16"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 8,
+    "images": 24,
+    "lottie_or_rive": false,
+    "svg_inline": 54,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "css_has_selector": 2,
+      "filter": 1,
+      "transform_3d": 1,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 3,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 42 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "19 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 19
+  },
+  "sources": {
+    "css_bytes": 157570,
+    "css_files": 1,
+    "inline_css_bytes": 10132,
+    "js_bytes": 43166,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "CoMinVi | Underground Mining Contractor in Mexico",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "PP Supply Mono"
+      },
+      {
+        "count": 4,
+        "value": "Helvetica Now Display"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Now Display",
+        "files": [
+          "6899ad166b8e51fe05dc4a3d_HelveticaNowDisplay-Bold.woff2",
+          "6899baf306f22ae8957e5654_HelveticaNowDisplay-Medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Supply Mono",
+        "files": [
+          "6899ad2cbb853e01ecffd64d_PPSupplyMono-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "2em"
+      },
+      {
+        "count": 10,
+        "value": ".75em"
+      },
+      {
+        "count": 9,
+        "value": "1em"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "3.5em"
+      },
+      {
+        "count": 7,
+        "value": "1.25em"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "2.5em"
+      },
+      {
+        "count": 5,
+        "value": "1.5em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": ".813em"
+      },
+      {
+        "count": 3,
+        "value": "calc(clamp(var(--size-container-min), 100vw, var(--size-container-max)) / (1440 / 16))"
+      },
+      {
+        "count": 3,
+        "value": "4em"
+      },
+      {
+        "count": 3,
+        "value": "unset"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0.75em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "3em"
+      },
+      {
+        "count": 2,
+        "value": ".638em"
+      },
+      {
+        "count": 1,
+        "value": "0.875em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "0.813em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 29,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "300"
+      },
+      {
+        "count": 9,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.0098em"
+      },
+      {
+        "count": 3,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.0075em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": ".9"
+      },
+      {
+        "count": 7,
+        "value": "90%"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "110%"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": ".8"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://www.cominvi.com.mx/"
+}

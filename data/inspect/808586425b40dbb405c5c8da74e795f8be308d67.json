@@ -1,0 +1,430 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "var(--ht-blend, normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--grain-blend, overlay)"
+      },
+      {
+        "count": 1,
+        "value": "var(--fx-blend, saturation)"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--about-dim": "rgba(200,200,200,.5)",
+      "--about-ground": "#000000",
+      "--about-ink": "#C8C8C8",
+      "--c-fade": "#c3c3c3",
+      "--c-fog": "#afafaf",
+      "--c-ink": "#1a1a1a",
+      "--c-label": "#636363",
+      "--c-slate": "#6e6e6e",
+      "--c-white": "#ffffff",
+      "--hatch-ink": "rgba(255,255,255,.11)",
+      "--ui-bar": "#393939",
+      "--ui-dim": "rgba(57,57,57,.5)",
+      "--ui-grey": "#c8c8c8",
+      "--ui-ink": "#393939",
+      "--ui-red": "#e8271c"
+    },
+    "top_colors": [
+      {
+        "count": 10,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#393939"
+      },
+      {
+        "count": 4,
+        "value": "#e8271c"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 1,
+        "value": "#afafaf"
+      },
+      {
+        "count": 1,
+        "value": "#6e6e6e"
+      },
+      {
+        "count": 1,
+        "value": "#636363"
+      },
+      {
+        "count": 1,
+        "value": "#c3c3c3"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#9a9a9a"
+      },
+      {
+        "count": 1,
+        "value": "rgba(57,57,57,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "rgba(200,200,200,.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:25:55.731Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:720px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 43,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--b2-col-l": "91px",
+      "--b2-col-r": "71px",
+      "--grain-size": "1em",
+      "--hud-size": "11px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 7,
+    "css_background_images": 1,
+    "images": 13,
+    "lottie_or_rive": false,
+    "svg_inline": 19,
+    "video": 0
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 3,
+        "value": ".18s"
+      },
+      {
+        "count": 2,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "420ms"
+      },
+      {
+        "count": 1,
+        "value": ".28s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".14s"
+      },
+      {
+        "count": 1,
+        "value": "200ms"
+      },
+      {
+        "count": 1,
+        "value": ".52s"
+      },
+      {
+        "count": 1,
+        "value": ".85s"
+      },
+      {
+        "count": 1,
+        "value": "0.313s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(1, end)"
+      }
+    ],
+    "effects": {
+      "filter": 10,
+      "gradient_text": 4,
+      "mask": 4,
+      "transform_3d": 2,
+      "will_change": 10
+    },
+    "keyframes": [
+      "peekIn",
+      "lineIn",
+      "grain",
+      "lineFadeOnly",
+      "hud-hatch",
+      "ftr-run"
+    ],
+    "reduced_motion_rules": 6,
+    "transitions": 7,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 2660 KB of JavaScript read, 51 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "66 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 74943,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 2723913,
+    "js_files": 10,
+    "skipped": [
+      "https://www.unbelievablycrap.com/css/footer.css",
+      "https://www.unbelievablycrap.com/css/tunnel.css",
+      "https://www.unbelievablycrap.com/css/path-gallery.css",
+      "https://www.unbelievablycrap.com/css/path-map.css",
+      "https://www.unbelievablycrap.com/css/work-grid.css",
+      "https://www.unbelievablycrap.com/css/lightbox.css",
+      "https://www.unbelievablycrap.com/css/contact-cta.css",
+      "https://www.unbelievablycrap.com/css/work-arrive.css",
+      "https://www.unbelievablycrap.com/css/crt.css",
+      "https://www.unbelievablycrap.com/css/figure-host.css"
+    ]
+  },
+  "title": "Liubomyr Ulytskyi - Digital Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Supply Sans"
+      },
+      {
+        "count": 2,
+        "value": "PP Supply Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PP Supply Sans",
+        "files": [
+          "PPSupplySans-Regular.woff",
+          "PPSupplySans-Ultralight.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "200"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Supply Mono",
+        "files": [
+          "PPSupplyMono-Regular.woff",
+          "PPSupplyMono-Ultralight.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "200"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "10px (--ui-10)"
+      },
+      {
+        "count": 3,
+        "value": "14px (--ui-14)"
+      },
+      {
+        "count": 1,
+        "value": "14px (--hud-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.75rem, 6.7vw, 8rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.75rem,6.7vw,8rem)"
+      },
+      {
+        "count": 1,
+        "value": "10px (--text-size)"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "-0.4px"
+      },
+      {
+        "count": 3,
+        "value": "-0.04em (--ui-track)"
+      },
+      {
+        "count": 1,
+        "value": "-0.04em (--tracking)"
+      },
+      {
+        "count": 1,
+        "value": "-0.04em"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "-0.4px (--text-track)"
+      },
+      {
+        "count": 1,
+        "value": "-0.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": ".5"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "0.5"
+      },
+      {
+        "count": 1,
+        "value": ".5 (--text-leading)"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\" 1"
+      }
+    ],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://www.unbelievablycrap.com/"
+}

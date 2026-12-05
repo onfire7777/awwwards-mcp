@@ -1,0 +1,590 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-brand-black": "#1a1919",
+      "--c-error": "#930000",
+      "--c-gray": "#717170",
+      "--c-total-black": "#000",
+      "--c-white": "#fff",
+      "--t-background": "#fff",
+      "--t-heading": "#000",
+      "--t-line": "#666",
+      "--t-secondary": "#000",
+      "--t-small": "#666",
+      "--t-text": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 10,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "rgba(var(--t-text-rgb)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(var(--t-heading-rgb)"
+      },
+      {
+        "count": 4,
+        "value": "#1a1919"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--c-total-black-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--c-brand-black-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--c-white-rgb)"
+      },
+      {
+        "count": 2,
+        "value": "#666"
+      },
+      {
+        "count": 2,
+        "value": "#ce0000"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#717170"
+      },
+      {
+        "count": 1,
+        "value": "#930000"
+      },
+      {
+        "count": 1,
+        "value": "rgba(var(--t-primary-rgb)"
+      },
+      {
+        "count": 1,
+        "value": "#bc9400"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:28:16.346Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--card-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,1.71429) var(--n-md,1.45455)"
+      },
+      {
+        "count": 1,
+        "value": "360/70"
+      },
+      {
+        "count": 1,
+        "value": "860/560"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,.8) var(--n-md,.88889)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 60,
+        "value": "min-width:668px"
+      },
+      {
+        "count": 46,
+        "value": "max-width:667px"
+      },
+      {
+        "count": 43,
+        "value": "min-width:980px"
+      },
+      {
+        "count": 32,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 21,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 15,
+        "value": "max-width:567px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 56,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--btn-icon-spacing": "calc(var(--scale-px) * 20)",
+      "--container-h-padding-left": "0px",
+      "--container-h-padding-right": "0px",
+      "--cursor-size": "calc(var(--scale-px) * 120)",
+      "--grid-gutter": "0vw",
+      "--range-size": "calc(var(--scale-px) * 20)",
+      "--range-size-height": "calc(var(--scale-px) * 16)",
+      "--range-size-width": "calc(var(--scale-px) * 24)",
+      "--scrollable-item-gap": "10px",
+      "--scrollable-side-gap": "calc((100vw - var(--scrollable-item-width)) / 2)",
+      "--tooltip-border-radius": "0",
+      "--tooltip-padding": "calc(var(--scale-px) * 10)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in landing.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in shared.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in shared.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 190,
+    "lottie_or_rive": false,
+    "svg_inline": 32,
+    "video": 12
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 17,
+        "value": ".4s"
+      },
+      {
+        "count": 11,
+        "value": "1s"
+      },
+      {
+        "count": 8,
+        "value": "1.4s"
+      },
+      {
+        "count": 7,
+        "value": "1.6s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "1ms"
+      },
+      {
+        "count": 2,
+        "value": "5000s"
+      },
+      {
+        "count": 1,
+        "value": "2.4s"
+      },
+      {
+        "count": 1,
+        "value": "20ms"
+      },
+      {
+        "count": 1,
+        "value": "40ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 30,
+        "value": "cubic-bezier(.7,0,.3,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.29,.52,.5,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.29,.73,.45,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.6,0,.4,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 66,
+      "css_has_selector": 5,
+      "gradient_text": 2,
+      "mask": 12,
+      "will_change": 22
+    },
+    "keyframes": [
+      "move-left",
+      "logoGradient",
+      "footerText",
+      "gradient-flow"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 68,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 126,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "126 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 231403,
+    "css_files": 3,
+    "inline_css_bytes": 163,
+    "js_bytes": 580753,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Sobha Privy Collection – Luxury Villas & Penthouses in Dubai",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "TT Commons Pro"
+      },
+      {
+        "count": 7,
+        "value": "TT Ramillas"
+      },
+      {
+        "count": 4,
+        "value": "altesse-std-64pt"
+      },
+      {
+        "count": 2,
+        "value": "altesse-std-24pt"
+      },
+      {
+        "count": 1,
+        "value": "Consolas"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "auto",
+        "family": "altesse-std-24pt",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "altesse-std-64pt",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TT Commons Pro",
+        "files": [
+          "TTCommonsPro-Md.woff2",
+          "TTCommonsPro-Md.woff",
+          "TTCommonsPro-Db.woff2",
+          "TTCommonsPro-Db.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TT Ramillas",
+        "files": [
+          "TTRamillas-Light.woff2",
+          "TTRamillas-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 1.6)) var(--n-xxxl,calc(1rem * 1.3))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 1.3)) var(--n-xxxl,calc(1rem * 1.1))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxxl,calc(1rem * 4.2)) var(--n-xxxxl,var(--xxxl,calc(1rem * 3.6)) var(--n-xxxl,var(--xxl,calc(1rem * 2.8)) var(--n-xxl,calc(1rem * 2.2))))"
+      },
+      {
+        "count": 2,
+        "value": "calc(1rem * 1.3)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1rem * 1.1)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 18)) var(--n-xxxxl,var(--xxxl,calc(1rem * 16)) var(--n-xxxl,var(--xxl,calc(1rem * 11.4)) var(--n-xxl,var(--md,calc(1rem * 9)) var(--n-md,calc(1rem * 4.8)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 12.8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 11)) var(--n-xxxl,var(--xxl,calc(1rem * 8)) var(--n-xxl,var(--md,calc(1rem * 6)) var(--n-md,calc(1rem * 3.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 7)) var(--n-xxxl,var(--xxl,calc(1rem * 5)) var(--n-xxl,var(--md,calc(1rem * 4)) var(--n-md,calc(1rem * 2.8)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 16)) var(--n-xxxxl,var(--xxxl,calc(1rem * 14)) var(--n-xxxl,var(--xxl,calc(1rem * 10)) var(--n-xxl,var(--md,calc(1rem * 8)) var(--n-md,calc(1rem * 6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 10)) var(--n-xxxxl,var(--xxxl,calc(1rem * 8)) var(--n-xxxl,var(--xxl,calc(1rem * 6)) var(--n-xxl,var(--md,calc(1rem * 5)) var(--n-md,calc(1rem * 4.4)))))"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.5)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.2)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxl,calc(1rem * 34.2)) var(--n-xxl,calc(1rem * 14.4))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 4.8)) var(--n-xxxl,calc(1rem * 3.9))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": ".02em"
+      },
+      {
+        "count": 4,
+        "value": ".08em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 18,
+        "value": "initial (--lh)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"kern\" 1"
+      }
+    ],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://sobha-privy-collection.com/"
+}

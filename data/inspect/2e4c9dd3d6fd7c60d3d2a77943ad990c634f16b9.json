@@ -1,0 +1,616 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_colors---primitives--black-50": "#00000080",
+      "--_colors---primitives--blue": "#1e6ef3",
+      "--_colors---primitives--cream": "#efefeb",
+      "--_colors---primitives--dark-gray": "#2a2f34",
+      "--_colors---primitives--off-white": "#f3f3f3",
+      "--_colors---primitives--white-40": "#fff6",
+      "--_colors---primitives--white-50": "#ffffff80",
+      "--_colors---text--paper": "#efefeb",
+      "--plava": "#1E6EF3"
+    },
+    "top_colors": [
+      {
+        "count": 36,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 17,
+        "value": "#000"
+      },
+      {
+        "count": 16,
+        "value": "#2a2f34"
+      },
+      {
+        "count": 14,
+        "value": "#6a768166"
+      },
+      {
+        "count": 7,
+        "value": "#1e6ef3"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 5,
+        "value": "#2e2e2e"
+      },
+      {
+        "count": 5,
+        "value": "#6a7681"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#efefeb"
+      },
+      {
+        "count": 4,
+        "value": "#1b1b1b"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T02:25:37.346Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "481 / 469"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "31 / 25"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 103,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--_spacing---0": "0em",
+      "--_spacing---16": "1em",
+      "--_spacing---24": "1.5em",
+      "--_spacing---4": ".25em",
+      "--_spacing---40": "2.5em",
+      "--_spacing---48": "3em",
+      "--_spacing---8": ".5em",
+      "--_typography---size--15px": ".938em",
+      "--_typography---size--16": "1em",
+      "--_typography---size--18px": "1.125em",
+      "--_typography---size--21px": "1.313em",
+      "--_typography---size--h1": "5.125em",
+      "--_typography---size--h2": "3.5em",
+      "--_typography---size--h3": "3em",
+      "--_typography---size--h4": "2.5em",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "375",
+      "--size-container-max": "479px",
+      "--size-container-min": "320px",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-unit": "16"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.js\" in page HTML",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 6,
+    "images": 0,
+    "lottie_or_rive": true,
+    "svg_inline": 29,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 10,
+        "value": "0.4s"
+      },
+      {
+        "count": 8,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "0.01ms"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "--ease-deepbook": "cubic-bezier(0.65, 0, 0.35, 1)"
+    },
+    "easings": [
+      {
+        "count": 13,
+        "value": "cubic-bezier(.455, .03, .515, .955)"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "css_has_selector": 1,
+      "filter": 1,
+      "transform_3d": 3,
+      "will_change": 7
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 26,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1080 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 169952,
+    "css_files": 2,
+    "inline_css_bytes": 11188,
+    "js_bytes": 1105727,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.prod.website-files.com/gsap/3.15.0/MorphSVGPlugin.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/DrawSVGPlugin.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/Draggable.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js"
+    ]
+  },
+  "title": "DeepBook on Sui | Fully On-Chain Order Book for DeFi",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "TWK Everett Mono"
+      },
+      {
+        "count": 6,
+        "value": "Twkeverett"
+      },
+      {
+        "count": 3,
+        "value": "TWKEverett"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Inter"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TWKEverett",
+        "files": [
+          "69e7baf539420328eaf41307_TWKEverett-Medium.woff2",
+          "69f5e9ba715525ce31798abd_TWKEverett-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TWK Everett Mono",
+        "files": [
+          "69e9de7b2088dcee56f177c7_TWKEverettMono-Light.woff2",
+          "69e9de8a05e13cb352c89839_TWKEverettMono-Regular.woff2",
+          "69e9e4752767151acf363fa8_TWKEverettMono-Book.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": ".938em (--_typography---size--15px)"
+      },
+      {
+        "count": 11,
+        "value": ".75em"
+      },
+      {
+        "count": 11,
+        "value": "2.5em"
+      },
+      {
+        "count": 11,
+        "value": "3em"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 9,
+        "value": "18px"
+      },
+      {
+        "count": 8,
+        "value": "1em"
+      },
+      {
+        "count": 8,
+        "value": "1.125em (--_typography---size--18px)"
+      },
+      {
+        "count": 7,
+        "value": "1.5em"
+      },
+      {
+        "count": 7,
+        "value": "1em (--_typography---size--16)"
+      },
+      {
+        "count": 7,
+        "value": "3.5em"
+      },
+      {
+        "count": 6,
+        "value": "2em"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "1.25em"
+      },
+      {
+        "count": 4,
+        "value": "1.3125em"
+      },
+      {
+        "count": 4,
+        "value": "1.125em"
+      },
+      {
+        "count": 3,
+        "value": "6.375em"
+      },
+      {
+        "count": 3,
+        "value": ".9375em"
+      },
+      {
+        "count": 3,
+        "value": ".875em"
+      },
+      {
+        "count": 3,
+        "value": "4em"
+      },
+      {
+        "count": 3,
+        "value": "1.6875em"
+      },
+      {
+        "count": 2,
+        "value": "1.125rem"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 24,
+        "value": "500"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 37,
+        "value": "calc(-3%)"
+      },
+      {
+        "count": 16,
+        "value": "calc(-2%)"
+      },
+      {
+        "count": 9,
+        "value": "calc(-6%)"
+      },
+      {
+        "count": 7,
+        "value": "calc(-4%)"
+      },
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "calc(4%)"
+      },
+      {
+        "count": 2,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "-.2px"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 15,
+        "value": "1"
+      },
+      {
+        "count": 15,
+        "value": "1.2"
+      },
+      {
+        "count": 13,
+        "value": "1.4"
+      },
+      {
+        "count": 8,
+        "value": ".9"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 6,
+        "value": "1.3"
+      },
+      {
+        "count": 5,
+        "value": "134%"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://deepbook-v2-wip.webflow.io/"
+}

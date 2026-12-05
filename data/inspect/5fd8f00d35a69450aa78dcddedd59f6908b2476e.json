@@ -1,0 +1,672 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_colors---black--10": "#0000001a",
+      "--_colors---black--20": "#0003",
+      "--_colors---black--5": "#0000000d",
+      "--_colors---black--50": "#00000080",
+      "--_colors---black--80": "#333",
+      "--_colors---primary--100": "#fed60a",
+      "--_colors---white--10": "#ffffff1a",
+      "--_colors---white--20": "#fff3",
+      "--_colors---white--5": "#ffffff0d",
+      "--_colors---white--50": "#ffffff80",
+      "--_colors---white--80": "#fffc",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 27,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#00000080"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#111"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T02:27:18.100Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "3 / 2"
+      },
+      {
+        "count": 3,
+        "value": "4 / 3"
+      },
+      {
+        "count": 1,
+        "value": "5 / 4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:2400px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:2000px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 111,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--_typography---body-size--large": "1.25rem",
+      "--_typography---body-size--medium": "1.15rem",
+      "--_typography---body-size--regular": "1rem",
+      "--_typography---body-size--small": ".875rem",
+      "--_typography---button-size--regular": "1rem",
+      "--_typography---button-size--small": ".875rem",
+      "--_typography---heading-size--large": "3.125rem",
+      "--_typography---heading-size--medium": "2rem",
+      "--_typography---heading-size--small": "2rem",
+      "--_typography---heading-size--xlarge": "10rem",
+      "--_typography---heading-size--xsmall": "1.625rem",
+      "--border-radius--large": "0em",
+      "--border-radius--medium": ".5rem",
+      "--border-radius--regular": ".25rem",
+      "--border-radius--small": ".125rem",
+      "--card-gap-em": "2",
+      "--gap-spacing--large": "4em",
+      "--gap-spacing--regular": "1.5rem",
+      "--gap-spacing--small": "1em",
+      "--logo-wall-row-gap": "2rem",
+      "--padding-global--regular": "5rem",
+      "--padding-section--large": "10.5rem",
+      "--padding-section--regular": "8rem",
+      "--padding-section--small": "5rem",
+      "--padding-section--xlarge": "12rem",
+      "--radius": "100rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.min.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 67,
+    "lottie_or_rive": false,
+    "svg_inline": 30,
+    "video": 1
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": "0.5s"
+      },
+      {
+        "count": 7,
+        "value": "0.3s"
+      },
+      {
+        "count": 4,
+        "value": "0.15s"
+      },
+      {
+        "count": 4,
+        "value": "0.2s"
+      },
+      {
+        "count": 4,
+        "value": "0.6s"
+      },
+      {
+        "count": 4,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 3,
+        "value": "0.25s"
+      },
+      {
+        "count": 3,
+        "value": "0.018s"
+      }
+    ],
+    "easing_tokens": {
+      "--button-099-ease-click": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "--button-099-ease-focus": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "--button-099-ease-hover": "cubic-bezier(0.19, 1, 0.22, 1)"
+    },
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(.7, 0, .3, 1)"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.25, 0.1, 0.25, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.9, 0, .1, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.33, 1, 0.68, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 3,
+      "css_has_selector": 17,
+      "filter": 9,
+      "mask": 2,
+      "transform_3d": 9,
+      "will_change": 6
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 36,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1444 KB of JavaScript read, 40 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "40 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 76,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "76 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 129052,
+    "css_files": 2,
+    "inline_css_bytes": 21864,
+    "js_bytes": 1478164,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-ADKL4AJZ.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-VDEO3AAR.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-WIALCYDY.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-OF4NI3Y7.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-N2ZCN6XY.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-L4B2V5MO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-CB6LZ537.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-XRTLPMPO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-ZI7TAH2K.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-GGDEANQW.js"
+    ]
+  },
+  "title": "Nick Ho - Dutch Racing Driver | Porsche Carrera Cup",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Helvetica"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Anton"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 9
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Anton",
+        "files": [
+          "6a4240a6af6238e6637a1d56_subset-Anton-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica",
+        "files": [
+          "6a4240b8e734cc5ac63414fe_subset-Helvetica.woff",
+          "6a425c54f5639097d74da74b_subset-Helvetica-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": ".875rem (--_typography---body-size--small)"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "2rem (--_typography---heading-size--medium)"
+      },
+      {
+        "count": 4,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "3.125rem (--_typography---heading-size--large)"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": ".875rem (--_typography---button-size--small)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "2rem (--_typography---heading-size--small)"
+      },
+      {
+        "count": 2,
+        "value": "1.625rem (--_typography---heading-size--xsmall)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--_typography---body-size--regular)"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc((18 - calc(2400 / 100) * calc((var(--font-to-5) - var(--font-from-5)) / (var(--vw-to-5) - var(--vw-from-5)))) / 16) * 1rem + calc((20 - 18) / (calc(2800 / 100) - calc(2400 / 100))) * 1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc((16 - calc(2000 / 100) * calc((var(--font-to-4) - var(--font-from-4)) / (var(--vw-to-4) - var(--vw-from-4)))) / 16) * 1rem + calc((18 - 16) / (calc(2400 / 100) - calc(2000 / 100))) * 1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc((16 - calc(1440 / 100) * calc((var(--font-to-3) - var(--font-from-3)) / (var(--vw-to-3) - var(--vw-from-3)))) / 16) * 1rem + calc((19 - 16) / (calc(2000 / 100) - calc(1440 / 100))) * 1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc((11 - calc(992 / 100) * calc((var(--font-to-2) - var(--font-from-2)) / (var(--vw-to-2) - var(--vw-from-2)))) / 16) * 1rem + calc((16 - 11) / (calc(1440 / 100) - calc(992 / 100))) * 1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc((12 - calc(479 / 100) * calc((var(--font-to-1) - var(--font-from-1)) / (var(--vw-to-1) - var(--vw-from-1)))) / 16) * 1rem + calc((14 - 12) / (calc(992 / 100) - calc(479 / 100))) * 1vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "700"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 15,
+        "value": "1 (--_typography---line-height--heading)"
+      },
+      {
+        "count": 6,
+        "value": "1.4 (--_typography---line-height--body)"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "130%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://nickho-motorsports.nl/"
+}
