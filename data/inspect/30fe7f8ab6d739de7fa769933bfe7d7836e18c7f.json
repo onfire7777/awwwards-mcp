@@ -1,0 +1,475 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button-color": "#221E1D",
+      "--color-primary": "#005D66",
+      "--color-secondary": "#FBCCCD",
+      "--form-color": "#221E1D"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#221e1d"
+      },
+      {
+        "count": 10,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 3,
+        "value": "#ededed"
+      },
+      {
+        "count": 3,
+        "value": "#c4c4c4"
+      },
+      {
+        "count": 2,
+        "value": "#cccccc"
+      },
+      {
+        "count": 2,
+        "value": "rgba(34,30,29,0.25)"
+      },
+      {
+        "count": 1,
+        "value": "#005d66"
+      },
+      {
+        "count": 1,
+        "value": "#fbcccd"
+      },
+      {
+        "count": 1,
+        "value": "rgba(34,30,29,0.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,0.85)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#d34b3b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:03:57.159Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 26,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 20,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 19,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 17,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:499px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1599px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1999px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2000px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 33,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--dl-columns": "calc(1/3 * 100% - 2/3 * var(--grid-gutter)) auto",
+      "--font-size-body": ".75rem",
+      "--font-size-h1": "clamp(34px, calc(64/1200 * 100vw), 64px)",
+      "--font-size-h2": "clamp(48px, calc(60/1200 * 100vw), 60px)",
+      "--font-size-h3": "clamp(24px, calc(40/1200 * 100vw), 40px)",
+      "--font-size-h4": "1.5rem",
+      "--grid-columns": "12",
+      "--grid-gutter": "1rem",
+      "--grid-gutter-half": "calc(0.5 * var(--grid-gutter))",
+      "--grid-margin": "5rem",
+      "--header-space-y": "7.5rem",
+      "--main-space-top": "calc(20 * var(--vh, 1vh))",
+      "--product-list-columns": "4"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in page HTML",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in app.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 21,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 1
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": ".45s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".9s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 1,
+        "value": "0.23333s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "0.025s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 17,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(0.38, 0.005, 0.215, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1, 0, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.645, 0.045, 0.355, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "will_change": 3
+    },
+    "keyframes": [
+      "anim-loader-text-in",
+      "anim-loader-text-out",
+      "anim-about-dashoffset"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 26,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 38685,
+    "css_files": 1,
+    "inline_css_bytes": 7853,
+    "js_bytes": 426423,
+    "js_files": 2,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Design de produits et boutique en ligne | Collage Studio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Neue Montreal"
+      },
+      {
+        "count": 4,
+        "value": "Editorial New"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Neue Montreal",
+        "files": [
+          "PPNeueMontreal-SemiBold.woff2",
+          "PPNeueMontreal-SemiBold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Editorial New",
+        "files": [
+          "PPEditorialNew-Ultralight.woff2",
+          "PPEditorialNew-Ultralight.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "80%"
+      },
+      {
+        "count": 2,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": ".75rem (--font-size-body)"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size, clamp(34px, calc(64/1200 * 100vw), 64px))"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size, clamp(48px, calc(60/1200 * 100vw), 60px))"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size, clamp(24px, calc(40/1200 * 100vw), 40px))"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "-0.04em"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.15"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://collagecrafting.com/"
+}

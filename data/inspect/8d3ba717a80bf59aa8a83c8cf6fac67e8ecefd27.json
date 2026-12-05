@@ -1,0 +1,722 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 180,
+        "value": "#000000"
+      },
+      {
+        "count": 78,
+        "value": "#000"
+      },
+      {
+        "count": 55,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#e6e6e6"
+      },
+      {
+        "count": 11,
+        "value": "#888"
+      },
+      {
+        "count": 9,
+        "value": "#ccc"
+      },
+      {
+        "count": 7,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 7,
+        "value": "#666"
+      },
+      {
+        "count": 7,
+        "value": "hsla(0,0%,100%,.4)"
+      },
+      {
+        "count": 6,
+        "value": "#bbb"
+      },
+      {
+        "count": 5,
+        "value": "#eee"
+      },
+      {
+        "count": 4,
+        "value": "#020202"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 4,
+        "value": "#999"
+      },
+      {
+        "count": 4,
+        "value": "#f9f9f9"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:25:12.372Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 67,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 62,
+        "value": "min-width:544px"
+      },
+      {
+        "count": 62,
+        "value": "max-width:543.98px"
+      },
+      {
+        "count": 56,
+        "value": "max-width:991.98px"
+      },
+      {
+        "count": 49,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 37,
+        "value": "max-width:1169.98px"
+      },
+      {
+        "count": 34,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:1170px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:529.98px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1169px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2000px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 72,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.timeline(\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in shared.scripts.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in shared.scripts.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"Pixi.js\" in shared.scripts.min.js",
+      "name": "PixiJS"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision mediump float\" in shared.scripts.min.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in shared.scripts.min.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"new Howl(\" in shared.scripts.min.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 33,
+    "images": 18,
+    "lottie_or_rive": true,
+    "svg_inline": 1,
+    "video": 3
+  },
+  "motion": {
+    "animations": 8,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".2s"
+      },
+      {
+        "count": 16,
+        "value": "0.7s"
+      },
+      {
+        "count": 14,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      },
+      {
+        "count": 4,
+        "value": "333ms"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".65s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6, 0.04, 0.98, 0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77, 0, 0.175, 1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86, 0, 0.07, 1)",
+      "--ease-in-out-sine": "cubic-bezier(0.445, 0.05, 0.55, 0.95)",
+      "--ease-in-quad": "cubic-bezier(0.55, 0.085, 0.68, 0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895, 0.03, 0.685, 0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755, 0.05, 0.855, 0.06)",
+      "--ease-in-sine": "cubic-bezier(0.47, 0, 0.745, 0.715)",
+      "--ease-out-circ": "cubic-bezier(0.075, 0.82, 0.165, 1)",
+      "--ease-out-cubic": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "--ease-out-expo": "cubic-bezier(0.19, 1, 0.22, 1)",
+      "--ease-out-quad": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+      "--ease-out-quint": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "--ease-out-sine": "cubic-bezier(0.39, 0.575, 0.565, 1)"
+    },
+    "easings": [
+      {
+        "count": 25,
+        "value": "linear"
+      },
+      {
+        "count": 22,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 19,
+        "value": "ease"
+      },
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4,0,.22,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.06,.975,.195,.985)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.21, 0.66, 0.39, 0.88)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.44,0,1,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "clip_path": 4,
+      "custom_cursor": 4,
+      "gradient_text": 1,
+      "text_stroke": 5,
+      "transform_3d": 138,
+      "will_change": 7
+    },
+    "keyframes": [
+      "rotation",
+      "coverZoom",
+      "sliderPreloader",
+      "clockwise",
+      "donut-rotate",
+      "nprogress-spinner",
+      "a",
+      "b"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 115,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.thenerodesign.com/ (plain http); inspected https://www.thenerodesign.com/ instead."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 291767,
+    "css_files": 1,
+    "inline_css_bytes": 129475,
+    "js_bytes": 1081337,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Marco Grimaldi — Design, Art Direction, Interaction",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "Open Sans"
+      },
+      {
+        "count": 7,
+        "value": "Plaid S Mono"
+      },
+      {
+        "count": 4,
+        "value": "Fakt Pro Normal"
+      },
+      {
+        "count": 3,
+        "value": "DrukTextWide-Medium"
+      },
+      {
+        "count": 2,
+        "value": "Fakt Pro Blond"
+      },
+      {
+        "count": 2,
+        "value": "Fakt Pro SemiBold"
+      },
+      {
+        "count": 2,
+        "value": "Plaid L"
+      },
+      {
+        "count": 2,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "Lora"
+      },
+      {
+        "count": 1,
+        "value": "Courier New"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "Fakt Pro Normal",
+        "files": [
+          "FaktPro-Normal.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Fakt Pro Blond",
+        "files": [
+          "FaktPro-Blond.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Fakt Pro SemiBold",
+        "files": [
+          "FaktPro-SemiBold.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Plaid L",
+        "files": [
+          "Plaid-L.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Plaid S Mono",
+        "files": [
+          "Plaid-S-Mono.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "DrukTextWide-Medium",
+        "files": [
+          "DrukTextWide-Medium.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "inter.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 23,
+        "value": "0"
+      },
+      {
+        "count": 13,
+        "value": "1rem"
+      },
+      {
+        "count": 11,
+        "value": ".7777777778rem"
+      },
+      {
+        "count": 9,
+        "value": ".8888888889rem"
+      },
+      {
+        "count": 7,
+        "value": "1.4444444444444444rem"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "0.9444444444444444rem"
+      },
+      {
+        "count": 5,
+        "value": "1.1111111111rem"
+      },
+      {
+        "count": 5,
+        "value": ".8333333333rem"
+      },
+      {
+        "count": 4,
+        "value": "0.6666666666666666rem"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "0.7777777777777778rem"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "1.2222222222rem"
+      },
+      {
+        "count": 3,
+        "value": "2.4444444444444446rem"
+      },
+      {
+        "count": 3,
+        "value": "0.8888888888888888rem"
+      },
+      {
+        "count": 3,
+        "value": "2.3333333333rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "1.7777777778rem"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "300"
+      },
+      {
+        "count": 10,
+        "value": "normal"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "0rem"
+      },
+      {
+        "count": 5,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": "-0.05555555555555555rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-0.011111111111111112rem"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".2222222222rem"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 38,
+        "value": "1"
+      },
+      {
+        "count": 27,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "0.8888888888888888rem"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "1.6666666667rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "\"wght\" 300"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 400"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 500"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 600"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 700"
+      }
+    ]
+  },
+  "url": "https://www.thenerodesign.com/"
+}

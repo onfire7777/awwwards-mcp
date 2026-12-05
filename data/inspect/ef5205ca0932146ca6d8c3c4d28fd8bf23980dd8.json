@@ -1,0 +1,635 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bs-black": "#000",
+      "--bs-blue-1": "#3ad4f2",
+      "--bs-blue-2": "#11b2df",
+      "--bs-blue-3": "#0999d3",
+      "--bs-dark-1": "#3b3b3b",
+      "--bs-dark-2": "#303030",
+      "--bs-dark-3": "#242424",
+      "--bs-dark-4": "#181818",
+      "--bs-gray-100": "#f8f9fa",
+      "--bs-gray-200": "#e9ecef",
+      "--bs-gray-300": "#dee2e6",
+      "--bs-gray-400": "#ced4da",
+      "--bs-gray-500": "#adb5bd",
+      "--bs-gray-600": "#6c757d",
+      "--bs-gray-700": "#495057",
+      "--bs-gray-800": "#343a40",
+      "--bs-gray-900": "#212529",
+      "--bs-green-1": "#5ae4aa",
+      "--bs-green-2": "#1dcf94",
+      "--bs-green-3": "#00b280",
+      "--bs-light-1": "#f7f7f7",
+      "--bs-light-2": "#ededed",
+      "--bs-light-3": "#dbdbdb",
+      "--bs-light-4": "#c7c7c7",
+      "--bs-lime-1": "#adf75e",
+      "--bs-lime-2": "#97de4b",
+      "--bs-lime-3": "#7fc337",
+      "--bs-middle-1": "#adadad",
+      "--bs-middle-2": "#919191",
+      "--bs-middle-3": "#787878",
+      "--bs-middle-4": "#5e5e5e",
+      "--bs-primary": "#5ae4aa",
+      "--bs-red-1": "#ff725c",
+      "--bs-red-2": "#ea5949",
+      "--bs-red-3": "#ce433b",
+      "--bs-superior": "#6b3a4e",
+      "--bs-white": "#fff",
+      "--bs-yellow-1": "#f8df52",
+      "--bs-yellow-2": "#f5ca1b",
+      "--bs-yellow-3": "#ebab0a"
+    },
+    "top_colors": [
+      {
+        "count": 46,
+        "value": "#000"
+      },
+      {
+        "count": 21,
+        "value": "#fff"
+      },
+      {
+        "count": 19,
+        "value": "#5ae4aa"
+      },
+      {
+        "count": 10,
+        "value": "rgba(var(--bs-ctx-grey-2-rgb)"
+      },
+      {
+        "count": 9,
+        "value": "#181818"
+      },
+      {
+        "count": 9,
+        "value": "rgba(var(--bs-green-2-rgb)"
+      },
+      {
+        "count": 8,
+        "value": "#f7f7f7"
+      },
+      {
+        "count": 8,
+        "value": "#3ad4f280"
+      },
+      {
+        "count": 7,
+        "value": "rgba(var(--bs-emphasis-color-rgb)"
+      },
+      {
+        "count": 6,
+        "value": "#00000013"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--bs-red-2-rgb)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--bs-yellow-2-rgb)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--bs-blue-3-rgb)"
+      },
+      {
+        "count": 5,
+        "value": "#e9ecef"
+      },
+      {
+        "count": 5,
+        "value": "#6c757d"
+      },
+      {
+        "count": 5,
+        "value": "#495057"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:08:17.559Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 40,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 36,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 26,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 23,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:1504px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:991.98px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:1503.98px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:575.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 106,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--bs-body-color-rgb": "173, 181, 189",
+      "--bs-body-font-size": "1rem",
+      "--bs-border-radius": ".375rem",
+      "--bs-border-radius-lg": ".5rem",
+      "--bs-border-radius-pill": "50rem",
+      "--bs-border-radius-sm": ".25rem",
+      "--bs-border-radius-xl": "1rem",
+      "--bs-border-radius-xxl": "2rem",
+      "--bs-emphasis-color-rgb": "255, 255, 255",
+      "--bs-gutter-x": "8px",
+      "--bs-gutter-y": "8px",
+      "--bs-link-color-rgb": "156, 239, 204",
+      "--bs-link-hover-color-rgb": "176, 242, 214",
+      "--bs-secondary-color-rgb": "173, 181, 189",
+      "--bs-tertiary-color-rgb": "173, 181, 189",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 144~j65021tzh.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 144~j65021tzh.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 51,
+    "video": 0
+  },
+  "motion": {
+    "animations": 16,
+    "durations": [
+      {
+        "count": 61,
+        "value": ".15s"
+      },
+      {
+        "count": 17,
+        "value": ".2s"
+      },
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": "75ms"
+      },
+      {
+        "count": 4,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".12s"
+      },
+      {
+        "count": 4,
+        "value": "2s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "2.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 60,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 28,
+        "value": "ease-out"
+      },
+      {
+        "count": 11,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0,0,.5,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 5,
+      "clip_path": 1,
+      "css_has_selector": 33,
+      "css_nesting_or_layers": 1,
+      "filter": 3,
+      "gradient_text": 4,
+      "mask": 6,
+      "transform_3d": 4,
+      "will_change": 3
+    },
+    "keyframes": [
+      "placeholder-glow",
+      "placeholder-wave",
+      "loading-spinner-module-scss-module__48SrRW__rotate-ltr",
+      "loading-spinner-module-scss-module__48SrRW__rotate-rtl",
+      "loading-spinner-module-scss-module__48SrRW__dash",
+      "toast-module-scss-module__FZIOfW__countdown",
+      "ai-bot-thinking-module-scss-module__pvNYIW__thinkingDotBounce",
+      "ai-bot-tool-call-module-scss-module__cRJ1_W__shimmer-ltr",
+      "ai-bot-tool-call-module-scss-module__cRJ1_W__shimmer-rtl",
+      "app-header-mobile-menu-module-scss-module__l_a3NW__fadeIn",
+      "app-header-mobile-menu-module-scss-module__l_a3NW__fadeOut",
+      "featured-items-slider-module-scss-module__FYNC7G__fill",
+      "featured-items-slider-module-scss-module__FYNC7G__ring",
+      "marquee-module-scss-module__3AIPdq__scroll-ltr",
+      "marquee-module-scss-module__3AIPdq__scroll-rtl"
+    ],
+    "reduced_motion_rules": 23,
+    "transitions": 97,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://ajax.systems/jeweller (plain http); inspected https://ajax.systems/jeweller instead.",
+    "Library detection is likely incomplete: 576 KB of JavaScript read, 24 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "24 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "18 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 18
+  },
+  "sources": {
+    "css_bytes": 364303,
+    "css_files": 7,
+    "inline_css_bytes": 0,
+    "js_bytes": 590301,
+    "js_files": 10,
+    "skipped": [
+      "https://ajax.systems/_next/static/chunks/0zgs837xh0nfw.js",
+      "https://ajax.systems/_next/static/chunks/06eq-slc~ciw_.js",
+      "https://ajax.systems/_next/static/chunks/12rqojok1jgik.js",
+      "https://ajax.systems/_next/static/chunks/176tbn_0-t4n3.js",
+      "https://ajax.systems/_next/static/chunks/0c~w5jk9aau02.js",
+      "https://ajax.systems/_next/static/chunks/0z8h0y6hez468.js",
+      "https://ajax.systems/_next/static/chunks/0e7lcx~x-wd1j.js",
+      "https://ajax.systems/_next/static/chunks/0_u199qs4~l.8.js",
+      "https://ajax.systems/_next/static/chunks/0vkis30hjgc-p.js",
+      "https://ajax.systems/_next/static/chunks/18bhn9xwort~x.js"
+    ]
+  },
+  "title": "Jeweller radio technology | Ajax Systems",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "Roboto"
+      },
+      {
+        "count": 4,
+        "value": "ajaxSpace"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Roboto Fallback"
+      },
+      {
+        "count": 1,
+        "value": "ajaxSpace Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Roboto",
+        "files": [
+          "572c13468b8cff87-s.0k68dgt5gi4w6.woff2",
+          "62d4b50592542c9f-s.p.0id408x23fv8q.woff2",
+          "38772d1e0cde909c-s.06sf8d84-9n3w.woff2",
+          "a0ffaa6a9384d9d3-s.0rpo5i9-tpup~.woff2",
+          "fad568eea626db0e-s.04s-lri-1fnua.woff2",
+          "ccee61546c0358b7-s.17kgvx8~8.fj6.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "Roboto Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ajaxSpace",
+        "files": [
+          "AjaxSpace_Light-s.p.0g-yxizn.x411.woff2",
+          "AjaxSpace_Regular-s.p.0p_vsi.ogb9o_.woff2",
+          "AjaxSpace_SemiBold-s.p.0t4op52jutd3r.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "600"
+        ]
+      },
+      {
+        "family": "ajaxSpace Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "14px"
+      },
+      {
+        "count": 12,
+        "value": "24px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": ".875em"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 9,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "32px"
+      },
+      {
+        "count": 9,
+        "value": "10px"
+      },
+      {
+        "count": 8,
+        "value": "calc(1.025rem + .3vw)"
+      },
+      {
+        "count": 8,
+        "value": "1.25rem"
+      },
+      {
+        "count": 8,
+        "value": ".875rem"
+      },
+      {
+        "count": 7,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "calc(1.05rem + .6vw)"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.2rem + 2.4vw)"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.15rem + 1.8vw)"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "400"
+      },
+      {
+        "count": 18,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "400 (--bs-body-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--bs-btn-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "(--bs-nav-link-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "400 (--bs-badge-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 50,
+        "value": "1.5 (--bs-body-line-height)"
+      },
+      {
+        "count": 13,
+        "value": "1.5"
+      },
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.429 (--bs-btn-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.5 (--bs-modal-title-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.5 (--bs-offcanvas-title-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://ajax.systems/jeweller"
+}

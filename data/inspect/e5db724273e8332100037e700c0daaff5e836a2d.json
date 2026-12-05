@@ -1,0 +1,717 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--f-button-active-bg": "rgba(90, 90, 93, 0.65)",
+      "--f-button-bg": "rgba(24, 24, 27, 0.65)",
+      "--f-button-color": "#fff",
+      "--f-button-hover-bg": "rgba(70, 70, 73, 0.65)",
+      "--f-button-hover-color": "#fff",
+      "--f-button-outline-color": "#000",
+      "--f-spinner-color-1": "rgba(255, 255, 255, 0.1)",
+      "--f-spinner-color-2": "#bbb",
+      "--f-thumb-outline-color": "#ededed",
+      "--fancybox-bg": "rgba(24, 24, 27, 0.98)",
+      "--fancybox-color": "#dbdbdb",
+      "--fancybox-hover-color": "#fff",
+      "--swatch--brand": "#ed7064",
+      "--swatch--dark": "#000",
+      "--swatch--dark-grey": "#333",
+      "--swatch--dark-secondary": "#585254",
+      "--swatch--gray": "#666",
+      "--swatch--light-blue": "#c1e2ff",
+      "--swatch--light-gray": "#ebebeb",
+      "--swatch--light-secondary": "#d5d5d5",
+      "--swatch--mid-grey": "#eee",
+      "--swatch--transparent": "#fff0",
+      "--swatch--yellow": "#f3e1ac",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--theme--underline": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 90,
+        "value": "#fcb513"
+      },
+      {
+        "count": 87,
+        "value": "#fff"
+      },
+      {
+        "count": 24,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#666"
+      },
+      {
+        "count": 7,
+        "value": "#fc4f4f"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#d5d5d5"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#eee"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#3898ec"
+      },
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 4,
+        "value": "#0006"
+      },
+      {
+        "count": 4,
+        "value": "#00ff84"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:50:02.086Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 10,
+        "value": "16/9"
+      },
+      {
+        "count": 7,
+        "value": "auto"
+      },
+      {
+        "count": 4,
+        "value": "2/2.4"
+      },
+      {
+        "count": 2,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "3/1.5"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 124,
+    "grid_rules": 27,
+    "spacing_tokens": {
+      "--column-count": "12",
+      "--column-width": "calc((100% - var(--grid-gap-total)) / var(--column-count) + var(--grid-gap--main))",
+      "--grid-gap-total": "calc(var(--grid-gap--main) * (var(--column-count) - 1))",
+      "--size--0-125rem": "clamp(0.125rem, 0.125rem + 0vw, 0.125rem)",
+      "--size--0-25rem": "clamp(0.25rem, 0.25rem + 0vw, 0.25rem)",
+      "--size--0-5rem": "clamp(0.5rem, 0.5rem + 0vw, 0.5rem)",
+      "--size--0-75rem": "clamp(0.75rem, 0.75rem + 0vw, 0.75rem)",
+      "--size--1-125rem": "clamp(1.125rem, 1.125rem + 0vw, 1.125rem)",
+      "--size--1-25rem": "clamp(1.15rem, 1.122rem + 0.14vw, 1.32rem)",
+      "--size--1-5rem": "clamp(1.4rem, 1.372rem + 0.14vw, 1.57rem)",
+      "--size--1-875rem": "clamp(1.8rem, 1.778rem + 0.11vw, 1.93rem)",
+      "--size--10rem": "clamp(5.5rem, 4.214rem + 6.43vw, 13.215rem)",
+      "--size--1rem": "clamp(1rem, 1rem + 0vw, 1rem)",
+      "--size--2-25rem": "clamp(2.15rem, 2.122rem + 0.14vw, 2.32rem)",
+      "--size--2-5rem": "clamp(2rem, 1.858rem + 0.71vw, 2.855rem)",
+      "--size--2rem": "clamp(1.75rem, 1.678rem + 0.36vw, 2.18rem)",
+      "--size--3-5rem": "clamp(2.375rem, 2.053rem + 1.61vw, 4.305rem)",
+      "--size--3rem": "clamp(2.25rem, 2.036rem + 1.07vw, 3.535rem)",
+      "--size--4-5rem": "clamp(2.75rem, 2.25rem + 2.5vw, 5.75rem)",
+      "--size--4rem": "clamp(2.5rem, 2.072rem + 2.14vw, 5.07rem)",
+      "--size--5-5rem": "clamp(3.25rem, 2.608rem + 3.21vw, 7.105rem)",
+      "--size--5rem": "clamp(3rem, 2.428rem + 2.86vw, 6.43rem)",
+      "--size--6-5rem": "clamp(3.75rem, 2.964rem + 3.93vw, 8.465rem)",
+      "--size--6rem": "clamp(3.5rem, 2.786rem + 3.57vw, 7.785rem)",
+      "--size--7-5rem": "clamp(4.25rem, 3.322rem + 4.64vw, 9.82rem)",
+      "--size--7rem": "clamp(4rem, 3.142rem + 4.29vw, 9.145rem)",
+      "--size--8-5rem": "clamp(4.75rem, 3.678rem + 5.36vw, 11.18rem)",
+      "--size--8rem": "clamp(4.5rem, 3.5rem + 5vw, 10.5rem)",
+      "--size--9-5rem": "clamp(5.25rem, 4.036rem + 6.07vw, 12.535rem)",
+      "--size--9rem": "clamp(5rem, 3.858rem + 5.71vw, 11.855rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in script URLs",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in staging-momkai-2025.schunk.f2efb3c5440a81cf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 12,
+    "canvas": 0,
+    "css_background_images": 18,
+    "images": 18,
+    "lottie_or_rive": true,
+    "svg_inline": 17,
+    "video": 12
+  },
+  "motion": {
+    "animations": 35,
+    "durations": [
+      {
+        "count": 34,
+        "value": ".2s"
+      },
+      {
+        "count": 13,
+        "value": "0.2s"
+      },
+      {
+        "count": 8,
+        "value": "0.85s"
+      },
+      {
+        "count": 6,
+        "value": "0.6s"
+      },
+      {
+        "count": 5,
+        "value": "150ms"
+      },
+      {
+        "count": 5,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "0.25s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 7,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.215, 0.610, 0.355, 1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.215, 0.610, 0.355, 1.000)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 5,
+      "css_has_selector": 15,
+      "custom_cursor": 1,
+      "filter": 15,
+      "mask": 2,
+      "text_stroke": 24,
+      "transform_3d": 21,
+      "will_change": 3
+    },
+    "keyframes": [
+      "loop-move-left",
+      "spin",
+      "swiper-preloader-spin",
+      "f-spinner-rotate",
+      "f-spinner-dash",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-fadeFastIn",
+      "f-fadeFastOut",
+      "f-fadeSlowIn",
+      "f-fadeSlowOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrev",
+      "f-slideInNext",
+      "f-slideOutNext",
+      "f-slideOutPrev",
+      "f-classicInNext",
+      "f-classicInPrev",
+      "f-classicOutNext",
+      "f-classicOutPrev"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 56,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 228920,
+    "css_files": 3,
+    "inline_css_bytes": 30102,
+    "js_bytes": 1042834,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Momkai - Strategic Dutch Design Agency for Memberful Brands",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "proxima-nova"
+      },
+      {
+        "count": 4,
+        "value": "Georgia"
+      },
+      {
+        "count": 3,
+        "value": "minion-pro"
+      },
+      {
+        "count": 2,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Instrumentserif"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Monasans Variablefont Wdth Wght"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 96,
+      "viewport_units": 97
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Monasans Variablefont Wdth Wght",
+        "files": [
+          "6808b7049774daef9d93c425_MonaSans-VariableFont_wdth%2Cwght.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Instrumentserif",
+        "files": [
+          "6808b8e8021a0b133ec932b6_InstrumentSerif-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "clamp(1.2rem, 1.186rem + 0.07vw, 1.285rem) (--text-large--font-size)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(0.875rem, 0.839rem + 0.18vw, 1.09rem) (--text-main--font-size)"
+      },
+      {
+        "count": 10,
+        "value": "1.5rem"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 9,
+        "value": "1.125rem"
+      },
+      {
+        "count": 8,
+        "value": "clamp(1.59rem, 1.472rem + 0.59vw, 2.295rem) (--h3--font-size)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(2.25rem, 2.036rem + 1.07vw, 3.535rem) (--size--3rem)"
+      },
+      {
+        "count": 7,
+        "value": "clamp(3rem, 2.428rem + 2.86vw, 6.43rem) (--h1--font-size)"
+      },
+      {
+        "count": 7,
+        "value": "1.625rem"
+      },
+      {
+        "count": 6,
+        "value": "clampclamp(2.25rem, 2.036rem + 1.07vw, 3.535rem) (--h2--font-size)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.35rem, 1.308rem + 0.21vw, 1.605rem) (--h4--font-size)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.35rem, 1.308rem + 0.21vw, 1.605rem) (--h5--font-size)"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "1.48rem"
+      },
+      {
+        "count": 6,
+        "value": "clamp(2rem, 1.858rem + 0.71vw, 2.855rem) (--size--2-5rem)"
+      },
+      {
+        "count": 6,
+        "value": "2.25rem"
+      },
+      {
+        "count": 6,
+        "value": "1.8125rem"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "1.375rem"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1rem, 1rem + 0vw, 1rem) (--h6--font-size)"
+      },
+      {
+        "count": 4,
+        "value": "1.0625rem"
+      },
+      {
+        "count": 4,
+        "value": "clamp(2.15rem, 2.122rem + 0.14vw, 2.32rem) (--size--2-25rem)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(3rem, 2.428rem + 2.86vw, 6.43rem) (--size--5rem)"
+      },
+      {
+        "count": 3,
+        "value": "1.75rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 30,
+        "value": "700"
+      },
+      {
+        "count": 26,
+        "value": "var(--font--primary-regular)"
+      },
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "var(--font-weight--400)"
+      },
+      {
+        "count": 2,
+        "value": "var(--text--font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 14,
+        "value": "var(--letter-spacing--0em)"
+      },
+      {
+        "count": 7,
+        "value": "0em (--h1--letter-spacing)"
+      },
+      {
+        "count": 5,
+        "value": "0em (--h3--letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "0em (--h2--letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "0em (--text-large--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--text-main--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0em (--text-small--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "var(--line-height--1em)"
+      },
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1.2em (--line-height--1-2em)"
+      },
+      {
+        "count": 5,
+        "value": "1em (--all-headings--heading-line-height)"
+      },
+      {
+        "count": 5,
+        "value": "1em (--line-height--1em)"
+      },
+      {
+        "count": 5,
+        "value": "1.3em (--text-large--line-height)"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "22px"
+      },
+      {
+        "count": 4,
+        "value": "1.6em (--text-main--line-height)"
+      },
+      {
+        "count": 4,
+        "value": "1.3em (--h4--line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.momkai.com/"
+}

@@ -1,0 +1,782 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-dark-static-background-foa": "#48c0ff",
+      "--color-dark-static-background-lavender-indigo": "#9B55FF",
+      "--color-dark-static-background-player": "#ffffff",
+      "--color-dark-static-background-primary": "#000000",
+      "--color-dark-static-background-primary-th": "#191919",
+      "--color-dark-static-background-primary-th-30": "#0000004d",
+      "--color-dark-static-background-primary-th-50": "#00000080",
+      "--color-dark-static-background-primary-th-60": "#00000099",
+      "--color-dark-static-background-royal-blue": "#3c40c6",
+      "--color-dark-static-background-surface-0": "#191919",
+      "--color-dark-static-background-surface-0-fixed": "#000000",
+      "--color-dark-static-background-surface-1": "#222222",
+      "--color-dark-static-background-surface-2": "#282828",
+      "--color-dark-static-background-surface-3": "#525252",
+      "--color-dark-static-foreground-attention": "#ff9e58",
+      "--color-dark-static-foreground-bitter-lime": "#BCFE00",
+      "--color-dark-static-foreground-bitter-lime-dim": "#A4DB06",
+      "--color-dark-static-foreground-bitter-lime-th": "#bcfe00",
+      "--color-dark-static-foreground-decrease": "#ff5d53",
+      "--color-dark-static-foreground-error": "#ff6f32",
+      "--color-dark-static-foreground-fluorescent-yellow": "#fffa00",
+      "--color-dark-static-foreground-gold-th": "#a7815a",
+      "--color-dark-static-foreground-hint-th": "#00f0ff",
+      "--color-dark-static-foreground-increase": "#1ce860",
+      "--color-dark-static-foreground-malachite-th": "#1ce860",
+      "--color-dark-static-foreground-on-payment": "#5E4D05",
+      "--color-dark-static-foreground-payment-content-th": "#ffd100",
+      "--color-dark-static-foreground-payment-th": "#ffd100",
+      "--color-dark-static-foreground-primary": "#ffffff",
+      "--color-dark-static-foreground-primary-inverse": "#000000",
+      "--color-dark-static-foreground-primary-inverse-30": "#0000004d",
+      "--color-dark-static-foreground-primary-inverse-50": "#00000080",
+      "--color-dark-static-foreground-primary-inverse-th": "#000000",
+      "--color-dark-static-foreground-primary-inverse-variant-th": "#666666",
+      "--color-dark-static-foreground-primary-th": "#ffffff",
+      "--color-dark-static-foreground-round-upcoming": "#D1D7DC",
+      "--color-dark-static-foreground-secondary-th": "#adacac",
+      "--color-dark-static-foreground-server-error": "#F1AA27",
+      "--color-dark-static-foreground-warning": "#ff6136",
+      "--color-dark-static-foreground-yellow-th": "#fffa00"
+    },
+    "top_colors": [
+      {
+        "count": 31,
+        "value": "#ff99ff"
+      },
+      {
+        "count": 28,
+        "value": "#33ff77"
+      },
+      {
+        "count": 27,
+        "value": "#000000"
+      },
+      {
+        "count": 27,
+        "value": "#ffffff"
+      },
+      {
+        "count": 17,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#ffd121"
+      },
+      {
+        "count": 13,
+        "value": "rgb(218,41,28)"
+      },
+      {
+        "count": 11,
+        "value": "#666666"
+      },
+      {
+        "count": 11,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "#48c0ff"
+      },
+      {
+        "count": 9,
+        "value": "#00000080"
+      },
+      {
+        "count": 9,
+        "value": "#ffa800"
+      },
+      {
+        "count": 8,
+        "value": "#00f0ff"
+      },
+      {
+        "count": 8,
+        "value": "#bcfe00"
+      },
+      {
+        "count": 8,
+        "value": "#a4db06"
+      },
+      {
+        "count": 8,
+        "value": "#da291c"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:19:34.334Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "223/153"
+      },
+      {
+        "count": 1,
+        "value": "5/3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 38,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 19,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:1180px"
+      },
+      {
+        "count": 16,
+        "value": "min-width:1360px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:700px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:318px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:284px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:200px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:379.98px"
+      }
+    ],
+    "container_queries": 8,
+    "flex_rules": 283,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--platform-native-border-radius-s": "2",
+      "--platform-native-button-size-l": "48",
+      "--platform-native-button-size-m": "32",
+      "--platform-native-button-size-s": "30",
+      "--platform-native-button-size-xl": "60",
+      "--platform-native-button-size-xs": "24",
+      "--platform-native-text-size-action-l": "20",
+      "--platform-native-text-size-action-m": "16",
+      "--platform-native-text-size-action-s": "14",
+      "--platform-native-text-size-action-xs": "12",
+      "--platform-native-text-size-body-m": "14",
+      "--platform-native-text-size-body-s": "12",
+      "--platform-native-text-size-headline-h5": "18",
+      "--platform-native-text-size-key-number-m": "60",
+      "--platform-native-text-size-key-number-s": "48",
+      "--platform-native-text-size-label-s": "10",
+      "--platform-native-text-size-label-xs": "8",
+      "--platform-web-border-radius-s": "3px",
+      "--platform-web-button-size-l": "48px",
+      "--platform-web-button-size-m": "32px",
+      "--platform-web-button-size-s": "30px",
+      "--platform-web-button-size-xl": "60px",
+      "--platform-web-button-size-xs": "24px",
+      "--platform-web-text-size-display-m": "120px",
+      "--size-l": "28px",
+      "--size-m": "24px",
+      "--size-s": "20px",
+      "--size-xl": "32px",
+      "--size-xs": "16px",
+      "--size-xxs": "12px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in c7879cf7-6007b4abf5619962.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 25,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 89,
+    "video": 0
+  },
+  "motion": {
+    "animations": 53,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".15s"
+      },
+      {
+        "count": 8,
+        "value": "2s"
+      },
+      {
+        "count": 6,
+        "value": "1.4s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".111s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "0.32s"
+      },
+      {
+        "count": 2,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": ".32s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 30,
+        "value": "ease-out"
+      },
+      {
+        "count": 25,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 20,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.34,1.56,.64,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "css_has_selector": 8,
+      "css_nesting_or_layers": 2,
+      "filter": 3,
+      "gradient_text": 8,
+      "mask": 4,
+      "will_change": 5
+    },
+    "keyframes": [
+      "_loader_1l740_1",
+      "_headerBellRing_yzcu1_1",
+      "_headerSaleGlint_yzcu1_1",
+      "_headerSaleGlintAgain_yzcu1_1",
+      "_headerSaleSparkle_yzcu1_1",
+      "_headerDiscountIn_yzcu1_1",
+      "_wcProShine_crj10_1",
+      "_wcProLight_crj10_1",
+      "_homeMatchDot_1rr4q_1",
+      "_skeleton-pulse_g2eun_1",
+      "_streak-sway_knnlq_1",
+      "_streak-halo_knnlq_1",
+      "_home-popup-open_13jzg_1",
+      "_giggle_1pmkz_1",
+      "_drift_xp459_1",
+      "_twinkle_xp459_1",
+      "_hand-appear_1i0yl_1",
+      "_cta-shake_1i0yl_1",
+      "_cta-sweep_1i0yl_1",
+      "_wcGlint_agw7i_1",
+      "_saleGlintAgain_agw7i_1",
+      "_wcGlint_umi1g_1",
+      "_saleGlintAgain_umi1g_1",
+      "_homeMatchDot_1mixg_1",
+      "_chip-enter_wmxf3_1",
+      "_paywall-fade_1hi5c_1",
+      "_paywall-rays-enter_1hi5c_1",
+      "_paywall-board-enter_1hi5c_1",
+      "_paywall-hand-enter_1hi5c_1",
+      "_paywall-cta-enter_1hi5c_1",
+      "_wcGlint_nldwa_1",
+      "_saleGlintAgain_nldwa_1",
+      "_saleSparkle_nldwa_1",
+      "_homeMatchDot_dg2wf_1",
+      "_homeMatchDot_exuc6_1"
+    ],
+    "reduced_motion_rules": 33,
+    "transitions": 41,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://worldchess.com/ (plain http); inspected https://worldchess.com/ instead.",
+    "Library detection is likely incomplete: 731 KB of JavaScript read, 28 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "28 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "4 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 385613,
+    "css_files": 6,
+    "inline_css_bytes": 6717,
+    "js_bytes": 748116,
+    "js_files": 10,
+    "skipped": [
+      "https://worldchess.com/_next/static/chunks/9828-929606c9fe827f1b.js",
+      "https://worldchess.com/_next/static/chunks/7137-3d97cceb77cbc9d7.js",
+      "https://worldchess.com/_next/static/chunks/2665-c6c3ff41896f2372.js",
+      "https://worldchess.com/_next/static/chunks/2723-be5fb1e2d9381b99.js",
+      "https://worldchess.com/_next/static/chunks/6837-4902db528d53c56c.js",
+      "https://worldchess.com/_next/static/chunks/7247-ff4c3c27c943062e.js",
+      "https://worldchess.com/_next/static/chunks/2406-8a5241d3d1ce5155.js",
+      "https://worldchess.com/_next/static/chunks/app/%5Blocale%5D/layout-42bde398ec2cb739.js",
+      "https://worldchess.com/_next/static/chunks/9534-8dd23ed15ef49559.js",
+      "https://worldchess.com/_next/static/chunks/196-64763c097bff390a.js"
+    ]
+  },
+  "title": "World Chess - Official FIDE Online Chess Gaming Platform",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Gerbera"
+      },
+      {
+        "count": 3,
+        "value": "Gerbera Tabular Digits"
+      },
+      {
+        "count": 2,
+        "value": "Worldchess"
+      },
+      {
+        "count": 1,
+        "value": "Normalidad"
+      },
+      {
+        "count": 1,
+        "value": "Caveat Brush"
+      },
+      {
+        "count": 1,
+        "value": "Right Grotesk Tall"
+      },
+      {
+        "count": 1,
+        "value": "Right Grotesk Tight"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Gerbera",
+        "files": [
+          "Gerbera-Light.woff2",
+          "Gerbera-Light.woff",
+          "Gerbera-Light.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Worldchess",
+        "files": [
+          "Worldchess.woff2",
+          "Worldchess.woff",
+          "Worldchess.ttf",
+          "Worldchess_Spray.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Normalidad",
+        "files": [
+          "Normalidad-Medium-Web.woff2",
+          "Normalidad-Medium-Web.woff",
+          "Normalidad-Medium-Web.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Caveat Brush",
+        "files": [
+          "CaveatBrush-Regular.woff2",
+          "CaveatBrush-Regular.woff",
+          "CaveatBrush-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Gerbera Tabular Digits",
+        "files": [
+          "Gerbera-Light.woff2",
+          "Gerbera-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300 400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Right Grotesk Tall",
+        "files": [
+          "PPRightGrotesk-TallRegular.woff2",
+          "PPRightGrotesk-TallRegular.woff",
+          "PPRightGrotesk-TallRegular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Right Grotesk Tight",
+        "files": [
+          "PPRightGrotesk-TightMedium.woff2",
+          "PPRightGrotesk-TightMedium.woff",
+          "PPRightGrotesk-TightMedium.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 27,
+        "value": "16px"
+      },
+      {
+        "count": 21,
+        "value": "12px (--platform-web-text-size-label-s)"
+      },
+      {
+        "count": 20,
+        "value": "12px"
+      },
+      {
+        "count": 13,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "16px (--platform-web-text-size-action-m)"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 8,
+        "value": "16px (--platform-web-text-size-body-m)"
+      },
+      {
+        "count": 7,
+        "value": "14px (--platform-web-text-size-action-s)"
+      },
+      {
+        "count": 7,
+        "value": "16px (--platform-web-desktop-text-size-body-m)"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "18px (--platform-web-mobile-text-size-headline-h5)"
+      },
+      {
+        "count": 5,
+        "value": "24px (--platform-web-desktop-text-size-headline-h5)"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "60px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "20px (--platform-web-text-size-body-l)"
+      },
+      {
+        "count": 3,
+        "value": "14px (--platform-web-mobile-text-size-body-m)"
+      },
+      {
+        "count": 3,
+        "value": "24px (--platform-web-text-size-headline-h5)"
+      },
+      {
+        "count": 3,
+        "value": "180px"
+      },
+      {
+        "count": 3,
+        "value": "14px (--platform-web-text-size-body-s)"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "12px (--platform-web-mobile-text-size-body-s)"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 103,
+        "value": "300 (--platform-web-font-weight-light)"
+      },
+      {
+        "count": 22,
+        "value": "500 (--platform-web-font-weight-medium)"
+      },
+      {
+        "count": 8,
+        "value": "inherit"
+      },
+      {
+        "count": 8,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "300 400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.16px"
+      },
+      {
+        "count": 6,
+        "value": "-.14px"
+      },
+      {
+        "count": 5,
+        "value": "-.01em"
+      },
+      {
+        "count": 4,
+        "value": "-.2px"
+      },
+      {
+        "count": 2,
+        "value": "-.24px"
+      },
+      {
+        "count": 2,
+        "value": "1.8px"
+      },
+      {
+        "count": 1,
+        "value": "-.7px"
+      },
+      {
+        "count": 1,
+        "value": "-.75px"
+      },
+      {
+        "count": 1,
+        "value": "-.1px"
+      },
+      {
+        "count": 1,
+        "value": "1.575px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 24,
+        "value": "20px"
+      },
+      {
+        "count": 17,
+        "value": "16px"
+      },
+      {
+        "count": 16,
+        "value": "24px"
+      },
+      {
+        "count": 13,
+        "value": "14px (--platform-web-line-height-label-s)"
+      },
+      {
+        "count": 11,
+        "value": "20px (--platform-web-line-height-action-m)"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 8,
+        "value": "12px (--platform-web-mobile-line-height-label-s)"
+      },
+      {
+        "count": 7,
+        "value": "20px (--platform-web-line-height-body-m)"
+      },
+      {
+        "count": 7,
+        "value": "20px (--platform-web-desktop-line-height-body-m)"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 3,
+        "value": "\"tnum\""
+      },
+      {
+        "count": 2,
+        "value": "\"lnum\" 1,\"tnum\" 1"
+      },
+      {
+        "count": 1,
+        "value": "\"tnum\" 1"
+      },
+      {
+        "count": 1,
+        "value": "lining-nums tabular-nums"
+      },
+      {
+        "count": 1,
+        "value": "\"zero\" 1,\"lnum\" 1,\"tnum\" 1"
+      }
+    ],
+    "uppercase_rules": 24,
+    "variable_font_axes": []
+  },
+  "url": "https://worldchess.com/"
+}

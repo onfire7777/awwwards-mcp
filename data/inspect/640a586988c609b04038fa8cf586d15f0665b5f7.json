@@ -1,0 +1,685 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--field-background": "#f1f1f1",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--theme-accent-background": "#e8e8e9",
+      "--theme-accent-background-faded": "hsla(240,2%,91%,.75)",
+      "--theme-accent-background-neutral": "hsla(240,2%,91%,.5)",
+      "--theme-accent-background-shade": "hsla(240,2%,91%,.12)",
+      "--theme-accent-foreground": "#070708",
+      "--theme-accent-foreground-faded": "rgba(7,7,8,.75)",
+      "--theme-accent-foreground-neutral": "rgba(7,7,8,.5)",
+      "--theme-accent-foreground-shade": "rgba(7,7,8,.12)",
+      "--theme-background": "#070708",
+      "--theme-background-faded": "rgba(7,7,8,.75)",
+      "--theme-background-neutral": "rgba(7,7,8,.5)",
+      "--theme-background-shade": "rgba(7,7,8,.12)",
+      "--theme-foreground": "#e8e8e9",
+      "--theme-foreground-faded": "hsla(240,2%,91%,.75)",
+      "--theme-foreground-neutral": "hsla(240,2%,91%,.5)",
+      "--theme-foreground-shade": "hsla(240,2%,91%,.12)"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#070708"
+      },
+      {
+        "count": 4,
+        "value": "rgba(7,7,8,.75)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(7,7,8,.5)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(7,7,8,.12)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.75)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.12)"
+      },
+      {
+        "count": 2,
+        "value": "#e8e8e9"
+      },
+      {
+        "count": 2,
+        "value": "hsla(240,2%,91%,.75)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(240,2%,91%,.5)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(240,2%,91%,.12)"
+      },
+      {
+        "count": 2,
+        "value": "#f1f1f1"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.22)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:00:55.692Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "1827/190"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 100,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 100,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 100,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 100,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 57,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 51,
+        "value": "min-width:90rem"
+      },
+      {
+        "count": 50,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 39,
+        "value": "min-width:120rem"
+      },
+      {
+        "count": 13,
+        "value": "max-width:63.9375rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:64rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:390px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 44,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--border-radius": "24px",
+      "--grid-16-gap": "16px",
+      "--grid-gap": "8px",
+      "--horizontal-padding": "12px",
+      "--margin-bottom": "0",
+      "--side-spacing": "42px",
+      "--t-body-1-letter-spacing": ".03em",
+      "--t-body-1-size": "13",
+      "--t-body-2-letter-spacing": ".025em",
+      "--t-body-2-size": "16",
+      "--t-body-3-letter-spacing": ".02em",
+      "--t-body-3-size": "20",
+      "--t-display-1-size": "35",
+      "--t-display-2-size": "64",
+      "--t-display-3-size": "64",
+      "--t-headline-1-letter-spacing": "0",
+      "--t-headline-1-size": "15",
+      "--t-headline-2-size": "20",
+      "--t-headline-3-size": "26",
+      "--t-headline-4-size": "31",
+      "--t-headline-5-size": "36",
+      "--t-headline-6-size": "41",
+      "--t-headline-7-size": "54",
+      "--t-overline-1-letter-spacing": ".11em",
+      "--t-overline-1-size": "12",
+      "--work-features-grid-gap": "25px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in swiper-vue.6126da36.js",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 14,
+    "lottie_or_rive": false,
+    "svg_inline": 31,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 19,
+        "value": ".35s"
+      },
+      {
+        "count": 12,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": ".25s"
+      },
+      {
+        "count": 3,
+        "value": "150ms"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".33s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {
+      "--back-ease": "cubic-bezier(0.34,1.56,0.64,1)",
+      "--easing": "cubic-bezier(.73,.24,.68,.82)"
+    },
+    "easings": [
+      {
+        "count": 32,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 7,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.73,.24,.68,.82)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.36,0,0.66,-0.56)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 1,
+      "css_has_selector": 1,
+      "filter": 2,
+      "mask": 6,
+      "transform_3d": 3,
+      "will_change": 2
+    },
+    "keyframes": [
+      "dropdownScale",
+      "enter-bullet-progress",
+      "splide-loading",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 49,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.instrument.com/ (plain http); inspected https://www.instrument.com/ instead.",
+    "Library detection is likely incomplete: 405 KB of JavaScript read, 143 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "41 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "1 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 97043,
+    "css_files": 2,
+    "inline_css_bytes": 91992,
+    "js_bytes": 414448,
+    "js_files": 10,
+    "skipped": [
+      "https://www.instrument.com/_nuxt/storyblokSpaceVersion.9acc04d1.js",
+      "https://www.instrument.com/_nuxt/useAbacus.4568542c.js",
+      "https://www.instrument.com/_nuxt/GlobalFooter.d763ace7.js",
+      "https://www.instrument.com/_nuxt/TextTout.c5b297de.js",
+      "https://www.instrument.com/_nuxt/useReveal.bd9e3f56.js",
+      "https://www.instrument.com/_nuxt/index.cf87e9ff.js",
+      "https://www.instrument.com/_nuxt/GlobalFooterLinkColumn.4d7c7a03.js",
+      "https://www.instrument.com/_nuxt/usePageLoad.57399f7e.js",
+      "https://www.instrument.com/_nuxt/_...slug_.9890577a.js",
+      "https://www.instrument.com/_nuxt/Jobs.f08a6eeb.js"
+    ]
+  },
+  "title": "Instrument | A technology-led brand, product, & marketing agency | Instrument",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Instrument-Sans"
+      },
+      {
+        "count": 1,
+        "value": "Instrument-Serif-Italic"
+      },
+      {
+        "count": 1,
+        "value": "Instrument-Serif"
+      },
+      {
+        "count": 1,
+        "value": "Instrument-Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 496
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "Instrument-Sans",
+        "files": [
+          "InstrumentSansVF.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Instrument-Serif-Italic",
+        "files": [
+          "InstrumentSerif-Italic.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Instrument-Serif",
+        "files": [
+          "InstrumentSerif-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Instrument-Mono",
+        "files": [
+          "InstrumentSansMono-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "calc(16*1px)"
+      },
+      {
+        "count": 15,
+        "value": "calc(16/390*100vw)"
+      },
+      {
+        "count": 15,
+        "value": "calc(16/640*100vw)"
+      },
+      {
+        "count": 15,
+        "value": "calc(16/1024*100vw)"
+      },
+      {
+        "count": 15,
+        "value": "calc(16/1440*100vw)"
+      },
+      {
+        "count": 15,
+        "value": "calc(16/1920*100vw)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13*1px)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13/390*100vw)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13/640*100vw)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13/1024*100vw)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13/1440*100vw)"
+      },
+      {
+        "count": 11,
+        "value": "calc(13/1920*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12*1px)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12/390*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12/640*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12/1024*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12/1440*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(12/1920*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15*1px)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15/390*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15/640*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15/1024*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15/1440*100vw)"
+      },
+      {
+        "count": 8,
+        "value": "calc(15/1920*100vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 15,
+        "value": ".025em (--t-body-2-letter-spacing)"
+      },
+      {
+        "count": 11,
+        "value": ".03em (--t-body-1-letter-spacing)"
+      },
+      {
+        "count": 8,
+        "value": ".11em (--t-overline-1-letter-spacing)"
+      },
+      {
+        "count": 8,
+        "value": "0 (--t-headline-1-letter-spacing)"
+      },
+      {
+        "count": 6,
+        "value": "-.02em (--t-headline-4-letter-spacing)"
+      },
+      {
+        "count": 5,
+        "value": "-.015em (--t-headline-3-letter-spacing)"
+      },
+      {
+        "count": 5,
+        "value": "-.01em (--t-headline-2-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "-.02em (--t-headline-6-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": ".08em (--t-overline-2-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": ".06em (--t-caption-2-letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "calc(calc(8*2.5)*1px)"
+      },
+      {
+        "count": 15,
+        "value": "calc(calc(8*3)*1px)"
+      },
+      {
+        "count": 15,
+        "value": "calc(calc(8*3)/16)"
+      },
+      {
+        "count": 12,
+        "value": "calc(calc(8*2)*1px)"
+      },
+      {
+        "count": 11,
+        "value": "calc(calc(8*2.5)/13)"
+      },
+      {
+        "count": 8,
+        "value": "calc(calc(8*2)/12)"
+      },
+      {
+        "count": 8,
+        "value": "calc(calc(8*2.5)/15)"
+      },
+      {
+        "count": 7,
+        "value": "calc(calc(8*3.75)*1px)"
+      },
+      {
+        "count": 6,
+        "value": "calc(calc(8*4.375)*1px)"
+      },
+      {
+        "count": 6,
+        "value": "calc(calc(8*4.375)/31)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 84,
+        "value": "\"liga\" on"
+      },
+      {
+        "count": 49,
+        "value": "\"ss12\" off,\"liga\" on"
+      },
+      {
+        "count": 35,
+        "value": "\"ss12\" on,\"liga\" on"
+      },
+      {
+        "count": 1,
+        "value": "\"ss12\" on,\"liga\" on,\"tnum\" on,\"lnum\" on"
+      }
+    ],
+    "uppercase_rules": 13,
+    "variable_font_axes": [
+      {
+        "count": 15,
+        "value": "\"wght\" var(--t-body-2-weight),\"wdth\" var(--t-body-2-width)"
+      },
+      {
+        "count": 11,
+        "value": "\"wght\" var(--t-body-1-weight),\"wdth\" var(--t-body-1-width)"
+      },
+      {
+        "count": 8,
+        "value": "\"wght\" var(--t-overline-1-weight),\"wdth\" var(--t-overline-1-width)"
+      },
+      {
+        "count": 8,
+        "value": "\"wght\" var(--t-headline-1-weight),\"wdth\" var(--t-headline-1-width)"
+      },
+      {
+        "count": 7,
+        "value": "\"wght\" 10,\"wdth\" 50"
+      },
+      {
+        "count": 6,
+        "value": "\"wght\" var(--t-headline-4-weight),\"wdth\" var(--t-headline-4-width)"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" var(--t-headline-3-weight),\"wdth\" var(--t-headline-3-width)"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" var(--t-headline-2-weight),\"wdth\" var(--t-headline-2-width)"
+      }
+    ]
+  },
+  "url": "https://www.instrument.com/"
+}

@@ -1,6 +1,6 @@
-# Site of the Day (6331)
+# Site of the Day (6332)
 
-- [2026](2026.md): 337 sites
+- [2026](2026.md): 338 sites
 - [2025](2025.md): 364 sites
 - [2024](2024.md): 366 sites
 - [2023](2023.md): 366 sites

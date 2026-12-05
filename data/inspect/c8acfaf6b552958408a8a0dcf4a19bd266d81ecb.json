@@ -1,0 +1,662 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_color---neutral--black": "#000",
+      "--_color---neutral--dark-gray": "#272727",
+      "--_color---neutral--light-gray": "#f5f5f5",
+      "--_color---neutral--mid-gray-2": "#818181",
+      "--_color---primary--mint": "#50debf",
+      "--_color---primary--teal": "#3fc9cb",
+      "--base-color-brand--15-white": "#ffffff26",
+      "--base-color-brand--40-teal": "#3fc9cb66",
+      "--base-color-brand--40-white": "#fff6",
+      "--base-color-brand--65-black": "#000000a6",
+      "--base-color-brand--75-white": "#ffffffd9",
+      "--base-color-brand--gray": "#818181",
+      "--base-color-brand--mint": "#50debf",
+      "--base-color-brand--teal": "#3fc9cb",
+      "--base-color-brand--transparent": "#fff0",
+      "--base-color-neutral--black": "#000",
+      "--base-color-neutral--neutral-darker": "#222",
+      "--base-color-neutral--neutral-lightest": "#eee",
+      "--base-color-neutral--white": "#fff",
+      "--base-color-system--error-red": "#f8e4e4",
+      "--base-color-system--error-red-dark": "#3b0b0b",
+      "--base-color-system--success-green": "#cef5ca",
+      "--base-color-system--success-green-dark": "#114e0b",
+      "--base-color-system--warning-yellow": "#fcf8d8",
+      "--base-color-system--warning-yellow-dark": "#5e5515",
+      "--preloader-gray": "#373737"
+    },
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#50debf"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#fff6"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#3fc9cb"
+      },
+      {
+        "count": 3,
+        "value": "#818181"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:50:51.082Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "530/376"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 34,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--_layout---spacing--margin-md": "2rem",
+      "--_layout---spacing--margin-sm": "1rem",
+      "--_layout---spacing--margin-xs": ".5rem",
+      "--_old-components---card--border-radius": "1.25rem",
+      "--_typography---eyebrow--bottom-margin": ".75em",
+      "--_typography---h1--bottom-margin": ".2em",
+      "--_typography---h1--font-size": "clamp(var(--_typography---h1--font-size-min-rem)*1rem,((var(--_typography---h1--font-size-min-rem) - ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h1--font-size-max-rem)*1rem)",
+      "--_typography---h2--bottom-margin": ".2em",
+      "--_typography---h2--font-size": "clamp(var(--_typography---h2--font-size-min-rem)*1rem,((var(--_typography---h2--font-size-min-rem) - ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h2--font-size-max-rem)*1rem)",
+      "--_typography---h3--bottom-margin": ".3em",
+      "--_typography---h3--font-size": "clamp(var(--_typography---h3--font-size-min-rem)*1rem,((var(--_typography---h3--font-size-min-rem) - ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h3--font-size-max-rem)*1rem)",
+      "--_typography---h3--letter-spacing": "0em",
+      "--_typography---h4--bottom-margin": ".4em",
+      "--_typography---h4--font-size": "clamp(var(--_typography---h4--font-size-min-rem)*1rem,((var(--_typography---h4--font-size-min-rem) - ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h4--font-size-max-rem)*1rem)",
+      "--_typography---h4--letter-spacing": "0em",
+      "--_typography---h5--bottom-margin": ".5em",
+      "--_typography---h5--font-size": "clamp(var(--_typography---h5--font-size-min-rem)*1rem,((var(--_typography---h5--font-size-min-rem) - ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h5--font-size-max-rem)*1rem)",
+      "--_typography---h5--letter-spacing": "0em",
+      "--_typography---h6--bottom-margin": ".6em",
+      "--_typography---h6--font-size": "clamp(var(--_typography---h6--font-size-min-rem)*1rem,((var(--_typography---h6--font-size-min-rem) - ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h6--font-size-max-rem)*1rem)",
+      "--_typography---h6--letter-spacing": "0em",
+      "--_typography---paragraph-body--bottom-margin": "1em",
+      "--_typography---paragraph-body--font-size": "clamp(var(--_typography---paragraph-body--font-size-min-rem)*1rem,((var(--_typography---paragraph-body--font-size-min-rem) - ((var(--_typography---paragraph-body--font-size-max-rem) - var(--_typography---paragraph-body--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---paragraph-body--font-size-max-rem) - var(--_typography---paragraph-body--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---paragraph-body--font-size-max-rem)*1rem)",
+      "--_typography---paragraph-body--letter-spacing": "0em",
+      "--_typography---paragraph-sm--bottom-margin": "1em",
+      "--_typography---paragraph-sm--font-size": "clamp(var(--_typography---paragraph-sm--font-size-min-rem)*1rem,((var(--_typography---paragraph-sm--font-size-min-rem) - ((var(--_typography---paragraph-sm--font-size-max-rem) - var(--_typography---paragraph-sm--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---paragraph-sm--font-size-max-rem) - var(--_typography---paragraph-sm--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---paragraph-sm--font-size-max-rem)*1rem)",
+      "--_typography---paragraph-sm--letter-spacing": "0em",
+      "--_typography---paragraph-xl--bottom-margin": "1em",
+      "--_typography---paragraph-xl--font-size": "clamp(var(--_typography---paragraph-xl--font-size-min-rem)*1rem,((var(--_typography---paragraph-xl--font-size-min-rem) - ((var(--_typography---paragraph-xl--font-size-max-rem) - var(--_typography---paragraph-xl--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---paragraph-xl--font-size-max-rem) - var(--_typography---paragraph-xl--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---paragraph-xl--font-size-max-rem)*1rem)",
+      "--_typography---paragraph-xl--letter-spacing": "0em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 21,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 2
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "filter": 1,
+      "mask": 1,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 16,
+    "view_transitions": true
+  },
+  "notes": [
+    "Awwwards lists http://www.clearmotion.com (plain http); inspected https://www.clearmotion.com instead.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 93823,
+    "css_files": 4,
+    "inline_css_bytes": 4715,
+    "js_bytes": 288642,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "ClearMotion – The Future of Automotive Motion Technology",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Albert Sans"
+      },
+      {
+        "count": 3,
+        "value": "Fa Brands 400"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Fa V 4 Compatibility"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 8,
+      "viewport_units": 8
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Brands 400",
+        "files": [
+          "67fe6ed9d84e8fc6a8f63a7c_fa-brands-400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa V 4 Compatibility",
+        "files": [
+          "6859b4e3ed62b2e503866610_fa-v4compatibility.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Awesome",
+        "files": [
+          "6859b4e3ece0d76ebf662ea9_fa-regular-400.woff2",
+          "6859b4e306d3baf9d0dd17d1_fa-solid-900.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Albert Sans",
+        "files": [
+          "67e5863d0dd9d72ba8388c47_AlbertSans-Thin.ttf",
+          "67e5865da66d3b6d57b4792e_AlbertSans-ExtraLight.ttf",
+          "67e5865d8bbb39a88f0c5541_AlbertSans-Light.ttf",
+          "67e5868834b5eb8dba0a12c9_AlbertSans-ThinItalic.ttf",
+          "67e58688ade734612ece98d1_AlbertSans-ExtraLightItalic.ttf",
+          "67e58688e8231d5b41584ff8_AlbertSans-LightItalic.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "700",
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.25rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "6cqi"
+      },
+      {
+        "count": 2,
+        "value": "2.25rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1*1rem,((1 - ((1 - 1)/(72 - 20)*20))*1rem + ((1 - 1)/(72 - 20))*100vw),1*1rem) (--_typography---paragraph-body--font-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 14,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "700"
+      },
+      {
+        "count": 7,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "200"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---paragraph-body--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-.02em (--_typography---h1--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-.02em (--_typography---h2--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h3--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h4--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h5--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--_typography---h6--letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.clearmotion.com/"
+}

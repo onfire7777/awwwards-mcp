@@ -1,0 +1,593 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-btn": "#0000",
+      "--bg-btn-hovered": "#00000008",
+      "--bg-btn-super": "#bfbfbf",
+      "--bg-btn-super-hovered": "#b1b1b1",
+      "--bg-dark": "#1e1e1e",
+      "--bg-dark-grey": "#8c8c8c",
+      "--bg-default": "#fff",
+      "--bg-error": "#fbeff1",
+      "--bg-input": "#f6f6f6",
+      "--bg-input-disabled": "#f8f8f8",
+      "--bg-input-focused": "#fafafa",
+      "--bg-input-group-addon": "#f6f6f6",
+      "--bg-modal-backdrop": "#f2f2f2de",
+      "--bg-pagination-active": "#111",
+      "--bg-pulse": "#e8e8e8",
+      "--bg-secondary": "#ededed",
+      "--bg-section-fond": "#f7f7f7",
+      "--bg-selection": "#edeae3",
+      "--bg-tertiary": "#f7f7f7",
+      "--bg-warm-grey": "#f1f1ef",
+      "--sw-background-color": "#fff",
+      "--sw-border-color": "#798490",
+      "--sw-color-brand-primary": "#0042a0",
+      "--sw-color-brand-secondary": "#474a57",
+      "--sw-color-buy-button": "#0042a0",
+      "--sw-color-buy-button-text": "#fff",
+      "--sw-color-danger": "#c20017",
+      "--sw-color-info": "#005b99",
+      "--sw-color-price": "#2b3136",
+      "--sw-color-success": "#007e4e",
+      "--sw-color-warning": "#974200",
+      "--sw-headline-color": "#2b3136",
+      "--sw-text-color": "#2b3136",
+      "--text-danger": "#e72645",
+      "--text-default": "#111",
+      "--text-error": "#e72645",
+      "--text-inverted": "#fff",
+      "--text-saved": "#0d7932",
+      "--text-secondary": "#6e6e6e",
+      "--text-success": "#0d7932"
+    },
+    "top_colors": [
+      {
+        "count": 74,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#111"
+      },
+      {
+        "count": 7,
+        "value": "#0000001a"
+      },
+      {
+        "count": 5,
+        "value": "#f6f6f6"
+      },
+      {
+        "count": 5,
+        "value": "#ededed"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 5,
+        "value": "#0000000d"
+      },
+      {
+        "count": 4,
+        "value": "#cecece"
+      },
+      {
+        "count": 4,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 3,
+        "value": "#2b3136"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff4d"
+      },
+      {
+        "count": 3,
+        "value": "#d4e2e2"
+      },
+      {
+        "count": 3,
+        "value": "#d0021b"
+      },
+      {
+        "count": 3,
+        "value": "#e72645"
+      },
+      {
+        "count": 2,
+        "value": "#0042a0"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:48:51.256Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--asset-ratio,1.777)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 380,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 114,
+        "value": "min-width:37.5em"
+      },
+      {
+        "count": 86,
+        "value": "max-width:63.95em"
+      },
+      {
+        "count": 13,
+        "value": "max-width:37.45em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:500px"
+      }
+    ],
+    "container_queries": 1,
+    "flex_rules": 156,
+    "grid_rules": 55,
+    "spacing_tokens": {
+      "--_lightbox-icon-size": "1.6rem",
+      "--apple-pay-button-border-radius": "5px",
+      "--apple-pay-button-padding": "5px 0px",
+      "--flow-space": "0!important",
+      "--focus-radius": ".1rem",
+      "--focus-size": ".1rem",
+      "--form-column-gap": ".5rem",
+      "--form-group-column-gap": ".5rem",
+      "--form-group-gap": ".35rem",
+      "--icon-size": "1.25em",
+      "--radius-md": "3px",
+      "--radius-sm": "1px",
+      "--size-100": ".25rem",
+      "--size-1000": "5rem",
+      "--size-1100": "7.5rem",
+      "--size-1200": "10rem",
+      "--size-1300": "12.5rem",
+      "--size-200": ".5rem",
+      "--size-300": ".75rem",
+      "--size-400": "1rem",
+      "--size-50": ".125rem",
+      "--size-500": "1.25rem",
+      "--size-600": "1.5rem",
+      "--size-700": "2rem",
+      "--size-800": "2.5rem",
+      "--size-900": "3.5rem",
+      "--swiper-pagination-bullet-horizontal-gap": "max(10px, .35rem)",
+      "--swiper-pagination-bullet-size": ".35rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-border-opacity:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in main-in4eze4c.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 13,
+    "images": 37,
+    "lottie_or_rive": false,
+    "svg_inline": 18,
+    "video": 0
+  },
+  "motion": {
+    "animations": 26,
+    "durations": [
+      {
+        "count": 74,
+        "value": ".25s"
+      },
+      {
+        "count": 44,
+        "value": ".5s"
+      },
+      {
+        "count": 22,
+        "value": ".2s"
+      },
+      {
+        "count": 21,
+        "value": ".125s"
+      },
+      {
+        "count": 17,
+        "value": "1s"
+      },
+      {
+        "count": 17,
+        "value": ".3s"
+      },
+      {
+        "count": 13,
+        "value": ".4s"
+      },
+      {
+        "count": 11,
+        "value": ".15s"
+      },
+      {
+        "count": 8,
+        "value": ".8s"
+      },
+      {
+        "count": 6,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {
+      "--trans-func-bounce": "cubic-bezier(.88,1.11,.57,1.57)",
+      "--trans-func-default": "cubic-bezier(.1,.6,.4,1)",
+      "--trans-func-ease-out": "cubic-bezier(.1,.9,.3,1)"
+    },
+    "easings": [
+      {
+        "count": 141,
+        "value": "cubic-bezier(.1,.6,.4,1)"
+      },
+      {
+        "count": 38,
+        "value": "cubic-bezier(.1,.9,.3,1)"
+      },
+      {
+        "count": 19,
+        "value": "ease-out"
+      },
+      {
+        "count": 15,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.11,.51,.52,.92)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.55,1.61,.59,.74)"
+      }
+    ],
+    "effects": {
+      "clip_path": 12,
+      "css_has_selector": 141,
+      "filter": 5,
+      "mask": 67,
+      "transform_3d": 10,
+      "will_change": 6
+    },
+    "keyframes": [
+      "reveal",
+      "modal-in",
+      "zoom",
+      "pulse",
+      "btn-pulse",
+      "btn-pulse-desktop",
+      "parallax",
+      "head-banner-marquee",
+      "rotateMinutes",
+      "rotateHours",
+      "showSpinner"
+    ],
+    "reduced_motion_rules": 18,
+    "transitions": 146,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 391 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "27 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 7,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "CSS scroll-driven animations (7 animation-timeline / view-timeline uses)",
+      "18 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 18
+  },
+  "sources": {
+    "css_bytes": 408774,
+    "css_files": 1,
+    "inline_css_bytes": 1130,
+    "js_bytes": 400427,
+    "js_files": 10,
+    "skipped": [
+      "https://cloud.typography.com/6510852/652904/css/fonts.css (cloud.typography.com refused the request (HTTP 403). It may block automated clie)",
+      "https://nomos-glashuette.com/dist/assets/spare-parts-i8p1nekc.js",
+      "https://nomos-glashuette.com/dist/assets/RetailerSearch-jq33y8d4.js",
+      "https://nomos-glashuette.com/dist/assets/RetailerMap-hvcaje7l.js",
+      "https://nomos-glashuette.com/dist/assets/account-n93n9p97.js",
+      "https://nomos-glashuette.com/dist/assets/address-manager-ba9zb3am.js",
+      "https://nomos-glashuette.com/dist/assets/cart-ka4tfqmn.js",
+      "https://nomos-glashuette.com/dist/assets/splitit-lqyitzml.js",
+      "https://nomos-glashuette.com/dist/assets/sticky-oberserver-b6l4xtgz.js",
+      "https://nomos-glashuette.com/dist/assets/anchor-links-ehee0cyy.js"
+    ]
+  },
+  "title": "Official NOMOS Glashütte Website | Luxury Watches Made in Germany",
+  "typography": {
+    "families_used": [
+      {
+        "count": 100,
+        "value": "Gotham A"
+      },
+      {
+        "count": 41,
+        "value": "Gotham Narrow A"
+      },
+      {
+        "count": 12,
+        "value": "Gotham Narrow Tabular A"
+      },
+      {
+        "count": 3,
+        "value": "interstate_gravur_v01regular"
+      },
+      {
+        "count": 3,
+        "value": "Gotham Narrow Engraving A"
+      },
+      {
+        "count": 2,
+        "value": "franklin-gothic-urw"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "interstate_gravur_v01regular",
+        "files": [
+          "interstategravurv01-regular-webfont.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Hoefler&Co Cloud.typography"
+    ],
+    "font_sizes": [
+      {
+        "count": 97,
+        "value": ".85rem"
+      },
+      {
+        "count": 78,
+        "value": "1rem"
+      },
+      {
+        "count": 64,
+        "value": "1.3rem"
+      },
+      {
+        "count": 34,
+        "value": "1.7rem"
+      },
+      {
+        "count": 26,
+        "value": ".75rem"
+      },
+      {
+        "count": 14,
+        "value": "inherit"
+      },
+      {
+        "count": 12,
+        "value": "2.6rem"
+      },
+      {
+        "count": 11,
+        "value": "2.1rem"
+      },
+      {
+        "count": 4,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "3.6rem"
+      },
+      {
+        "count": 3,
+        "value": "4.8rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "calc(.9rem + .5vw)"
+      },
+      {
+        "count": 1,
+        "value": "min((.9rem + .5vw) * 1, 1.25rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": ".4em"
+      },
+      {
+        "count": 1,
+        "value": ".6em"
+      },
+      {
+        "count": 1,
+        "value": ".7em"
+      },
+      {
+        "count": 1,
+        "value": ".9rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "400"
+      },
+      {
+        "count": 16,
+        "value": "300"
+      },
+      {
+        "count": 13,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 49,
+        "value": ".03em"
+      },
+      {
+        "count": 31,
+        "value": ".08em"
+      },
+      {
+        "count": 16,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "1.4"
+      },
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "1.58667"
+      },
+      {
+        "count": 1,
+        "value": "1.64706"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 49,
+    "variable_font_axes": []
+  },
+  "url": "https://nomos-glashuette.com/"
+}
