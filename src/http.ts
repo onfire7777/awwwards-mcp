@@ -18,6 +18,7 @@ import {
   OTHER_INTERVAL_MS,
   REQUEST_TIMEOUT_MS,
   ROBOTS_TOKEN,
+  ROLE,
   TTL,
   USER_AGENT
 } from "./constants.js";
@@ -66,6 +67,31 @@ interface CacheMeta {
 const HTTP_DIR = path.join(DATA_DIR, "http");
 const STATE_FILE = path.join(DATA_DIR, "state.json");
 
+/**
+ * state.json is shared by the MCP server and the crawl CLI: each role owns its own budget key, the
+ * 429/503 pause and the last request time per host apply to both. Writes re-read the file, change only
+ * this process's parts and replace the file atomically, so the two processes do not erase each other.
+ */
+interface SharedState {
+  budgets?: Partial<Record<"server" | "crawl", number[]>>;
+  pausedUntil?: number;
+  lastRequest?: Record<string, number>;
+}
+function readState(): SharedState {
+  try {
+    return JSON.parse(fs.readFileSync(STATE_FILE, "utf8")) as SharedState;
+  } catch {
+    return {};
+  }
+}
+function updateState(change: (state: SharedState) => void) {
+  const state = readState();
+  change(state);
+  const tmp = `${STATE_FILE}.${process.pid}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify({ budgets: state.budgets, pausedUntil: state.pausedUntil, lastRequest: state.lastRequest }));
+  fs.renameSync(tmp, STATE_FILE);
+}
+
 const sleep = (ms: number, signal?: AbortSignal) =>
   new Promise<void>((resolve, reject) => {
     if (signal?.aborted) return reject(signal.reason);
@@ -92,19 +118,16 @@ export class PoliteFetcher {
 
   constructor() {
     fs.mkdirSync(HTTP_DIR, { recursive: true });
-    try {
-      const state = JSON.parse(fs.readFileSync(STATE_FILE, "utf8")) as { awwwardsRequests?: number[]; pausedUntil?: number };
-      this.awwwardsRequests = state.awwwardsRequests ?? [];
-      this.pausedUntil = state.pausedUntil ?? 0;
-    } catch {
-      // first run
-    }
+    const state = readState();
+    this.awwwardsRequests = state.budgets?.[ROLE] ?? [];
+    this.pausedUntil = state.pausedUntil ?? 0;
   }
 
   status() {
     this.trimBudget();
     return {
       user_agent: USER_AGENT,
+      budget_role: ROLE,
       robots_txt: IGNORE_ROBOTS ? "ignored (AWWWARDS_MCP_IGNORE_ROBOTS=1)" : "honoured",
       data_dir: DATA_DIR,
       min_interval_ms: AWWWARDS_INTERVAL_MS,
@@ -159,7 +182,8 @@ export class PoliteFetcher {
 
       try {
         if (isAwwwards) this.spendBudget(href);
-        const wait = (this.lastRequest.get(url.host) ?? 0) + gap - Date.now();
+        const last = Math.max(this.lastRequest.get(url.host) ?? 0, readState().lastRequest?.[url.host] ?? 0);
+        const wait = last + gap - Date.now();
         if (wait > 0) await sleep(wait, options.signal);
         const headers: Record<string, string> = {
           "User-Agent": USER_AGENT,
@@ -173,6 +197,10 @@ export class PoliteFetcher {
         if (options.signal) signals.push(options.signal);
         const response = await fetch(href, { headers, redirect: "follow", signal: AbortSignal.any(signals) });
         this.lastRequest.set(url.host, Date.now());
+        updateState(state => {
+          const all = { ...state.lastRequest, [url.host]: Date.now() };
+          state.lastRequest = Object.fromEntries(Object.entries(all).filter(([, at]) => at > Date.now() - 3_600_000));
+        });
 
         if (response.status === 304 && meta) {
           this.writeMeta({ ...meta, fetchedAt: Date.now() });
@@ -219,7 +247,9 @@ export class PoliteFetcher {
       const pauseMs = (Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : 600) * 1000;
       if (isAwwwards) {
         this.pausedUntil = Date.now() + pauseMs;
-        this.saveState();
+        updateState(state => {
+          state.pausedUntil = Math.max(state.pausedUntil ?? 0, this.pausedUntil);
+        });
       }
       return new FetchError(
         `${url.hostname} asked us to slow down (HTTP ${status}). ${isAwwwards ? `Requests to awwwards.com are paused for ${Math.round(pauseMs / 60000)} min; ` : ""}use awwwards_search_index on cached data meanwhile.`,
@@ -263,6 +293,7 @@ export class PoliteFetcher {
   }
 
   private spendBudget(href: string) {
+    this.pausedUntil = Math.max(this.pausedUntil, readState().pausedUntil ?? 0); // a pause set by the other process counts too
     if (Date.now() < this.pausedUntil) {
       throw new FetchError(`Requests to awwwards.com are paused until ${new Date(this.pausedUntil).toISOString()} because the site asked us to slow down. Use awwwards_search_index on cached data meanwhile.`, 429, "paused");
     }
@@ -276,11 +307,9 @@ export class PoliteFetcher {
       );
     }
     this.awwwardsRequests.push(Date.now());
-    this.saveState();
-  }
-
-  private saveState() {
-    fs.writeFileSync(STATE_FILE, JSON.stringify({ awwwardsRequests: this.awwwardsRequests, pausedUntil: this.pausedUntil }));
+    updateState(state => {
+      state.budgets = { ...state.budgets, [ROLE]: this.awwwardsRequests };
+    });
   }
 
   private file(href: string, ext: "json" | "gz") {

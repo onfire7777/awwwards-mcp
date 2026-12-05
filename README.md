@@ -59,10 +59,14 @@ npm i playwright && npx playwright install chromium
 
 - **robots.txt first.** Every URL is checked against the host's robots.txt (awwwards.com and every awarded site), unless the operator sets the switch below.
 - **Slow.** One request at a time per host, 3 seconds apart on awwwards.com, 1 second on other hosts.
-- **Budgeted.** At most 120 uncached requests to awwwards.com per rolling hour (the crawl CLI raises this to 1100 for itself; the 3 s gap still caps it at 1200).
+- **Budgeted.** At most 120 uncached requests to awwwards.com per rolling hour for the MCP server. The crawl CLI
+  has its own separate budget (1100 by default), so a running crawl never uses up the server's. Both share
+  `~/.awwwards-mcp/state.json`: the 3 s gap per host and any 429/503 pause apply to both processes.
 - **Cached.** Pages are stored gzipped under `~/.awwwards-mcp/http` and reused: listings 6 h, sites and
   elements 30 days, filters 7 days, inspections 7 days. Expired pages are revalidated with ETag / Last-Modified.
 - **Incremental.** Parsed sites accumulate in `~/.awwwards-mcp/sites`; `awwwards_search_index` reads only that.
+- **https only.** An awarded site that Awwwards lists with `http://` is inspected at the `https://` form of the
+  same URL, with a note in the report; if that fails, the error names both URLs. Plain http is never fetched.
 - **Backs off.** HTTP 429/503 pauses awwwards.com requests (Retry-After, else 10 minutes). Bot challenges are never bypassed.
 - **Honest.** The User-Agent is `awwwards-mcp/<version> (personal design research; honors robots.txt)`, or
   `... robots.txt ignored by operator choice` when the switch is on. It never pretends to be a browser.
@@ -179,7 +183,7 @@ Not covered in this version: the agency directory, profiles, jury pages, blog, a
 ## Development
 
 ```bash
-npm run build && npm test   # 10 end-to-end tests against a local mock of awwwards.com; no real host is contacted
+npm run build && npm test   # 11 end-to-end tests against a local mock of awwwards.com; no real host is contacted
 ```
 
 `src/parse.ts` uses only standard DOM calls, so its functions can also be pasted into a browser console

@@ -34,6 +34,7 @@ if (!(maxRequests > 0)) fail("--max-requests needs a positive number.");
 
 // The crawler may use most of the hour; the 3 s gap still caps it at 1200 requests an hour.
 process.env.AWWWARDS_MCP_HOURLY_BUDGET ??= "1100";
+process.env.AWWWARDS_MCP_ROLE = "crawl"; // its own hourly budget, separate from the MCP server's
 const { BASE, DATA_DIR, IGNORE_ROBOTS, TTL } = await import("../dist/constants.js");
 const { FetchError } = await import("../dist/http.js");
 const { parseFilters } = await import("../dist/parse.js");

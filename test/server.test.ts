@@ -32,6 +32,8 @@ const mock = http.createServer((req, res) => {
     "/websites/sites_of_the_day/": () => send(fx.listingPage(Number(url.searchParams.get("page") ?? 1))),
     "/sites/garcy-studio": () => send(fx.sitePage),
     "/sites/casa-momo": () => send(fx.sitePage.replaceAll("Garcy Studio", "Casa Momo")),
+    // .invalid never resolves (RFC 2606), so the https attempt fails without reaching a real host.
+    "/sites/http-only": () => send(fx.sitePage.replace('class="toolbar-bts__item" href="LIVE_ORIGIN/"', 'class="toolbar-bts__item" href="http://http-only.invalid/"')),
     "/inspiration/k-studio-search": () => send(fx.elementPage),
     "/collections/": () => send(fx.collectionsPage),
     "/awwwards/collections/free-fonts/": () => send(fx.collectionPage),
@@ -66,6 +68,9 @@ before(async () => {
   await new Promise<void>(resolve => mock.listen(0, "127.0.0.1", resolve));
   origin = `http://127.0.0.1:${(mock.address() as { port: number }).port}`;
   await client.connect(new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: env(dataDir) }));
+  // The crawl CLI has spent 500 requests this hour; the server's own budget (120) must not count them.
+  const now = Date.now();
+  fs.writeFileSync(path.join(optInDir, "state.json"), JSON.stringify({ budgets: { crawl: Array.from({ length: 500 }, (_, i) => now - i * 1000) } }));
   await optIn.connect(new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: env(optInDir, { AWWWARDS_MCP_IGNORE_ROBOTS: "1" }) }));
 });
 
@@ -193,6 +198,14 @@ test("inspect reads typography, motion, scroll craft and libraries from the live
   assert.deepEqual(indexed.data.sites.map((s: any) => s.slug), ["garcy-studio"]);
 });
 
+test("an http live URL is inspected over https, never plain http", async () => {
+  const before = hits.length;
+  const result = await call("awwwards_inspect_site", { site: "http-only" });
+  assert.equal(result.isError, true);
+  assert.match(result.text, /http:\/\/http-only\.invalid\/ is listed with plain http, .* its https form https:\/\/http-only\.invalid\/ failed/);
+  assert.deepEqual(hits.slice(before), ["/sites/http-only"]);
+});
+
 test("robots.txt, bad input and unknown slugs come back as readable tool errors", async () => {
   const blocked = await call("awwwards_inspect_site", { site: `${origin}/live/private/page` });
   assert.equal(blocked.isError, true);
@@ -203,7 +216,7 @@ test("robots.txt, bad input and unknown slugs come back as readable tool errors"
   const invalid = await call("awwwards_list_sites", { filter: "a/b" });
   assert.equal(invalid.isError, true);
   const status = await call("awwwards_crawl_status");
-  assert.ok(status.data.requests_last_hour > 5 && status.data.index.with_details === 2);
+  assert.ok(status.data.requests_last_hour > 5 && status.data.index.with_details === 3);
   assert.equal(status.data.robots_txt, "honoured");
   assert.match(status.data.user_agent, /honors robots\.txt/);
 });
@@ -226,6 +239,16 @@ test("element listings are refused under robots.txt unless the operator opts in"
   const page2 = await call("awwwards_list_elements", { category: "menu", page: 2 }, optIn);
   assert.match(page2.text, /Side menu[\s\S]*End of listing/);
   const status = await call("awwwards_crawl_status", {}, optIn);
+  assert.equal(status.data.budget_role, "server");
+  assert.ok(status.data.requests_last_hour < 10, "the crawl's 500 requests are on its own budget");
+  const shared = JSON.parse(fs.readFileSync(path.join(optInDir, "state.json"), "utf8"));
+  assert.equal(shared.budgets.crawl.length, 500, "the server rewrote only its own budget key");
+  assert.ok(shared.budgets.server.length > 0 && shared.lastRequest["127.0.0.1:" + new URL(origin).port] > 0);
+  // A 429 pause recorded by the other process stops this one too.
+  fs.writeFileSync(path.join(optInDir, "state.json"), JSON.stringify({ ...shared, pausedUntil: Date.now() + 600_000 }));
+  const paused = await call("awwwards_list_elements", { category: "menu", page: 3 }, optIn);
+  assert.equal(paused.isError, true);
+  assert.match(paused.text, /paused until/);
   assert.match(status.data.robots_txt, /ignored/);
   assert.match(status.data.user_agent, /robots\.txt ignored by operator choice/);
 });
@@ -240,6 +263,8 @@ test("crawl CLI walks listings and details, stops at --max-requests, and resumes
   assert.match(first.stdout, /Reached --max-requests 3/);
   const state = JSON.parse(fs.readFileSync(path.join(crawlDir, "crawl-state.json"), "utf8"));
   assert.deepEqual(state.listings.sites_of_the_day, { next_page: 3, done: true, sites: 3 });
+  const budgets = JSON.parse(fs.readFileSync(path.join(crawlDir, "state.json"), "utf8")).budgets;
+  assert.deepEqual(Object.keys(budgets), ["crawl"], "the CLI spends its own budget, not the server's");
   const second = await crawl("--elements");
   assert.match(second.stdout, /details: 3 sites to fetch/);
   assert.match(second.stdout, /details garcy-studio: 7\.31 dev 7\.32 2 elements/);

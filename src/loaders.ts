@@ -6,8 +6,8 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { parseHTML } from "linkedom";
-import { BASE, DATA_DIR, TTL } from "./constants.js";
-import { FetchError, PoliteFetcher } from "./http.js";
+import { ALLOW_LOCAL, BASE, DATA_DIR, TTL } from "./constants.js";
+import { FetchError, isPrivateHost, PoliteFetcher } from "./http.js";
 import { inspectSite, type InspectReport } from "./inspect.js";
 import { parseCards, parseElementCategories, parseSite } from "./parse.js";
 import { Store } from "./store.js";
@@ -79,13 +79,25 @@ export async function inspectAndStore(site: string, options: { render: boolean; 
     if (!detail.live_url) throw new FetchError(`Awwwards lists no live URL for '${slug}'. Pass the site's https URL directly.`);
     url = detail.live_url;
   }
+  // Plain http is never fetched: try the https form of the same URL and say so.
+  let upgraded: string | undefined;
+  if (/^http:\/\//i.test(url) && !(ALLOW_LOCAL && isPrivateHost(new URL(url).hostname))) {
+    upgraded = url;
+    url = `https://${url.slice("http://".length)}`;
+  }
   const cacheFile = path.join(INSPECT_DIR, `${createHash("sha1").update(`${url}|${options.render}|${options.maxCssFiles}|${options.maxJsFiles}`).digest("hex")}.json`);
   let report: InspectReport | undefined;
   if (!options.refresh && fs.existsSync(cacheFile) && Date.now() - fs.statSync(cacheFile).mtimeMs < TTL.inspect) {
     report = JSON.parse(fs.readFileSync(cacheFile, "utf8")) as InspectReport;
   }
   if (!report) {
-    report = await inspectSite(url, fetcher, options);
+    try {
+      report = await inspectSite(url, fetcher, options);
+    } catch (error) {
+      if (!upgraded || options.signal?.aborted) throw error;
+      throw new FetchError(`${upgraded} is listed with plain http, which this server does not fetch, and its https form ${url} failed: ${error instanceof Error ? error.message : String(error)}`);
+    }
+    if (upgraded) report.notes.unshift(`Awwwards lists ${upgraded} (plain http); inspected ${url} instead.`);
     fs.writeFileSync(cacheFile, JSON.stringify(report));
   }
   if (slug) {
