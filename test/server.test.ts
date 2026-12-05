@@ -1,0 +1,249 @@
+/**
+ * End-to-end check of the built server against a local mock of awwwards.com and of an awarded site.
+ * Run with: npm run build && npm test
+ */
+import { strict as assert } from "node:assert";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import fs from "node:fs";
+import http from "node:http";
+import os from "node:os";
+import path from "node:path";
+import { after, before, test } from "node:test";
+import { Client } from "@modelcontextprotocol/client";
+import { getDefaultEnvironment, StdioClientTransport } from "@modelcontextprotocol/client/stdio";
+import * as fx from "./fixtures.js";
+
+let origin = "";
+let hits: string[] = [];
+const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-mcp-test-"));
+const client = new Client({ name: "test", version: "1.0.0" });
+
+const mock = http.createServer((req, res) => {
+  const url = new URL(req.url ?? "/", origin);
+  hits.push(url.pathname + url.search);
+  const send = (body: string, type = "text/html") => {
+    res.writeHead(200, { "content-type": type });
+    res.end(body.replaceAll("LIVE_ORIGIN", origin + "/live"));
+  };
+  const routes: Record<string, () => void> = {
+    "/robots.txt": () => send("User-agent: *\nDisallow: /elements/*\nDisallow: /websites/?\nDisallow: /live/private/\n", "text/plain"),
+    "/websites/": () => send(fx.listingPage(1)),
+    "/websites/sites_of_the_day/": () => send(fx.listingPage(Number(url.searchParams.get("page") ?? 1))),
+    "/sites/garcy-studio": () => send(fx.sitePage),
+    "/sites/casa-momo": () => send(fx.sitePage.replaceAll("Garcy Studio", "Casa Momo")),
+    "/inspiration/k-studio-search": () => send(fx.elementPage),
+    "/collections/": () => send(fx.collectionsPage),
+    "/awwwards/collections/free-fonts/": () => send(fx.collectionPage),
+    "/live/": () => send(fx.livePage.replaceAll('"/assets/', '"/live/assets/')),
+    "/live/assets/main.css": () => send(fx.liveCss, "text/css"),
+    "/live/assets/app.js": () => send(fx.liveJs, "text/javascript"),
+    "/live/assets/chunk.js": () => send(fx.chunkJs, "text/javascript"),
+    "/live/assets/gsap.js": () => send(fx.gsapJs, "text/javascript"),
+    "/live/assets/lazy.js": () => send(fx.lazyJs, "text/javascript"),
+    "/elements/menu/": () => send(fx.elementsPage(Number(url.searchParams.get("page") ?? 1)))
+  };
+  const route = routes[url.pathname];
+  if (route) return route();
+  res.writeHead(404).end("not found");
+});
+
+const call = async (name: string, args: Record<string, unknown> = {}, using = client) => {
+  const result = await using.callTool({ name, arguments: args });
+  const text = (result.content as { text: string }[]).map(part => part.text).join("\n");
+  return { ...result, text, data: result.structuredContent as Record<string, any> };
+};
+
+// A second server with the robots.txt opt-in switch on, and its own data dir.
+const optInDir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-mcp-optin-"));
+const optIn = new Client({ name: "test-optin", version: "1.0.0" });
+const crawlDir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-mcp-crawl-"));
+const env = (dir: string, extra: Record<string, string> = {}) => ({
+  ...getDefaultEnvironment(), AWWWARDS_MCP_ALLOW_LOCAL: "1", AWWWARDS_MCP_BASE_URL: origin, AWWWARDS_MCP_DATA_DIR: dir, AWWWARDS_MCP_MIN_INTERVAL_MS: "1000", NO_PROXY: "127.0.0.1", no_proxy: "127.0.0.1", ...extra
+});
+
+before(async () => {
+  await new Promise<void>(resolve => mock.listen(0, "127.0.0.1", resolve));
+  origin = `http://127.0.0.1:${(mock.address() as { port: number }).port}`;
+  await client.connect(new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: env(dataDir) }));
+  await optIn.connect(new StdioClientTransport({ command: "node", args: ["dist/index.js"], env: env(optInDir, { AWWWARDS_MCP_IGNORE_ROBOTS: "1" }) }));
+});
+
+after(async () => {
+  await client.close();
+  await optIn.close();
+  mock.close();
+  for (const dir of [dataDir, optInDir, crawlDir]) fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test("lists every tool", async () => {
+  const { tools } = await client.listTools();
+  assert.deepEqual(tools.map(tool => tool.name).sort(), [
+    "awwwards_crawl_status", "awwwards_get_collection", "awwwards_get_element", "awwwards_get_site", "awwwards_inspect_site",
+    "awwwards_list_collections", "awwwards_list_elements", "awwwards_list_filters", "awwwards_list_sites", "awwwards_search_index", "awwwards_sync_sites"
+  ]);
+});
+
+test("filters are grouped, including colours without a label", async () => {
+  const { data } = await call("awwwards_list_filters", { response_format: "json" });
+  const by = (group: string) => data.filters.filter((f: any) => f.group === group).map((f: any) => f.slug);
+  assert.deepEqual(by("Awards"), ["sites_of_the_day", "honorable"]);
+  assert.deepEqual(by("Technology"), ["three-js", "gsap"]);
+  assert.deepEqual(by("Country"), ["United States"]);
+  assert.deepEqual(by("Color"), ["#CDDE7E", "#404040"]);
+  assert.deepEqual(by("Element"), ["404_page", "hero_image", "menu"]);
+});
+
+test("listing returns cards, paginates, and is served from cache the second time", async () => {
+  const first = await call("awwwards_list_sites", { response_format: "json" });
+  assert.equal(first.data.sites.length, 2);
+  assert.deepEqual(first.data.sites[0], {
+    kind: "site", slug: "garcy-studio", title: "Garcy Studio", url: `${origin}/sites/garcy-studio`,
+    tags: ["Design Agencies", "Animation", "3D", "Microinteractions"],
+    thumbnail: "https://assets.awwwards.com/awards/submissions/2026/10/garcy-studio.png", live_url: `${origin}/live/`, date: "2026-12-04"
+  });
+  assert.deepEqual(first.data.next, { page: 2, offset: 0 });
+  const before = hits.length;
+  const again = await call("awwwards_list_sites", { require_tags: ["typography"], response_format: "json" });
+  assert.equal(hits.length, before, "second call must not hit the network");
+  assert.deepEqual(again.data.sites.map((s: any) => s.slug), ["casa-momo"]);
+  const page2 = await call("awwwards_list_sites", { page: 2, response_format: "json" });
+  assert.equal(page2.data.has_more, false);
+});
+
+test("site detail: award, scores, palette, tags, elements with categories", async () => {
+  const { data, isError, text } = await call("awwwards_get_site", { slug: `${origin}/sites/garcy-studio`, response_format: "json" });
+  assert.ok(!isError, text);
+  assert.equal(data.title, "Garcy Studio");
+  assert.deepEqual(data.awards, [{ award: "Site of the Day", date: "Dec 4, 2026" }]);
+  assert.equal(data.score, 7.31);
+  assert.deepEqual(data.scores, { design: 7.34, usability: 6.86, creativity: 7.84, content: 7.42 });
+  assert.equal(data.dev_score, 7.32);
+  assert.deepEqual(data.dev_scores, { semantics: 7.4, animations: 7.6, accessibility: 6.8, wpo: 7.2, responsive: 7.25, markup: 7.6 });
+  assert.equal(data.live_url, `${origin}/live/`);
+  assert.deepEqual(data.author, { name: "garcy studio", profile_url: `${origin}/garcystudio/` });
+  assert.match(data.description, /^An independent design studio brought to life through playful/);
+  assert.deepEqual(data.colors, [{ hex: "#F9FC50", filter: "#CDDE7E" }, { hex: "#000000", filter: "#404040" }]);
+  assert.deepEqual(data.tags.map((t: any) => t.slug), ["design-agencies", "3d", "css3"]);
+  assert.deepEqual(data.elements.map((e: any) => [e.slug, e.category]), [["k-studio-search", "Menu"], ["client-stories", "Scroll"]]);
+  assert.equal(data.screenshots.length, 2);
+  const markdown = await call("awwwards_get_site", { slug: "garcy-studio" });
+  assert.match(markdown.text, /Score: 7\.31\/10 \(design 7\.34/);
+  assert.match(markdown.text, /Developer score: 7\.32\/10 \(semantics 7\.4, animations 7\.6, accessibility 6\.8, WPO 7\.2, responsive 7\.25, markup 7\.6\)/);
+});
+
+test("element, collections index and collection", async () => {
+  const element = await call("awwwards_get_element", { slug: "k-studio-search", response_format: "json" });
+  assert.deepEqual(element.data.tags, ["navigation", "search"]);
+  assert.deepEqual(element.data.site, { slug: "garcy-studio", title: "Garcy Studio" });
+  const index = await call("awwwards_list_collections", { response_format: "json" });
+  assert.deepEqual(index.data.collections[0], { id: "awwwards/free-fonts", title: "Free Fonts", url: `${origin}/awwwards/collections/free-fonts/`, description: "Best free fonts for designers.", category: "Typography", followers: 4116 });
+  const collection = await call("awwwards_get_collection", { id: "awwwards/free-fonts", response_format: "json" });
+  assert.equal(collection.data.total, 288);
+  assert.equal(collection.data.items[0].slug, "galgo-condensed");
+});
+
+test("sync fetches missing details, then search works offline", async () => {
+  const sync = await call("awwwards_sync_sites", { pages: 1, max_details: 5 });
+  assert.match(sync.text, /2 sites listed, 1 already had details, 1 details fetched now/);
+  const before = hits.length;
+  const search = await call("awwwards_search_index", { text: "frosted glass", min_score: 7, color: "#f5f84c", sort: "score", response_format: "json" });
+  assert.equal(hits.length, before);
+  assert.equal(search.data.total, 2);
+  const none = await call("awwwards_search_index", { tags: ["WebGL"] });
+  assert.match(none.text, /No indexed site matches/);
+});
+
+test("inspect reads typography, motion, scroll craft and libraries from the live site", async () => {
+  const { data, isError, text } = await call("awwwards_inspect_site", { site: "garcy-studio", response_format: "json" });
+  assert.ok(!isError, text);
+  assert.deepEqual(data.typography.font_faces.map((f: any) => [f.family, f.weights]), [["Neue Montreal", ["400", "500"]], ["Instrument Serif", []]]);
+  assert.ok(!hits.some(hit => hit.includes("googleapis")) && data.sources.skipped.length === 0, "no test may reach a real host");
+  const sizes = data.typography.font_sizes.map((s: any) => s.value);
+  assert.ok(sizes.includes("8.2rem (--text-82)") && sizes.includes("8.2rem (--text-big)"), `var() resolved: ${sizes}`);
+  assert.equal(data.typography.fluid_type.clamp, 1);
+  const colors = data.color.top_colors.map((c: any) => c.value);
+  assert.ok(!colors.includes("#0000") && !colors.some((c: string) => /rgba\(0,0,0,0\)|from/.test(c)), `transparent or relative colours kept: ${colors}`);
+  assert.deepEqual(data.typography.variable_font_axes, []);
+  assert.deepEqual(data.typography.opentype_features, [{ value: '"ss01" 1', count: 1 }]);
+  assert.equal(data.media.css_background_images, 1);
+  assert.ok(data.sources.inline_css_bytes > 0 && data.sources.css_files === 1);
+  assert.equal(data.sources.js_files, 4, "app.js, the modulepreload chunk, a static and a dynamic import");
+  assert.ok(!hits.some(hit => hit.endsWith("vendor.js")), "imports are followed one level only");
+  const smoother = data.libraries.find((l: any) => l.name === "GSAP ScrollSmoother");
+  assert.equal(smoother?.unconfirmed, true);
+  assert.equal(data.libraries.find((l: any) => l.name === "Lenis").unconfirmed, undefined);
+  assert.ok(data.notes.some((n: string) => /likely incomplete/.test(n)));
+  assert.deepEqual(data.typography.font_services, ["Google Fonts"]);
+  assert.equal(data.typography.families_used[0].value, "Neue Montreal");
+  assert.equal(data.typography.fluid_type.clamp, 1);
+  assert.equal(data.typography.uppercase_rules, 1);
+  assert.equal(data.motion.easings[0].value, "cubic-bezier(0.16,1,0.3,1)");
+  assert.deepEqual(data.motion.keyframes, ["fade-up"]);
+  assert.equal(data.motion.easing_tokens["--ease-out-expo"], "cubic-bezier(0.16,1,0.3,1)");
+  assert.equal(data.color.color_tokens["--color-paper"], "#f9fc50");
+  assert.deepEqual(data.layout.breakpoints.map((b: any) => b.value).sort(), ["min-width:1280px", "min-width:768px"]);
+  const names = data.libraries.map((l: any) => l.name);
+  for (const name of ["GSAP", "GSAP ScrollTrigger", "Lenis", "Three.js", "Astro"]) assert.ok(names.includes(name), `${name} not detected in ${names}`);
+  assert.ok(data.scroll.signals.some((s: string) => s.includes("Lenis")));
+  assert.equal(data.scroll.sticky, 1);
+  assert.equal(data.scroll.css_scroll_timelines, 1);
+  assert.equal(data.scroll.parallax_attributes, 1);
+  const indexed = await call("awwwards_search_index", { tags: ["Lenis"], response_format: "json" });
+  assert.deepEqual(indexed.data.sites.map((s: any) => s.slug), ["garcy-studio"]);
+});
+
+test("robots.txt, bad input and unknown slugs come back as readable tool errors", async () => {
+  const blocked = await call("awwwards_inspect_site", { site: `${origin}/live/private/page` });
+  assert.equal(blocked.isError, true);
+  assert.match(blocked.text, /robots\.txt .* disallows/);
+  const missing = await call("awwwards_get_site", { slug: "does-not-exist" });
+  assert.equal(missing.isError, true);
+  assert.match(missing.text, /Not found/);
+  const invalid = await call("awwwards_list_sites", { filter: "a/b" });
+  assert.equal(invalid.isError, true);
+  const status = await call("awwwards_crawl_status");
+  assert.ok(status.data.requests_last_hour > 5 && status.data.index.with_details === 2);
+  assert.equal(status.data.robots_txt, "honoured");
+  assert.match(status.data.user_agent, /honors robots\.txt/);
+});
+
+test("element listings are refused under robots.txt unless the operator opts in", async () => {
+  const before = hits.length;
+  const refused = await call("awwwards_list_elements", { category: "menu" });
+  assert.equal(refused.isError, true);
+  assert.match(refused.text, /robots\.txt .* disallows \/elements\/menu\/.*AWWWARDS_MCP_IGNORE_ROBOTS=1/);
+  assert.ok(!hits.slice(before).some(hit => hit.startsWith("/elements/")), "a disallowed path must not be fetched");
+
+  const page1 = await call("awwwards_list_elements", { category: "menu", response_format: "json" }, optIn);
+  assert.ok(!page1.isError, page1.text);
+  assert.deepEqual(page1.data.elements.map((e: any) => [e.slug, e.category, e.tags]), [
+    ["k-studio-search", "Menu", ["navigation", "search"]],
+    ["fullscreen-menu", "Menu", ["menu", "fullscreen"]]
+  ]);
+  assert.equal(page1.data.elements[0].live_url, `${origin}/live/?open=search`);
+  assert.deepEqual(page1.data.next, { page: 2, offset: 0 });
+  const page2 = await call("awwwards_list_elements", { category: "menu", page: 2 }, optIn);
+  assert.match(page2.text, /Side menu[\s\S]*End of listing/);
+  const status = await call("awwwards_crawl_status", {}, optIn);
+  assert.match(status.data.robots_txt, /ignored/);
+  assert.match(status.data.user_agent, /robots\.txt ignored by operator choice/);
+});
+
+test("crawl CLI walks listings and details, stops at --max-requests, and resumes", async () => {
+  const run = promisify(execFile);
+  const crawl = (...flags: string[]) => run("node", ["scripts/crawl.mjs", "--filters", "sites_of_the_day", "--details", ...flags], { env: env(crawlDir) });
+  // robots.txt + listing page 1 + listing page 2 = 3 requests, then it must stop before any detail.
+  const first = await crawl("--max-requests", "3");
+  assert.match(first.stdout, /robots\.txt honoured/);
+  assert.match(first.stdout, /listing sites_of_the_day p2: 1 sites \(last page\)/);
+  assert.match(first.stdout, /Reached --max-requests 3/);
+  const state = JSON.parse(fs.readFileSync(path.join(crawlDir, "crawl-state.json"), "utf8"));
+  assert.deepEqual(state.listings.sites_of_the_day, { next_page: 3, done: true, sites: 3 });
+  const second = await crawl("--elements");
+  assert.match(second.stdout, /details: 3 sites to fetch/);
+  assert.match(second.stdout, /details garcy-studio: 7\.31 dev 7\.32 2 elements/);
+  assert.match(second.stdout, /details third-site failed: Not found/);
+  assert.match(second.stdout, /elements: skipped\. .*AWWWARDS_MCP_IGNORE_ROBOTS=1/);
+  assert.match(second.stdout, /Crawl finished\. Index: 3 sites, 2 with details/);
+});
