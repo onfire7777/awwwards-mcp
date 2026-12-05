@@ -1,0 +1,331 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#0b0b0b",
+      "--green": "#cee49f",
+      "--green-12": "rgba(206, 228, 159, 0.12)"
+    },
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#0b0b0b"
+      },
+      {
+        "count": 2,
+        "value": "rgba(206, 228, 159, 0.2)"
+      },
+      {
+        "count": 1,
+        "value": "#cee49f"
+      },
+      {
+        "count": 1,
+        "value": "rgba(206, 228, 159, 0.12)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(206, 228, 159, 0.1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:34:05.128Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--ar)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 19,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.module.min.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in gallery.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 3,
+        "value": "0.2s"
+      },
+      {
+        "count": 2,
+        "value": "0.735s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "css_has_selector": 1,
+      "transform_3d": 1,
+      "will_change": 16
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 152 KB of JavaScript read, 11 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "12 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 18309,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 155407,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://herasymenkox.com/js/scroll.js",
+      "https://herasymenkox.com/js/ruler.js",
+      "https://herasymenkox.com/js/sound.js",
+      "https://herasymenkox.com/js/stepper.js",
+      "https://herasymenkox.com/js/text.js",
+      "https://herasymenkox.com/js/work.js",
+      "https://herasymenkox.com/js/knockout.js",
+      "https://herasymenkox.com/js/prefetch.js",
+      "https://herasymenkox.com/js/project-open.js"
+    ]
+  },
+  "title": "Yehor Herasymenko — Digital Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 5,
+        "value": "PP Neue Montreal Mono"
+      },
+      {
+        "count": 1,
+        "value": "FH Phemister"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 14,
+      "viewport_units": 15
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "PP Neue Montreal",
+        "files": [
+          "PPNeueMontreal-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "PP Neue Montreal Mono",
+        "files": [
+          "PPNeueMontrealMono-Medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FH Phemister",
+        "files": [
+          "FHPhemister-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "calc(10 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 2,
+        "value": "calc(14 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 2,
+        "value": "calc(112 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 2,
+        "value": "calc(12 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 1,
+        "value": "calc(6 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 1,
+        "value": "calc(24 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 1,
+        "value": "calc(6 * 1.2 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      },
+      {
+        "count": 1,
+        "value": "calc((100vw - 32 * calc(var(--container) / var(--design-width))) / 6.6006)"
+      },
+      {
+        "count": 1,
+        "value": "calc(41.04 * calc(clamp(1440px, 100vw, 2560px) / 1440))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-0.01em"
+      },
+      {
+        "count": 2,
+        "value": "-0.04em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "0.8"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 4,
+        "value": "'ss02' 1, 'zero' 1"
+      },
+      {
+        "count": 1,
+        "value": "'ss06' 1, 'ss03' 1"
+      },
+      {
+        "count": 1,
+        "value": "'ss03' 1"
+      }
+    ],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://herasymenkox.com/"
+}

@@ -1,0 +1,591 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--abbey": "#3c3c3c",
+      "--abbey-80": "rgba(60,60,60,.8)",
+      "--abbey-transparent": "rgba(60,60,60,0)",
+      "--black": "#000",
+      "--black-80": "rgba(0,0,0,.8)",
+      "--blue": "#00f",
+      "--blue-80": "rgba(0,0,255,.8)",
+      "--blue-transparent": "rgba(0,0,255,0)",
+      "--border-color": "#fff",
+      "--casper": "#b5b5b5",
+      "--casper-80": "hsla(0,0%,71%,.8)",
+      "--casper-transparent": "hsla(0,0%,71%,0)",
+      "--jonquil": "#85ffc7",
+      "--jonquil-80": "rgba(133,255,199,.8)",
+      "--jonquil-transparent": "rgba(133,255,199,0)",
+      "--raven": "#757575",
+      "--raven-80": "hsla(0,0%,46%,.8)",
+      "--raven-transparent": "hsla(0,0%,46%,0)",
+      "--seabed": "#141414",
+      "--seabed-80": "hsla(0,0%,8%,.8)",
+      "--seabed-transparent": "hsla(0,0%,8%,0)",
+      "--sky": "#f8f8f8",
+      "--sky-80": "hsla(0,0%,97%,.8)",
+      "--sky-transparent": "hsla(0,0%,97%,0)",
+      "--solitude": "#e5e5e5",
+      "--solitude-80": "hsla(0,0%,90%,.8)",
+      "--solitude-transparent": "hsla(0,0%,90%,0)",
+      "--theme-primary": "#141414",
+      "--vulcan": "#303030",
+      "--vulcan-80": "rgba(48,48,48,.8)",
+      "--vulcan-transparent": "rgba(48,48,48,0)",
+      "--white": "#fff",
+      "--white-80": "hsla(0,0%,100%,.8)",
+      "--white-transparent": "hsla(0,0%,100%,0)",
+      "--zircon": "#dfdfdf",
+      "--zircon-80": "hsla(0,0%,87%,.8)",
+      "--zircon-transparent": "hsla(0,0%,87%,0)",
+      "--zumthor": "#d4d4d4",
+      "--zumthor-80": "hsla(0,0%,83%,.8)",
+      "--zumthor-transparent": "hsla(0,0%,83%,0)"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 7,
+        "value": "#141414"
+      },
+      {
+        "count": 6,
+        "value": "#303030"
+      },
+      {
+        "count": 6,
+        "value": "#b5b5b5"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#e5e5e5"
+      },
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "rgba(60,60,60,.8)"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,87%,.8)"
+      },
+      {
+        "count": 4,
+        "value": "#85ffc7"
+      },
+      {
+        "count": 4,
+        "value": "rgba(133,255,199,.8)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(48,48,48,.4)"
+      },
+      {
+        "count": 3,
+        "value": "#3c3c3c"
+      },
+      {
+        "count": 3,
+        "value": "#d4d4d4"
+      },
+      {
+        "count": 3,
+        "value": "#00f"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,255,.8)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:59:13.962Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 7,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "1100/850"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 267,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 43,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:1640px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 52,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "1.7361111111vw",
+      "--layout-margin": "3.4722222222vw",
+      "--project-nav-arrow-size": "clamp(32px,2.8vw,2.8vw)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-0b748be26a0b9845.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-0b748be26a0b9845.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-0b748be26a0b9845.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in _app-0b748be26a0b9845.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-03a71bd6940e0ac2.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 31,
+        "value": ".2s"
+      },
+      {
+        "count": 13,
+        "value": ".5s"
+      },
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": "10s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-back": "cubic-bezier(0.6,-0.28,0.735,0.045)",
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-back": "cubic-bezier(0.175,0.885,0.32,1.275)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 41,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.785,0.135,0.15,0.86)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 38,
+      "clip_path": 8,
+      "will_change": 1
+    },
+    "keyframes": [
+      "bg-animation",
+      "loader",
+      "pulse",
+      "emojiFlyover"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 42,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.eduardonunes.me (plain http); inspected https://www.eduardonunes.me instead.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 69924,
+    "css_files": 2,
+    "inline_css_bytes": 15575,
+    "js_bytes": 798869,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Eduardo Nunes — Designer & Creative Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Flecha L Medium"
+      },
+      {
+        "count": 5,
+        "value": "Flecha M Medium"
+      },
+      {
+        "count": 3,
+        "value": "sfv"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 74,
+      "viewport_units": 119
+    },
+    "font_faces": [
+      {
+        "family": "Flecha L Medium",
+        "files": [
+          "Webfont-063962-003609-019911-aece44188c067496b97dc48bc9e58222fc3412d4.woff2",
+          "Webfont-063962-003609-019911-c7a216779b6e93dda6497a0d663912dce3be5a01.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Flecha M Medium",
+        "files": [
+          "Webfont-063962-003611-019931-12d428b5a8d4594922491f4aacdcda7ae0c3fe71.woff2",
+          "Webfont-063962-003611-019931-4229bef6d2528b5f547b28d5b730a0708319250b.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "sfv",
+        "files": [
+          "studio-feixen-sans-variable.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 24,
+        "value": "18px"
+      },
+      {
+        "count": 16,
+        "value": "clamp(18px,1.38vw,1.38vw)"
+      },
+      {
+        "count": 10,
+        "value": "clamp(18px,1.62vw,1.62vw)"
+      },
+      {
+        "count": 8,
+        "value": "1.38vw"
+      },
+      {
+        "count": 8,
+        "value": "clamp(18px,1.15vw,1.15vw)"
+      },
+      {
+        "count": 5,
+        "value": "1.62vw"
+      },
+      {
+        "count": 5,
+        "value": "1.15vw"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "clamp(16px,6vw,6vw)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(24px,4vw,4vw)"
+      },
+      {
+        "count": 3,
+        "value": "6vw"
+      },
+      {
+        "count": 2,
+        "value": "18vh"
+      },
+      {
+        "count": 2,
+        "value": "8.5vw"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "4vw"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "1.4vw"
+      },
+      {
+        "count": 2,
+        "value": "clamp(18px,1.4vw,1.4vw)"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(14px,.8vw,.8vw)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(18px,1vw,1vw)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(32px,6vw,6vw)"
+      },
+      {
+        "count": 2,
+        "value": "2.08vw"
+      },
+      {
+        "count": 2,
+        "value": "clamp(18px,2.08vw,2.08vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "550"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-3%"
+      },
+      {
+        "count": 1,
+        "value": "-2%"
+      },
+      {
+        "count": 1,
+        "value": "-5%"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "130%"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      },
+      {
+        "count": 1,
+        "value": ".75"
+      },
+      {
+        "count": 1,
+        "value": "140%"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.8em - 2px)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"dlig\",\"liga\",\"calt\",\"tnum\" on,\"lnum\" on"
+      },
+      {
+        "count": 2,
+        "value": "\"liga\",\"calt\",\"tnum\" on,\"lnum\" on"
+      },
+      {
+        "count": 1,
+        "value": "\"ss01\",\"dlig\",\"liga\",\"calt\",\"tnum\" on,\"lnum\" on"
+      }
+    ],
+    "uppercase_rules": 3,
+    "variable_font_axes": [
+      {
+        "count": 9,
+        "value": "\"wght\" 550"
+      },
+      {
+        "count": 7,
+        "value": "\"wght\" 475"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 450"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 700"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 500"
+      }
+    ]
+  },
+  "url": "https://www.eduardonunes.me/"
+}

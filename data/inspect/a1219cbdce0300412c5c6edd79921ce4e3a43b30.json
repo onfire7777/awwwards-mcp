@@ -1,0 +1,987 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--BTN-PRIMARY-BG": "#ffffff",
+      "--BTN-PRIMARY-BG-BRIGHTER": "#f2f2f2",
+      "--BTN-PRIMARY-BORDER": "#000000",
+      "--BTN-PRIMARY-BORDER-A70": "rgba(0, 0, 0, 0.7)",
+      "--BTN-PRIMARY-TEXT": "#000000",
+      "--BTN-SECONDARY-BG": "#ab8c52",
+      "--BTN-SECONDARY-BG-BRIGHTER": "#9a7e4a",
+      "--BTN-SECONDARY-BORDER": "#ab8c52",
+      "--BTN-SECONDARY-BORDER-A70": "rgba(171, 140, 82, 0.7)",
+      "--BTN-SECONDARY-TEXT": "#ffffff",
+      "--COLOR-ACCENT": "#ab8c52",
+      "--COLOR-ACCENT-FADE": "rgba(171, 140, 82, 0.05)",
+      "--COLOR-ACCENT-HOVER": "#806430",
+      "--COLOR-ACCENT-LIGHT": "#e8d4ae",
+      "--COLOR-BG": "#dadad2",
+      "--COLOR-BG-ACCENT": "#ffffff",
+      "--COLOR-BG-ACCENT-LIGHTEN": "#ffffff",
+      "--COLOR-BG-ALPHA-25": "rgba(218, 218, 210, 0.25)",
+      "--COLOR-BG-BRIGHTER": "#cecec4",
+      "--COLOR-BG-GRADIENT": "#dadad2",
+      "--COLOR-BG-TRANSPARENT": "rgba(218, 218, 210, 0)",
+      "--COLOR-BORDER": "rgb(218, 218, 210)",
+      "--COLOR-BORDER-DARK": "#acac9a",
+      "--COLOR-BORDER-HAIRLINE": "#d3d3ca",
+      "--COLOR-BORDER-LIGHT": "#dadad2",
+      "--COLOR-FOOTER-BG-HAIRLINE": "#d3d3ca",
+      "--COLOR-LINK": "#000000",
+      "--COLOR-LINK-A50": "rgba(0, 0, 0, 0.5)",
+      "--COLOR-LINK-A70": "rgba(0, 0, 0, 0.7)",
+      "--COLOR-LINK-HOVER": "rgba(0, 0, 0, 0.7)",
+      "--COLOR-LINK-OPPOSITE": "#ffffff",
+      "--COLOR-TEXT": "#000000",
+      "--COLOR-TEXT-A35": "rgba(0, 0, 0, 0.35)",
+      "--COLOR-TEXT-A5": "rgba(0, 0, 0, 0.05)",
+      "--COLOR-TEXT-A50": "rgba(0, 0, 0, 0.5)",
+      "--COLOR-TEXT-A80": "rgba(0, 0, 0, 0.8)",
+      "--COLOR-TEXT-DARK": "#000000",
+      "--COLOR-TEXT-HOVER": "rgba(0, 0, 0, 0.7)",
+      "--COLOR-TEXT-LIGHT": "#41413f",
+      "--overlay-bg": "#0000004d"
+    },
+    "top_colors": [
+      {
+        "count": 59,
+        "value": "#ffffff"
+      },
+      {
+        "count": 42,
+        "value": "#fff"
+      },
+      {
+        "count": 30,
+        "value": "#ab8c52"
+      },
+      {
+        "count": 29,
+        "value": "#000000"
+      },
+      {
+        "count": 21,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "rgba(40, 44, 46, 0.7)"
+      },
+      {
+        "count": 20,
+        "value": "#212121"
+      },
+      {
+        "count": 12,
+        "value": "#f5f2ec"
+      },
+      {
+        "count": 11,
+        "value": "#dadad2"
+      },
+      {
+        "count": 11,
+        "value": "#0000004d"
+      },
+      {
+        "count": 10,
+        "value": "#806430"
+      },
+      {
+        "count": 10,
+        "value": "rgba(171, 140, 82, 0.05)"
+      },
+      {
+        "count": 10,
+        "value": "#e8d4ae"
+      },
+      {
+        "count": 10,
+        "value": "rgba(171, 140, 82, 0.7)"
+      },
+      {
+        "count": 10,
+        "value": "#282c2e"
+      },
+      {
+        "count": 10,
+        "value": "rgba(40, 44, 46, 0.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:11:48.438Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "var(--aspect-ratio, 1)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "var(--SOCIAL-VIDEO-ASPECT-RATIO)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 255,
+        "value": "max-width:749px"
+      },
+      {
+        "count": 205,
+        "value": "min-width:750px"
+      },
+      {
+        "count": 33,
+        "value": "max-width:989px"
+      },
+      {
+        "count": 30,
+        "value": "min-width:990px"
+      },
+      {
+        "count": 21,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:1399px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1400px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 309,
+    "grid_rules": 46,
+    "spacing_tokens": {
+      "--BTN-FONT-SIZE": "13px",
+      "--COLOR-BG-RGB": "0, 0, 0",
+      "--COLUMNS": "4",
+      "--COLUMNS-MEDIUM": "3",
+      "--COLUMNS-MOBILE": "1",
+      "--COLUMNS-SMALL": "2",
+      "--FONT-SIZE-BASE": "16px",
+      "--FONT-SIZE-NAV": "16px",
+      "--FONT-SIZE-SUBHEADING-DESKTOP": "16px",
+      "--FONT-SIZE-SUBHEADING-MOBILE": "14px",
+      "--LAYOUT-GUTTER": "32px",
+      "--LAYOUT-GUTTER-MEDIUM": "22px",
+      "--LAYOUT-GUTTER-SMALL": "16px",
+      "--LETTER-SPACING-BODY": "0.0em",
+      "--LETTER-SPACING-HEADING": "0.0em",
+      "--LETTER-SPACING-NAV": "0.0em",
+      "--LETTER-SPACING-SUBHEADING": "0.1em",
+      "--PRODUCT-GRID-ASPECT-RATIO": "70.0%",
+      "--RADIUS": "0px",
+      "--RADIUS-SELECT": "0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 43,
+    "lottie_or_rive": false,
+    "svg_inline": 43,
+    "video": 0
+  },
+  "motion": {
+    "animations": 57,
+    "durations": [
+      {
+        "count": 137,
+        "value": ".3s"
+      },
+      {
+        "count": 92,
+        "value": ".5s"
+      },
+      {
+        "count": 42,
+        "value": ".2s"
+      },
+      {
+        "count": 30,
+        "value": ".25s"
+      },
+      {
+        "count": 30,
+        "value": ".4s"
+      },
+      {
+        "count": 15,
+        "value": "1s"
+      },
+      {
+        "count": 14,
+        "value": ".6s"
+      },
+      {
+        "count": 10,
+        "value": ".8s"
+      },
+      {
+        "count": 10,
+        "value": "2s"
+      },
+      {
+        "count": 5,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 138,
+        "value": "ease"
+      },
+      {
+        "count": 42,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 31,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 18,
+        "value": "ease-out"
+      },
+      {
+        "count": 17,
+        "value": "linear"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.4,0,.22,1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.39,.575,.565,1)"
+      },
+      {
+        "count": 8,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.33,0,0,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      }
+    ],
+    "effects": {
+      "clip_path": 22,
+      "css_has_selector": 114,
+      "filter": 1,
+      "gradient_text": 8,
+      "mask": 14,
+      "transform_3d": 44,
+      "will_change": 23
+    },
+    "keyframes": [
+      "pulse1",
+      "pulse2",
+      "heroFadeIn",
+      "heroFadeOut",
+      "dash",
+      "fadeIn",
+      "fadeOut",
+      "fadeToggle",
+      "slideInLeft",
+      "slideOutLeft",
+      "slideInRight",
+      "slideOutRight",
+      "slideInUp",
+      "slideOutDown",
+      "cartDrawerItemsFadeIn",
+      "cartDrawerItemsFadeOut",
+      "cartDrawerItemsFadeInLeft",
+      "cartDrawerItemsFadeOutLeft",
+      "cartDrawerItemsFadeInRight",
+      "cartDrawerItemsFadeOutRight",
+      "cartItemsFadeIn",
+      "cartItemRemoved",
+      "slideUp",
+      "imageFadeIn",
+      "imageFadeOut",
+      "pulseInOutSubtle",
+      "fadeInUp",
+      "fadeOutDown",
+      "translateUp",
+      "translateDown",
+      "indeterminate",
+      "indeterminate-short",
+      "animate-svg",
+      "shimmer",
+      "tooltip-top",
+      "tooltip-opacity",
+      "ticker-rtl",
+      "ticker-ltr",
+      "fake-fade",
+      "image-fade-out"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 259,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.hardgraft.com/ (plain http); inspected https://www.hardgraft.com/ instead.",
+    "Library detection is likely incomplete: 454 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 15,
+    "signals": [
+      "26 position: sticky rules (pinned sections or headers)",
+      "15 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 26
+  },
+  "sources": {
+    "css_bytes": 535354,
+    "css_files": 4,
+    "inline_css_bytes": 57334,
+    "js_bytes": 464551,
+    "js_files": 10,
+    "skipped": [
+      "https://www.hardgraft.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://www.hardgraft.com/cdn/shop/t/173/assets/product-info.js?v=38535501611784670381795622045",
+      "https://cdn.shopify.com/storefront/standard-actions.js"
+    ]
+  },
+  "title": "hardgraft – Artisan Leather Bags & Accessories, Made in Italy",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "mrs-eaves"
+      },
+      {
+        "count": 7,
+        "value": "freight-big-pro"
+      },
+      {
+        "count": 7,
+        "value": "freightdispcmp-pro"
+      },
+      {
+        "count": 5,
+        "value": "brandon-grotesque"
+      },
+      {
+        "count": 5,
+        "value": "freight-micro-pro"
+      },
+      {
+        "count": 5,
+        "value": "freight-display-pro"
+      },
+      {
+        "count": 5,
+        "value": "freight-macro-pro"
+      },
+      {
+        "count": 5,
+        "value": "freightbigcmp-pro"
+      },
+      {
+        "count": 4,
+        "value": "Instrument Sans"
+      },
+      {
+        "count": 4,
+        "value": "mrs-eaves-roman-all-small-ca"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 7,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Crimson Text",
+        "files": [
+          "crimsontext_n4.a9a5f5ab47c6f5346e7cd274511a5d08c59fb906.woff2",
+          "crimsontext_n4.e89f2f0678223181d995b90850b6894b928b2f96.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Instrument Sans",
+        "files": [
+          "instrumentsans_n4.db86542ae5e1596dbdb28c279ae6c2086c4c5bfa.woff2",
+          "instrumentsans_n4.510f1b081e58d08c30978f465518799851ef6d8b.woff",
+          "instrumentsans_n5.1ce463e1cc056566f977610764d93d4704464858.woff2",
+          "instrumentsans_n5.9079eb7bba230c9d8d8d3a7d101aa9d9f40b6d14.woff",
+          "instrumentsans_i4.028d3c3cd8d085648c808ceb20cd2fd1eb3560e5.woff2",
+          "instrumentsans_i4.7e90d82df8dee29a99237cd19cc529d2206706a2.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Poppins",
+        "files": [
+          "poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2",
+          "poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff",
+          "poppins_n5.ad5b4b72b59a00358afc706450c864c3c8323842.woff2",
+          "poppins_n5.33757fdf985af2d24b32fcd84c9a09224d4b2c39.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Baskervville",
+        "files": [
+          "baskervville_n4.6b0d1f33845dccb0601e970c218adacec89de866.woff2",
+          "baskervville_n4.2ed594e690e8075ab08aa6b2c3b34b3a5b91366a.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "metallophile-sp8",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "grad",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "caflisch-script-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "adobe-caslon-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "brandon-grotesque",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700",
+          "300",
+          "500"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "alternate-gothic-no-3-d",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "freight-micro-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "freight-big-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "freight-display-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "freight-macro-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "roboto-condensed",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "mrs-eaves-roman-small-caps",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "mrs-eaves-roman-all-small-ca",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "mrs-eaves-roman-lining",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "mrs-eaves-roman-all-petite-c",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "mrs-eaves-roman-petite-caps",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 51,
+        "value": ".825rem (--font-body-small)"
+      },
+      {
+        "count": 36,
+        "value": "0"
+      },
+      {
+        "count": 31,
+        "value": ".8rem (--font-body-x-small)"
+      },
+      {
+        "count": 20,
+        "value": "inherit"
+      },
+      {
+        "count": 17,
+        "value": ".875rem (--font-body-medium)"
+      },
+      {
+        "count": 7,
+        "value": "13px (--BTN-FONT-SIZE)"
+      },
+      {
+        "count": 5,
+        "value": "16px (--FONT-SIZE-BASE)"
+      },
+      {
+        "count": 5,
+        "value": "32px (--font-heading-large)"
+      },
+      {
+        "count": 5,
+        "value": "24px (--font-heading-medium)"
+      },
+      {
+        "count": 5,
+        "value": "16px (--font-heading-small)"
+      },
+      {
+        "count": 5,
+        "value": "1rem (--font-body-large)"
+      },
+      {
+        "count": 5,
+        "value": "calc(.825 * 16px)"
+      },
+      {
+        "count": 4,
+        "value": "45px (--font-heading-x-large)"
+      },
+      {
+        "count": 4,
+        "value": "12px (--font-heading-x-small)"
+      },
+      {
+        "count": 4,
+        "value": "10px (--font-heading-mini)"
+      },
+      {
+        "count": 4,
+        "value": "max(.6875rem,.8rem)"
+      },
+      {
+        "count": 3,
+        "value": "calc(1 * 16px)"
+      },
+      {
+        "count": 3,
+        "value": "calc(.627 * 16px)"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "50%"
+      },
+      {
+        "count": 2,
+        "value": "14px (--font-subheading)"
+      },
+      {
+        "count": 2,
+        "value": "1.438rem (--font-body-x-large)"
+      },
+      {
+        "count": 2,
+        "value": "calc(.875 * 16px)"
+      },
+      {
+        "count": 2,
+        "value": "16px (--FONT-SIZE-NAV)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 41,
+        "value": "400"
+      },
+      {
+        "count": 27,
+        "value": "500 (--FONT-WEIGHT-BODY-BOLD)"
+      },
+      {
+        "count": 19,
+        "value": "400 (--FONT-WEIGHT-BODY)"
+      },
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 8,
+        "value": "400 (--FONT-WEIGHT-HEADING)"
+      },
+      {
+        "count": 8,
+        "value": "400 (--BTN-FONT-WEIGHT)"
+      },
+      {
+        "count": 7,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": "0.0em (--LETTER-SPACING-BODY)"
+      },
+      {
+        "count": 7,
+        "value": "0.0em (--LETTER-SPACING-NAV)"
+      },
+      {
+        "count": 6,
+        "value": "0.0em (--LETTER-SPACING-HEADING)"
+      },
+      {
+        "count": 6,
+        "value": "0.1em (--BTN-LETTER-SPACING)"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".12em"
+      },
+      {
+        "count": 2,
+        "value": "0.1em (--LETTER-SPACING-SUBHEADING)"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".025em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.375 (--line-height-normal)"
+      },
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "1.3"
+      },
+      {
+        "count": 5,
+        "value": "1.36"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://www.hardgraft.com/"
+}

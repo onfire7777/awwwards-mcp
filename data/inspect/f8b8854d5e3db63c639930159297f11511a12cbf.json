@@ -1,0 +1,562 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "soft-light"
+      },
+      {
+        "count": 2,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--color-black": "#000504",
+      "--color-gray-dark": "#313945",
+      "--color-gray-light": "#717780",
+      "--color-primary": "#00fdcf",
+      "--color-secondary": "#0000ff",
+      "--color-white": "#fff",
+      "--prism-background": "#0c0020",
+      "--prism-function": "#36f9f6",
+      "--prism-keyword": "#d3c1c0",
+      "--prism-operator": "#eeedef",
+      "--prism-property": "#b78aff",
+      "--prism-punctuation": "#8de4ff",
+      "--prism-selector": "#77b7ff",
+      "--prism-text": "#ff7064",
+      "--prism-token": "#846fa2"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#717780"
+      },
+      {
+        "count": 3,
+        "value": "#00fdcf"
+      },
+      {
+        "count": 2,
+        "value": "#f5f2f0"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#9a6e3a"
+      },
+      {
+        "count": 2,
+        "value": "#690"
+      },
+      {
+        "count": 2,
+        "value": "#905"
+      },
+      {
+        "count": 2,
+        "value": "#07a"
+      },
+      {
+        "count": 2,
+        "value": "#dd4a68"
+      },
+      {
+        "count": 1,
+        "value": "#000504"
+      },
+      {
+        "count": 1,
+        "value": "#313945"
+      },
+      {
+        "count": 1,
+        "value": "#0000ff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,255,.99)"
+      },
+      {
+        "count": 1,
+        "value": "#0c0020"
+      },
+      {
+        "count": 1,
+        "value": "#ff7064"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:48:11.453Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 6,
+        "value": "min-width:50em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:42.5em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:52em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:24em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:15em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:54em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:104em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:74em"
+      }
+    ],
+    "container_queries": 4,
+    "flex_rules": 10,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--bg-color-rgb": "255 255 255",
+      "--big-screen-padding": "max(\n    50% - var(--container-width) / 2 - var(--page-padding),\n    0px\n  )",
+      "--column-width": "min(((100vw - (var(--space-m) * 2)) / 24), (96rem / 24))",
+      "--grid-fixed-width": "48rem",
+      "--headline-size": "1.5em",
+      "--optional-column-width": "10rem",
+      "--page-padding": "1.5rem",
+      "--space-2xl": "clamp(4rem, 3.87rem + 0.66vw, 4.5rem)",
+      "--space-2xl-3xl": "clamp(4rem, 2.98rem + 5.1vw, 7.88rem)",
+      "--space-2xs": "clamp(0.5rem, 0.48rem + 0.08vw, 0.56rem)",
+      "--space-2xs-xs": "clamp(0.5rem, 0.4rem + 0.49vw, 0.88rem)",
+      "--space-3xl": "clamp(7rem, 6.77rem + 1.15vw, 7.88rem)",
+      "--space-3xl-4xl": "clamp(7rem, 5.29rem + 8.55vw, 13.5rem)",
+      "--space-3xs": "clamp(0.25rem, 0.23rem + 0.08vw, 0.31rem)",
+      "--space-3xs-2xs": "clamp(0.25rem, 0.17rem + 0.41vw, 0.56rem)",
+      "--space-4xl": "clamp(12rem, 11.61rem + 1.97vw, 13.5rem)",
+      "--space-l": "clamp(2rem, 1.93rem + 0.33vw, 2.25rem)",
+      "--space-l-xl": "clamp(2rem, 1.64rem + 1.81vw, 3.38rem)",
+      "--space-m": "clamp(1.5rem, 1.45rem + 0.25vw, 1.69rem)",
+      "--space-m-l": "clamp(1.5rem, 1.3rem + 0.99vw, 2.25rem)",
+      "--space-s": "clamp(1rem, 0.97rem + 0.16vw, 1.13rem)",
+      "--space-s-m": "clamp(1rem, 0.82rem + 0.9vw, 1.69rem)",
+      "--space-xl": "clamp(3rem, 2.9rem + 0.49vw, 3.38rem)",
+      "--space-xl-2xl": "clamp(3rem, 2.61rem + 1.97vw, 4.5rem)",
+      "--space-xs": "clamp(0.75rem, 0.72rem + 0.16vw, 0.88rem)",
+      "--space-xs-s": "clamp(0.75rem, 0.65rem + 0.49vw, 1.13rem)",
+      "--stack-space": "1.75em",
+      "--text-color-rgb": "0 0 0"
+    }
+  },
+  "libraries": [],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 8,
+    "images": 4,
+    "lottie_or_rive": false,
+    "svg_inline": 12,
+    "video": 0
+  },
+  "motion": {
+    "animations": 10,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".01s"
+      },
+      {
+        "count": 2,
+        "value": ".7s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 14,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.81,.18,.33,1.73)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 16,
+      "css_has_selector": 9,
+      "filter": 15,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "swing",
+      "scale",
+      "flicker",
+      "flicker-light",
+      "swipe-down",
+      "menu-flicker-2",
+      "menu-flicker-3",
+      "glow"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://9elements.com/io/projects/html5/canvas/ (plain http); inspected https://9elements.com/io/projects/html5/canvas/ instead.",
+    "Library detection is likely incomplete: 3 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "1 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 2032,
+    "css_files": 1,
+    "inline_css_bytes": 36771,
+    "js_bytes": 3055,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "HTML5 Canvas Experiment - 9elements",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "Bitter"
+      },
+      {
+        "count": 5,
+        "value": "Campton"
+      },
+      {
+        "count": 1,
+        "value": "hyperwave"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 12,
+      "viewport_units": 12
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Campton",
+        "files": [
+          "campton.woff2",
+          "campton-bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "hyperwave",
+        "files": [
+          "hyperwave.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bitter",
+        "files": [
+          "bitter-v36-latin-regular.woff2",
+          "bitter-v36-latin-italic.woff2",
+          "bitter-v36-latin-800.woff2",
+          "bitter-v36-latin-800italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "800"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1rem, 0.967rem + 0.16vw, 1.125rem) (--text-step-0)"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "1.2em"
+      },
+      {
+        "count": 2,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.781rem,.757rem + .12vw,.875rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,.967rem + .16vw,1.125rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.125rem,1.092rem + .16vw,1.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2rem,1.638rem + 1.81vw,2.8rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.5rem,1.513rem + 4.93vw,5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(100%,67.1% + .33vw,125%)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.125rem, 1.092rem + 0.16vw, 1.25rem) (--text-step-1)"
+      },
+      {
+        "count": 1,
+        "value": "var(--headline-size, clamp(1.438rem, 1.257rem + 0.9vw, 2.125rem))"
+      },
+      {
+        "count": 1,
+        "value": "var(--headline-size, clamp(1.25rem, 1.184rem + 0.33vw, 1.75rem))"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": ".8em"
+      },
+      {
+        "count": 1,
+        "value": "1.625em"
+      },
+      {
+        "count": 1,
+        "value": "3em"
+      },
+      {
+        "count": 1,
+        "value": "3.125em"
+      },
+      {
+        "count": 1,
+        "value": "3.5em"
+      },
+      {
+        "count": 1,
+        "value": "1.25em"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "800"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.6"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.75"
+      },
+      {
+        "count": 1,
+        "value": "1.75em"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://9elements.com/io/projects/html5/canvas/"
+}

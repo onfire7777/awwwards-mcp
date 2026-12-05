@@ -1,0 +1,712 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_swatches---black": "#0f1412",
+      "--_swatches---dark": "#231f20",
+      "--_swatches---light-grey": "#d8d8d8",
+      "--_swatches---medium-grey": "#666662",
+      "--_swatches---off-white": "#fcf7f9",
+      "--_swatches---tan": "#f0eddd"
+    },
+    "top_colors": [
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#1d1c1a"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 5,
+        "value": "#f0eddd"
+      },
+      {
+        "count": 5,
+        "value": "#0073e6"
+      },
+      {
+        "count": 5,
+        "value": "#2d2e30"
+      },
+      {
+        "count": 4,
+        "value": "#d8d8d8"
+      },
+      {
+        "count": 4,
+        "value": "#fcfcf3"
+      },
+      {
+        "count": 4,
+        "value": "#8f6e14"
+      },
+      {
+        "count": 3,
+        "value": "#fff6"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T06:10:36.052Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 35,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "16/9"
+      },
+      {
+        "count": 8,
+        "value": "auto"
+      },
+      {
+        "count": 4,
+        "value": "2/3"
+      },
+      {
+        "count": 2,
+        "value": "4/3"
+      },
+      {
+        "count": 2,
+        "value": "3/4"
+      },
+      {
+        "count": 2,
+        "value": "700/900"
+      },
+      {
+        "count": 2,
+        "value": "500/430"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:40rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:400px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:430px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:571px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 1,
+    "flex_rules": 200,
+    "grid_rules": 14,
+    "spacing_tokens": {
+      "--_components---container--gutter": "clamp(1.25*1rem,((1.25 - ((2.5 - 1.25)/(90 - 20)*20))*1rem + ((2.5 - 1.25)/(90 - 20))*100vw),2.5*1rem)",
+      "--_layout---grid--col-width": "calc((min(100vw,var(--_components---container--max-width)) - ((var(--_layout---grid--columns) - 1)*var(--_layout---grid--gap-main)))/var(--_layout---grid--columns))",
+      "--_layout---grid--gap-lg": "40px",
+      "--_layout---grid--gap-main": "16px",
+      "--_layout---grid--gap-md": "24px",
+      "--_layout---grid--gap-sm": "8px",
+      "--_layout---spacer--l": "clamp(3.5*1rem,((3.5 - ((7 - 3.5)/(90 - 20)*20))*1rem + ((7 - 3.5)/(90 - 20))*100vw),7*1rem)",
+      "--_typography---display--font-size": "14vw",
+      "--_typography---h1--bottom-margin": ".5em",
+      "--_typography---h1--font-size": "clamp(var(--_typography---h1--font-size-min-rem)*1rem,((var(--_typography---h1--font-size-min-rem) - ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h1--font-size-max-rem) - var(--_typography---h1--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h1--font-size-max-rem)*1rem)",
+      "--_typography---h2--bottom-margin": ".5em",
+      "--_typography---h2--font-size": "clamp(var(--_typography---h2--font-size-min-rem)*1rem,((var(--_typography---h2--font-size-min-rem) - ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h2--font-size-max-rem) - var(--_typography---h2--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h2--font-size-max-rem)*1rem)",
+      "--_typography---h3--bottom-margin": ".5em",
+      "--_typography---h3--font-size": "clamp(var(--_typography---h3--font-size-min-rem)*1rem,((var(--_typography---h3--font-size-min-rem) - ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h3--font-size-max-rem) - var(--_typography---h3--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h3--font-size-max-rem)*1rem)",
+      "--_typography---h3--letter-spacing": "0em",
+      "--_typography---h4--bottom-margin": ".5em",
+      "--_typography---h4--font-size": "clamp(var(--_typography---h4--font-size-min-rem)*1rem,((var(--_typography---h4--font-size-min-rem) - ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h4--font-size-max-rem) - var(--_typography---h4--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h4--font-size-max-rem)*1rem)",
+      "--_typography---h4--letter-spacing": "0em",
+      "--_typography---h5--bottom-margin": ".2em",
+      "--_typography---h5--font-size": "clamp(var(--_typography---h5--font-size-min-rem)*1rem,((var(--_typography---h5--font-size-min-rem) - ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h5--font-size-max-rem) - var(--_typography---h5--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h5--font-size-max-rem)*1rem)",
+      "--_typography---h5--letter-spacing": "0em",
+      "--_typography---h6--bottom-margin": ".2em",
+      "--_typography---h6--font-size": "clamp(var(--_typography---h6--font-size-min-rem)*1rem,((var(--_typography---h6--font-size-min-rem) - ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---h6--font-size-max-rem) - var(--_typography---h6--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---h6--font-size-max-rem)*1rem)",
+      "--_typography---h6--letter-spacing": "0em",
+      "--_typography---paragraph-body--bottom-margin": "0em",
+      "--_typography---paragraph-body--font-size": "clamp(var(--_typography---paragraph-body--font-size-min-rem)*1rem,((var(--_typography---paragraph-body--font-size-min-rem) - ((var(--_typography---paragraph-body--font-size-max-rem) - var(--_typography---paragraph-body--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min))*var(--_layout---fluid--min)))*1rem + ((var(--_typography---paragraph-body--font-size-max-rem) - var(--_typography---paragraph-body--font-size-min-rem))/(var(--_layout---fluid--max) - var(--_layout---fluid--min)))*100vw),var(--_typography---paragraph-body--font-size-max-rem)*1rem)",
+      "--_typography---paragraph-body--letter-spacing": "0em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-taxi\" in page HTML",
+      "name": "Taxi.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 15,
+    "canvas": 0,
+    "css_background_images": 8,
+    "images": 66,
+    "lottie_or_rive": false,
+    "svg_inline": 28,
+    "video": 15
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 32,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": "0.4s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "0.8s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "200ms"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 28,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 8,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 13,
+      "clip_path": 2,
+      "css_has_selector": 61,
+      "custom_cursor": 2,
+      "filter": 3,
+      "text_stroke": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "page-reveal-failsafe",
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 57,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://whiteboard.is/ (plain http); inspected https://whiteboard.is/ instead.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 11,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "8 position: sticky rules (pinned sections or headers)",
+      "11 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 8
+  },
+  "sources": {
+    "css_bytes": 240340,
+    "css_files": 2,
+    "inline_css_bytes": 29948,
+    "js_bytes": 200770,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Whiteboard | A creative agency for purposeful ventures",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "Apris"
+      },
+      {
+        "count": 5,
+        "value": "Athauss"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Chatype"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Athauss Retina"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 35,
+      "viewport_units": 40
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Apris",
+        "files": [
+          "69cd7f784a546e8b876e7de2_Apris-Light.woff2",
+          "69cd7f78ea52395c74c43052_Apris-MediumItalic.woff2",
+          "69cd7f785ead56a0f90f2c7d_Apris-LightItalic.woff2",
+          "69cd7f780622fcce4a996cf8_Apris-Medium.woff2",
+          "69d7db8de23e0e144a9f413f_Apris-Thin.woff2",
+          "69d7db9204a6682a780c8d80_Apris-ThinItalic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "100",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Athauss Retina",
+        "files": [
+          "69cd7fdbb66f46c1443b63b2_AtHauss-Retina.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Athauss",
+        "files": [
+          "69cd7fe24572bc788e905fa0_AtHauss-RetinaItalic.woff2",
+          "69cd7fed0735a699e2c436c6_AtHauss-Medium.woff2",
+          "69cd7ffc4afcec449ca170dd_AtHauss-SemiboldItalic.woff2",
+          "69cd7ff753a0f3693a0c0d0b_AtHauss-MediumItalic.woff2",
+          "69cd7fe76161e1d410d8a933_AtHauss-Semibold.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Chatype",
+        "files": [
+          "69ea4cbf3995cffc13290ac0_ChatypeThin.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".75rem (--_components---button--font-size)"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "clamp(2*1rem,((2 - ((2.5 - 2)/(100 - 20)*20))*1rem + ((2.5 - 2)/(100 - 20))*100vw),2.5*1rem) (--_typography---h3--font-size)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(.8*1rem,((.8 - ((.75 - .8)/(100 - 20)*20))*1rem + ((.75 - .8)/(100 - 20))*100vw),.75*1rem) (--_typography---paragraph-sm--font-size)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.6*1rem,((1.6 - ((1.875 - 1.6)/(100 - 20)*20))*1rem + ((1.875 - 1.6)/(100 - 20))*100vw),1.875*1rem) (--_typography---h4--font-size)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.1*1rem,((1.1 - ((1.25 - 1.1)/(100 - 20)*20))*1rem + ((1.25 - 1.1)/(100 - 20))*100vw),1.25*1rem) (--_typography---paragraph-lg--font-size)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.2*1rem,((1.2 - ((1.5 - 1.2)/(100 - 20)*20))*1rem + ((1.5 - 1.2)/(100 - 20))*100vw),1.5*1rem) (--_typography---paragraph-xl--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "13vw (--_typography---h1--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(2*1rem,((2 - ((3.5 - 2)/(100 - 20)*20))*1rem + ((3.5 - 2)/(100 - 20))*100vw),3.5*1rem) (--_typography---h2--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.4*1rem,((1.4 - ((1.75 - 1.4)/(100 - 20)*20))*1rem + ((1.75 - 1.4)/(100 - 20))*100vw),1.75*1rem) (--_typography---h5--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.1*1rem,((1.1 - ((1.125 - 1.1)/(100 - 20)*20))*1rem + ((1.125 - 1.1)/(100 - 20))*100vw),1.125*1rem) (--_typography---h6--font-size)"
+      },
+      {
+        "count": 3,
+        "value": ".8rem"
+      },
+      {
+        "count": 3,
+        "value": "1.2rem"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": ".9rem (--_components---input-label--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.7*1rem,((.7 - ((.625 - .7)/(100 - 20)*20))*1rem + ((.625 - .7)/(100 - 20))*100vw),.625*1rem) (--_typography---eyebrow--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.3em"
+      },
+      {
+        "count": 1,
+        "value": "120px"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "400 (--_typography---h3--font-weight)"
+      },
+      {
+        "count": 5,
+        "value": "600 (--_components---button--font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "100"
+      },
+      {
+        "count": 3,
+        "value": "200 (--_typography---h1--font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "0em (--_components---button--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "-.02em (--_typography---h1--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "-.02em (--_typography---h2--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0em (--_typography---h4--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0em (--_typography---h5--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0em (--_typography---h6--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "0em (--_typography---h3--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--_typography---paragraph-sm--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--_typography---paragraph-lg--letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2 (--_typography---h3--line-height)"
+      },
+      {
+        "count": 5,
+        "value": "1.3em (--_components---button--line-height)"
+      },
+      {
+        "count": 5,
+        "value": "1.5 (--_typography---paragraph-sm--line-height)"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "1 (--_typography---h1--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.1 (--_typography---h2--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.4 (--_typography---h4--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.4 (--_typography---h5--line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://whiteboard.is/"
+}

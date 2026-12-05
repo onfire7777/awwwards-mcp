@@ -1,0 +1,780 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--dt-gray-color": "#fcfbff",
+      "--dt-secondary-color": "#0F0D1D",
+      "--dt-text-color": "#334770",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 175,
+        "value": "#fff"
+      },
+      {
+        "count": 21,
+        "value": "rgba(189, 189, 189, 0.35)"
+      },
+      {
+        "count": 20,
+        "value": "#eaeaea"
+      },
+      {
+        "count": 14,
+        "value": "rgba(var(--dt-main-rgb)"
+      },
+      {
+        "count": 13,
+        "value": "rgba(189, 189, 189, 0.2)"
+      },
+      {
+        "count": 12,
+        "value": "rgba(0, 0, 0, 0.08)"
+      },
+      {
+        "count": 10,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#eee"
+      },
+      {
+        "count": 8,
+        "value": "#797979"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(168, 168, 168, 0.9)"
+      },
+      {
+        "count": 7,
+        "value": "#e1e1e1"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "count": 5,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "rgba(14, 25, 30, 0.03)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:45:45.259Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 12,
+        "value": "min-width:62em"
+      },
+      {
+        "count": 11,
+        "value": "max-width:61.95em"
+      },
+      {
+        "count": 6,
+        "value": "max-width:35.95em"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:36em"
+      },
+      {
+        "count": 4,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:75em"
+      },
+      {
+        "count": 3,
+        "value": "max-width:74.95em"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1199px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 56,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--dt-gutter-x": "2.4rem",
+      "--dt-gutter-y": "2.4rem",
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp--style--block-gap": "2.6rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in scrolltrigger.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in scrolltrigger.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in scrolltrigger.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 9,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 114,
+    "durations": [
+      {
+        "count": 46,
+        "value": ".2s"
+      },
+      {
+        "count": 34,
+        "value": ".3s"
+      },
+      {
+        "count": 17,
+        "value": "0.3s"
+      },
+      {
+        "count": 16,
+        "value": "1s"
+      },
+      {
+        "count": 12,
+        "value": "500ms"
+      },
+      {
+        "count": 8,
+        "value": "1200ms"
+      },
+      {
+        "count": 7,
+        "value": "2s"
+      },
+      {
+        "count": 7,
+        "value": "1500ms"
+      },
+      {
+        "count": 7,
+        "value": "0.5s"
+      },
+      {
+        "count": 6,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 68,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 53,
+        "value": "ease"
+      },
+      {
+        "count": 32,
+        "value": "linear"
+      },
+      {
+        "count": 20,
+        "value": "ease-out"
+      },
+      {
+        "count": 18,
+        "value": "ease-in"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.215, 0.610, 0.355, 1.000)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.550, 0.055, 0.675, 0.190)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.175, 0.885, 0.320, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.165, .84, .44, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.755, 0.050, 0.855, 0.060)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 6,
+      "filter": 1,
+      "mask": 2,
+      "text_stroke": 2,
+      "transform_3d": 569,
+      "will_change": 1
+    },
+    "keyframes": [
+      "fadeOut",
+      "fa-beat",
+      "fa-bounce",
+      "fa-fade",
+      "fa-beat-fade",
+      "fa-flip",
+      "fa-shake",
+      "fa-spin",
+      "bounce",
+      "flash",
+      "pulse",
+      "rubberBand",
+      "shake",
+      "headShake",
+      "swing",
+      "tada",
+      "wobble",
+      "jello",
+      "bounceIn",
+      "bounceInDown",
+      "bounceInLeft",
+      "bounceInRight",
+      "bounceInUp",
+      "bounceOut",
+      "bounceOutDown",
+      "bounceOutLeft",
+      "bounceOutRight",
+      "bounceOutUp",
+      "fadeIn",
+      "fadeInDown",
+      "fadeInDownBig",
+      "fadeInLeft",
+      "fadeInLeftBig",
+      "fadeInRight",
+      "fadeInRightBig",
+      "fadeInUp",
+      "fadeInUpBig",
+      "fadeOutDown",
+      "fadeOutDownBig",
+      "fadeOutLeft"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 166,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.mushroomdigital.co.uk (plain http); inspected https://www.mushroomdigital.co.uk instead.",
+    "Library detection is likely incomplete: 476 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 1038958,
+    "css_files": 8,
+    "inline_css_bytes": 21203,
+    "js_bytes": 487838,
+    "js_files": 10,
+    "skipped": [
+      "https://www.mushroomdigital.co.uk/wp-content/themes/coviant/style.css?ver=1270cfbd18468ba4154cb62a15d4da15",
+      "https://www.mushroomdigital.co.uk/wp-content/fonts/9904acd86d6280fc852ece9296eb24d3.css",
+      "https://www.mushroomdigital.co.uk/wp-content/themes/corpiva/style.css?ver=1270cfbd18468ba4154cb62a15d4da15",
+      "https://www.mushroomdigital.co.uk/wp-content/themes/corpiva/assets/vendors/js/splittext.js?ver=1270cfbd18468ba4154cb62a15d4da15",
+      "https://www.mushroomdigital.co.uk/wp-content/themes/corpiva/assets/js/theme.js?ver=1270cfbd18468ba4154cb62a15d4da15",
+      "https://www.mushroomdigital.co.uk/wp-content/themes/corpiva/assets/js/custom.js?ver=1270cfbd18468ba4154cb62a15d4da15"
+    ]
+  },
+  "title": "mushroomdigital.co.uk – Clear, Jargon-Free Tech Advice",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 10,
+        "value": "FontAwesome"
+      },
+      {
+        "count": 3,
+        "value": "Font Awesome 5 Pro"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Brands"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Duotone"
+      },
+      {
+        "count": 1,
+        "value": "Font Awesome 6 Sharp"
+      },
+      {
+        "count": 1,
+        "value": "Font Awesome 5 Brands"
+      },
+      {
+        "count": 1,
+        "value": "Font Awesome 5 Duotone"
+      },
+      {
+        "count": 1,
+        "value": "fontAwesome"
+      },
+      {
+        "count": 1,
+        "value": "Quicksand"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Duotone",
+        "files": [
+          "fa-duotone-900.woff2",
+          "fa-duotone-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-light-300.woff2",
+          "fa-light-300.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf",
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "900",
+          "100"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Pro",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf",
+          "fa-light-300.woff2",
+          "fa-light-300.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900",
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Duotone",
+        "files": [
+          "fa-duotone-900.woff2",
+          "fa-duotone-900.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 22,
+        "value": "16px"
+      },
+      {
+        "count": 19,
+        "value": "14px"
+      },
+      {
+        "count": 13,
+        "value": "1.8rem"
+      },
+      {
+        "count": 12,
+        "value": "1.6rem"
+      },
+      {
+        "count": 11,
+        "value": "15px"
+      },
+      {
+        "count": 9,
+        "value": "13px"
+      },
+      {
+        "count": 8,
+        "value": "2.2rem"
+      },
+      {
+        "count": 7,
+        "value": "2rem"
+      },
+      {
+        "count": 6,
+        "value": "4rem"
+      },
+      {
+        "count": 6,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "1.4rem"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 3,
+        "value": "35px"
+      },
+      {
+        "count": 3,
+        "value": "3.6rem"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "5.2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 38,
+        "value": "600"
+      },
+      {
+        "count": 30,
+        "value": "700"
+      },
+      {
+        "count": 19,
+        "value": "500"
+      },
+      {
+        "count": 15,
+        "value": "400"
+      },
+      {
+        "count": 13,
+        "value": "900"
+      },
+      {
+        "count": 7,
+        "value": "300"
+      },
+      {
+        "count": 7,
+        "value": "800"
+      },
+      {
+        "count": 6,
+        "value": "bold"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "0.05rem"
+      },
+      {
+        "count": 3,
+        "value": ".1em"
+      },
+      {
+        "count": 2,
+        "value": "0.02em"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0.5px"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": ".03rem"
+      },
+      {
+        "count": 1,
+        "value": "8px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "1.5"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "5rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://www.mushroomdigital.co.uk/"
+}

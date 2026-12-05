@@ -1,0 +1,823 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "var(--overlay-mix-blend-mode)"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--ep-black": "#000",
+      "--ep-error": "#d63638",
+      "--ep-error-light": "#ffeaea",
+      "--ep-gray-100": "#f3f4f6",
+      "--ep-gray-200": "#e5e7eb",
+      "--ep-gray-300": "#d1d5db",
+      "--ep-gray-400": "#9ca3af",
+      "--ep-gray-50": "#f9fafb",
+      "--ep-gray-500": "#6b7280",
+      "--ep-gray-600": "#4b5563",
+      "--ep-gray-700": "#374151",
+      "--ep-gray-800": "#1f2937",
+      "--ep-gray-900": "#111827",
+      "--ep-info": "#72aee6",
+      "--ep-info-light": "#e5f5ff",
+      "--ep-primary": "#007cba",
+      "--ep-primary-hover": "#005a87",
+      "--ep-primary-light": "#e6f3ff",
+      "--ep-secondary": "#50575e",
+      "--ep-secondary-hover": "#3c434a",
+      "--ep-secondary-light": "#f6f7f7",
+      "--ep-success": "#00a32a",
+      "--ep-success-light": "#e6f7e6",
+      "--ep-warning": "#dba617",
+      "--ep-warning-light": "#fff8e5",
+      "--ep-white": "#fff",
+      "--viewer-icons-color": "#343434",
+      "--viewer-icons-hover-bgcolor": "#e5e1e9",
+      "--viewer-primary-color": "#f2f2f6",
+      "--wp--preset--color--black": "#000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3"
+    },
+    "top_colors": [
+      {
+        "count": 305,
+        "value": "#fff"
+      },
+      {
+        "count": 118,
+        "value": "#000"
+      },
+      {
+        "count": 46,
+        "value": "#eee"
+      },
+      {
+        "count": 46,
+        "value": "#5b4e96"
+      },
+      {
+        "count": 41,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 39,
+        "value": "#333"
+      },
+      {
+        "count": 38,
+        "value": "#1e1e1e"
+      },
+      {
+        "count": 33,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 25,
+        "value": "#aaa"
+      },
+      {
+        "count": 23,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 23,
+        "value": "#ddd"
+      },
+      {
+        "count": 23,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 20,
+        "value": "#ccc"
+      },
+      {
+        "count": 19,
+        "value": "#767676"
+      },
+      {
+        "count": 19,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 18,
+        "value": "#00b2ff"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-05T06:25:31.886Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 36,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 19,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 13,
+        "value": "max-width:1279px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1679px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1025px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 264,
+    "grid_rules": 18,
+    "spacing_tokens": {
+      "--ep-radius": ".25rem",
+      "--ep-radius-2xl": "1rem",
+      "--ep-radius-full": "9999px",
+      "--ep-radius-lg": ".5rem",
+      "--ep-radius-md": ".375rem",
+      "--ep-radius-sm": ".125rem",
+      "--ep-radius-xl": ".75rem",
+      "--ep-space-1": ".25rem",
+      "--ep-space-10": "2.5rem",
+      "--ep-space-12": "3rem",
+      "--ep-space-16": "4rem",
+      "--ep-space-2": ".5rem",
+      "--ep-space-20": "5rem",
+      "--ep-space-3": ".75rem",
+      "--ep-space-4": "1rem",
+      "--ep-space-5": "1.25rem",
+      "--ep-space-6": "1.5rem",
+      "--ep-space-8": "2rem",
+      "--plyr-control-icon-size": "15px",
+      "--wp--preset--font-size--large": "clamp(22.041px,1.378rem + ((1vw - 3.2px) * 1.439),36px)",
+      "--wp--preset--font-size--medium": "clamp(14px,.875rem + ((1vw - 3.2px) * .619),20px)",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "clamp(25.014px,1.563rem + ((1vw - 3.2px) * 1.751),42px)",
+      "--wp--preset--spacing--20": ".44rem",
+      "--wp--preset--spacing--30": ".67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.min.js\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 50,
+    "images": 20,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 32,
+    "durations": [
+      {
+        "count": 206,
+        "value": ".3s"
+      },
+      {
+        "count": 33,
+        "value": ".5s"
+      },
+      {
+        "count": 19,
+        "value": ".2s"
+      },
+      {
+        "count": 17,
+        "value": ".15s"
+      },
+      {
+        "count": 11,
+        "value": ".25s"
+      },
+      {
+        "count": 11,
+        "value": "2s"
+      },
+      {
+        "count": 9,
+        "value": ".1s"
+      },
+      {
+        "count": 9,
+        "value": ".12s"
+      },
+      {
+        "count": 8,
+        "value": "1s"
+      },
+      {
+        "count": 6,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 58,
+        "value": "ease"
+      },
+      {
+        "count": 21,
+        "value": "linear"
+      },
+      {
+        "count": 14,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.795,-.035,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.44,0,1,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 4,
+      "css_has_selector": 13,
+      "css_nesting_or_layers": 1,
+      "custom_cursor": 2,
+      "filter": 23,
+      "mask": 18,
+      "text_stroke": 4,
+      "transform_3d": 44,
+      "will_change": 4
+    },
+    "keyframes": [
+      "spin",
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in",
+      "slideIn",
+      "slideOutLeft",
+      "slideOutRight",
+      "ep-gr-spin",
+      "ep-gr-shimmer",
+      "spinner",
+      "ep-yt-playlist-spin",
+      "ep-gr-suggestion-shimmer",
+      "ep-gr-indeterminate",
+      "blink",
+      "Ani",
+      "tp-rotateplane",
+      "tp-fade-in",
+      "tp-rotate",
+      "ftinvwl-pulse",
+      "tooltip-appear",
+      "shimmer",
+      "a",
+      "eicon-spin",
+      "b"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 163,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.viventy.de (plain http); inspected https://www.viventy.de instead.",
+    "Library detection is likely incomplete: 0 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "1 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 637789,
+    "css_files": 8,
+    "inline_css_bytes": 287966,
+    "js_bytes": 0,
+    "js_files": 0,
+    "skipped": [
+      "https://cdn-ildbmpj.nitrocdn.com/XWqKlsRJKqaAvutxfjAspjlOKmtekdTU/assets/static/optimized/rev-9f00416/www.brunomayer.de/combinedCss/nitro-min-noimport-9c3fcda0de7b4a06273f798f42ca088c-stylesheet.css",
+      "https://cdn-ildbmpj.nitrocdn.com/XWqKlsRJKqaAvutxfjAspjlOKmtekdTU/assets/static/optimized/rev-9f00416/www.brunomayer.de/combinedCss/nitro-min-noimport-3c5874fe9e4cadf63955d462c78e3e74-stylesheet.css",
+      "https://cdn-ildbmpj.nitrocdn.com/XWqKlsRJKqaAvutxfjAspjlOKmtekdTU/assets/static/optimized/rev-9f00416/www.brunomayer.de/combinedCss/nitro-min-noimport-0604a7eea47c2d831890dd9cb87eacf0-stylesheet.css"
+    ]
+  },
+  "title": "Markenwelt Viventy – Bruno Mayer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 40,
+        "value": "Open Sans"
+      },
+      {
+        "count": 39,
+        "value": "Playfair Display"
+      },
+      {
+        "count": 38,
+        "value": "Roboto"
+      },
+      {
+        "count": 13,
+        "value": "fontello"
+      },
+      {
+        "count": 13,
+        "value": "WooCommerce"
+      },
+      {
+        "count": 7,
+        "value": "tinvwl-webfont"
+      },
+      {
+        "count": 5,
+        "value": "eicons"
+      },
+      {
+        "count": 3,
+        "value": "trx_addons_icons"
+      },
+      {
+        "count": 3,
+        "value": "dearflip"
+      },
+      {
+        "count": 2,
+        "value": "dashicons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "WooCommerce",
+        "files": [
+          "WooCommerce.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "tinvwl-webfont",
+        "files": [
+          "ffc16d806ec7dd9fa0f992e4ee425766.tinvwl-webfont.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "eicons",
+        "files": [
+          "d5ebecf5f8e2a1e77c446244690787ef.eicons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Playfair Display",
+        "files": [
+          "PlayfairDisplay-VariableFont_wght.ttf",
+          "nuFkD-vYSZviVYUb_rj3ij__anPXDTnohkk7yRZrPJ-M.woff2",
+          "nuFkD-vYSZviVYUb_rj3ij__anPXDTnojUk7yRZrPJ-M.woff2",
+          "nuFkD-vYSZviVYUb_rj3ij__anPXDTnojEk7yRZrPJ-M.woff2",
+          "nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7yRZrPA.woff2",
+          "nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgEM86xRbPQ.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Roboto",
+        "files": [
+          "Roboto-Regular.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "trx_addons_icons",
+        "files": [
+          "bc2d9a6a30e483ad0c83e38741f3dbba.trx_addons_icons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "fontello",
+        "files": [
+          "5a076b09b14481ee5269e95cf840c238.fontello.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "dashicons",
+        "files": [
+          "cc26977e9557edbbc60f1255fb1de6ee.dashicons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "star",
+        "files": [
+          "WooCommerce.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "dearflip",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "qligg",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Open Sans",
+        "files": [
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu0SC55K5gw.woff2",
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2",
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu0SC55K5gw.woff2",
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu0SC55K5gw.woff2",
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu0SC55K5gw.woff2",
+          "memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTVOmu0SC55K5gw.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 79,
+        "value": "14px"
+      },
+      {
+        "count": 56,
+        "value": "12px"
+      },
+      {
+        "count": 41,
+        "value": "15px"
+      },
+      {
+        "count": 37,
+        "value": "16px"
+      },
+      {
+        "count": 31,
+        "value": "13px"
+      },
+      {
+        "count": 24,
+        "value": "20px"
+      },
+      {
+        "count": 23,
+        "value": "11px"
+      },
+      {
+        "count": 19,
+        "value": "1em"
+      },
+      {
+        "count": 17,
+        "value": "inherit"
+      },
+      {
+        "count": 16,
+        "value": "18px"
+      },
+      {
+        "count": 14,
+        "value": ".9em"
+      },
+      {
+        "count": 13,
+        "value": "24px"
+      },
+      {
+        "count": 13,
+        "value": "10px"
+      },
+      {
+        "count": 9,
+        "value": "100%"
+      },
+      {
+        "count": 8,
+        "value": "16px (--theme-font-button_font-size)"
+      },
+      {
+        "count": 7,
+        "value": "30px"
+      },
+      {
+        "count": 7,
+        "value": ".75em"
+      },
+      {
+        "count": 7,
+        "value": "17px"
+      },
+      {
+        "count": 7,
+        "value": "32px"
+      },
+      {
+        "count": 6,
+        "value": ".857em"
+      },
+      {
+        "count": 6,
+        "value": "22px"
+      },
+      {
+        "count": 5,
+        "value": ".8em"
+      },
+      {
+        "count": 5,
+        "value": "1.5em"
+      },
+      {
+        "count": 5,
+        "value": "1.25em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 106,
+        "value": "400"
+      },
+      {
+        "count": 69,
+        "value": "700"
+      },
+      {
+        "count": 60,
+        "value": "600"
+      },
+      {
+        "count": 44,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "bold"
+      },
+      {
+        "count": 15,
+        "value": "normal"
+      },
+      {
+        "count": 13,
+        "value": "inherit"
+      },
+      {
+        "count": 8,
+        "value": "400 (--theme-font-button_font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": ".05em (--theme-font-button_letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "0px (--theme-font-p_letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".15em (--theme-font-h2_letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".05em (--theme-font-input_letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": ".06em"
+      },
+      {
+        "count": 2,
+        "value": ".15em (--theme-font-h1_letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0px (--theme-font-logo_letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 55,
+        "value": "1"
+      },
+      {
+        "count": 26,
+        "value": "1.5"
+      },
+      {
+        "count": 25,
+        "value": "inherit"
+      },
+      {
+        "count": 15,
+        "value": "1.3"
+      },
+      {
+        "count": 12,
+        "value": "1.4"
+      },
+      {
+        "count": 9,
+        "value": "1em"
+      },
+      {
+        "count": 9,
+        "value": "1.5em"
+      },
+      {
+        "count": 8,
+        "value": "normal (--theme-font-button_line-height)"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 7,
+        "value": "1.4em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 23,
+    "variable_font_axes": []
+  },
+  "url": "https://www.viventy.de/"
+}

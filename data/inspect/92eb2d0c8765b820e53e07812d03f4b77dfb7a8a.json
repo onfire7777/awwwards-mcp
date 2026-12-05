@@ -1,0 +1,552 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "soft-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#292929",
+      "--primary": "#e8ceff",
+      "--scribble-line-color": "#e8ceff"
+    },
+    "top_colors": [
+      {
+        "count": 30,
+        "value": "#fff"
+      },
+      {
+        "count": 14,
+        "value": "#e8ceff"
+      },
+      {
+        "count": 8,
+        "value": "#292929"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#222"
+      },
+      {
+        "count": 7,
+        "value": "#0003"
+      },
+      {
+        "count": 6,
+        "value": "#0000001a"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#121214"
+      },
+      {
+        "count": 6,
+        "value": "#29292933"
+      },
+      {
+        "count": 6,
+        "value": "#29292940"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#00000040"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 0.25)"
+      },
+      {
+        "count": 3,
+        "value": "#999"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:35:05.604Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 9,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 223,
+    "grid_rules": 20,
+    "spacing_tokens": {
+      "--ring-size": "0.1em",
+      "--shift-gap": "0.25em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 32,
+    "images": 88,
+    "lottie_or_rive": false,
+    "svg_inline": 37,
+    "video": 1
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 13,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "0.3s"
+      },
+      {
+        "count": 4,
+        "value": "0.2s"
+      },
+      {
+        "count": 4,
+        "value": ".25s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".45s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 3,
+        "value": "0.25s"
+      },
+      {
+        "count": 3,
+        "value": "0.15s"
+      },
+      {
+        "count": 2,
+        "value": "650ms"
+      }
+    ],
+    "easing_tokens": {
+      "--ease": "cubic-bezier(0.83, 0, 0.17, 1)"
+    },
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.83, 0, 0.17, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(1, end)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 8,
+      "filter": 5,
+      "mask": 4,
+      "transform_3d": 7,
+      "will_change": 5
+    },
+    "keyframes": [
+      "scribble-reveal",
+      "thumbFill",
+      "heading-scribble-reveal",
+      "lampFlicker",
+      "spin",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 41,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 145 KB of JavaScript read, 44 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "11 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 11
+  },
+  "sources": {
+    "css_bytes": 135703,
+    "css_files": 3,
+    "inline_css_bytes": 22796,
+    "js_bytes": 148570,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.prod.website-files.com/69f216b8ea891f70c9adbd5c/69fa3179ad87e5229d40d184_de5af900d1f248d0e92602af4981ee72_apartments_dynamic.txt",
+      "https://cdn.prod.website-files.com/69f216b8ea891f70c9adbd5c/6a03a184bf480c62e71d219d_bars-home.txt",
+      "https://cdn.jsdelivr.net/npm/@splidejs/splide@3.2.2/dist/js/splide.min.js"
+    ]
+  },
+  "title": "21Oaks Student Apartments • USC & Williams-Brice",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Exposure"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Exposure Italic"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Exposure",
+        "files": [
+          "6a31483f3822b51654193a7f_205TF-Exposure-%5B-10%5D.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Exposure Italic",
+        "files": [
+          "6a31483f3822b51654193a7b_205TF-Exposure-%5B-10%5DItalic.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 26,
+        "value": "1.5em"
+      },
+      {
+        "count": 24,
+        "value": "3.5em"
+      },
+      {
+        "count": 23,
+        "value": ".8em"
+      },
+      {
+        "count": 17,
+        "value": "1.85em"
+      },
+      {
+        "count": 15,
+        "value": "3em"
+      },
+      {
+        "count": 12,
+        "value": "1.2em"
+      },
+      {
+        "count": 11,
+        "value": "2em"
+      },
+      {
+        "count": 11,
+        "value": "1.6em"
+      },
+      {
+        "count": 10,
+        "value": ".9em"
+      },
+      {
+        "count": 10,
+        "value": "5em"
+      },
+      {
+        "count": 10,
+        "value": "2.15em"
+      },
+      {
+        "count": 9,
+        "value": ".85em"
+      },
+      {
+        "count": 9,
+        "value": "6.5em"
+      },
+      {
+        "count": 9,
+        "value": "1.8em"
+      },
+      {
+        "count": 9,
+        "value": "1.35em"
+      },
+      {
+        "count": 9,
+        "value": "5.5em"
+      },
+      {
+        "count": 8,
+        "value": "1.25em"
+      },
+      {
+        "count": 8,
+        "value": "1.4em"
+      },
+      {
+        "count": 7,
+        "value": "1.3em"
+      },
+      {
+        "count": 7,
+        "value": "4em"
+      },
+      {
+        "count": 7,
+        "value": "1.45em"
+      },
+      {
+        "count": 7,
+        "value": "3.2em"
+      },
+      {
+        "count": 6,
+        "value": "1em"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 17,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "1"
+      },
+      {
+        "count": 12,
+        "value": "1.2"
+      },
+      {
+        "count": 11,
+        "value": "1.4"
+      },
+      {
+        "count": 10,
+        "value": "1.3"
+      },
+      {
+        "count": 9,
+        "value": "1.1"
+      },
+      {
+        "count": 4,
+        "value": ".9"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://21oaks.org/"
+}

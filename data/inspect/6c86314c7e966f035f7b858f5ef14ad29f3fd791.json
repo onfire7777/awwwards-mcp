@@ -1,0 +1,464 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--grey-dark": "#313131",
+      "--grey-light": "#f1f1f1",
+      "--grey-medium": "#aaa",
+      "--grey-normal": "#eee"
+    },
+    "top_colors": [
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 16,
+        "value": "#313131"
+      },
+      {
+        "count": 10,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#f1f1f1"
+      },
+      {
+        "count": 4,
+        "value": "#898989"
+      },
+      {
+        "count": 4,
+        "value": "#b6724b"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#aaa"
+      },
+      {
+        "count": 2,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 2,
+        "value": "#c4c4c4"
+      },
+      {
+        "count": 2,
+        "value": "#7d7d7d"
+      },
+      {
+        "count": 2,
+        "value": "#e7a47f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:40:49.394Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 73,
+        "value": "min-width:786px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 40,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--desktop-col": "min(5vw,80px)",
+      "--mobile-col": "min(6.25vw,20px)",
+      "--paddingBottomCover": "160px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in CmC1a2VC.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in CmC1a2VC.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"anime.timeline(\" in CmC1a2VC.js",
+      "name": "Anime.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in CmC1a2VC.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in page HTML",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-2d0c096a\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in script URLs",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 14,
+    "css_background_images": 0,
+    "images": 11,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 7
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 23,
+        "value": ".5s"
+      },
+      {
+        "count": 8,
+        "value": ".13s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".333s"
+      },
+      {
+        "count": 2,
+        "value": ".167s"
+      },
+      {
+        "count": 2,
+        "value": ".667s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 21,
+        "value": "linear"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.26,1,.48,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.23,1,0.32,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {},
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 33,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://louisansa.com (plain http); inspected https://louisansa.com instead.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 19973,
+    "css_files": 3,
+    "inline_css_bytes": 27775,
+    "js_bytes": 1515298,
+    "js_files": 8,
+    "skipped": [
+      "https://static.cdn.prismic.io/prismic-toolbar/79d8e5e5/$%7Br%7D.js (static.cdn.prismic.io refused the request (HTTP 403). It may block automated cli)"
+    ]
+  },
+  "title": "Louis Ansa - Multidisciplinary designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 25,
+        "value": "Tobias"
+      },
+      {
+        "count": 12,
+        "value": "Poppins"
+      },
+      {
+        "count": 8,
+        "value": "Tobias-Thin"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "Poppins",
+        "files": [
+          "pxiByp8kv8JHgFVrLDz8Z1JlEQ.eot",
+          "pxiByp8kv8JHgFVrLDz8Z1xlFQ.woff2",
+          "pxiByp8kv8JHgFVrLDz8Z1JlEw.woff",
+          "pxiByp8kv8JHgFVrLGT9Z1JlEQ.eot",
+          "pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+          "pxiByp8kv8JHgFVrLGT9Z1JlEw.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "500"
+        ]
+      },
+      {
+        "family": "Tobias-Thin",
+        "files": [
+          "Tobias-Thin.B-nZ3Dlw.woff2",
+          "Tobias-Thin.D2RJZTFA.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Tobias",
+        "files": [
+          "Tobias-Light.-Bs24ewG.woff2",
+          "Tobias-Light.BVB-Gr2e.woff",
+          "Tobias-Medium.B-8lXOYY.woff2",
+          "Tobias-Medium.BPfQ4uOx.woff",
+          "Tobias-LightItalic.DIMaMPLd.woff2",
+          "Tobias-LightItalic.w_-kqwcV.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "34px"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "48px"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "44px"
+      },
+      {
+        "count": 5,
+        "value": "88px"
+      },
+      {
+        "count": 4,
+        "value": "min(6vw,88px)"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "300"
+      },
+      {
+        "count": 12,
+        "value": "500"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 12,
+        "value": "32px"
+      },
+      {
+        "count": 10,
+        "value": "40px"
+      },
+      {
+        "count": 8,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "44px"
+      },
+      {
+        "count": 5,
+        "value": "88px"
+      },
+      {
+        "count": 4,
+        "value": "min(6vw,88px)"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://louisansa.com/"
+}

@@ -1,0 +1,586 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-input": "#fff",
+      "--bg-input-hover": "#f8f8f8",
+      "--border-input": "#ededed",
+      "--bt-bg": "rgba(255,255,255,0.85)",
+      "--budget-circle-bg": "#ededed",
+      "--button-bg": "#383838",
+      "--button-border-color": "#fff",
+      "--button-color": "#fff",
+      "--check-toggle-color-ball": "#fff",
+      "--check-toggle-color-bg": "#dedede",
+      "--check-toggle-color-bg-checked": "#222",
+      "--color-hover": "rgba(255,255,255, 0.1)",
+      "--color-input": "#222",
+      "--color-link": "#222",
+      "--color-orange": "#FA5D29",
+      "--color-primary": "#222",
+      "--color-white": "#fff",
+      "--hm-active-3-color": "rgba(0,0,0,0.13)",
+      "--hm-active-bg": "#ededed",
+      "--hm-color": "#222",
+      "--menu-color-3": "#fff",
+      "--nf-bg-1": "#ededed",
+      "--nf-bg-2": "#f8f8f8",
+      "--nf-bg-3": "#fff",
+      "--nf-bg-count": "#FF9667",
+      "--pics-border": "#383838",
+      "--sf-bg": "#333",
+      "--spinner-bg": "#ededed",
+      "--spinner-color": "#222"
+    },
+    "top_colors": [
+      {
+        "count": 55,
+        "value": "#fff"
+      },
+      {
+        "count": 26,
+        "value": "#222"
+      },
+      {
+        "count": 22,
+        "value": "#ededed"
+      },
+      {
+        "count": 22,
+        "value": "#a7a7a7"
+      },
+      {
+        "count": 19,
+        "value": "#dedede"
+      },
+      {
+        "count": 16,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 14,
+        "value": "#fa5d29"
+      },
+      {
+        "count": 13,
+        "value": "rgb(var(--color-dotteds-rgb)"
+      },
+      {
+        "count": 9,
+        "value": "#383838"
+      },
+      {
+        "count": 8,
+        "value": "#7a7a7a"
+      },
+      {
+        "count": 7,
+        "value": "rgba(var(--color-primary-rgb)"
+      },
+      {
+        "count": 7,
+        "value": "#4e4e4e"
+      },
+      {
+        "count": 3,
+        "value": "#27ae60"
+      },
+      {
+        "count": 3,
+        "value": "#aaeec4"
+      },
+      {
+        "count": 3,
+        "value": "#fff083"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, var(--modal-alpha)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:21:45.457Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 10,
+        "value": "var(--img-resizing-site)"
+      },
+      {
+        "count": 8,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "3/1.35"
+      },
+      {
+        "count": 1,
+        "value": "var(--input-ratio, 1/1)"
+      },
+      {
+        "count": 1,
+        "value": "16/7"
+      },
+      {
+        "count": 1,
+        "value": "84/96"
+      },
+      {
+        "count": 1,
+        "value": "430/610"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 15,
+        "value": "max-width:576px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:1270px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1270px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1100px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1490px"
+      }
+    ],
+    "container_queries": 1,
+    "flex_rules": 331,
+    "grid_rules": 21,
+    "spacing_tokens": {
+      "--bt-size": "70px",
+      "--budget-circle-size": "16px",
+      "--card-titlesize": "8px",
+      "--color-dotteds-rgb": "34, 34, 34",
+      "--color-primary-rgb": "255, 255, 255",
+      "--color-underlined": "250, 93, 41",
+      "--color-white-rgb": "255, 255, 255",
+      "--grid-columns": "1",
+      "--grid-min": "40%",
+      "--gutter": "20px",
+      "--menu-margin": "clamp(10px, 4vw, 20px)",
+      "--palette-margin": "170px",
+      "--si-gap": "28px",
+      "--text-size-large": "20px",
+      "--text-size-medium": "18px",
+      "--text-size-primary": "14px",
+      "--text-size-small": "11px",
+      "--toolbar-gutter": "40px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 5880.7efd7b75.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 5880.7efd7b75.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"locomotive-scroll\" in 4582.a292f8a8.js",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"framer-motion\" in page HTML",
+      "name": "Motion / Framer Motion"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in 7199.20df3d42.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-reactroot\" in 3495.b5702178.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 50,
+    "lottie_or_rive": true,
+    "svg_inline": 61,
+    "video": 0
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 112,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".6s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "6s"
+      },
+      {
+        "count": 1,
+        "value": ".45s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 1, 0.5, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 8,
+      "css_has_selector": 63,
+      "filter": 19,
+      "will_change": 2
+    },
+    "keyframes": [
+      "aniCountPulse",
+      "aniDropdownHideShow",
+      "btRotate",
+      "clippath",
+      "budgetShiny",
+      "animloader",
+      "loadingSpinner",
+      "progress",
+      "marquee_text"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 120,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://awwwards.com (plain http); inspected https://awwwards.com instead."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 165965,
+    "js_bytes": 2216856,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Awwwards - Website Awards - Best Web Design Trends",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Inter Tight"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 56,
+      "viewport_units": 56
+    },
+    "font_faces": [
+      {
+        "family": "Inter Tight",
+        "files": [
+          "InterTight-VariableFont_wght.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 34,
+        "value": "18px"
+      },
+      {
+        "count": 23,
+        "value": "clamp(18px,16.5915492958px + 0.2816901408vw,22px)"
+      },
+      {
+        "count": 17,
+        "value": "14px (--text-size-primary)"
+      },
+      {
+        "count": 14,
+        "value": "14px"
+      },
+      {
+        "count": 12,
+        "value": "12px"
+      },
+      {
+        "count": 11,
+        "value": "10px"
+      },
+      {
+        "count": 9,
+        "value": "15px"
+      },
+      {
+        "count": 8,
+        "value": "11px (--text-size-small)"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "22px (--text-size-large)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(18px,17.2957746479px + 0.1408450704vw,20px)"
+      },
+      {
+        "count": 6,
+        "value": "1em"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": ".8em"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "9px"
+      },
+      {
+        "count": 3,
+        "value": "18px (--text-size-medium)"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "1.3em"
+      },
+      {
+        "count": 3,
+        "value": "clamp(14px,13.2957746479px + 0.1408450704vw,16px)"
+      },
+      {
+        "count": 3,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": ".95rem"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 41,
+        "value": "600 (--font-bold)"
+      },
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "300"
+      },
+      {
+        "count": 17,
+        "value": "500 (--font-medium)"
+      },
+      {
+        "count": 7,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "400 (--font-normal)"
+      },
+      {
+        "count": 2,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "-0.15em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 37,
+        "value": "100%"
+      },
+      {
+        "count": 32,
+        "value": "120%"
+      },
+      {
+        "count": 12,
+        "value": "150%"
+      },
+      {
+        "count": 10,
+        "value": "normal"
+      },
+      {
+        "count": 10,
+        "value": "140%"
+      },
+      {
+        "count": 8,
+        "value": "130%"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "170%"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "130% (--bf-line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://awwwards.com/"
+}

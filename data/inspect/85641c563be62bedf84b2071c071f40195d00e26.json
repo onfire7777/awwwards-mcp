@@ -1,0 +1,547 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--plyr-color-main": "#bdbdbd",
+      "--plyr-tooltip-color": "#bdbdbd",
+      "--plyr-video-controls-background": "rgba(0, 0, 0, 0.10)",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 78,
+        "value": "#fff"
+      },
+      {
+        "count": 34,
+        "value": "#000"
+      },
+      {
+        "count": 18,
+        "value": "#00b2ff"
+      },
+      {
+        "count": 18,
+        "value": "#23282f26"
+      },
+      {
+        "count": 18,
+        "value": "#23282f33"
+      },
+      {
+        "count": 10,
+        "value": "#4a5464"
+      },
+      {
+        "count": 10,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 10,
+        "value": "#c1c8d199"
+      },
+      {
+        "count": 8,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#00000026"
+      },
+      {
+        "count": 7,
+        "value": "#23282f1a"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#23282f99"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:08:47.740Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 52,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--margin-top": "0vh",
+      "--plyr-font-size-base": "11px",
+      "--plyr-font-size-large": "11px",
+      "--plyr-font-size-small": "11px",
+      "--plyr-font-size-xlarge": "11px",
+      "--plyr-tooltip-radius": "0",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 4,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".2s"
+      },
+      {
+        "count": 16,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 27,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "custom_cursor": 2,
+      "filter": 2,
+      "text_stroke": 1,
+      "transform_3d": 6
+    },
+    "keyframes": [
+      "spin",
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 38,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.open121.com/ (plain http); inspected https://www.open121.com/ instead."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 126419,
+    "css_files": 3,
+    "inline_css_bytes": 2854,
+    "js_bytes": 611226,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Open Brand Design – Branding and strategy",
+  "typography": {
+    "families_used": [
+      {
+        "count": 22,
+        "value": "neue-haas-grotesk-display"
+      },
+      {
+        "count": 8,
+        "value": "Decay White Std"
+      },
+      {
+        "count": 3,
+        "value": "IBM Plex Mono"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Decay White Std",
+        "files": [
+          "6551ee79a69010c6ce62892e_Decay-White-Std.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 4,
+        "value": "1.1rem"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "1.4rem"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "5.7rem"
+      },
+      {
+        "count": 2,
+        "value": "1.375rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "2.688rem"
+      },
+      {
+        "count": 2,
+        "value": "1.625rem"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": "11px (--plyr-font-size-small)"
+      },
+      {
+        "count": 2,
+        "value": "11px (--plyr-font-size-base)"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      },
+      {
+        "count": 2,
+        "value": "11px (--plyr-font-size-xlarge)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "400 (--plyr-font-weight-regular)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".144rem"
+      },
+      {
+        "count": 2,
+        "value": ".062rem"
+      },
+      {
+        "count": 2,
+        "value": ".05rem"
+      },
+      {
+        "count": 2,
+        "value": ".07rem"
+      },
+      {
+        "count": 2,
+        "value": ".04rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".078rem"
+      },
+      {
+        "count": 1,
+        "value": ".25px"
+      },
+      {
+        "count": 1,
+        "value": ".063rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "98%"
+      },
+      {
+        "count": 2,
+        "value": "109.4%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 6,
+    "variable_font_axes": []
+  },
+  "url": "https://www.open121.com/"
+}

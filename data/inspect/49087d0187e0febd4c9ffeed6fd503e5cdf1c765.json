@@ -1,0 +1,693 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 29,
+        "value": "var(--tweak-text-block-blend )"
+      },
+      {
+        "count": 2,
+        "value": "hard-light"
+      },
+      {
+        "count": 1,
+        "value": "var(--blend)"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--headingSmallColor": "hsla(0,0%,100%,1)",
+      "--siteBackgroundColor": "hsla(177.78,13.04%,40.59%,1)",
+      "--sqsp-background-color": "hsla(177.78,13.04%,40.59%,1)",
+      "--sqsp-heading-4-color": "hsla(0,0%,100%,1)",
+      "--sqsp-palette-accent-color": "hsla(0,0%,86.27%,1)",
+      "--sqsp-palette-dark-color": "hsla(0,0%,10.98%,1)",
+      "--sqsp-palette-darkest-color": "hsla(0,0%,0%,1)",
+      "--sqsp-palette-light-color": "hsla(0,0%,100%,1)",
+      "--sqsp-palette-lightest-color": "hsla(0,0%,98.04%,1)",
+      "--tweak-form-block-button-background-color-on-background": "#000",
+      "--tweak-form-block-button-text-color-on-background": "#fff",
+      "--tweak-form-block-caption-color-on-background": "#000",
+      "--tweak-form-block-description-color-on-background": "#000",
+      "--tweak-form-block-option-color-on-background": "#000",
+      "--tweak-form-block-survey-title-color-on-background": "#000",
+      "--tweak-form-block-title-color-on-background": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 863,
+        "value": "hsla(var(--black-hsl)"
+      },
+      {
+        "count": 709,
+        "value": "hsla(var(--white-hsl)"
+      },
+      {
+        "count": 419,
+        "value": "hsla(var(--safedarkaccent-hsl)"
+      },
+      {
+        "count": 378,
+        "value": "hsla(var(--accent-hsl)"
+      },
+      {
+        "count": 245,
+        "value": "hsla(var(--safeinverseaccent-hsl)"
+      },
+      {
+        "count": 231,
+        "value": "hsla(var(--safelightaccent-hsl)"
+      },
+      {
+        "count": 157,
+        "value": "hsla(var(--lightaccent-hsl)"
+      },
+      {
+        "count": 134,
+        "value": "#fff"
+      },
+      {
+        "count": 131,
+        "value": "hsla(var(--darkaccent-hsl)"
+      },
+      {
+        "count": 120,
+        "value": "hsla(var(--safeinversedarkaccent-hsl)"
+      },
+      {
+        "count": 81,
+        "value": "hsla(var(--safeinverselightaccent-hsl)"
+      },
+      {
+        "count": 76,
+        "value": "#000"
+      },
+      {
+        "count": 33,
+        "value": "hsla(var(--background-color-hsl)"
+      },
+      {
+        "count": 25,
+        "value": "#272727"
+      },
+      {
+        "count": 24,
+        "value": "hsla(var(--checked-background-color-hsl)"
+      },
+      {
+        "count": 22,
+        "value": "#3e3e3e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:56:57.203Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "var(--product-list-image-aspect-ratio)"
+      },
+      {
+        "count": 3,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "var(--product-gallery-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--list-item-thumbnail-aspect-ratio-width) / var(--list-item-thumbnail-aspect-ratio-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.77777778"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "var(--product-list-image-aspect-ratio-mobile)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 206,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 96,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 25,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:432px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:433px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:575px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:414px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 363,
+    "grid_rules": 48,
+    "spacing_tokens": {
+      "--grid-gutter": "calc(var(--sqs-site-gutter, 4vw) - 0.0px)",
+      "--inset-padding": "0vw",
+      "--tweak-text-block-padding": "6% 6% 6% 6%",
+      "--tweak-text-block-radius": "0px 0px 0px 0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in common-547013ecbf98b598-min.en-US.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 39,
+    "images": 17,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 92,
+    "durations": [
+      {
+        "count": 129,
+        "value": "800ms"
+      },
+      {
+        "count": 55,
+        "value": ".3s"
+      },
+      {
+        "count": 41,
+        "value": ".1s"
+      },
+      {
+        "count": 39,
+        "value": ".2s"
+      },
+      {
+        "count": 39,
+        "value": "1s"
+      },
+      {
+        "count": 35,
+        "value": "0.15s"
+      },
+      {
+        "count": 30,
+        "value": "600ms"
+      },
+      {
+        "count": 22,
+        "value": ".6s"
+      },
+      {
+        "count": 18,
+        "value": ".5s"
+      },
+      {
+        "count": 15,
+        "value": "0.2s"
+      }
+    ],
+    "easing_tokens": {
+      "--fx-ease-out": "cubic-bezier(0.33, 1, 0.68, 1)"
+    },
+    "easings": [
+      {
+        "count": 119,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 90,
+        "value": "ease"
+      },
+      {
+        "count": 62,
+        "value": "cubic-bezier(0.33, 1, 0.68, 1)"
+      },
+      {
+        "count": 56,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 30,
+        "value": "linear"
+      },
+      {
+        "count": 30,
+        "value": "cubic-bezier(.2,.6,.3,1)"
+      },
+      {
+        "count": 23,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 18,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 16,
+        "value": "ease-out"
+      },
+      {
+        "count": 9,
+        "value": "ease-in"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.25,1,.6,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 26,
+      "clip_path": 83,
+      "css_has_selector": 79,
+      "custom_cursor": 2,
+      "filter": 8,
+      "mask": 16,
+      "transform_3d": 62,
+      "will_change": 60
+    },
+    "keyframes": [
+      "fonts-loading",
+      "bounceIn",
+      "bounceOut",
+      "sqs-spin",
+      "show-confirmation",
+      "show-confirmation-mobile",
+      "loading-indicator-rotate-spinner",
+      "loading-indicator-dash",
+      "underlineSlideOut",
+      "underlineSlideIn",
+      "tmpl-anim-fade-up",
+      "tmpl-anim-fade-scale-up",
+      "tmpl-anim-fade-stretch-up",
+      "tmpl-anim-clip-vertical-up",
+      "tmpl-anim-clip-horizontal-left",
+      "portfolio-index-background-image-mask--mask-down-in",
+      "portfolio-index-background-image-mask--mask-down-out",
+      "portfolio-index-background-image-mask--mask-up-in",
+      "portfolio-index-background-image-mask--mask-up-out",
+      "portfolio-index-background-image-mask--mask-left-in",
+      "portfolio-index-background-image-mask--mask-left-out",
+      "portfolio-index-background-image-mask--mask-right-in",
+      "portfolio-index-background-image-mask--mask-right-out",
+      "no-image-fade-in",
+      "lightbox-open",
+      "image-fade-in",
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in",
+      "video-player-settings-popup",
+      "video-player__loading-indicator-rotate-spinner",
+      "video-player__loading-indicator-dash",
+      "animation-form-field-fx-highlight-trace",
+      "animation-form-field-fx-highlight-double-trace",
+      "animation-form-field-fx-highlight-trace-bottom",
+      "animation-form-field-fx-highlight-double-trace-bottom",
+      "animation-form-field-fx-highlight-glow",
+      "shake-three",
+      "keyframes-spinner",
+      "keyframes-spinner-check"
+    ],
+    "reduced_motion_rules": 13,
+    "transitions": 376,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.freytaganderson.com (plain http); inspected https://www.freytaganderson.com instead.",
+    "Library detection is likely incomplete: 3032 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "11 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 11
+  },
+  "sources": {
+    "css_bytes": 1782531,
+    "css_files": 4,
+    "inline_css_bytes": 79109,
+    "js_bytes": 3104857,
+    "js_files": 10,
+    "skipped": [
+      "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/site-bundle.7959109a5c6d3e0af0063b79c461e552.js"
+    ]
+  },
+  "title": "Freytag Anderson | 4 x Scottish Design Agency of the Year",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "squarespace-ui-font"
+      },
+      {
+        "count": 10,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 5,
+        "value": "FAVORIT"
+      },
+      {
+        "count": 3,
+        "value": "Clarkson"
+      },
+      {
+        "count": 3,
+        "value": "social-icon-font"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica"
+      },
+      {
+        "count": 1,
+        "value": "helvetica"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 339,
+      "viewport_units": 330
+    },
+    "font_faces": [
+      {
+        "family": "squarespace-ui-font",
+        "files": [
+          "squarespace-ui-font.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "social-icon-font",
+        "files": [
+          "social-icon-font.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "FAVORIT",
+        "files": [
+          "ABCFavorit-Regular.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 76,
+        "value": "calc((1 - 1) * calc(.012 * min(100vh, 900px)) + 1rem)"
+      },
+      {
+        "count": 76,
+        "value": "min(calc((1 - 1) * 1.2vw + 1rem), max(calc((1 - 1) * 0.012 * 2500px + 1rem), calc(1 * 1rem)))"
+      },
+      {
+        "count": 30,
+        "value": "12px"
+      },
+      {
+        "count": 25,
+        "value": "14px"
+      },
+      {
+        "count": 23,
+        "value": "1rem"
+      },
+      {
+        "count": 16,
+        "value": "13px"
+      },
+      {
+        "count": 15,
+        "value": "16px"
+      },
+      {
+        "count": 13,
+        "value": "11px"
+      },
+      {
+        "count": 13,
+        "value": "calc((1.8 - 1) * calc(.012 * min(100vh, 900px)) + 1rem)"
+      },
+      {
+        "count": 13,
+        "value": "min(calc((1.8 - 1) * 1.2vw + 1rem), max(calc((1.8 - 1) * 0.012 * 2500px + 1rem), calc(1.8 * 1rem)))"
+      },
+      {
+        "count": 12,
+        "value": "1em"
+      },
+      {
+        "count": 12,
+        "value": "calc((.9 - 1) * calc(.012 * min(100vh, 900px)) + 1rem)"
+      },
+      {
+        "count": 12,
+        "value": "min(calc((.9 - 1) * 1.2vw + 1rem), max(calc((.9 - 1) * 0.012 * 2500px + 1rem), calc(.9 * 1rem)))"
+      },
+      {
+        "count": 11,
+        "value": "calc((5 - 1) * calc(.012 * min(100vh, 900px)) + 1rem)"
+      },
+      {
+        "count": 11,
+        "value": "min(calc((5 - 1) * 1.2vw + 1rem), max(calc((5 - 1) * 0.012 * 2500px + 1rem), calc(5 * 1rem)))"
+      },
+      {
+        "count": 10,
+        "value": ".9em"
+      },
+      {
+        "count": 9,
+        "value": "calc((.75 - 1) * calc(.012 * min(100vh, 900px)) + 1rem)"
+      },
+      {
+        "count": 9,
+        "value": "min(calc((.75 - 1) * 1.2vw + 1rem), max(calc((.75 - 1) * 0.012 * 2500px + 1rem), calc(.75 * 1rem)))"
+      },
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": "32px"
+      },
+      {
+        "count": 7,
+        "value": "22px"
+      },
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 6,
+        "value": "10px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 38,
+        "value": "normal"
+      },
+      {
+        "count": 26,
+        "value": "500"
+      },
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "400 (--heading-font-font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--body-font-font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--meta-font-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 12,
+        "value": ".5px"
+      },
+      {
+        "count": 9,
+        "value": "normal"
+      },
+      {
+        "count": 8,
+        "value": "0px"
+      },
+      {
+        "count": 4,
+        "value": "0em (--heading-font-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "-.02em (--body-font-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "0em (--meta-font-letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "-.02em (--video-preview-badge-font-letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".02em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em (--form-block-placeholder-text-font-letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "-.02em (--product-basic-item-description-font-letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 31,
+        "value": "normal"
+      },
+      {
+        "count": 29,
+        "value": "1"
+      },
+      {
+        "count": 27,
+        "value": "1em"
+      },
+      {
+        "count": 14,
+        "value": "0"
+      },
+      {
+        "count": 14,
+        "value": "22px"
+      },
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 11,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": "1.2em"
+      },
+      {
+        "count": 7,
+        "value": "32px"
+      },
+      {
+        "count": 7,
+        "value": "1.4em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 36,
+    "variable_font_axes": []
+  },
+  "url": "https://www.freytaganderson.com/"
+}

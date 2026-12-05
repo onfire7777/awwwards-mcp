@@ -1,0 +1,385 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-selection-background": "oklch(30% 0 0)",
+      "--color-white": "oklch(100% 0 0)",
+      "--color-white-dimmed": "oklch(100% 0 0/.55)",
+      "--color-white-soft": "oklch(100% 0 0/.9)"
+    },
+    "top_colors": [
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "oklch(100% 0 0)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(100% 0 0/.9)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(100% 0 0/.55)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(30% 0 0)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:21:18.118Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--project-teaser-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:40em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:36rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:23em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:80em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:96em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:110em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:24rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:52rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:72rem"
+      }
+    ],
+    "container_queries": 9,
+    "flex_rules": 7,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--header--toggle-size": ".875rem",
+      "--prose--spacing-paragraph": ".75lh",
+      "--spacing": ".25rem",
+      "--spacing-8xl": "100rem",
+      "--spacing-gutter-lg": "clamp(4rem, 1.8333rem + 9.6296vw, 10.5rem)",
+      "--spacing-gutter-md": "clamp(2rem, .6667rem + 5.9259vw, 6rem)",
+      "--spacing-gutter-sm": "clamp(.875rem, .75rem + .5556vw, 1.25rem)",
+      "--spacing-safe-sides": "max(env(safe-area-inset-left,0px), env(safe-area-inset-right,0px))",
+      "--spacing-sides": "calc(max(0px, 50vw - 1280px) + max(var(--spacing-gutter-sm), var(--spacing-safe-sides)))",
+      "--spacing-sides-full": "max(0px, 50vw - 1255px - var(--spacing-gutter-sm))",
+      "--spacing-sides-narrow": "calc(max(0px, 50vw - 780px) + max(var(--spacing-gutter-sm), var(--spacing-safe-sides)))",
+      "--text-2xl--letter-spacing": ".02em",
+      "--text-base--letter-spacing": ".02em",
+      "--text-lg--letter-spacing": ".04em",
+      "--text-mobile-menu--letter-spacing": ".02em",
+      "--text-sm--letter-spacing": ".02em",
+      "--text-xl--letter-spacing": ".02em",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "css",
+      "evidence": "\"--tw-space-y-reverse:\" in CSS",
+      "name": "Tailwind CSS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 16,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 1
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+      "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-out": "cubic-bezier(0, 0, .2, 1)"
+    },
+    "easings": [
+      {
+        "count": 8,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 6,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0, .2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4, 0, 1, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "css_has_selector": 3,
+      "css_nesting_or_layers": 5,
+      "filter": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 1,
+    "transitions": 8,
+    "view_transitions": true
+  },
+  "notes": [
+    "Awwwards lists http://deutscheundjapaner.com/ (plain http); inspected https://deutscheundjapaner.com/ instead.",
+    "Library detection is likely incomplete: 24 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 24940,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 24522,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Deutsche & Japaner",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "DJ Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "family": "DJ Sans",
+        "files": [
+          "DJSans-Regular-CffA6FIB.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "1rem (--text-base)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1em,.25em + .625vw,1.25em)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.6875rem,6.6667cqi - .0625rem,.9375rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem, .8319rem + 1.784vw, 2.4375rem) (--text-2xl)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, .912rem + .3756vw, 1.25rem) (--text-lg)"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem (--text-mobile-menu)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.75rem, .662rem + .3756vw, 1rem) (--text-sm)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem, 1.0299rem + .939vw, 1.875rem) (--text-xl)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem (--text-xs)"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": ".02em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.375"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.3333"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,clamp(1.5625rem, 1.1224rem + 1.8779vw, 2.8125rem))"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,clamp(1.375rem, 1.287rem + .3756vw, 1.625rem))"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,clamp(1.0625rem, .9525rem + .4695vw, 1.375rem))"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,clamp(1.5625rem, 1.3204rem + 1.0329vw, 2.25rem))"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://deutscheundjapaner.com/"
+}

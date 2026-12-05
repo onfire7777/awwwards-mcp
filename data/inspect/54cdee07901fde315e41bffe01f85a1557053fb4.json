@@ -1,0 +1,641 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cc-bg": "#fff",
+      "--cc-btn-primary-bg": "#30363c",
+      "--cc-btn-primary-color": "#fff",
+      "--cc-btn-primary-hover-bg": "#000",
+      "--cc-btn-primary-hover-color": "#fff",
+      "--cc-btn-secondary-bg": "#eaeff2",
+      "--cc-btn-secondary-hover-bg": "#d4dae0",
+      "--cc-primary-color": "#2c2f31",
+      "--cc-secondary-color": "#5e6266",
+      "--color": "#000000",
+      "--color-bg": "#FFFFFF",
+      "--menu-color": "#FFFFFF",
+      "--menu-color-bg": "#312DFB",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 22,
+        "value": "#fff"
+      },
+      {
+        "count": 16,
+        "value": "#ffffff"
+      },
+      {
+        "count": 16,
+        "value": "#000"
+      },
+      {
+        "count": 12,
+        "value": "#000000"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 4,
+        "value": "#da382e"
+      },
+      {
+        "count": 4,
+        "value": "#312dfb"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0.25)"
+      },
+      {
+        "count": 3,
+        "value": "#f0f4f7"
+      },
+      {
+        "count": 2,
+        "value": "#d4dae0"
+      },
+      {
+        "count": 2,
+        "value": "#e9eff4"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.65)"
+      },
+      {
+        "count": 2,
+        "value": "#242c31"
+      },
+      {
+        "count": 2,
+        "value": "#1e2428"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 2, 0.3)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:43:37.733Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "5/7"
+      },
+      {
+        "count": 1,
+        "value": "6/10"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "2/1"
+      },
+      {
+        "count": 1,
+        "value": "16/10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 106,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 87,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 76,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 72,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1599px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1999px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:2399px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2400px"
+      }
+    ],
+    "container_queries": 1,
+    "flex_rules": 83,
+    "grid_rules": 43,
+    "spacing_tokens": {
+      "--font-size": "15px",
+      "--font-size-medium": "1.7333333333rem",
+      "--grid-columns": "12",
+      "--grid-gutter": "20px",
+      "--grid-margin": "2.6666666667rem",
+      "--head-padding-vh": "0.25",
+      "--spacing-big": "150",
+      "--spacing-big-mobile": "80",
+      "--spacing-enormous": "250",
+      "--spacing-enormous-mobile": "140",
+      "--spacing-huge": "200",
+      "--spacing-huge-mobile": "100",
+      "--spacing-large": "80",
+      "--spacing-large-mobile": "52",
+      "--spacing-medium": "40",
+      "--spacing-medium-mobile": "40",
+      "--spacing-micro": "14",
+      "--spacing-micro-mobile": "8",
+      "--spacing-small": "30",
+      "--spacing-small-mobile": "30",
+      "--spacing-tiny": "20",
+      "--spacing-tiny-mobile": "20"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in app.js",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in app.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 9,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 1
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 43,
+        "value": ".3s"
+      },
+      {
+        "count": 24,
+        "value": ".15s"
+      },
+      {
+        "count": 20,
+        "value": ".25s"
+      },
+      {
+        "count": 6,
+        "value": "200ms"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".9s"
+      },
+      {
+        "count": 2,
+        "value": ".125s"
+      },
+      {
+        "count": 2,
+        "value": "0.45s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {
+      "--transition-easing": "cubic-bezier(0.23, 1, 0.32, 1)"
+    },
+    "easings": [
+      {
+        "count": 46,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 26,
+        "value": "ease"
+      },
+      {
+        "count": 13,
+        "value": "linear"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      }
+    ],
+    "effects": {
+      "clip_path": 10,
+      "css_has_selector": 2,
+      "filter": 5,
+      "mask": 6,
+      "transform_3d": 30,
+      "will_change": 10
+    },
+    "keyframes": [
+      "preloaderAppear",
+      "swiper-preloader-spin",
+      "spin",
+      "shake",
+      "fall",
+      "featuredProjectsAllFlash",
+      "lisaDisclaimerFlash",
+      "lisaDisclaimerProcedure",
+      "lisaLoader",
+      "lisaCursor"
+    ],
+    "reduced_motion_rules": 5,
+    "transitions": 79,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://locomotive.ca/en/ (plain http); inspected https://locomotive.ca/en/ instead.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 211757,
+    "css_files": 1,
+    "inline_css_bytes": 6197,
+    "js_bytes": 1509895,
+    "js_files": 2,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Locomotive | Montreal web agency",
+  "typography": {
+    "families_used": [
+      {
+        "count": 17,
+        "value": "LocomotiveNew"
+      },
+      {
+        "count": 5,
+        "value": "HelveticaNowDisplay"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "ff(primary)"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "HelveticaNowDisplay",
+        "files": [
+          "HelveticaNowDisplay-Regular.woff2",
+          "HelveticaNowDisplay-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "LocomotiveNew",
+        "files": [
+          "PPLocomotiveNew-Light.woff2",
+          "PPLocomotiveNew-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 47,
+        "value": "1.7333333333rem (--font-size-medium)"
+      },
+      {
+        "count": 10,
+        "value": "0"
+      },
+      {
+        "count": 9,
+        "value": "1.0666666667rem (--font-size-h6)"
+      },
+      {
+        "count": 6,
+        "value": "1.4666666667rem (--font-size-h3)"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "75%"
+      },
+      {
+        "count": 4,
+        "value": "4.6666666667rem (--font-size-h1)"
+      },
+      {
+        "count": 4,
+        "value": "1.2666666667rem (--blog-text-size)"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".9em"
+      },
+      {
+        "count": 3,
+        "value": ".8em"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "15px (--font-size)"
+      },
+      {
+        "count": 2,
+        "value": ".75em"
+      },
+      {
+        "count": 2,
+        "value": ".625em"
+      },
+      {
+        "count": 2,
+        "value": ".82em"
+      },
+      {
+        "count": 2,
+        "value": ".95em"
+      },
+      {
+        "count": 2,
+        "value": "1.7333333333rem (--font-size-h2)"
+      },
+      {
+        "count": 2,
+        "value": "1.3333333333rem (--font-size-h4)"
+      },
+      {
+        "count": 2,
+        "value": "1.2rem (--font-size-h5)"
+      },
+      {
+        "count": 2,
+        "value": "50%"
+      },
+      {
+        "count": 2,
+        "value": "1.4666666667rem (--dialog-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "700"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "initial"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "450"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": ".04em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 52,
+        "value": "1.2"
+      },
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.05"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://locomotive.ca/en/"
+}

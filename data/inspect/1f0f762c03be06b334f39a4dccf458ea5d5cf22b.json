@@ -1,0 +1,731 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-blue": "#00d7ff",
+      "--color-charcoal": "#323237",
+      "--color-dark-blue": "#24586e",
+      "--color-dark-green": "#00b946",
+      "--color-dark-grey": "#737d82",
+      "--color-green": "#c0df16",
+      "--color-grey": "#b9bcbf",
+      "--color-hot-green": "#e1ff32",
+      "--color-light-grey": "#f1f3f3",
+      "--color-midnight": "#112f3b",
+      "--color-red": "#ff1923",
+      "--color-rich-blue": "#0069d2",
+      "--color-teal": "#28e1a5",
+      "--sosumi-bg-color": "#121215"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#323237"
+      },
+      {
+        "count": 5,
+        "value": "#c1c1c3"
+      },
+      {
+        "count": 4,
+        "value": "#b9bcbf"
+      },
+      {
+        "count": 3,
+        "value": "#0074ff"
+      },
+      {
+        "count": 2,
+        "value": "#737d82"
+      },
+      {
+        "count": 2,
+        "value": "#121215"
+      },
+      {
+        "count": 1,
+        "value": "#f1f3f3"
+      },
+      {
+        "count": 1,
+        "value": "#00d7ff"
+      },
+      {
+        "count": 1,
+        "value": "#0069d2"
+      },
+      {
+        "count": 1,
+        "value": "#24586e"
+      },
+      {
+        "count": 1,
+        "value": "#112f3b"
+      },
+      {
+        "count": 1,
+        "value": "#e1ff32"
+      },
+      {
+        "count": 1,
+        "value": "#c0df16"
+      },
+      {
+        "count": 1,
+        "value": "#28e1a5"
+      },
+      {
+        "count": 1,
+        "value": "#00b946"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T05:36:51.189Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "100/65"
+      },
+      {
+        "count": 1,
+        "value": "100/36"
+      },
+      {
+        "count": 1,
+        "value": "540/210"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 60,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 59,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 32,
+        "value": "min-width:1260px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 28,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--banner-gap": "20px",
+      "--case-study-gap": "20px",
+      "--ggr-gutter-x": "16px",
+      "--ggr-gutter-y": "0",
+      "--modal-close-button-size": "44px",
+      "--modal-close-clickable-padding": "12px",
+      "--modal-close-edge-margin": "56px",
+      "--section-padding": "120px",
+      "--topic-counter-size": "34px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in main-2320688e.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main-2320688e.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in main-2320688e.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-bb6f73c9\" in ggr-components.min.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 0,
+    "css_background_images": 41,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 2
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "will_change": 2
+    },
+    "keyframes": [
+      "modal-fade-in"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.gogoro.com (plain http); inspected https://www.gogoro.com instead."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 79344,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 654475,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Gogoro Global",
+  "typography": {
+    "families_used": [
+      {
+        "count": 18,
+        "value": "Graphik"
+      },
+      {
+        "count": 10,
+        "value": "Flama Semicondensed"
+      },
+      {
+        "count": 9,
+        "value": "Graphik Italic"
+      },
+      {
+        "count": 8,
+        "value": "Flama Condensed"
+      },
+      {
+        "count": 2,
+        "value": "gogoro-icons"
+      },
+      {
+        "count": 1,
+        "value": "flama-book"
+      },
+      {
+        "count": 1,
+        "value": "flama-light"
+      },
+      {
+        "count": 1,
+        "value": "flamasc-ul"
+      },
+      {
+        "count": 1,
+        "value": "flamac-bold"
+      },
+      {
+        "count": 1,
+        "value": "flamac-medium"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 13,
+      "viewport_units": 13
+    },
+    "font_faces": [
+      {
+        "family": "Graphik",
+        "files": [
+          "Graphik-Thin-Web.eot",
+          "Graphik-Thin-Web.woff",
+          "Graphik-Thin-Web.ttf",
+          "Graphik-Thin-Web.svg",
+          "Graphik-Extralight.eot",
+          "Graphik-Extralight.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Graphik Italic",
+        "files": [
+          "Graphik-ThinItalic-Web.eot",
+          "Graphik-ThinItalic-Web.woff",
+          "Graphik-ThinItalic-Web.ttf",
+          "Graphik-ThinItalic-Web.svg",
+          "Graphik-ExtralightItalic-Web.eot",
+          "Graphik-ExtralightItalic-Web.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "flama-book",
+        "files": [
+          "Flama-Book.woff",
+          "Flama-Book.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flama-light",
+        "files": [
+          "Flama-Light.woff",
+          "Flama-Light.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamasc-ul",
+        "files": [
+          "FlamaSemicondensed-Ultralight.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamac-bold",
+        "files": [
+          "FlamaCondensed-Bold.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamac-medium",
+        "files": [
+          "FlamaCondensed-Medium.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamasc-medium",
+        "files": [
+          "FlamaSemicondensed-Medium.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamac-book",
+        "files": [
+          "FlamaCondensed-Book.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamasc-book",
+        "files": [
+          "FlamaSemicondensed-Book.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "flamasc-bold",
+        "files": [
+          "FlamaSemicondensed-Bold.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "Flama Semicondensed",
+        "files": [
+          "FlamaSemicondensed-Ultralight.eot",
+          "FlamaSemicondensed-Extralight.eot",
+          "FlamaSemicondensed-Book.eot",
+          "FlamaSemicondensed-Basic.eot",
+          "FlamaSemicondensed-Medium.eot",
+          "FlamaSemicondensed-Semibold.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Flama Condensed",
+        "files": [
+          "FlamaCondensed-Light.eot",
+          "FlamaCondensed-Book.eot",
+          "FlamaCondensed-Basic.eot",
+          "FlamaCondensed-Medium.eot",
+          "FlamaCondensed-Semibold.eot",
+          "FlamaCondensed-Bold.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "350",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "gogoro-icons",
+        "files": [
+          "gogoro-icons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "ggr-icons",
+        "files": [
+          "ggr-icons.ttf",
+          "ggr-icons.woff",
+          "ggr-icons.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "Noto Sans TC",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "18px"
+      },
+      {
+        "count": 13,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "36px"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "40px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "30px"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "46px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(56px,16vw,72px)"
+      },
+      {
+        "count": 1,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "112px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(128px,10vw,160px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px,5.1vw,18px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "500"
+      },
+      {
+        "count": 15,
+        "value": "600"
+      },
+      {
+        "count": 11,
+        "value": "normal"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "800"
+      },
+      {
+        "count": 6,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "-0.01em"
+      },
+      {
+        "count": 1,
+        "value": "-0.0156em"
+      },
+      {
+        "count": 1,
+        "value": ".03125em"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "1.125"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.11"
+      },
+      {
+        "count": 1,
+        "value": "1.33"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"tnum\""
+      },
+      {
+        "count": 1,
+        "value": "\"numr\""
+      }
+    ],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.gogoro.com/"
+}

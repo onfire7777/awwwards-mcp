@@ -1,0 +1,524 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent-pink-50": "oklch(68.1% .2997 337.08)",
+      "--color-accent-pink-500": "oklch(68.1% .2997 337.08)",
+      "--color-accent-purple-100": "oklch(94.6% .033 307.174)",
+      "--color-accent-purple-200": "oklch(85.2% .063 306.703)",
+      "--color-accent-purple-300": "oklch(77.7% .119 306.383)",
+      "--color-accent-purple-400": "oklch(66.4% .203 305.504)",
+      "--color-accent-purple-50": "oklch(97.7% .014 308.299)",
+      "--color-accent-purple-500": "oklch(57.7% .265 303.9)",
+      "--color-accent-purple-600": "oklch(50.8% .288 302.321)",
+      "--color-accent-purple-700": "oklch(44.6% .265 301.924)",
+      "--color-accent-purple-800": "oklch(38.8% .218 303.724)",
+      "--color-accent-purple-900": "oklch(33.1% .176 304.987)",
+      "--color-accent-purple-950": "oklch(24.1% .149 302.717)",
+      "--color-black": "#000",
+      "--color-neon-green": "oklch(85% .357 146.65)",
+      "--color-neon-orange": "oklch(65.2% .296 25.94)",
+      "--color-neon-pink": "oklch(65.2% .293 17.47)",
+      "--color-neon-yellow": "oklch(96% .243 110.65)",
+      "--color-neutral-100": "oklch(97% .001 106.424)",
+      "--color-neutral-200": "oklch(92.3% .003 48.717)",
+      "--color-neutral-300": "oklch(86.9% .005 56.366)",
+      "--color-neutral-400": "oklch(70.9% .01 56.259)",
+      "--color-neutral-50": "oklch(98.5% .001 106.423)",
+      "--color-neutral-500": "oklch(55.3% .013 58.071)",
+      "--color-neutral-600": "oklch(44.4% .011 73.639)",
+      "--color-neutral-700": "oklch(37.4% .01 67.558)",
+      "--color-neutral-800": "oklch(26.8% .007 34.298)",
+      "--color-neutral-900": "oklch(21.6% .006 56.043)",
+      "--color-neutral-950": "oklch(14.7% .004 49.25)",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#0000001a"
+      },
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "oklch(68.1% .2997 337.08)"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "oklch(98.5% .001 106.423)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(97% .001 106.424)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(92.3% .003 48.717)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(86.9% .005 56.366)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(70.9% .01 56.259)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(55.3% .013 58.071)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(44.4% .011 73.639)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(37.4% .01 67.558)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(26.8% .007 34.298)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(21.6% .006 56.043)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(14.7% .004 49.25)"
+      },
+      {
+        "count": 2,
+        "value": "oklch(85% .357 146.65)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T06:25:12.409Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-portrait)"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-landscape)"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-instagram)"
+      },
+      {
+        "count": 1,
+        "value": "3/1.8"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 2,
+    "flex_rules": 32,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--col-fluidscale": "calc(var(--fluid-slope) * 100vw + var(--fluid-intercept))",
+      "--col-gap": "clamp(var(--col-min-padding), var(--col-fluidscale), var(--col-max-padding))",
+      "--col-max-padding": "calc(var(--fluid-pad-max) * 1px)",
+      "--col-min-padding": "calc(var(--fluid-pad-min) * 1px)",
+      "--col-width": "calc(( min(calc(100% - var(--padding-left) - var(--padding-right) - 2 * var(--col-gap)), var(--content-max-width)) - 11 * var(--col-gap) ) / 12)",
+      "--padding-left": "clamp(calc(env(safe-area-inset-left,0rem) + var(--col-min-padding)), var(--col-fluidscale), calc(env(safe-area-inset-left,0rem) + var(--col-max-padding)))",
+      "--padding-right": "clamp(calc(env(safe-area-inset-right,0rem) + var(--col-min-padding)), var(--col-fluidscale), calc(env(safe-area-inset-right,0rem) + var(--col-max-padding)))",
+      "--radius-2xl": "1rem",
+      "--radius-3xl": "1.5rem",
+      "--radius-4xl": "2rem",
+      "--radius-full": "9999px",
+      "--radius-lg": ".5rem",
+      "--radius-md": ".375rem",
+      "--radius-sm": ".25rem",
+      "--radius-xl": ".75rem",
+      "--radius-xs": ".125rem",
+      "--size": "1.65cap",
+      "--spacing": ".25rem",
+      "--spacing-safe": "calc(env(safe-area-inset-bottom,0rem) + 2rem)",
+      "--stack-item-space": "calc(var(--spacing) * 8)",
+      "--stack-space": "calc(var(--spacing) * 24)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_app/immutable/\" in script URLs",
+      "name": "SvelteKit"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 10,
+    "lottie_or_rive": false,
+    "svg_inline": 27,
+    "video": 0
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 17,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 2,
+        "value": "90ms"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+      "--ease-out": "cubic-bezier(0, 0, .2, 1)"
+    },
+    "easings": [
+      {
+        "count": 15,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.175,.885,.32,1.275)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0, 0, .2, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4, 0, 1, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,1,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "clip_path": 2,
+      "css_nesting_or_layers": 35,
+      "filter": 10,
+      "gradient_text": 2,
+      "will_change": 6
+    },
+    "keyframes": [
+      "letter",
+      "svelte-12qhfyh-fade-in",
+      "svelte-12qhfyh-fade-out"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 25,
+    "view_transitions": true
+  },
+  "notes": [
+    "Awwwards lists http://www.davidhellmann.com (plain http); inspected https://www.davidhellmann.com instead.",
+    "Library detection is likely incomplete: 6 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "No scroll technique detected in the sources read; the page may scroll natively or load its code lazily."
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 39584,
+    "css_files": 8,
+    "inline_css_bytes": 52835,
+    "js_bytes": 6436,
+    "js_files": 2,
+    "skipped": [
+      "https://www.davidhellmann.com/_app/immutable/assets/GridBentoWork.Cb-U9E10.css",
+      "https://www.davidhellmann.com/_app/immutable/assets/Time.BdK3A_OM.css",
+      "https://www.davidhellmann.com/_app/immutable/assets/Blog.CjvO4Ai4.css",
+      "https://www.davidhellmann.com/_app/immutable/assets/Exif.QN_sK1Sd.css",
+      "https://www.davidhellmann.com/_app/immutable/assets/6.CqvTwfGQ.css"
+    ]
+  },
+  "title": "Home | David Hellmann — Digital Designer and Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Poppins"
+      },
+      {
+        "count": 4,
+        "value": "Geomanist"
+      },
+      {
+        "count": 2,
+        "value": "Bitter Variable"
+      },
+      {
+        "count": 2,
+        "value": "JetBrains Mono Variable"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 27,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Poppins",
+        "files": [
+          "poppins-latin-500-normal.C8OXljZJ.woff2",
+          "poppins-latin-500-normal.DGXqpDMm.woff",
+          "poppins-latin-700-normal.Qrb0O0WB.woff2",
+          "poppins-latin-700-normal.BVuQR_eA.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bitter Variable",
+        "files": [
+          "bitter-latin-wght-normal.C8X_T8j_.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "JetBrains Mono Variable",
+        "files": [
+          "jetbrains-mono-latin-wght-normal.B9CIFXIH.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Geomanist",
+        "files": [
+          "hinted-Geomanist-Ultra.5Idxz7Je.woff2",
+          "hinted-Geomanist-Medium.Cf5ih73x.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "950",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": ".9375rem (--text-sm)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(1.19rem, .33vi + 1.12rem, 1.44rem) (--text-base)"
+      },
+      {
+        "count": 6,
+        "value": ".75rem (--text-xs)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.9rem, 3.47vi + 1.21rem, 4.54rem) (--text-3xl)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.5rem, 1.38vi + 1.23rem, 2.55rem) (--text-xl)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.34rem, .76vi + 1.18rem, 1.92rem) (--text-lg)"
+      },
+      {
+        "count": 3,
+        "value": ".5625rem (--text-2xs)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(2.14rem, 5.14vi + 1.11rem, 6.05rem) (--text-4xl)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "80%"
+      },
+      {
+        "count": 2,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.69rem, 2.26vi + 1.24rem, 3.4rem) (--text-2xl)"
+      },
+      {
+        "count": 2,
+        "value": ".7em"
+      },
+      {
+        "count": 1,
+        "value": "min(12vw,13.5rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "800 (--font-weight-extrabold)"
+      },
+      {
+        "count": 5,
+        "value": "600 (--font-weight-semibold)"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "100 900"
+      },
+      {
+        "count": 2,
+        "value": "100 800"
+      },
+      {
+        "count": 2,
+        "value": "950"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".05em (--tracking-wider)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1.625 (--text-sm--line-height)"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.625 (--text-xs--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1 (--text-4xl--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.25 (--text-3xl--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.625 (--leading-relaxed)"
+      },
+      {
+        "count": 2,
+        "value": "1.25 (--text-2xl--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "1.25 (--text-xl--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "1.5 (--text-lg--line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.davidhellmann.com/"
+}
