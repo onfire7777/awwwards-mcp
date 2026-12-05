@@ -1,0 +1,810 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--play-button-color": "#000",
+      "--plyr-audio-control-color": "#afafaf",
+      "--plyr-audio-control-color-hover": "#000",
+      "--plyr-audio-progress-buffered-background": "#afafaf",
+      "--plyr-audio-range-thumb-active-shadow-color": "rgba(255,255,225,.2)",
+      "--plyr-audio-range-track-background": "#e1e1e1",
+      "--plyr-color-main": "#000",
+      "--plyr-menu-background": "#fcfcfc",
+      "--plyr-menu-border-color": "#000",
+      "--plyr-menu-color": "#000",
+      "--plyr-menu-item-arrow-color": "#000",
+      "--plyr-range-fill-background": "#fff",
+      "--plyr-range-thumb-background": "#fff",
+      "--plyr-tooltip-background": "#fcfcfc",
+      "--plyr-tooltip-color": "#000",
+      "--plyr-video-control-color": "#fff",
+      "--plyr-video-control-color-hover": "#fff",
+      "--plyr-video-range-track-background": "rgba(255,255,225,.4)",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 121,
+        "value": "#fff"
+      },
+      {
+        "count": 102,
+        "value": "#000"
+      },
+      {
+        "count": 25,
+        "value": "#00a95d"
+      },
+      {
+        "count": 18,
+        "value": "#00b2ff"
+      },
+      {
+        "count": 18,
+        "value": "#23282f26"
+      },
+      {
+        "count": 18,
+        "value": "#23282f33"
+      },
+      {
+        "count": 18,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 18,
+        "value": "rgba(var(--text-color-rgb)"
+      },
+      {
+        "count": 14,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 12,
+        "value": "#079861"
+      },
+      {
+        "count": 12,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 11,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 10,
+        "value": "#4a5464"
+      },
+      {
+        "count": 10,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 10,
+        "value": "#c1c8d199"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,.16)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:45:33.908Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "var(--data-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "5/7"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 239,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 98,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 79,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 43,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 43,
+        "value": "max-width:991.98px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:575.98px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1399.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 110,
+    "grid_rules": 26,
+    "spacing_tokens": {
+      "--plyr-control-padding": "10px",
+      "--plyr-control-spacing": "10px",
+      "--plyr-font-size-time": "14px",
+      "--plyr-menu-arrow-size": "6px",
+      "--plyr-menu-item-arrow-size": "4px",
+      "--plyr-menu-radius": "19px",
+      "--plyr-tooltip-arrow-size": "4px",
+      "--plyr-tooltip-padding": "10px",
+      "--plyr-tooltip-radius": "19px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in main.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"animejs\" in main.js",
+      "name": "Anime.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 13,
+    "lottie_or_rive": false,
+    "svg_inline": 29,
+    "video": 3
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 114,
+        "value": ".3s"
+      },
+      {
+        "count": 46,
+        "value": ".5s"
+      },
+      {
+        "count": 33,
+        "value": ".2s"
+      },
+      {
+        "count": 18,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 7,
+        "value": ".9s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": ".45s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 86,
+        "value": "linear"
+      },
+      {
+        "count": 48,
+        "value": "ease"
+      },
+      {
+        "count": 27,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.54,1.5,.38,1.11)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "clip_path": 18,
+      "css_has_selector": 1,
+      "custom_cursor": 3,
+      "filter": 7,
+      "transform_3d": 1,
+      "will_change": 4
+    },
+    "keyframes": [
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 179,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "14 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 14
+  },
+  "sources": {
+    "css_bytes": 257970,
+    "css_files": 2,
+    "inline_css_bytes": 135,
+    "js_bytes": 1284022,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Connecting the threads between ecology, culture, and spirituality – Emergence Magazine",
+  "typography": {
+    "families_used": [
+      {
+        "count": 87,
+        "value": "GT America"
+      },
+      {
+        "count": 15,
+        "value": "Bradford"
+      },
+      {
+        "count": 8,
+        "value": "WindsorD-Bol"
+      },
+      {
+        "count": 5,
+        "value": "Courier Prime Sans"
+      },
+      {
+        "count": 2,
+        "value": "BradfordMono"
+      },
+      {
+        "count": 2,
+        "value": "Pica"
+      },
+      {
+        "count": 2,
+        "value": "TimesNRSeven"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "GT America Mono"
+      },
+      {
+        "count": 1,
+        "value": "Century Schoolbook BT"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GT America",
+        "files": [
+          "GT-America-Standard-Ultra-Light.woff2",
+          "GT-America-Standard-Ultra-Light.woff",
+          "GT-America-Standard-Light.woff2",
+          "GT-America-Standard-Light.woff",
+          "GT-America-Standard-Regular.woff2",
+          "GT-America-Standard-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "300",
+          "400",
+          "500",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GT America Mono",
+        "files": [
+          "GT-America-Mono-Medium.woff2",
+          "GT-America-Mono-Medium.woff2.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Courier Prime Sans",
+        "files": [
+          "CourierPrimeSans-Regular.woff2",
+          "CourierPrimeSans-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bradford",
+        "files": [
+          "BradfordLLWeb-Light.woff2",
+          "BradfordLLWeb-Light.woff",
+          "BradfordLLWeb-Regular.woff2",
+          "BradfordLLWeb-Regular.woff",
+          "BradfordLLWeb-Italic.woff2",
+          "BradfordLLWeb-Italic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "BradfordMono",
+        "files": [
+          "BradfordMonoLLWeb-Regular.woff2",
+          "BradfordMonoLLWeb-Regular.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "WindsorD-Bol",
+        "files": [
+          "35FC02_0_0.woff2",
+          "35FC02_0_0.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Pica",
+        "files": [
+          "Pica10PitchEM-Footnote.otf",
+          "Pica10PitchEM-FootnoteItalic.otf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Century Schoolbook BT",
+        "files": [
+          "CenturySchoolbookBT-Monospace.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "KTF Rublena",
+        "files": [
+          "KTFRublena-Solid.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TRJN Da Vinci",
+        "files": [
+          "TRJNDaVinci-Text.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TimesNRSeven",
+        "files": [
+          "font.woff2",
+          "font.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TimesLTStd-Semibold",
+        "files": [
+          "font.woff2",
+          "font.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Elementa",
+        "files": [
+          "font.woff2",
+          "font.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 67,
+        "value": "1.2rem"
+      },
+      {
+        "count": 35,
+        "value": "1.8rem"
+      },
+      {
+        "count": 24,
+        "value": "1.6rem"
+      },
+      {
+        "count": 23,
+        "value": "1.4rem"
+      },
+      {
+        "count": 13,
+        "value": "2.4rem"
+      },
+      {
+        "count": 13,
+        "value": "1.9rem"
+      },
+      {
+        "count": 12,
+        "value": "12.3px"
+      },
+      {
+        "count": 11,
+        "value": "1.1rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 8,
+        "value": "13px"
+      },
+      {
+        "count": 8,
+        "value": "14.5px"
+      },
+      {
+        "count": 8,
+        "value": "11.5px"
+      },
+      {
+        "count": 7,
+        "value": "1.5rem"
+      },
+      {
+        "count": 6,
+        "value": "1.3rem"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 6,
+        "value": "16.5px"
+      },
+      {
+        "count": 5,
+        "value": "19.5px"
+      },
+      {
+        "count": 5,
+        "value": "15.5px"
+      },
+      {
+        "count": 5,
+        "value": "22.8px"
+      },
+      {
+        "count": 4,
+        "value": "1.7rem"
+      },
+      {
+        "count": 4,
+        "value": "2.5rem"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "21px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 88,
+        "value": "400"
+      },
+      {
+        "count": 37,
+        "value": "500"
+      },
+      {
+        "count": 31,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "400 (--plyr-font-weight-regular)"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 84,
+        "value": ".02rem"
+      },
+      {
+        "count": 31,
+        "value": ".1rem"
+      },
+      {
+        "count": 27,
+        "value": ".01rem"
+      },
+      {
+        "count": 19,
+        "value": ".08rem"
+      },
+      {
+        "count": 15,
+        "value": ".07rem"
+      },
+      {
+        "count": 10,
+        "value": ".04rem"
+      },
+      {
+        "count": 8,
+        "value": ".09rem"
+      },
+      {
+        "count": 8,
+        "value": ".133rem"
+      },
+      {
+        "count": 8,
+        "value": ".3px"
+      },
+      {
+        "count": 7,
+        "value": ".05rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 22,
+        "value": "1.6rem"
+      },
+      {
+        "count": 18,
+        "value": "2.1rem"
+      },
+      {
+        "count": 18,
+        "value": "2.2rem"
+      },
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 11,
+        "value": "1.111"
+      },
+      {
+        "count": 11,
+        "value": "3.2rem"
+      },
+      {
+        "count": 11,
+        "value": "1.5rem"
+      },
+      {
+        "count": 10,
+        "value": "2.6rem"
+      },
+      {
+        "count": 9,
+        "value": "inherit"
+      },
+      {
+        "count": 9,
+        "value": "1.8rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 39,
+    "variable_font_axes": []
+  },
+  "url": "https://emergencemagazine.org/"
+}

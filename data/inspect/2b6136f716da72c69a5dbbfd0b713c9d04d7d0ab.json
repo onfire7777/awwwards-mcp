@@ -1,0 +1,320 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#a6a6a6"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:03:50.091Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1824px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 3,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--columns": "5",
+      "--gutter": "10rem",
+      "--margin": "10rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in de22abe.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in de22abe.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in de22abe.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 68a0e10.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in 046120a.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in d948821.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-5f051502\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 105,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 29
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 3,
+        "value": "1000ms"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "333ms"
+      },
+      {
+        "count": 1,
+        "value": "0.1s"
+      },
+      {
+        "count": 1,
+        "value": "0.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.22, -0.01, 0.13, 0.99)"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "transform_3d": 23,
+      "will_change": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://brunoarizio.com (plain http); inspected https://brunoarizio.com instead.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 1927,
+    "css_files": 1,
+    "inline_css_bytes": 16106,
+    "js_bytes": 1233470,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Bruno Arizio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "HelveticaNowText"
+      },
+      {
+        "count": 4,
+        "value": "eb-garamond"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "HelveticaNowText",
+        "files": [
+          "HelveticaNowText-Medium.1ab22ee.woff2",
+          "HelveticaNowText-Medium.9fb48d1.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "eb-garamond",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "39rem (--l)"
+      },
+      {
+        "count": 1,
+        "value": "11px (--p-m)"
+      },
+      {
+        "count": 1,
+        "value": "10px (--p-xs)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(375px,100vw,1920px)/1600)"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "32rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "-0.01em (--l-letter_spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em (--p-m-letter_spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em (--p-xs-letter_spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.04878em (--l-line_height)"
+      },
+      {
+        "count": 1,
+        "value": "1.3em (--p-m-line_height)"
+      },
+      {
+        "count": 1,
+        "value": "1.3em (--p-xs-line_height)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"ss03\" on,\"ss04\" on,\"ss06\" on,\"ss07\" on,\"ss08\" on"
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://brunoarizio.com/"
+}

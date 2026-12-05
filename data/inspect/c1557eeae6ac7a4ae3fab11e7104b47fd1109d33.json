@@ -1,0 +1,584 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cc-bg": "#181b1d",
+      "--cc-block-text": "#b3bfc5",
+      "--cc-btn-primary-bg": "#a6c4dd",
+      "--cc-btn-primary-hover-bg": "#c2dff7",
+      "--cc-btn-primary-text": "#000",
+      "--cc-btn-secondary-bg": "#33383c",
+      "--cc-btn-secondary-hover-bg": "#3e454a",
+      "--cc-cookie-category-block-bg": "#23272a",
+      "--cc-cookie-category-block-bg-hover": "#2b3035",
+      "--cc-cookie-table-border": "#2b3035",
+      "--cc-overlay-bg": "#040608",
+      "--cc-section-border": "#292d31",
+      "--cc-text": "#d8e5ea",
+      "--cc-toggle-bg-off": "#667481",
+      "--cc-toggle-bg-readonly": "#454c54",
+      "--cc-toggle-knob-bg": "#fff",
+      "--cc-toggle-knob-icon-color": "#ecf2fa",
+      "--cc-webkit-scrollbar-bg": "#667481",
+      "--cc-webkit-scrollbar-bg-hover": "#9199a0",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 71,
+        "value": "#fff"
+      },
+      {
+        "count": 42,
+        "value": "#ff471d"
+      },
+      {
+        "count": 31,
+        "value": "#4b4b4b"
+      },
+      {
+        "count": 21,
+        "value": "#9a9a9a"
+      },
+      {
+        "count": 20,
+        "value": "#151515"
+      },
+      {
+        "count": 13,
+        "value": "#1515151a"
+      },
+      {
+        "count": 12,
+        "value": "#ffffffb3"
+      },
+      {
+        "count": 11,
+        "value": "#1d1d1d"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#212121"
+      },
+      {
+        "count": 10,
+        "value": "#b8b8b8"
+      },
+      {
+        "count": 7,
+        "value": "#eaeef0"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--header-txt)"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff0d"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff80"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:27:15.571Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.74"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "386/225"
+      },
+      {
+        "count": 1,
+        "value": "590/387"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": ".666667"
+      },
+      {
+        "count": 1,
+        "value": "1.77783"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 82,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 60,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:476px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2160px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:688px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:688px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1817px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 127,
+    "grid_rules": 34,
+    "spacing_tokens": {
+      "--cc-border-radius": "0",
+      "--cc-btn-border-radius": "0",
+      "--cc-font-size": "1.6rem",
+      "--container-padding": "2rem",
+      "--grid-column": "2",
+      "--line-spacing": "4rem",
+      "--swiper-navigation-size": "44px",
+      "--swiper-pagination-bullet-size": ".8rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index.a05c254c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.a05c254c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index.a05c254c.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index.a05c254c.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in index.a05c254c.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index.a05c254c.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in index.a05c254c.js",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 58,
+    "lottie_or_rive": false,
+    "svg_inline": 44,
+    "video": 1
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 94,
+        "value": ".4s"
+      },
+      {
+        "count": 15,
+        "value": ".2s"
+      },
+      {
+        "count": 12,
+        "value": ".25s"
+      },
+      {
+        "count": 8,
+        "value": "80ms"
+      },
+      {
+        "count": 6,
+        "value": ".6s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".49s"
+      },
+      {
+        "count": 2,
+        "value": "14s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 20,
+        "value": "ease-out"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.66,0,.15,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.75,0,.125,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.7,.1,.1,1.5)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,0,.25,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 24,
+      "css_has_selector": 7,
+      "filter": 3,
+      "mask": 4,
+      "transform_3d": 2,
+      "will_change": 3
+    },
+    "keyframes": [
+      "rtl",
+      "animRot",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 129,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "10 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 10
+  },
+  "sources": {
+    "css_bytes": 167787,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1510095,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Cargokite",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "HelveticaNowDisplay"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "HelveticaNowDisplay",
+        "files": [
+          "HelveticaNowDisplay.c3034e01.otf",
+          "HelveticaNowDisplayMedium.947709e3.otf",
+          "HelveticaNowDisplayBold.966dafea.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "500",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 13,
+        "value": "1.4rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 9,
+        "value": "1.6rem"
+      },
+      {
+        "count": 8,
+        "value": "1.8rem"
+      },
+      {
+        "count": 7,
+        "value": "3.2rem"
+      },
+      {
+        "count": 5,
+        "value": ".9em"
+      },
+      {
+        "count": 5,
+        "value": "2.4rem"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 4,
+        "value": "3.6rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": ".85em"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 2,
+        "value": "6rem"
+      },
+      {
+        "count": 2,
+        "value": "5.2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.08333em"
+      },
+      {
+        "count": 1,
+        "value": ".578704vw"
+      },
+      {
+        "count": 1,
+        "value": "12.5px"
+      },
+      {
+        "count": 1,
+        "value": "1vw"
+      },
+      {
+        "count": 1,
+        "value": "1.3vw"
+      },
+      {
+        "count": 1,
+        "value": "2.667vw"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem (--fs-12)"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem (--fs-14)"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem (--fs-16)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "initial"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.5em"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "1.4em"
+      },
+      {
+        "count": 2,
+        "value": "1.6em"
+      },
+      {
+        "count": 1,
+        "value": "1.6em (--lh-12)"
+      },
+      {
+        "count": 1,
+        "value": "1.5em (--lh-14)"
+      },
+      {
+        "count": 1,
+        "value": "1.6em (--lh-16)"
+      },
+      {
+        "count": 1,
+        "value": "1.6em (--lh-18)"
+      },
+      {
+        "count": 1,
+        "value": "1.3em (--lh-20)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://cargokite.com/"
+}

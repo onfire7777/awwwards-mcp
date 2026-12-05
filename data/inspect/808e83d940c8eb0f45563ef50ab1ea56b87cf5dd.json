@@ -1,0 +1,492 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 12,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 11,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 11,
+        "value": "#ffb829"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0,0,0,.9)"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#8052ff"
+      },
+      {
+        "count": 7,
+        "value": "#bdbdbd"
+      },
+      {
+        "count": 7,
+        "value": "#2867b2"
+      },
+      {
+        "count": 7,
+        "value": "#1da1f2"
+      },
+      {
+        "count": 4,
+        "value": "#9a9a9a"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 4,
+        "value": "#070707"
+      },
+      {
+        "count": 4,
+        "value": "#ecd6ff"
+      },
+      {
+        "count": 2,
+        "value": "#15846e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:58:29.928Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 56,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 47,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 27,
+        "value": "min-width:1366px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:360px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1919px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:767px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 45,
+    "grid_rules": 1,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in vendor.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in vendor.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in vendor.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in vendor.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 2,
+    "images": 23,
+    "lottie_or_rive": false,
+    "svg_inline": 16,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": "1.1s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "cubic-bezier(.5,1,.89,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.76,0,.24,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.14,-.14,.78,.52)"
+      },
+      {
+        "count": 1,
+        "value": "steps(2,jump-none)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 34,
+      "clip_path": 18,
+      "filter": 1
+    },
+    "keyframes": [
+      "opacity",
+      "spinner",
+      "scaleUp",
+      "scaleDown",
+      "fadeIn",
+      "charWipeUpIn",
+      "charWipeUpOut",
+      "rotateWipeUpIn",
+      "rotateWipeUpOut",
+      "rotateWipeUpOutReverse",
+      "reverseRotateWipeUp"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 97243,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 963951,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Dala",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "PPNeueMontreal"
+      },
+      {
+        "count": 1,
+        "value": "Georgia"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PPNeueMontreal",
+        "files": [
+          "PPNeueMontreal-Light.woff2",
+          "PPNeueMontreal-Light.woff",
+          "PPNeueMontreal-Regular.woff2",
+          "PPNeueMontreal-Regular.woff",
+          "PPNeueMontreal-SemiBold.woff2",
+          "PPNeueMontreal-SemiBold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "400",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "3.5rem"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".875rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "3rem"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "6.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": ".8rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 2,
+        "value": "9.375rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,375px,.8333333vw)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".025em"
+      },
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "-.05rem"
+      },
+      {
+        "count": 1,
+        "value": "-.14rem"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.25"
+      },
+      {
+        "count": 3,
+        "value": ".9"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://dala.craftedbygc.com/"
+}

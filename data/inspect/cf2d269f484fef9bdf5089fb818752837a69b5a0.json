@@ -1,0 +1,431 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--boulder-gray": "#757575",
+      "--glow": "rgba(242, 242, 242, .75)",
+      "--gray": "#b6b6b6",
+      "--light-gray": "#d9d9d9",
+      "--off-black": "#1a1a1a",
+      "--off-white": "#f2f2f2"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "rgba(242, 242, 242, .75)"
+      },
+      {
+        "count": 1,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#b6b6b6"
+      },
+      {
+        "count": 1,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 1,
+        "value": "#757575"
+      },
+      {
+        "count": 1,
+        "value": "rgba(26, 26, 26, .25)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(242,242,242,var(--fill-opacity)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(242,242,242,.4)"
+      }
+    ]
+  },
+  "generator": "Astro v2.10.15",
+  "inspected_at": "2026-12-05T02:44:31.869Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "80 / 104"
+      },
+      {
+        "count": 1,
+        "value": "16 / 7"
+      },
+      {
+        "count": 1,
+        "value": "220 / 400"
+      },
+      {
+        "count": 1,
+        "value": "256 / 384"
+      },
+      {
+        "count": 1,
+        "value": "228 / 320"
+      },
+      {
+        "count": 1,
+        "value": "62 / 72"
+      },
+      {
+        "count": 1,
+        "value": "358 / 464"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 55,
+        "value": "max-width:639px"
+      },
+      {
+        "count": 20,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 46,
+    "grid_rules": 3,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in bundle.72dc56b2.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in bundle.72dc56b2.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in bundle.72dc56b2.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in bundle.72dc56b2.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in bundle.72dc56b2.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@theatre/\" in Studio.dada6bb1.js",
+      "name": "Theatre.js"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.js\" in bundle.72dc56b2.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in bundle.72dc56b2.js",
+      "name": "Astro"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in Studio.dada6bb1.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": "1.25s"
+      }
+    ],
+    "easing_tokens": {
+      "--expo-out": "cubic-bezier(.19, 1, .22, 1)"
+    },
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(.19, 1, .22, 1)"
+      },
+      {
+        "count": 8,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 3,
+      "gradient_text": 2,
+      "transform_3d": 6,
+      "will_change": 8
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 15,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 45888,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 2866031,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Glenn Catteeuw - Interactive Art Director",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Druk"
+      },
+      {
+        "count": 1,
+        "value": "Replica Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Replica Mono",
+        "files": [
+          "Replica-alt.woff",
+          "Replica-alt.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Druk",
+        "files": [
+          "Druk-Bold-Web.woff2",
+          "Druk-BoldItalic-Web.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 25,
+        "value": ".75rem"
+      },
+      {
+        "count": 25,
+        "value": ".875rem"
+      },
+      {
+        "count": 12,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "4.10256vw"
+      },
+      {
+        "count": 1,
+        "value": "min(4.10256vw,16px)"
+      },
+      {
+        "count": 1,
+        "value": "1.91847vw"
+      },
+      {
+        "count": 1,
+        "value": "min(1.91847vw,16px)"
+      },
+      {
+        "count": 1,
+        "value": "1.11111vw"
+      },
+      {
+        "count": 1,
+        "value": "min(1.11111vw,22px)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "10rem"
+      },
+      {
+        "count": 1,
+        "value": "12.5rem"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "4.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 17,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 14,
+        "value": ".01em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.005em"
+      },
+      {
+        "count": 1,
+        "value": "-.0025em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 26,
+        "value": "1"
+      },
+      {
+        "count": 13,
+        "value": ".8"
+      },
+      {
+        "count": 4,
+        "value": ".825"
+      },
+      {
+        "count": 2,
+        "value": ".925"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 36,
+    "variable_font_axes": []
+  },
+  "url": "https://glenncatteeuw.com/"
+}

@@ -1,0 +1,614 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--black-transparent": "#0000",
+      "--blue": "#241ff3",
+      "--blue-transparent": "#241ff300",
+      "--cream": "#f1f0ea",
+      "--cream-transparent": "#f1f0ea00",
+      "--theme-accent": "#f1f0ea",
+      "--theme-accent-transparent": "#f1f0ea00",
+      "--theme-hover": "#000",
+      "--theme-hover-transparent": "#0000",
+      "--theme-primary": "#241ff3",
+      "--theme-primary-transparent": "#241ff300",
+      "--theme-secondary": "#f1f0ea",
+      "--theme-secondary-transparent": "#f1f0ea00"
+    },
+    "top_colors": [
+      {
+        "count": 7,
+        "value": "#f1f0ea"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#241ff3"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:39:45.702Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 7,
+        "value": "327/264"
+      },
+      {
+        "count": 3,
+        "value": "448/328"
+      },
+      {
+        "count": 3,
+        "value": "159/216"
+      },
+      {
+        "count": 3,
+        "value": "1276/680"
+      },
+      {
+        "count": 3,
+        "value": "162/184"
+      },
+      {
+        "count": 2,
+        "value": "912/584"
+      },
+      {
+        "count": 2,
+        "value": "327/312"
+      },
+      {
+        "count": 2,
+        "value": "448/420"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 406,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 99,
+        "value": "max-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 53,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--layout-column-width": "calc(( var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap)) ) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "1.11111vw",
+      "--layout-margin": "2.22222vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 0ulrfnff5u8kn.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 0ulrfnff5u8kn.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 0yj342nouffit.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 0kyhlfmrdi53..js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 93,
+    "durations": [
+      {
+        "count": 46,
+        "value": "1.6s"
+      },
+      {
+        "count": 21,
+        "value": "1.2s"
+      },
+      {
+        "count": 11,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "3s"
+      },
+      {
+        "count": 2,
+        "value": "50s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-in-cubic": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+      "--ease-in-out-cubic": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-in-out-quint": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-in-quart": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)"
+    },
+    "easings": [
+      {
+        "count": 91,
+        "value": "cubic-bezier(.19, 1, .22, 1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.785, .135, .15, .86)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 6,
+      "filter": 13,
+      "mask": 2,
+      "transform_3d": 10,
+      "will_change": 7
+    },
+    "keyframes": [
+      "accordion-module-scss-module__Swr47a__slideDown",
+      "accordion-module-scss-module__Swr47a__slideUp",
+      "advantages-list-module-scss-module__PB4nea__fadeUp",
+      "advantages-list-module-scss-module__PB4nea__stretchX",
+      "hero-title-module-scss-module__U2youW__fadeUp",
+      "hero-title-module-scss-module__U2youW__stretchX",
+      "hero-module-scss-module__yjEUKG__slideUp",
+      "hero-module-scss-module__yjEUKG__fade",
+      "hero-module-scss-module__yjEUKG__stretchX",
+      "marquee-module-scss-module__2hD67q__marquee",
+      "marquee-module-scss-module__2hD67q__marquee-inverted",
+      "hero-marquee-module-scss-module__Bwp_4G__fadeUp",
+      "hero-marquee-module-scss-module__Bwp_4G__stretchX",
+      "header-module-scss-module__I8X9PG__fade",
+      "gallery-module-scss-module__UT20vW__fade",
+      "gallery-module-scss-module__UT20vW__stretchX",
+      "hero-alternate-module-scss-module__XEcNHq__slideUp",
+      "hero-alternate-module-scss-module__XEcNHq__fade",
+      "hero-alternate-module-scss-module__XEcNHq__fadeUp",
+      "hero-alternate-module-scss-module__XEcNHq__stretchX",
+      "login-module-scss-module__MUH25W__fadeUp",
+      "login-module-scss-module__MUH25W__stretchX",
+      "careers-module-scss-module__CkctnW__fadeUp",
+      "media-kit-module-scss-module__oJ-Sza__fadeUp",
+      "our-story-module-scss-module__koQAbW__fadeUp",
+      "portfolio-bio-module-scss-module__8HyAIq__slideUp",
+      "portfolio-bio-module-scss-module__8HyAIq__fade",
+      "portfolio-bio-module-scss-module__8HyAIq__fadeUp",
+      "portfolio-bio-module-scss-module__8HyAIq__stretchX",
+      "seed-fund-module-scss-module__OP1PQW__fadeUp",
+      "talent-module-scss-module__Re5UBa__flicker",
+      "talent-module-scss-module__Re5UBa__fadeUp",
+      "team-bio-module-scss-module__fTzlaq__fadeUp",
+      "team-module-scss-module___bdQBq__fadeUp",
+      "error-module-scss-module__3XVeuG__slideUp",
+      "error-module-scss-module__3XVeuG__fade",
+      "error-module-scss-module__3XVeuG__stretchX",
+      "job-description-module-scss-module__6WpWRq__fadeUp",
+      "job-description-module-scss-module__6WpWRq__stretchX",
+      "home-module-scss-module__n1jdta__fade"
+    ],
+    "reduced_motion_rules": 50,
+    "transitions": 55,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 520 KB of JavaScript read, 6 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 237816,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 532342,
+    "js_files": 10,
+    "skipped": [
+      "https://drivecapital.com/_next/static/chunks/0e7gcvam3aue1.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9",
+      "https://drivecapital.com/_next/static/chunks/0omnib3_iz_fj.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9",
+      "https://drivecapital.com/_next/static/chunks/turbopack-0z2n7.ecyht~u.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9",
+      "https://drivecapital.com/_next/static/build-TfctsWXpff2fKS/_buildManifest.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9",
+      "https://drivecapital.com/_next/static/build-TfctsWXpff2fKS/_ssgManifest.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9",
+      "https://drivecapital.com/_next/static/build-TfctsWXpff2fKS/_clientMiddlewareManifest.js?dpl=dpl_EobnSvx3JZXYP57JTesFyGUAWWr9"
+    ]
+  },
+  "title": "Drive Capital - Home",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Founders Grotesk Mono"
+      },
+      {
+        "count": 1,
+        "value": "Staff Condensed"
+      },
+      {
+        "count": 1,
+        "value": "Staff Regular"
+      },
+      {
+        "count": 1,
+        "value": "Staff Wide"
+      },
+      {
+        "count": 1,
+        "value": "Staff XX Condensed"
+      },
+      {
+        "count": 1,
+        "value": "Staff XXX Condensed"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 30
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Founders Grotesk Mono",
+        "files": [
+          "FoundersGroteskMono-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Staff Condensed",
+        "files": [
+          "StaffCondensed-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Staff Regular",
+        "files": [
+          "Staff-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Staff Wide",
+        "files": [
+          "StaffWide-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Staff XX Condensed",
+        "files": [
+          "StaffXXCondensed-Light.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Staff XXX Condensed",
+        "files": [
+          "StaffXXXCondensed-Medium.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "4.26667vw"
+      },
+      {
+        "count": 3,
+        "value": "1.38889vw"
+      },
+      {
+        "count": 2,
+        "value": "43.7333vw"
+      },
+      {
+        "count": 2,
+        "value": "8.53333vw"
+      },
+      {
+        "count": 2,
+        "value": "2.3988vh"
+      },
+      {
+        "count": 2,
+        "value": "2.22222vh"
+      },
+      {
+        "count": 1,
+        "value": "31.1111vw"
+      },
+      {
+        "count": 1,
+        "value": "24.5877vh"
+      },
+      {
+        "count": 1,
+        "value": "49.7778vh"
+      },
+      {
+        "count": 1,
+        "value": "29.3333vw"
+      },
+      {
+        "count": 1,
+        "value": "22.2222vw"
+      },
+      {
+        "count": 1,
+        "value": "21.3333vw"
+      },
+      {
+        "count": 1,
+        "value": "17.7778vw"
+      },
+      {
+        "count": 1,
+        "value": "10.6667vw"
+      },
+      {
+        "count": 1,
+        "value": "5.55556vw"
+      },
+      {
+        "count": 1,
+        "value": "4.44444vw"
+      },
+      {
+        "count": 1,
+        "value": "6.4vw"
+      },
+      {
+        "count": 1,
+        "value": "3.88889vw"
+      },
+      {
+        "count": 1,
+        "value": "5.33333vw"
+      },
+      {
+        "count": 1,
+        "value": "2.77778vw"
+      },
+      {
+        "count": 1,
+        "value": "3.2vw"
+      },
+      {
+        "count": 1,
+        "value": "1.11111vw"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": ".9em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "75%"
+      },
+      {
+        "count": 3,
+        "value": "77%"
+      },
+      {
+        "count": 3,
+        "value": "85%"
+      },
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "90%"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "82%"
+      },
+      {
+        "count": 1,
+        "value": "130%"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 13,
+    "variable_font_axes": []
+  },
+  "url": "https://drivecapital.com/"
+}

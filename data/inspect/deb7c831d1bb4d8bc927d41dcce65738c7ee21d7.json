@@ -1,0 +1,573 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--brkBlack": "#000000",
+      "--brkBlue": "#2D41D3",
+      "--brkNeonGreen": "#55FF72",
+      "--brkOrange": "#FF8A00",
+      "--brkTan": "#E9EAD6",
+      "--brkWhite": "#ffffff",
+      "--brkYellow": "#FFFF00",
+      "--brkYellow02": "#F2FF76"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#2d41d3"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "#f2ff76"
+      },
+      {
+        "count": 3,
+        "value": "#ffff00"
+      },
+      {
+        "count": 2,
+        "value": "#2e40d2"
+      },
+      {
+        "count": 2,
+        "value": "#ff8a00"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#e8e9d5"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#e9ead6"
+      },
+      {
+        "count": 1,
+        "value": "#55ff72"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,0.09)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:13:35.217Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 9,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1800px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1025px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:769px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:660px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:380px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:320px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 174,
+    "grid_rules": 26,
+    "spacing_tokens": {
+      "--bigMargin1": "60px",
+      "--bigMargin2": "5vw",
+      "--radius01": "10px",
+      "--radius02": "20px",
+      "--slimMargin1": "20px",
+      "--uniMargin1": "20px",
+      "--uniMargin2": "30px",
+      "--uniMargin3": "40px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother.create(\" in 00-all.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 8,
+    "canvas": 3,
+    "css_background_images": 10,
+    "images": 88,
+    "lottie_or_rive": false,
+    "svg_inline": 23,
+    "video": 8
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 1,
+        "value": "150ms"
+      },
+      {
+        "count": 1,
+        "value": "1800ms"
+      },
+      {
+        "count": 1,
+        "value": "1200ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 8,
+      "css_has_selector": 1,
+      "filter": 3
+    },
+    "keyframes": [
+      "bounce1",
+      "dance"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 1,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 116672,
+    "css_files": 1,
+    "inline_css_bytes": 642,
+    "js_bytes": 242410,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Breaking | Plastic Degradation ™",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "roobert_reg"
+      },
+      {
+        "count": 3,
+        "value": "roobert_bold"
+      },
+      {
+        "count": 3,
+        "value": "neueBit"
+      },
+      {
+        "count": 2,
+        "value": "roobert_med"
+      },
+      {
+        "count": 2,
+        "value": "roobert_semiBold"
+      },
+      {
+        "count": 2,
+        "value": "roobert_heavy"
+      },
+      {
+        "count": 2,
+        "value": "neueBit_bold"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 83
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "roobert_reg",
+        "files": [
+          "Roobert-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "roobert_med",
+        "files": [
+          "Roobert-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "roobert_semiBold",
+        "files": [
+          "Roobert-SemiBold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "roobert_bold",
+        "files": [
+          "Roobert-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "roobert_heavy",
+        "files": [
+          "Roobert-Heavy.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "neueBit",
+        "files": [
+          "PPNeueBit-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "neueBit_bold",
+        "files": [
+          "PPNeueBit-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 23,
+        "value": "2rem"
+      },
+      {
+        "count": 15,
+        "value": "2.33rem"
+      },
+      {
+        "count": 13,
+        "value": "1rem"
+      },
+      {
+        "count": 12,
+        "value": "3rem"
+      },
+      {
+        "count": 11,
+        "value": "1.66rem"
+      },
+      {
+        "count": 10,
+        "value": "2.22rem"
+      },
+      {
+        "count": 10,
+        "value": "5rem"
+      },
+      {
+        "count": 10,
+        "value": "1.8rem"
+      },
+      {
+        "count": 9,
+        "value": "0.8rem"
+      },
+      {
+        "count": 9,
+        "value": "2.66rem"
+      },
+      {
+        "count": 9,
+        "value": "1.2rem"
+      },
+      {
+        "count": 9,
+        "value": "1.33rem"
+      },
+      {
+        "count": 8,
+        "value": "4rem"
+      },
+      {
+        "count": 8,
+        "value": "1.1rem"
+      },
+      {
+        "count": 8,
+        "value": "2.2rem"
+      },
+      {
+        "count": 6,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "3.33rem"
+      },
+      {
+        "count": 5,
+        "value": "2.88rem"
+      },
+      {
+        "count": 5,
+        "value": "16vw"
+      },
+      {
+        "count": 5,
+        "value": "6vw"
+      },
+      {
+        "count": 4,
+        "value": "10vw"
+      },
+      {
+        "count": 4,
+        "value": "14vw"
+      },
+      {
+        "count": 4,
+        "value": "11vw"
+      },
+      {
+        "count": 3,
+        "value": "17vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "normal"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-0.12rem"
+      },
+      {
+        "count": 3,
+        "value": "-0.25vw"
+      },
+      {
+        "count": 3,
+        "value": "-0.5vw"
+      },
+      {
+        "count": 3,
+        "value": "-0.15rem"
+      },
+      {
+        "count": 3,
+        "value": "-0.04em"
+      },
+      {
+        "count": 3,
+        "value": "-0.03em"
+      },
+      {
+        "count": 2,
+        "value": "-0.2vw"
+      },
+      {
+        "count": 2,
+        "value": "-0.33vw"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-0.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 32,
+        "value": "1em"
+      },
+      {
+        "count": 15,
+        "value": "0.9em"
+      },
+      {
+        "count": 11,
+        "value": "0.8em"
+      },
+      {
+        "count": 10,
+        "value": "0.7em"
+      },
+      {
+        "count": 7,
+        "value": "0.6em"
+      },
+      {
+        "count": 5,
+        "value": "1.2em"
+      },
+      {
+        "count": 3,
+        "value": "1.66rem"
+      },
+      {
+        "count": 3,
+        "value": "9vw"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 2,
+        "value": "5.1vw"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 28,
+    "variable_font_axes": []
+  },
+  "url": "https://www.breaking.com/"
+}

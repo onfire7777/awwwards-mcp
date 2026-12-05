@@ -1,0 +1,671 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "saturation"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "oklch(17.216% .01154 260.654)",
+      "--color-green-dark": "#929c99",
+      "--color-green-light": "oklch(88.803% .01773 164.921)",
+      "--color-white": "oklch(100% .00011 271.152)",
+      "--modal-blur-color": "#000000b3"
+    },
+    "top_colors": [
+      {
+        "count": 1,
+        "value": "oklch(17.216% .01154 260.654)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(100% .00011 271.152)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(88.803% .01773 164.921)"
+      },
+      {
+        "count": 1,
+        "value": "#929c99"
+      },
+      {
+        "count": 1,
+        "value": "#6e9180"
+      },
+      {
+        "count": 1,
+        "value": "#0d101533"
+      },
+      {
+        "count": 1,
+        "value": "#0d101566"
+      },
+      {
+        "count": 1,
+        "value": "#0d10151a"
+      },
+      {
+        "count": 1,
+        "value": "#000000b3"
+      },
+      {
+        "count": 1,
+        "value": "oklch(0% 0 0)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(100% 0 0)"
+      }
+    ]
+  },
+  "generator": "Astro v5.15.9",
+  "inspected_at": "2026-12-05T02:40:04.802Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "688/400"
+      },
+      {
+        "count": 1,
+        "value": "17/21"
+      },
+      {
+        "count": 1,
+        "value": "219/123"
+      },
+      {
+        "count": 1,
+        "value": "336/400"
+      },
+      {
+        "count": 1,
+        "value": "453/373"
+      },
+      {
+        "count": 1,
+        "value": "454/829"
+      },
+      {
+        "count": 1,
+        "value": "1/1.2"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 18,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:340px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:2400px"
+      }
+    ],
+    "container_queries": 3,
+    "flex_rules": 22,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--border-radius-lg": "12px",
+      "--border-radius-md": "8px",
+      "--border-radius-sm": "4px",
+      "--border-radius-xl": "16px",
+      "--gap": "0px",
+      "--gap-base": "10px",
+      "--grid-margin": "24px",
+      "--grid-margin-sm": "16px",
+      "--media-gap-end": ".15em",
+      "--media-gap-start": ".2em",
+      "--modal-padding": "0px",
+      "--padding-inline": "calc(var(--spacing-fluid-sm)*1.5)",
+      "--padding-top": "9px",
+      "--spacing": ".25rem",
+      "--spacing-fluid-2xl": "clamp(3.5rem, 2.9783rem + 2.6087vw, 5rem)",
+      "--spacing-fluid-3xl": "clamp(5rem, 3.9565rem + 5.2174vw, 8rem)",
+      "--spacing-fluid-4xl": "clamp(8rem, 7.3043rem + 3.4783vw, 10rem)",
+      "--spacing-fluid-5xl": "clamp(10rem, 9.3043rem + 3.4783vw, 12rem)",
+      "--spacing-fluid-lg": "clamp(2rem, 1.8261rem + .8696vw, 2.5rem)",
+      "--spacing-fluid-md": "clamp(1.5rem, 1.3696rem + .6522vw, 1.875rem)",
+      "--spacing-fluid-sm": "clamp(.875rem, .788rem + .4348vw, 1.125rem)",
+      "--spacing-fluid-xl": "clamp(2.5rem, 2.1522rem + 1.7391vw, 3.5rem)",
+      "--spacing-fluid-xs": "clamp(.5rem, .4565rem + .2174vw, .625rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"id=\"swup\"\" in page HTML",
+      "name": "Swup"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 108,
+    "lottie_or_rive": false,
+    "svg_inline": 35,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": "50ms"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--ease": "cubic-bezier(.645,.045,.355,1)",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+      "--logo-ease": "linear(0,0,0,0,0,.0001,.0001,.0002,.0003,.0005,.0008,.0012,.0017,.0023,.0031,.0041,.0052,.0067,.0084,.0104,.0128,.0156,.0187,.0224,.0265,.0313,.0366,.0425,.0492,.0566,.0648,.0739,.0839,.0949,.1069,.12,.1344,.1499,.1668,.1851,.2048,.2261,.2489,.2735,.2998,.3281,.3582,.3904,.4247,.4612,.5,.5388,.5753,.6096,.6418,.672,.7002,.7265,.7511,.7739,.7952,.8149,.8332,.8501,.8656,.88,.8931,.9051,.9161,.9261,.9352,.9434,.9508,.9575,.9634,.9688,.9735,.9776,.9813,.9844,.9872,.9896,.9916,.9933,.9948,.996,.9969,.9977,.9983,.9988,.9992,.9995,.9997,.9998,.9999,1,1,1,1,1,1)",
+      "--smooth-ease": "linear(0,.0001,.0002,.0005,.0008,.0011,.0016,.0021,.0027,.0034,.0042,.005,.006,.0071,.0082,.0095,.0108,.0123,.0139,.0156,.0175,.0194,.0215,.0238,.0262,.0287,.0314,.0343,.0374,.0406,.044,.0477,.0515,.0556,.06,.0646,.0695,.0747,.0802,.086,.0922,.0988,.1059,.1134,.1215,.1301,.1393,.1492,.16,.1716,.1842,.1979,.2131,.2298,.2484,.2694,.2933,.321,.3538,.3935,.443,.5053,.5783,.6485,.705,.7485,.7826,.8102,.8331,.8524,.8691,.8836,.8963,.9076,.9177,.9267,.9348,.942,.9486,.9546,.96,.9649,.9693,.9733,.9769,.9802,.9831,.9858,.9882,.9902,.9921,.9937,.9951,.9963,.9974,.9982,.9989,.9994,.9997,.9999,1)",
+      "--smoother-ease": "linear(0,.0547,.107,.1568,.2044,.2497,.2928,.334,.3731,.4103,.4457,.4793,.5112,.5415,.5703,.5975,.6233,.6478,.6709,.6927,.7134,.7329,.7513,.7686,.7849,.8003,.8148,.8284,.8411,.8531,.8643,.8748,.8846,.8938,.9024,.9104,.9178,.9248,.9312,.9372,.9428,.9479,.9527,.9571,.9611,.9648,.9683,.9714,.9743,.977,.9794,.9816,.9836,.9854,.9871,.9886,.9899,.9911,.9922,.9932,.9941,.9949,.9956,.9962,.9967,.9972,.9976,.998,.9983,.9986,.9988,.999,.9992,.9993,.9995,.9996,.9997,.9997,.9998,.9998,.9999,.9999,.9999,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)",
+      "--spring-ease": "linear(0,.0073,.0274,.0578,.0962,.1408,.1899,.242,.2958,.3502,.4045,.4578,.5096,.5594,.6068,.6516,.6936,.7326,.7687,.8019,.8321,.8595,.8841,.9062,.9257,.9429,.958,.971,.9823,.9918,.9998,1.0064,1.0118,1.0161,1.0194,1.0219,1.0236,1.0247,1.0253,1.0254,1.0251,1.0245,1.0237,1.0227,1.0215,1.0202,1.0189,1.0175,1.0162,1.0148,1.0134,1.0121,1.0109,1.0097,1.0086,1.0075,1.0066,1.0057,1.0048,1.0041,1.0034,1.0028,1.0023,1.0018,1.0014,1.001,1.0007,1.0004,1.0002,1,.9998,.9997,.9996,.9995,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9995,.9995,.9995,.9996,.9996,.9996,.9997,.9997,.9997,.9998,.9998,.9998,.9998,.9999,.9999,.9999,.9999,1)"
+    },
+    "easings": [
+      {
+        "count": 70,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 27,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "linear(0,.0001,.0002,.0005,.0008,.0011,.0016,.0021,.0027,.0034,.0042,.005,.006,.0071,.0082,.0095,.0108,.0123,.0139,.0156,.0175,.0194,.0215,.0238,.0262,.0287,.0314,.0343,.0374,.0406,.044,.0477,.0515,.0556,.06,.0646,.0695,.0747,.0802,.086,.0922,.0988,.1059,.1134,.1215,.1301,.1393,.1492,.16,.1716,.1842,.1979,.2131,.2298,.2484,.2694,.2933,.321,.3538,.3935,.443,.5053,.5783,.6485,.705,.7485,.7826,.8102,.8331,.8524,.8691,.8836,.8963,.9076,.9177,.9267,.9348,.942,.9486,.9546,.96,.9649,.9693,.9733,.9769,.9802,.9831,.9858,.9882,.9902,.9921,.9937,.9951,.9963,.9974,.9982,.9989,.9994,.9997,.9999,1)"
+      },
+      {
+        "count": 9,
+        "value": "linear(0,0,0,0,0,.0001,.0001,.0002,.0003,.0005,.0008,.0012,.0017,.0023,.0031,.0041,.0052,.0067,.0084,.0104,.0128,.0156,.0187,.0224,.0265,.0313,.0366,.0425,.0492,.0566,.0648,.0739,.0839,.0949,.1069,.12,.1344,.1499,.1668,.1851,.2048,.2261,.2489,.2735,.2998,.3281,.3582,.3904,.4247,.4612,.5,.5388,.5753,.6096,.6418,.672,.7002,.7265,.7511,.7739,.7952,.8149,.8332,.8501,.8656,.88,.8931,.9051,.9161,.9261,.9352,.9434,.9508,.9575,.9634,.9688,.9735,.9776,.9813,.9844,.9872,.9896,.9916,.9933,.9948,.996,.9969,.9977,.9983,.9988,.9992,.9995,.9997,.9998,.9999,1,1,1,1,1,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear(0,.0547,.107,.1568,.2044,.2497,.2928,.334,.3731,.4103,.4457,.4793,.5112,.5415,.5703,.5975,.6233,.6478,.6709,.6927,.7134,.7329,.7513,.7686,.7849,.8003,.8148,.8284,.8411,.8531,.8643,.8748,.8846,.8938,.9024,.9104,.9178,.9248,.9312,.9372,.9428,.9479,.9527,.9571,.9611,.9648,.9683,.9714,.9743,.977,.9794,.9816,.9836,.9854,.9871,.9886,.9899,.9911,.9922,.9932,.9941,.9949,.9956,.9962,.9967,.9972,.9976,.998,.9983,.9986,.9988,.999,.9992,.9993,.9995,.9996,.9997,.9997,.9998,.9998,.9999,.9999,.9999,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear(0,.0073,.0274,.0578,.0962,.1408,.1899,.242,.2958,.3502,.4045,.4578,.5096,.5594,.6068,.6516,.6936,.7326,.7687,.8019,.8321,.8595,.8841,.9062,.9257,.9429,.958,.971,.9823,.9918,.9998,1.0064,1.0118,1.0161,1.0194,1.0219,1.0236,1.0247,1.0253,1.0254,1.0251,1.0245,1.0237,1.0227,1.0215,1.0202,1.0189,1.0175,1.0162,1.0148,1.0134,1.0121,1.0109,1.0097,1.0086,1.0075,1.0066,1.0057,1.0048,1.0041,1.0034,1.0028,1.0023,1.0018,1.0014,1.001,1.0007,1.0004,1.0002,1,.9998,.9997,.9996,.9995,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9994,.9995,.9995,.9995,.9996,.9996,.9996,.9997,.9997,.9997,.9998,.9998,.9998,.9998,.9999,.9999,.9999,.9999,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(2,end)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 26,
+      "css_has_selector": 11,
+      "css_nesting_or_layers": 26,
+      "filter": 2,
+      "transform_3d": 2,
+      "will_change": 4
+    },
+    "keyframes": [
+      "noise-animation"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 72,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 829 KB of JavaScript read, 36 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "14 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 38,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "38 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 77071,
+    "css_files": 4,
+    "inline_css_bytes": 6260,
+    "js_bytes": 848543,
+    "js_files": 10,
+    "skipped": [
+      "https://www.aupalevodka.com/_astro/InlineVideo.astro_astro_type_script_index_0_lang.G3MhDH31.js",
+      "https://www.aupalevodka.com/_astro/Hero.astro_astro_type_script_index_0_lang.1azeFpXs.js",
+      "https://www.aupalevodka.com/_astro/Cartography.astro_astro_type_script_index_0_lang.DuTWBk9-.js",
+      "https://www.aupalevodka.com/_astro/StoryChapter.astro_astro_type_script_index_0_lang.C3dqFUv6.js",
+      "https://www.aupalevodka.com/_astro/Story.astro_astro_type_script_index_0_lang.CFAPh9Gq.js",
+      "https://www.aupalevodka.com/_astro/Triptych.astro_astro_type_script_index_0_lang.BWOYzlCw.js",
+      "https://www.aupalevodka.com/_astro/Bottle.astro_astro_type_script_index_0_lang.D7VaShET.js",
+      "https://www.aupalevodka.com/_astro/SplitParagraph.astro_astro_type_script_index_0_lang.Dp5oy_Hl.js",
+      "https://www.aupalevodka.com/_astro/Mosaic.astro_astro_type_script_index_0_lang.DvoWWxZd.js",
+      "https://www.aupalevodka.com/_astro/VideoModal.astro_astro_type_script_index_0_lang.BAeykxsk.js"
+    ]
+  },
+  "title": "AUPALE VODKA - Distilled, differently.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Martha-a6f99d8cc2cc3d04"
+      },
+      {
+        "count": 2,
+        "value": "Martha-a6f99d8cc2cc3d04 fallback: Arial"
+      },
+      {
+        "count": 1,
+        "value": "HelveticaNowDisplay-a2f8c48b330dbb44"
+      },
+      {
+        "count": 1,
+        "value": "HelveticaNowDisplay-a2f8c48b330dbb44 fallback: Arial"
+      },
+      {
+        "count": 1,
+        "value": "InstrumentSerif-20eeea0c6e7eec58"
+      },
+      {
+        "count": 1,
+        "value": "InstrumentSerif-20eeea0c6e7eec58 fallback: Times New Roman"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 25,
+      "viewport_units": 22
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Martha-a6f99d8cc2cc3d04",
+        "files": [
+          "4dca34597fc843da.woff2",
+          "f536ef4a0dd0a096.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Martha-a6f99d8cc2cc3d04 fallback: Arial",
+        "files": [],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "HelveticaNowDisplay-a2f8c48b330dbb44",
+        "files": [
+          "ef70c741b71c5edb.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "HelveticaNowDisplay-a2f8c48b330dbb44 fallback: Arial",
+        "files": [],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "InstrumentSerif-20eeea0c6e7eec58",
+        "files": [
+          "ad17b6dd6ed06a28.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "InstrumentSerif-20eeea0c6e7eec58 fallback: Times New Roman",
+        "files": [],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "clamp(.625rem, .5815rem + .2174vw, .75rem) (--text-mono-xs)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.5rem, 1.1522rem + 1.7391vw, 2.5rem) (--text-heading-sm)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.0625rem, 1.019rem + .2174vw, 1.1875rem) (--text-heading-xxs)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1rem, .9565rem + .2174vw, 1.125rem) (--text-body-md)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.25rem, 1.6196rem + 3.1522vw, 4.0625rem) (--text-heading-md)"
+      },
+      {
+        "count": 1,
+        "value": "max(9cqi,clamp(3.75rem, 2.8804rem + 4.3478vw, 6.25rem))"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem, .9891rem + 1.3043vw, 2rem) (--text-heading-xs)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.25rem, 2.0543rem + .9783vw, 2.8125rem) (--text-body-xxl)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.75rem, 2.8804rem + 4.3478vw, 6.25rem) (--text-heading-xl)"
+      },
+      {
+        "count": 1,
+        "value": "9cqi"
+      },
+      {
+        "count": 1,
+        "value": "30.625cqi"
+      },
+      {
+        "count": 1,
+        "value": "min(8cqi,7cqh)"
+      },
+      {
+        "count": 1,
+        "value": "min(17cqi,17cqh)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(7.5rem, 4.8913rem + 13.0435vw, 15rem) (--text-heading-4xl)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "clamp(6rem, 3.7391rem + 11.3043vw, 12.5rem) (--text-heading-3xl)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem, 2.3043rem + 3.4783vw, 5rem) (--text-heading-lg)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,5cqh,2.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "17.14cqi"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1.25"
+      },
+      {
+        "count": 5,
+        "value": ".92"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": ".84"
+      },
+      {
+        "count": 2,
+        "value": ".8"
+      },
+      {
+        "count": 2,
+        "value": ".95"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".6"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 6,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.aupalevodka.com/en/"
+}

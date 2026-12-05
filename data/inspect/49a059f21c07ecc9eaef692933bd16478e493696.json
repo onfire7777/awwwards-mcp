@@ -1,0 +1,543 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--grey": "#f2f2f2",
+      "--grey-transparent": "hsla(0,0%,95%,0)",
+      "--orange": "#fa4c14",
+      "--orange-transparent": "rgba(250,76,20,0)",
+      "--pink": "#ec39b6",
+      "--pink-transparent": "rgba(236,57,182,0)",
+      "--purple": "#5014fa",
+      "--purple-transparent": "rgba(80,20,250,0)",
+      "--theme-primary": "#000",
+      "--theme-primary-50": "rgba(0,0,0,.5)",
+      "--theme-primary-transparent": "hsla(0,0%,95%,0)",
+      "--theme-secondary": "#f2f2f2",
+      "--theme-secondary-50": "hsla(0,0%,95%,.5)",
+      "--theme-secondary-transparent": "hsla(0,0%,95%,0)",
+      "--white": "#fff",
+      "--white-transparent": "hsla(0,0%,100%,0)"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,95%,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#fa4c14"
+      },
+      {
+        "count": 1,
+        "value": "#ec39b6"
+      },
+      {
+        "count": 1,
+        "value": "#5014fa"
+      },
+      {
+        "count": 1,
+        "value": "#1f1f1f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:48:09.265Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "150/90"
+      },
+      {
+        "count": 2,
+        "value": "212/200"
+      },
+      {
+        "count": 2,
+        "value": "1440/712"
+      },
+      {
+        "count": 1,
+        "value": "343/219"
+      },
+      {
+        "count": 1,
+        "value": "343/160"
+      },
+      {
+        "count": 1,
+        "value": "342/264"
+      },
+      {
+        "count": 1,
+        "value": "1392/488"
+      },
+      {
+        "count": 1,
+        "value": "212/600"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 133,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 71,
+        "value": "max-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 42,
+    "grid_rules": 9,
+    "spacing_tokens": {
+      "--gap": "0.5ch",
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "1.6666666667vw",
+      "--layout-margin": "1.6666666667vw",
+      "--padding": "0.2777777778vw",
+      "--section-padding": "calc(13.8888888889vw + var(--clip-angle))"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-40a9e580b84a4f9e.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-40a9e580b84a4f9e.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-40a9e580b84a4f9e.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-ba86d075c3365de8.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 56,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": "600ms"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "10s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "20s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 20,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(0.455,0.03,0.515,0.955)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.215,0.61,0.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "steps(20)"
+      }
+    ],
+    "effects": {
+      "clip_path": 6,
+      "text_stroke": 2,
+      "transform_3d": 3,
+      "will_change": 6
+    },
+    "keyframes": [
+      "marquee_scroll__bsQQc",
+      "about_toleft__7mJub",
+      "about_toright__1QLg_",
+      "about_crescendo__Fcjyn",
+      "hero_marquee__5JPDd"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 818 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 81795,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 837881,
+    "js_files": 10,
+    "skipped": [
+      "https://dragonfly1.studiofreight.dev/_next/static/iikVk33MJIbv_gnOyXe7F/_ssgManifest.js"
+    ]
+  },
+  "title": "Dragonfly",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Non Natural Grotesk"
+      },
+      {
+        "count": 1,
+        "value": "Mondwest"
+      },
+      {
+        "count": 1,
+        "value": "Non Natural Mono"
+      },
+      {
+        "count": 1,
+        "value": "NON Natural Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 43
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Mondwest",
+        "files": [
+          "Mondwest-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Non Natural Grotesk",
+        "files": [
+          "NONNaturalGrotesk-Bold.woff2",
+          "NONNaturalGrotesk-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Non Natural Mono",
+        "files": [
+          "NONNaturalMono-Light.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "2.4vw"
+      },
+      {
+        "count": 4,
+        "value": ".8333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "3.4722222222vw"
+      },
+      {
+        "count": 2,
+        "value": "8vw"
+      },
+      {
+        "count": 2,
+        "value": "3.7333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "4.2666666667vw"
+      },
+      {
+        "count": 2,
+        "value": "2.2222222222vw"
+      },
+      {
+        "count": 2,
+        "value": ".625vw"
+      },
+      {
+        "count": 2,
+        "value": "3.2vw"
+      },
+      {
+        "count": 1,
+        "value": "12.8vw"
+      },
+      {
+        "count": 1,
+        "value": "6.5972222222vw"
+      },
+      {
+        "count": 1,
+        "value": "14.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "7.6388888889vw"
+      },
+      {
+        "count": 1,
+        "value": "6.9333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "1.9444444444vw"
+      },
+      {
+        "count": 1,
+        "value": "1.1111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "1.25vw"
+      },
+      {
+        "count": 1,
+        "value": "3.4666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "11.7333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "7.4666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "6.4vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "17.0666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "12.6388888889vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "700"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "-.01em"
+      },
+      {
+        "count": 4,
+        "value": ".01em"
+      },
+      {
+        "count": 3,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "90%"
+      },
+      {
+        "count": 5,
+        "value": "120%"
+      },
+      {
+        "count": 4,
+        "value": "130%"
+      },
+      {
+        "count": 3,
+        "value": "95%"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://dragonfly1.studiofreight.dev/"
+}

@@ -1,0 +1,205 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": []
+  },
+  "inspected_at": "2026-12-05T03:21:29.700Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 0,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-9071ba1ddf9ea3ee.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-9071ba1ddf9ea3ee.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-9071ba1ddf9ea3ee.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-e95a8b910d32f584.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 0,
+    "images": 78,
+    "lottie_or_rive": false,
+    "svg_inline": 23,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [],
+    "easing_tokens": {},
+    "easings": [],
+    "effects": {},
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 0,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 718 KB of JavaScript read, 20 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "Very little CSS was found. The site may inject styles from JavaScript (CSS-in-JS); try render=true for computed styles.",
+    "20 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 1458,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 735165,
+    "js_files": 10,
+    "skipped": [
+      "https://remote.madebyburo.com/_next/static/chunks/fb7d5399-fa94f2039c48f3ed.js",
+      "https://remote.madebyburo.com/_next/static/chunks/ea88be26-d72d112389467667.js",
+      "https://remote.madebyburo.com/_next/static/chunks/89755-ea10d80f6cd10600.js",
+      "https://remote.madebyburo.com/_next/static/chunks/41664-516f671f78987d13.js",
+      "https://remote.madebyburo.com/_next/static/chunks/93397-607b7d7759c67a1f.js",
+      "https://remote.madebyburo.com/_next/static/chunks/71661-4c44f33366aaa793.js",
+      "https://remote.madebyburo.com/_next/static/chunks/14732-c653f7bdb133d50f.js",
+      "https://remote.madebyburo.com/_next/static/chunks/78802-31cd73a74b6b9a6f.js",
+      "https://remote.madebyburo.com/_next/static/chunks/74860-cbf246262f606f16.js",
+      "https://remote.madebyburo.com/_next/static/chunks/17026-459dd5a9724af1f2.js"
+    ]
+  },
+  "title": "Home | Remote",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Bossa"
+      },
+      {
+        "count": 5,
+        "value": "Remote Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Bossa",
+        "files": [
+          "Bossa-Light.woff2",
+          "Bossa-Regular.woff2",
+          "Bossa-Medium.woff2",
+          "Bossa-Bold.woff2",
+          "Bossa-Black.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Remote Sans",
+        "files": [
+          "RemoteSans-Light.woff2",
+          "RemoteSans-Regular.woff2",
+          "RemoteSans-Medium.woff2",
+          "RemoteSans-SemiBold.woff2",
+          "RemoteSans-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://remote.madebyburo.com/"
+}

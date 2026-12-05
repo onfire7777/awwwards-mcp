@@ -1,0 +1,505 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "luminosity"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--background": "#fff",
+      "--bg-blue": "#a5d8dd",
+      "--foreground": "#000",
+      "--storm": "#0d1429",
+      "--text-blue": "#cce8eb",
+      "--text-color": "#d65938",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#cce8eb"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 1,
+        "value": "#0d1429"
+      },
+      {
+        "count": 1,
+        "value": "#d65938"
+      },
+      {
+        "count": 1,
+        "value": "#a5d8dd"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:33:44.960Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "min-width:760px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1360px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1490px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1670px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1820px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:648px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 4,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--font-size": "10px",
+      "--spacing": "1rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 928205e84a888a30.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 928205e84a888a30.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 928205e84a888a30.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 928205e84a888a30.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 24133cfe4f672a31.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in 851d4277a034fc7e.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__r3f\" in 851d4277a034fc7e.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 851d4277a034fc7e.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 851d4277a034fc7e.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in d87ff57542544673.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".27s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)"
+    },
+    "easings": [
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      }
+    ],
+    "effects": {
+      "css_nesting_or_layers": 5,
+      "gradient_text": 2,
+      "text_stroke": 3,
+      "will_change": 3
+    },
+    "keyframes": [
+      "pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1600 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 25194,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1637941,
+    "js_files": 10,
+    "skipped": [
+      "https://ten.375.studio/_next/static/_cy4t6DfAKeXsQqVcfjkv/_ssgManifest.js?dpl=dpl_9qe75gys9KWCCUdG4rJ2YHH5abq5",
+      "https://ten.375.studio/_next/static/_cy4t6DfAKeXsQqVcfjkv/_buildManifest.js?dpl=dpl_9qe75gys9KWCCUdG4rJ2YHH5abq5",
+      "https://ten.375.studio/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "Ten Years Away - A graphic novel, of a true story",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "valve"
+      },
+      {
+        "count": 1,
+        "value": "valve Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "valve",
+        "files": [
+          "PPValve_PlainExtralight-s.p.a7a80ad2.woff2",
+          "PPValve_PlainMedium-s.p.060723ce.woff2",
+          "PPValve_PlainMediumItalic-s.p.253c2a0e.woff2",
+          "PPValve_PlainExtrabold-s.p.27b7fa26.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200",
+          "500",
+          "800"
+        ]
+      },
+      {
+        "family": "valve Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "80%"
+      },
+      {
+        "count": 2,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "1.2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.55rem"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "3rem"
+      },
+      {
+        "count": 1,
+        "value": "10rem"
+      },
+      {
+        "count": 1,
+        "value": "1.14rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3rem"
+      },
+      {
+        "count": 1,
+        "value": "1.8rem"
+      },
+      {
+        "count": 1,
+        "value": "4.6rem"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "16rem"
+      },
+      {
+        "count": 1,
+        "value": "7rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "10px (--font-size)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 1,
+        "value": "800 (--font-weight-extrabold)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.5px"
+      },
+      {
+        "count": 1,
+        "value": ".1em (--tracking-widest)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "90%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "120%"
+      },
+      {
+        "count": 1,
+        "value": "1.25 (--leading-tight)"
+      },
+      {
+        "count": 1,
+        "value": ".9em"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://ten.375.studio/en"
+}

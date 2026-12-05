@@ -1,0 +1,428 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 42,
+        "value": "#f3efe4"
+      },
+      {
+        "count": 22,
+        "value": "#231503"
+      },
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#f8f4ee"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "hsla(44,38%,92%,.2)"
+      },
+      {
+        "count": 6,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 6,
+        "value": "#a39b90"
+      },
+      {
+        "count": 2,
+        "value": "#241a13"
+      },
+      {
+        "count": 2,
+        "value": "#f44"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:57:45.720Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 217,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:599px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 181,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--column-width": "calc((100% - (var(--grid-columns) - 1)*var(--grid-gutter))/var(--grid-columns))",
+      "--grid-columns": "5",
+      "--grid-gutter": "4vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in B5y11HHM.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in B5y11HHM.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in B5y11HHM.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in B5y11HHM.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in B5y11HHM.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in B5y11HHM.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-a6e7fb32\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in B5y11HHM.js",
+      "name": "Shopify"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"datocms-assets.com\" in page HTML",
+      "name": "DatoCMS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 16,
+    "lottie_or_rive": false,
+    "svg_inline": 29,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 39,
+        "value": ".7s"
+      },
+      {
+        "count": 32,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "5000s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 42,
+        "value": "cubic-bezier(0,0,0,1)"
+      },
+      {
+        "count": 25,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.35,.17,.25,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 8,
+      "css_has_selector": 8,
+      "mask": 4,
+      "will_change": 5
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 80,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1342 KB of JavaScript read, 15 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "16 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 44116,
+    "css_files": 5,
+    "inline_css_bytes": 55644,
+    "js_bytes": 1373798,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://mfisher.com/_nuxt/C5Dv3R-w.js",
+      "https://mfisher.com/_nuxt/CVo1Dvwi.js",
+      "https://mfisher.com/_nuxt/DHNTcNno.js",
+      "https://mfisher.com/_nuxt/IqSP-UrH.js",
+      "https://mfisher.com/_nuxt/DETEnbDh.js",
+      "https://mfisher.com/_nuxt/BdHmRlzv.js",
+      "https://mfisher.com/_nuxt/CXnPo2pa.js",
+      "https://mfisher.com/_nuxt/Dk0dDZ5V.js",
+      "https://mfisher.com/_nuxt/DELCcvdN.js"
+    ]
+  },
+  "title": "Matthew Fisher / Art Objects ©2026",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "Plantin"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 13,
+      "viewport_units": 63
+    },
+    "font_faces": [
+      {
+        "family": "Plantin",
+        "files": [
+          "PlantinMTProLight.BV95KOWl.woff",
+          "PlantinMTProLight.ie5VtMnB.woff2",
+          "PlantinMTProRg.DYPmbtpj.woff",
+          "PlantinMTProRg.CHosa7Z2.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "8.2051282051vw"
+      },
+      {
+        "count": 6,
+        "value": "3.5416666667vw"
+      },
+      {
+        "count": 5,
+        "value": "8.3333333333vw"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1rem,.7291666667vw,1.8rem)"
+      },
+      {
+        "count": 4,
+        "value": "2.5641025641vw"
+      },
+      {
+        "count": 4,
+        "value": "6.1538461538vw"
+      },
+      {
+        "count": 4,
+        "value": "2.0833333333vw"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.2rem,.9375vw,1.8rem)"
+      },
+      {
+        "count": 3,
+        "value": "3.0769230769vw"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.2rem,1.25vw,2.4rem)"
+      },
+      {
+        "count": 3,
+        "value": "4.1025641026vw"
+      },
+      {
+        "count": 2,
+        "value": "2.0512820513vw"
+      },
+      {
+        "count": 2,
+        "value": "2.8125vw"
+      },
+      {
+        "count": 2,
+        "value": "5.2083333333vw"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1rem,5.1282051282vw,2rem)"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 2,
+        "value": "16.4102564103vw"
+      },
+      {
+        "count": 2,
+        "value": "11.4583333333vw"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": ".625em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.3rem,3.0769230769vw,2rem)"
+      },
+      {
+        "count": 1,
+        "value": ".625vw"
+      },
+      {
+        "count": 1,
+        "value": "1.7708333333vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://mfisher.com/"
+}

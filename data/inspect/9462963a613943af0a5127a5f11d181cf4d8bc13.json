@@ -1,0 +1,429 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--transparent-black": "rgba(0,0,0,.08)",
+      "--transparent-white": "hsla(0,0%,100%,.08)",
+      "--white": "#fff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 11,
+        "value": "#0bf"
+      },
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 3,
+        "value": "#ccc"
+      },
+      {
+        "count": 2,
+        "value": "#000000"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.08)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      },
+      {
+        "count": 1,
+        "value": "#f78da7"
+      },
+      {
+        "count": 1,
+        "value": "#cf2e2e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:42:17.552Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "478/269"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 26,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 27,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.timeline(\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in dependencies.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in dependencies.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in indexMin.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 5
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "custom_cursor": 1,
+      "filter": 1
+    },
+    "keyframes": [
+      "spin",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 15,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 25909,
+    "css_files": 3,
+    "inline_css_bytes": 13429,
+    "js_bytes": 837003,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Home - Emilie Aubry",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "Riccione-Serial"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Riccione-Serial",
+        "files": [
+          "Riccione-Serial-Light-Regular.woff2",
+          "Riccione-Serial-Light-Regular.woff",
+          "Riccione-Serial-Light-RegularItalic.woff2",
+          "Riccione-Serial-Light-RegularItalic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Montreal",
+        "files": [
+          "PPNeueMontreal-Medium.woff2",
+          "PPNeueMontreal-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": ".18rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "0.11rem"
+      },
+      {
+        "count": 1,
+        "value": "6.69vw"
+      },
+      {
+        "count": 1,
+        "value": "26.6667vw"
+      },
+      {
+        "count": 1,
+        "value": ".24rem"
+      },
+      {
+        "count": 1,
+        "value": ".32rem"
+      },
+      {
+        "count": 1,
+        "value": ".27rem"
+      },
+      {
+        "count": 1,
+        "value": ".2rem"
+      },
+      {
+        "count": 1,
+        "value": ".11rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": "-.06em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.8em"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"liga\" 1"
+      }
+    ],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.emilieaubry.com/"
+}

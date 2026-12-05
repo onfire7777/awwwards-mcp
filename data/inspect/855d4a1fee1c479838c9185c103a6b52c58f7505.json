@@ -1,0 +1,919 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--tpl-color-background-highlight-always-dark": "#35352f",
+      "--tpl-color-background-highlight-always-light": "#fefad1",
+      "--tpl-color-background-primary-always-dark": "#121212",
+      "--tpl-color-background-primary-always-light": "#fff",
+      "--tpl-color-background-scrim": "#12121299",
+      "--tpl-color-background-scrim-always-light": "#12121299",
+      "--tpl-color-background-secondary-always-dark": "#2a2a2a",
+      "--tpl-color-background-secondary-always-light": "#f8f8f8",
+      "--tpl-color-background-tertiary-always-dark": "#424242",
+      "--tpl-color-background-tertiary-always-light": "#ebebeb",
+      "--tpl-color-content-accent-always-dark": "#6ba1dd",
+      "--tpl-color-content-accent-always-light": "#346eb7",
+      "--tpl-color-content-accent-dim-always-dark": "#7ca7c8",
+      "--tpl-color-content-accent-dim-always-light": "#326891",
+      "--tpl-color-content-breaking-always-dark": "#e14e5b",
+      "--tpl-color-content-breaking-always-light": "#d0021b",
+      "--tpl-color-content-negative-always-dark": "#ea7980",
+      "--tpl-color-content-negative-always-light": "#a90111",
+      "--tpl-color-content-placeholder": "#8b8b8b",
+      "--tpl-color-content-placeholder-always-dark": "#8b8b8b",
+      "--tpl-color-content-placeholder-always-light": "#8b8b8b",
+      "--tpl-color-content-placeholder-user-inverse": "#8b8b8b",
+      "--tpl-color-content-positive-always-dark": "#63a859",
+      "--tpl-color-content-positive-always-light": "#267c30",
+      "--tpl-color-content-primary-always-dark": "#f8f8f8",
+      "--tpl-color-content-primary-always-light": "#121212",
+      "--tpl-color-content-primary-dim-always-dark": "#dfdfdf",
+      "--tpl-color-content-primary-dim-always-light": "#363636",
+      "--tpl-color-content-secondary-always-dark": "#bbb",
+      "--tpl-color-content-secondary-always-light": "#5a5a5a",
+      "--tpl-color-content-secondary-dim-always-dark": "#a3a3a3",
+      "--tpl-color-content-secondary-dim-always-light": "#727272",
+      "--tpl-color-stroke-primary-always-dark": "#f8f8f8",
+      "--tpl-color-stroke-primary-always-light": "#121212",
+      "--tpl-color-stroke-secondary": "#959595",
+      "--tpl-color-stroke-secondary-always-dark": "#959595",
+      "--tpl-color-stroke-secondary-always-light": "#959595",
+      "--tpl-color-stroke-secondary-user-inverse": "#959595",
+      "--tpl-color-stroke-tertiary-always-dark": "#424242",
+      "--tpl-color-stroke-tertiary-always-light": "#dfdfdf"
+    },
+    "top_colors": [
+      {
+        "count": 58,
+        "value": "#fff"
+      },
+      {
+        "count": 40,
+        "value": "#326891"
+      },
+      {
+        "count": 38,
+        "value": "#f7f7f7"
+      },
+      {
+        "count": 37,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 26,
+        "value": "#121212"
+      },
+      {
+        "count": 20,
+        "value": "#000"
+      },
+      {
+        "count": 17,
+        "value": "#333"
+      },
+      {
+        "count": 16,
+        "value": "#567b95"
+      },
+      {
+        "count": 16,
+        "value": "#ccc"
+      },
+      {
+        "count": 12,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 10,
+        "value": "#dfdfdf"
+      },
+      {
+        "count": 9,
+        "value": "#12121214"
+      },
+      {
+        "count": 9,
+        "value": "#1212121f"
+      },
+      {
+        "count": 8,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 8,
+        "value": "#2a2a2a"
+      },
+      {
+        "count": 8,
+        "value": "#f3f3f3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:33:49.359Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "min-width:740px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1150px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1605px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 28,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--tpl-letter-spacing-0-0025": ".0025em",
+      "--tpl-letter-spacing-0-01": ".01em",
+      "--tpl-letter-spacing-0-04": ".04em",
+      "--tpl-letter-spacing-0-05": ".05em",
+      "--tpl-letter-spacing-0-06": ".06em",
+      "--tpl-letter-spacing-0-08": ".08em",
+      "--tpl-letter-spacing-0-09": ".09em",
+      "--tpl-letter-spacing-0-1": ".1em",
+      "--tpl-size-border-1": ".0625rem",
+      "--tpl-size-border-1-5": ".09375rem",
+      "--tpl-size-border-2": ".125rem",
+      "--tpl-size-border-3": ".1875rem",
+      "--tpl-size-font-10": ".625rem",
+      "--tpl-size-font-11": ".6875rem",
+      "--tpl-size-font-12": ".75rem",
+      "--tpl-size-font-14": ".875rem",
+      "--tpl-size-font-16": "1rem",
+      "--tpl-size-font-18": "1.125rem",
+      "--tpl-size-font-20": "1.25rem",
+      "--tpl-size-font-22": "1.375rem",
+      "--tpl-size-font-24": "1.5rem",
+      "--tpl-size-font-26": "1.625rem",
+      "--tpl-size-font-28": "1.75rem",
+      "--tpl-size-font-30": "1.875rem",
+      "--tpl-size-font-32": "2rem",
+      "--tpl-size-font-36": "2.25rem",
+      "--tpl-size-font-40": "2.5rem",
+      "--tpl-size-font-48": "3rem",
+      "--tpl-size-font-56": "3.5rem",
+      "--tpl-size-font-64": "4rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "framework",
+      "evidence": "\"data-reactroot\" in page HTML",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 1
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": "300ms"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 1,
+    "transitions": 16,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1371 KB of JavaScript read, 88 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "103 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 168647,
+    "css_files": 8,
+    "inline_css_bytes": 9863,
+    "js_bytes": 1403395,
+    "js_files": 10,
+    "skipped": [
+      "https://www.nytimes.com/vi-assets/static-assets/assets/mapInlineUnion-DBWUNpee.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/ItalicFormat-DOYIYgTZ.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/Layout-BjnElVZP.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/LiveBlogByline-BUVXf0DX.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/VHS-DQszqKmn.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/NotFound-Dj3JsjBG.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/AccessibilityLabel-iDo-h3B_.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/Transcript-DWPLxQHq.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/BetamaxVideoWrapper-Bw3eis4F.css",
+      "https://www.nytimes.com/vi-assets/static-assets/assets/Cinemagraph-cqow3aLn.css"
+    ]
+  },
+  "title": "PAID POST by Allbirds — The View From Above",
+  "typography": {
+    "families_used": [
+      {
+        "count": 77,
+        "value": "nyt-franklin"
+      },
+      {
+        "count": 31,
+        "value": "nyt-cheltenham"
+      },
+      {
+        "count": 22,
+        "value": "nyt-karnak"
+      },
+      {
+        "count": 15,
+        "value": "karnak-fallback-georgia"
+      },
+      {
+        "count": 14,
+        "value": "nyt-karnak-cond"
+      },
+      {
+        "count": 14,
+        "value": "karnak-cond-fallback-georgia"
+      },
+      {
+        "count": 12,
+        "value": "cheltenham-fallback-georgia"
+      },
+      {
+        "count": 11,
+        "value": "Source Sans Pro"
+      },
+      {
+        "count": 8,
+        "value": "nyt-cheltenham-cond"
+      },
+      {
+        "count": 8,
+        "value": "karnak-fallback-noto"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "Source Sans Pro",
+        "files": [
+          "6xK1dSBYKcSV-LCoeQqfX1RYOo3qPZ7nsDc.ttf",
+          "6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZY4lCds18E.ttf",
+          "6xKwdSBYKcSV-LCoeQqfX1RYOo3qPZZclSds18E.ttf",
+          "6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7g.ttf",
+          "6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdr.ttf",
+          "6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdr.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-athletic-slab",
+        "files": [
+          "athletic-slab-normal-700.cc218591ef707b20c8395b0c9baab312.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham",
+        "files": [
+          "cheltenham-italic-200.64dd3cfc209bc73fb3279ba16dd3d09f.woff2",
+          "cheltenham-italic-300.5278551441f9d1ce9cd247421e26a143.woff2",
+          "cheltenham-italic-400.0020c60e1c956444040efc53cd3e7be0.woff2",
+          "cheltenham-italic-500.c149a85a3db3ccc3cd9e1e217a1e8e4c.woff2",
+          "cheltenham-italic-700.f99a0459024509f157a3352e5de4f873.woff2",
+          "cheltenham-italic-800.f3240492eb08ad76f293c523796ec139.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "300",
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-cond",
+        "files": [
+          "cheltenham-cond-normal-300.2cb26d329110670c84ee9a2dd6b7c6b5.woff2",
+          "cheltenham-cond-normal-500.38f188555d0faca9cd04d05711b7d430.woff2",
+          "cheltenham-cond-normal-700.9d3e47dbcdfcd125da0457426ac86b9b.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-scaps",
+        "files": [
+          "cheltenham-scaps-normal-300.13fdf410c073060582642dff102318e4.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-small",
+        "files": [
+          "cheltenham-small-italic-400.cdfa0ec29cca8c2d2f54c79d898e15c1.woff2",
+          "cheltenham-small-italic-700.4d88cc14057ed010aa281da2202f928c.woff2",
+          "cheltenham-small-normal-400.108ce298d451197b23fefceb3e36959f.woff2",
+          "cheltenham-small-normal-700.1a0b316424cdebd18086b8dbbc768eef.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-text-cond",
+        "files": [
+          "cheltenham-text-cond-normal-700.7e78f9e7e6c2e02d82592c4466929fa3.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-wide",
+        "files": [
+          "cheltenham-wide-italic-400.19e805a3794fd4f35778d44a2946951a.woff2",
+          "cheltenham-wide-normal-400.c5a9ae48f6d972c4f7ebcc149fc97d1f.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-cheltenham-xcond",
+        "files": [
+          "cheltenham-xcond-normal-700.bffb8d224e2391e6238da2f1d663d77c.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-fact",
+        "files": [
+          "fact-italic-400.5d2889527a70729f99f29ae105e4256d.woff2",
+          "fact-normal-400.6a83a5be17ef5c648763d91eb3c35f24.woff2",
+          "fact-normal-700.76e8e60b9be9e83113cffab049549269.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-fact-deck",
+        "files": [
+          "fact-deck-normal-400.d0862e99e748e1a826b82efbe5d96589.woff2",
+          "fact-deck-normal-500.cc9729a718e9dbcb901b9b7a0f280aa9.woff2",
+          "fact-deck-normal-700.5e63cf15df2ea54c1ce85160f409b4f6.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-fact-deck-condensed",
+        "files": [
+          "fact-deck-condensed-normal-400.52bee2457c8325d139d1d9b75d5db962.woff2",
+          "fact-deck-condensed-normal-500.dcf83dbe9fc152ee37ad253f107f3af4.woff2",
+          "fact-deck-condensed-normal-700.bff8033471155254c380febf7d0e27f4.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-fact-display",
+        "files": [
+          "fact-display-normal-200.f3b3f8705bf0f901a28bf62b6c417a50.woff2",
+          "fact-display-normal-300.2ee8c2bb364f912a80d2dcdba63a1a42.woff2",
+          "fact-display-normal-400.b6e0d57d97c9de639d9fe6d4ed27a861.woff2",
+          "fact-display-normal-500.6d1e723a3adb5ad548f337f90dc5439b.woff2",
+          "fact-display-normal-700.7d88e15c1079186f4ac62548620c571b.woff2",
+          "fact-display-normal-800.58c94cce24fdaee8447711076a6e3ab8.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "300",
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-fact-display-condensed",
+        "files": [
+          "fact-display-condensed-normal-400.209c2c8c0815de7d83aa4438f269b6f5.woff2",
+          "fact-display-condensed-normal-500.7b3e82b624a0d2e8d44dfc3f0793ff10.woff2",
+          "fact-display-condensed-normal-700.e896406487ab7b6af200bfc962434efe.woff2",
+          "fact-display-condensed-normal-800.45e3ebbe3c6f78df41f72b5e3e04f0cd.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-franklin",
+        "files": [
+          "franklin-italic-300.fb6b1cd2191b4a3104e3c6b15ce6f294.woff2",
+          "franklin-italic-500.0fb05587186331cd0a9b0f1a30805e76.woff2",
+          "franklin-italic-600.53344665e817d0e6b779b0b12e75db89.woff2",
+          "franklin-italic-700.c2f31454e8f67e6a409c1b5a37c42847.woff2",
+          "franklin-italic-800.be53478fd7c32b04647c16795817c00a.woff2",
+          "franklin-italic-900.93f61fe226df92cc8d8c7aa742f291e7.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-franklin-cword",
+        "files": [
+          "franklin-cword-normal-500.0064a6e6a668783e309e6d3bea1d46cc.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-franklin-small",
+        "files": [
+          "franklin-small-normal-500.0c3067e7ff2be53d0645203b6c2d3dd0.woff2",
+          "franklin-small-normal-700.02e1ddab47b92bab4e740aaaac922204.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-franklin-tv",
+        "files": [
+          "franklin-tv-normal-300.afe95a157afb95a163b72c02724ed615.woff2",
+          "franklin-tv-normal-500.626994fecf25073d939409b8a1aea453.woff2",
+          "franklin-tv-normal-600.22f8a0d358c1417a041732eae5cafe6c.woff2",
+          "franklin-tv-normal-700.9f5d9a89231f67aa612fb6afecd764a6.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-ibm-plex",
+        "files": [
+          "ibm-plex-italic-400.115aed71da60412cb404c947ddb6a145.woff2",
+          "ibm-plex-italic-700.88ddbb1dee256b7dc19948fdb0af8f1c.woff2",
+          "ibm-plex-normal-400.6114a47be53bc83c1b20e9fd578e6ae2.woff2",
+          "ibm-plex-normal-700.05968875d877d351be73dd86d35f0ea1.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "nyt-imperial",
+        "files": [
+          "imperial-italic-400.30d6073613e33e742de4c1325b31065c.woff2",
+          "imperial-italic-600.ea97a1cb7a4d63c8104929537e8ebbc8.woff2",
+          "imperial-italic-700.996d951f04d92feac357036afa5da0bc.woff2",
+          "imperial-normal-400.6131cd77b6e216c7693ed925f4309ffc.woff2",
+          "imperial-normal-600.d93ee3805e0b842a93c3061849fc1862.woff2",
+          "imperial-normal-700.024693f96c8f2c457e4a6a8d02a636b7.woff2"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "Open Sans",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 30,
+        "value": "11px"
+      },
+      {
+        "count": 18,
+        "value": "16px"
+      },
+      {
+        "count": 17,
+        "value": "15px"
+      },
+      {
+        "count": 16,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 9,
+        "value": "30px"
+      },
+      {
+        "count": 8,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "28px"
+      },
+      {
+        "count": 5,
+        "value": "26px"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "46px"
+      },
+      {
+        "count": 3,
+        "value": "50px"
+      },
+      {
+        "count": 3,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      },
+      {
+        "count": 2,
+        "value": "33px"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "0.6875rem"
+      },
+      {
+        "count": 1,
+        "value": "0.75rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 107,
+        "value": "700"
+      },
+      {
+        "count": 63,
+        "value": "500"
+      },
+      {
+        "count": 51,
+        "value": "400"
+      },
+      {
+        "count": 41,
+        "value": "600"
+      },
+      {
+        "count": 39,
+        "value": "300"
+      },
+      {
+        "count": 25,
+        "value": "200"
+      },
+      {
+        "count": 16,
+        "value": "900"
+      },
+      {
+        "count": 11,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 32,
+        "value": ".02em"
+      },
+      {
+        "count": 8,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".05px"
+      },
+      {
+        "count": 1,
+        "value": "0.02em"
+      },
+      {
+        "count": 1,
+        "value": "0.03em"
+      },
+      {
+        "count": 1,
+        "value": "3px"
+      },
+      {
+        "count": 1,
+        "value": ".7px"
+      },
+      {
+        "count": 1,
+        "value": "1.4px"
+      },
+      {
+        "count": 1,
+        "value": ".2px"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 25,
+        "value": "11px"
+      },
+      {
+        "count": 16,
+        "value": "15px"
+      },
+      {
+        "count": 13,
+        "value": "0"
+      },
+      {
+        "count": 11,
+        "value": "24px"
+      },
+      {
+        "count": 10,
+        "value": "21px"
+      },
+      {
+        "count": 9,
+        "value": "27px"
+      },
+      {
+        "count": 6,
+        "value": "48px"
+      },
+      {
+        "count": 6,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "34px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 22,
+    "variable_font_axes": []
+  },
+  "url": "https://www.nytimes.com/paidpost/allbirds/the-view-from-above.html"
+}

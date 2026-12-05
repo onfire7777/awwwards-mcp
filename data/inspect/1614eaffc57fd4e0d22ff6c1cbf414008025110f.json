@@ -1,0 +1,566 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-accent": "#687d79",
+      "--c-bg": "#faf6e7",
+      "--c-bg-alt": "#1a120b",
+      "--c-leaf": "#647c67",
+      "--c-loader": "#1a120b",
+      "--c-ocean": "#99b6c7",
+      "--c-peach": "#d6956d",
+      "--c-salmon": "#d66b58",
+      "--c-text": "#1a120b",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 11,
+        "value": "#1a120b"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 6,
+        "value": "#faf6e7"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#d6956d"
+      },
+      {
+        "count": 3,
+        "value": "#99b6c7"
+      },
+      {
+        "count": 3,
+        "value": "#d66b58"
+      },
+      {
+        "count": 3,
+        "value": "#647c67"
+      },
+      {
+        "count": 3,
+        "value": "#687d79"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#00f"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(26,18,11,.3)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:32:35.535Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "600/395"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 75,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 22,
+        "value": "max-width:959.8px"
+      },
+      {
+        "count": 18,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:374.8px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1279.8px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 47,
+    "grid_rules": 13,
+    "spacing_tokens": {
+      "--col": "calc((var(--width) - (var(--columns) - 1)*var(--gutter))/var(--columns))",
+      "--col-1": "calc(var(--col)*1 + var(--gutter)*0)",
+      "--col-10": "calc(var(--col)*10 + var(--gutter)*9)",
+      "--col-11": "calc(var(--col)*11 + var(--gutter)*10)",
+      "--col-12": "calc(var(--col)*12 + var(--gutter)*11)",
+      "--col-2": "calc(var(--col)*2 + var(--gutter)*1)",
+      "--col-3": "calc(var(--col)*3 + var(--gutter)*2)",
+      "--col-4": "calc(var(--col)*4 + var(--gutter)*3)",
+      "--col-5": "calc(var(--col)*5 + var(--gutter)*4)",
+      "--col-6": "calc(var(--col)*6 + var(--gutter)*5)",
+      "--col-7": "calc(var(--col)*7 + var(--gutter)*6)",
+      "--col-8": "calc(var(--col)*8 + var(--gutter)*7)",
+      "--col-9": "calc(var(--col)*9 + var(--gutter)*8)",
+      "--columns": "12",
+      "--gutter": "20px",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in be5c855.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 6eddf93.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 6eddf93.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 6eddf93.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-section\" in 5a52736.js",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-b3ee983e\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 124,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 17,
+        "value": ".75s"
+      },
+      {
+        "count": 16,
+        "value": ".1s"
+      },
+      {
+        "count": 14,
+        "value": "1s"
+      },
+      {
+        "count": 10,
+        "value": "2s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "0.075s"
+      },
+      {
+        "count": 2,
+        "value": "1.25s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 45,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 16,
+      "custom_cursor": 1,
+      "filter": 1,
+      "transform_3d": 7,
+      "will_change": 16
+    },
+    "keyframes": [
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 50,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 850 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 60868,
+    "js_bytes": 870741,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "Root Food — Nutritional advisor and private chef service.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "Editorial"
+      },
+      {
+        "count": 3,
+        "value": "Editorial-Italic"
+      },
+      {
+        "count": 2,
+        "value": "Caslon"
+      },
+      {
+        "count": 2,
+        "value": "Montreal"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 13
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Editorial",
+        "files": [
+          "Editorial.woff2",
+          "Editorial.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Editorial-Italic",
+        "files": [
+          "Editorial-Italic.woff2",
+          "Editorial-Italic.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Caslon",
+        "files": [
+          "Caslon.woff2",
+          "Caslon.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Montreal",
+        "files": [
+          "Montreal.woff2",
+          "Montreal.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "calc((22.22222vw + 86.66667px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "170px"
+      },
+      {
+        "count": 1,
+        "value": "calc((4.16667vw + 260px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(340px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc((.34188vw + 26.71795px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "calc((.52083vw + 25px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(35px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc((2.39316vw + 25.02564px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "34px"
+      },
+      {
+        "count": 1,
+        "value": "calc((1.25vw + 36px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(60px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc((15.38462vw + 52.30769px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "110px"
+      },
+      {
+        "count": 1,
+        "value": "calc((12.5vw + 80px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(320px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(18px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "calc((.20833vw + 16px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(20px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "calc((22.22222vw + 86.66667px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "170px"
+      },
+      {
+        "count": 1,
+        "value": "calc((4.16667vw + 260px)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(340px*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "125%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "normal,"
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://root-food.com/"
+}

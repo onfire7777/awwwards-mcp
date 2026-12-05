@@ -1,0 +1,437 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#000"
+      },
+      {
+        "count": 29,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#929292"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#ccc"
+      },
+      {
+        "count": 2,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 2,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 1,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 1,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#ff000026"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:30:22.666Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 129,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:767.99px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 59,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--space-general": "2em",
+      "--space-heading": "1em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in BJv2xQ-z.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in BJv2xQ-z.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in BJv2xQ-z.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in BJv2xQ-z.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in BJv2xQ-z.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in BJv2xQ-z.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in BJv2xQ-z.js",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 54,
+    "lottie_or_rive": false,
+    "svg_inline": 16,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".6s"
+      },
+      {
+        "count": 6,
+        "value": "1.109s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 23,
+        "value": "cubic-bezier(.17,.84,.44,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "will_change": 27
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 992 KB of JavaScript read, 18 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 19535,
+    "css_files": 5,
+    "inline_css_bytes": 26995,
+    "js_bytes": 1015312,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://kononenkogroup.com/_nuxt/PW1ZnYel.js"
+    ]
+  },
+  "title": "Kononenko Architectural Bureau",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "h"
+      },
+      {
+        "count": 10,
+        "value": "n"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "n",
+        "files": [
+          "n.woff2",
+          "n.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "h",
+        "files": [
+          "h.woff2",
+          "h.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "14rem"
+      },
+      {
+        "count": 6,
+        "value": "19rem"
+      },
+      {
+        "count": 5,
+        "value": "40rem"
+      },
+      {
+        "count": 4,
+        "value": "12rem"
+      },
+      {
+        "count": 4,
+        "value": "16rem"
+      },
+      {
+        "count": 3,
+        "value": "75%"
+      },
+      {
+        "count": 3,
+        "value": "175rem"
+      },
+      {
+        "count": 3,
+        "value": "118rem"
+      },
+      {
+        "count": 3,
+        "value": "36rem"
+      },
+      {
+        "count": 2,
+        "value": ".0520833333vw"
+      },
+      {
+        "count": 2,
+        "value": ".2666666667vw"
+      },
+      {
+        "count": 2,
+        "value": "80rem"
+      },
+      {
+        "count": 2,
+        "value": "30rem"
+      },
+      {
+        "count": 2,
+        "value": "26rem"
+      },
+      {
+        "count": 1,
+        "value": ".55em"
+      },
+      {
+        "count": 1,
+        "value": "9rem"
+      },
+      {
+        "count": 1,
+        "value": "400rem"
+      },
+      {
+        "count": 1,
+        "value": "200rem"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "18rem"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.03em"
+      },
+      {
+        "count": 8,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".7"
+      },
+      {
+        "count": 3,
+        "value": ".9"
+      },
+      {
+        "count": 2,
+        "value": ".8"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".875"
+      },
+      {
+        "count": 1,
+        "value": ".85"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"kern\" off"
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://kononenkogroup.com/"
+}

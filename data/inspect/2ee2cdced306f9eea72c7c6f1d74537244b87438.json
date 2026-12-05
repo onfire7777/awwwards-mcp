@@ -1,0 +1,623 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "overlay"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-beige": "#e0d1b6",
+      "--c-beige-background": "#f5e8d1",
+      "--c-black": "#030303",
+      "--c-blue": "#005160",
+      "--c-dark-blue": "#101e27",
+      "--c-dark-green": "#162d24",
+      "--c-error": "#e1c35b",
+      "--c-green": "#1b4732",
+      "--c-light-blue": "#67bfda",
+      "--c-light-green": "#a7b431",
+      "--c-olive": "#758535",
+      "--c-sky": "#bee5ee",
+      "--c-white": "#fff",
+      "--t-background": "#fff",
+      "--t-heading": "#000",
+      "--t-line": "#666",
+      "--t-secondary": "#000",
+      "--t-small": "#666",
+      "--t-text": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "rgba(var(--t-heading-rgb)"
+      },
+      {
+        "count": 25,
+        "value": "rgba(var(--c-green-rgb)"
+      },
+      {
+        "count": 18,
+        "value": "rgba(var(--c-olive-rgb)"
+      },
+      {
+        "count": 14,
+        "value": "rgba(var(--c-black-rgb)"
+      },
+      {
+        "count": 13,
+        "value": "rgba(var(--c-blue-rgb)"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 12,
+        "value": "rgba(var(--c-light-green-rgb)"
+      },
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "rgba(var(--c-dark-green-rgb)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(var(--c-beige-rgb)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(var(--c-light-blue-rgb)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(var(--t-text-rgb)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(var(--c-dark-blue-rgb)"
+      },
+      {
+        "count": 4,
+        "value": "#f5e8d1"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--c-beige-background-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--t-secondary-rgb)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:40:35.048Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "unset"
+      },
+      {
+        "count": 2,
+        "value": "1080/900"
+      },
+      {
+        "count": 2,
+        "value": "var(--plan-ratio)"
+      },
+      {
+        "count": 2,
+        "value": "1006/800"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "24/34"
+      },
+      {
+        "count": 1,
+        "value": "1440/2334"
+      },
+      {
+        "count": 1,
+        "value": "480/520"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 137,
+        "value": "max-width:667px"
+      },
+      {
+        "count": 96,
+        "value": "min-width:668px"
+      },
+      {
+        "count": 95,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 92,
+        "value": "min-width:980px"
+      },
+      {
+        "count": 72,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 59,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 50,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 30,
+        "value": "max-width:567px"
+      },
+      {
+        "count": 16,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1199px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 94,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--btn-icon-spacing": "calc(var(--scale-px) * 15)",
+      "--container-h-padding-left": "0px",
+      "--container-h-padding-right": "0px",
+      "--grid-gutter": "0vw",
+      "--item-spacing": "10px",
+      "--range-size-height": "calc(var(--scale-px) * 12)",
+      "--range-size-width": "calc(var(--scale-px) * 12)",
+      "--scrollable-item-gap": "10px",
+      "--scrollable-side-gap": "20px",
+      "--tooltip-border-radius": "0",
+      "--tooltip-padding": "calc(var(--scale-px) * 12)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in shared.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in shared.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in shared.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in shared.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 5,
+    "css_background_images": 5,
+    "images": 517,
+    "lottie_or_rive": false,
+    "svg_inline": 61,
+    "video": 0
+  },
+  "motion": {
+    "animations": 12,
+    "durations": [
+      {
+        "count": 37,
+        "value": ".4s"
+      },
+      {
+        "count": 22,
+        "value": ".8s"
+      },
+      {
+        "count": 12,
+        "value": "1.6s"
+      },
+      {
+        "count": 8,
+        "value": "1.4s"
+      },
+      {
+        "count": 8,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "8s"
+      },
+      {
+        "count": 3,
+        "value": "4.8s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 70,
+        "value": "cubic-bezier(.25,.74,.22,.99)"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(.55,0,.1,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47,.04,.5,-.06)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "clip_path": 114,
+      "css_has_selector": 13,
+      "filter": 13,
+      "will_change": 21
+    },
+    "keyframes": [
+      "spin",
+      "grad_1",
+      "grad_2",
+      "grad_3",
+      "grad_4",
+      "moveInCircle",
+      "moveVertical",
+      "moveHorizontal",
+      "wellnessCircle1",
+      "wellnessCircle2",
+      "wellnessCircle3"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 103,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 380,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "380 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 449596,
+    "css_files": 2,
+    "inline_css_bytes": 177,
+    "js_bytes": 1434879,
+    "js_files": 3,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Springs | Homepage",
+  "typography": {
+    "families_used": [
+      {
+        "count": 21,
+        "value": "TT Commons Pro"
+      },
+      {
+        "count": 17,
+        "value": "Victor Serif"
+      },
+      {
+        "count": 1,
+        "value": "Consolas"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "TT Commons Pro",
+        "files": [
+          "TT_Commons_Pro_Regular.woff2",
+          "TT_Commons_Pro_Regular.woff",
+          "TTCommonsPro-Md.woff2",
+          "TTCommonsPro-Md.woff",
+          "TT_Commons_Pro_Bold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Victor Serif",
+        "files": [
+          "VictorSerif-40Regular.woff2",
+          "VictorSerif-40Regular.woff",
+          "VictorSerif-45RegularItalic.woff2",
+          "VictorSerif-45RegularItalic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "calc(1rem * 1.2)"
+      },
+      {
+        "count": 3,
+        "value": "var(--md,calc(1rem * 2)) var(--n-md,calc(1rem * 1.6))"
+      },
+      {
+        "count": 3,
+        "value": "calc(1rem * 1)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxxl,calc(1rem * 1.2)) var(--n-xxxxl,var(--xxxl,calc(1rem * 1.4)) var(--n-xxxl,var(--xxl,calc(1rem * 1.2)) var(--n-xxl,calc(1rem * 1))))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxl,calc(1rem * 2)) var(--n-xxl,calc(1rem * 1.6))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxxl,calc(1rem * 6)) var(--n-xxxxl,var(--xxxl,calc(1rem * 5)) var(--n-xxxl,var(--xxl,calc(1rem * 4)) var(--n-xxl,var(--md,calc(1rem * 3.2)) var(--n-md,calc(1rem * 2.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxl,calc(1rem * 1.6)) var(--n-xxl,calc(1rem * 1.4))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 1)) var(--n-xxxxl,var(--xxxl,calc(1rem * 1.2)) var(--n-xxxl,calc(1rem * 1)))"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1rem * 1.2)) var(--n-md,calc(1rem * 1))"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1rem * 1)) var(--n-md,calc(1rem * .8))"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1rem * 9.5)) var(--n-md,calc(1rem * 7))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 26)) var(--n-xxxxl,var(--xxxl,calc(1rem * 22)) var(--n-xxxl,var(--md,calc(1rem * 18)) var(--n-md,calc(1rem * 6))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 18)) var(--n-xxxxl,var(--xxxl,calc(1rem * 14.5)) var(--n-xxxl,var(--xxl,calc(1rem * 12.5)) var(--n-xxl,var(--md,calc(1rem * 10)) var(--n-md,calc(1rem * 6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 18)) var(--n-xxxxl,var(--xxxl,calc(1rem * 14.5)) var(--n-xxxl,var(--xxl,calc(1rem * 12.5)) var(--n-xxl,var(--md,calc(1rem * 10)) var(--n-md,calc(1rem * 5)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1rem * 18)) var(--n-md,calc(1rem * 6))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 10)) var(--n-xxxxl,var(--xxxl,calc(1rem * 8)) var(--n-xxxl,var(--xxl,calc(1rem * 7)) var(--n-xxl,var(--md,calc(1rem * 5)) var(--n-md,calc(1rem * 2.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 10)) var(--n-xxxxl,var(--xxxl,calc(1rem * 8)) var(--n-xxxl,var(--xxl,calc(1rem * 7)) var(--n-xxl,var(--md,calc(1rem * 5)) var(--n-md,calc(1rem * 3.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 7)) var(--n-xxxxl,var(--xxxl,calc(1rem * 6)) var(--n-xxxl,var(--xxl,calc(1rem * 5)) var(--n-xxl,var(--md,calc(1rem * 4)) var(--n-md,calc(1rem * 2.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 4)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 29,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "initial"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.02em"
+      },
+      {
+        "count": 10,
+        "value": ".08em"
+      },
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 5,
+        "value": "initial"
+      },
+      {
+        "count": 2,
+        "value": "var(--n-xxxl, initial)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 34,
+        "value": "initial (--lh)"
+      },
+      {
+        "count": 34,
+        "value": "calc( initial + .2em)"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "calc( initial + .075em)"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1px * 12)) var(--n-md,calc(1px * 14))"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"kern\" 1"
+      }
+    ],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://springs.estate/"
+}

@@ -1,0 +1,556 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "screen"
+      },
+      {
+        "count": 1,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#29271a",
+      "--black-2": "#1a2229",
+      "--cadet-blue": "#ed9297",
+      "--light-coral": "#d3aba6",
+      "--m-l-grey": "#f9faff",
+      "--m-pink": "#e6247b",
+      "--medium-turquoise": "#73cdbe",
+      "--midnight-blue": "#88aab3",
+      "--misty-rose": "#f0dcdd"
+    },
+    "top_colors": [
+      {
+        "count": 36,
+        "value": "#73cdbe"
+      },
+      {
+        "count": 25,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#eeedf257"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 6,
+        "value": "#bec5cc"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#1a222980"
+      },
+      {
+        "count": 4,
+        "value": "#00000026"
+      },
+      {
+        "count": 4,
+        "value": "#c4c4c4"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#121213"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:58:56.651Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 127,
+    "grid_rules": 8,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in totem.iife.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in totem.iife.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in totem.iife.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in totem.iife.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.min.js\" in totem-e.c25fc4697.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 23,
+    "images": 70,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".275s"
+      },
+      {
+        "count": 1,
+        "value": ".375s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "filter": 4,
+      "gradient_text": 2,
+      "mask": 1,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 11,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 110751,
+    "css_files": 1,
+    "inline_css_bytes": 2565,
+    "js_bytes": 1950520,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Totem.earth",
+  "typography": {
+    "families_used": [
+      {
+        "count": 15,
+        "value": "Neuemachina"
+      },
+      {
+        "count": 5,
+        "value": "GTA Extended"
+      },
+      {
+        "count": 3,
+        "value": "Kube"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "GTA Mono"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GTA Extended",
+        "files": [
+          "63d19c521757c5708b0a5e47_GT-America-Extended-Regular.woff2",
+          "63d19c521757c56b440a5e45_GT-America-Extended-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Neuemachina",
+        "files": [
+          "63d19c521757c5333d0a5e46_NeueMachina-Light.woff2",
+          "63d19c521757c5c23a0a5e4b_NeueMachina-Ultrabold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Kube",
+        "files": [
+          "63d19c521757c5caba0a5e44_Kube-Regular%20(2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GTA Mono",
+        "files": [
+          "63d19c521757c5f7570a5e43_GT-America-Mono-Trial-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "1em"
+      },
+      {
+        "count": 9,
+        "value": ".8em"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "1.2em"
+      },
+      {
+        "count": 5,
+        "value": "2em"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "4em"
+      },
+      {
+        "count": 5,
+        "value": "3em"
+      },
+      {
+        "count": 5,
+        "value": "1.5em"
+      },
+      {
+        "count": 5,
+        "value": "1.1em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "6em"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.4em"
+      },
+      {
+        "count": 2,
+        "value": ".5em"
+      },
+      {
+        "count": 2,
+        "value": ".9em"
+      },
+      {
+        "count": 2,
+        "value": "1.6em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "300"
+      },
+      {
+        "count": 15,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 28,
+    "variable_font_axes": []
+  },
+  "url": "https://totem.itsoffbrand.com/"
+}

@@ -1,0 +1,547 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "luminosity"
+      },
+      {
+        "count": 1,
+        "value": "color-dodge"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--brown": "#823513",
+      "--dark-brown": "#402011",
+      "--primary": "#faae33"
+    },
+    "top_colors": [
+      {
+        "count": 31,
+        "value": "#fff"
+      },
+      {
+        "count": 31,
+        "value": "#3898ec"
+      },
+      {
+        "count": 27,
+        "value": "#ddd"
+      },
+      {
+        "count": 23,
+        "value": "#fafafa"
+      },
+      {
+        "count": 22,
+        "value": "#999"
+      },
+      {
+        "count": 19,
+        "value": "#e6e6e6"
+      },
+      {
+        "count": 11,
+        "value": "#40201159"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#402011a6"
+      },
+      {
+        "count": 5,
+        "value": "#ffdede"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#281006"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#40201140"
+      },
+      {
+        "count": 3,
+        "value": "#f7ac32"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T02:53:05.401Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 149,
+    "grid_rules": 14,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 10,
+    "images": 50,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".45s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": "15s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 3,
+      "gradient_text": 4
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 23,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 134 KB of JavaScript read, 36 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "36 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 123853,
+    "css_files": 1,
+    "inline_css_bytes": 1915,
+    "js_bytes": 137290,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-N2ZCN6XY.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-L4B2V5MO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-CB6LZ537.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-XRTLPMPO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-ZI7TAH2K.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-GGDEANQW.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-K46K3RI5.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-PNWKI3M6.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-ZM4YP3DK.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-M4M5IWJ3.js"
+    ]
+  },
+  "title": "Hungry Tiger — Bold Indian Sauces Made for Real Life",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "Graphikx"
+      },
+      {
+        "count": 4,
+        "value": "Salmond"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Salmond",
+        "files": [
+          "6840edb48c7610a94f325349_salmond-bold.woff2",
+          "6840edb415094abba2566fee_salmond-medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Graphikx",
+        "files": [
+          "68406cc432df2058ec4359d7_GraphikX-Medium.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "2em"
+      },
+      {
+        "count": 14,
+        "value": ".8em"
+      },
+      {
+        "count": 14,
+        "value": "3.8em"
+      },
+      {
+        "count": 13,
+        "value": "3.5em"
+      },
+      {
+        "count": 11,
+        "value": ".85em"
+      },
+      {
+        "count": 11,
+        "value": "1.5em"
+      },
+      {
+        "count": 10,
+        "value": "1.4em"
+      },
+      {
+        "count": 9,
+        "value": ".9em"
+      },
+      {
+        "count": 8,
+        "value": "5em"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "1.8em"
+      },
+      {
+        "count": 6,
+        "value": "2.5em"
+      },
+      {
+        "count": 6,
+        "value": "1.3em"
+      },
+      {
+        "count": 6,
+        "value": "6em"
+      },
+      {
+        "count": 6,
+        "value": "2.1em"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 5,
+        "value": "10em"
+      },
+      {
+        "count": 5,
+        "value": "3em"
+      },
+      {
+        "count": 5,
+        "value": "4em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "9em"
+      },
+      {
+        "count": 4,
+        "value": "7em"
+      },
+      {
+        "count": 4,
+        "value": "4.5em"
+      },
+      {
+        "count": 4,
+        "value": "1.25em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 30,
+        "value": "700"
+      },
+      {
+        "count": 18,
+        "value": "500"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": ".01em"
+      },
+      {
+        "count": 16,
+        "value": "-.01em"
+      },
+      {
+        "count": 9,
+        "value": "-.02em"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.016em"
+      },
+      {
+        "count": 1,
+        "value": "-.005em"
+      },
+      {
+        "count": 1,
+        "value": ".01px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 22,
+        "value": "20px"
+      },
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": ".9"
+      },
+      {
+        "count": 5,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": ".8"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 42,
+    "variable_font_axes": []
+  },
+  "url": "https://www.eathungrytiger.com/"
+}

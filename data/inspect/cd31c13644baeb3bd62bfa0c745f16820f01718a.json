@@ -1,0 +1,436 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 8,
+        "value": "difference"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg": "#f9f7ec",
+      "--black": "#43423d",
+      "--dark-bg": "#4e4c4c",
+      "--dark-text": "#bead94",
+      "--light": "#d6c6ae",
+      "--red": "#e73737",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#ece5df"
+      },
+      {
+        "count": 1,
+        "value": "#43423d"
+      },
+      {
+        "count": 1,
+        "value": "#f9f7ec"
+      },
+      {
+        "count": 1,
+        "value": "#e73737"
+      },
+      {
+        "count": 1,
+        "value": "#4e4c4c"
+      },
+      {
+        "count": 1,
+        "value": "#bead94"
+      },
+      {
+        "count": 1,
+        "value": "#d6c6ae"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,72%,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#6b6b6b"
+      },
+      {
+        "count": 1,
+        "value": "#b6b5af"
+      },
+      {
+        "count": 1,
+        "value": "#5e5c55"
+      },
+      {
+        "count": 1,
+        "value": "rgba(67,66,61,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#eb5757"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:21:09.942Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "9/12"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 126,
+        "value": "max-width:769px"
+      },
+      {
+        "count": 41,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1060px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:460px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 55,
+    "grid_rules": 4,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.Boy6EpPG.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.Boy6EpPG.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in entry.Boy6EpPG.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in index.Bp5RKoYr.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index.Bp5RKoYr.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in entry.Boy6EpPG.js",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 15,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "ease"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 12,
+      "filter": 3,
+      "transform_3d": 1,
+      "will_change": 4
+    },
+    "keyframes": [
+      "dot-animation",
+      "rotate",
+      "dash",
+      "flashing"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 854 KB of JavaScript read, 14 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 48901,
+    "js_bytes": 874913,
+    "js_files": 10,
+    "skipped": [
+      "https://www.phsofia.com/_nuxt/afterLoad.BMIAvTk_.js",
+      "https://www.phsofia.com/_nuxt/TheAim.BrkJQkil.js",
+      "https://www.phsofia.com/_nuxt/photoshootStory.BnBMa5Jd.js"
+    ]
+  },
+  "title": "Sofia Shcherbak Photographer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 25,
+        "value": "PPNeueMontreal"
+      },
+      {
+        "count": 9,
+        "value": "GTSuperDisplay"
+      },
+      {
+        "count": 1,
+        "value": "PP Neue Montreal"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 64
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GTSuperDisplay",
+        "files": [
+          "GTSuperDisplay-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PPNeueMontreal",
+        "files": [
+          "PPNeueMontreal-Medium.woff2",
+          "PPNeueMontreal-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": ".8333333333vw"
+      },
+      {
+        "count": 14,
+        "value": "3.7333333333vw"
+      },
+      {
+        "count": 6,
+        "value": "4.2666666667vw"
+      },
+      {
+        "count": 5,
+        "value": "1.0416666667vw"
+      },
+      {
+        "count": 4,
+        "value": "10.6666666667vw"
+      },
+      {
+        "count": 4,
+        "value": "5.2083333333vw"
+      },
+      {
+        "count": 2,
+        "value": "6.25vw"
+      },
+      {
+        "count": 2,
+        "value": "5.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "8.5333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "11.2vw"
+      },
+      {
+        "count": 1,
+        "value": "1.25vw"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": ".7291666667vw"
+      },
+      {
+        "count": 1,
+        "value": "3.75vw"
+      },
+      {
+        "count": 1,
+        "value": "6.4vw"
+      },
+      {
+        "count": 1,
+        "value": ".625vw"
+      },
+      {
+        "count": 1,
+        "value": "2.1333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6666666667vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "700"
+      },
+      {
+        "count": 9,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 17,
+        "value": "1em"
+      },
+      {
+        "count": 15,
+        "value": "1.2em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 17,
+    "variable_font_axes": []
+  },
+  "url": "https://www.phsofia.com/"
+}

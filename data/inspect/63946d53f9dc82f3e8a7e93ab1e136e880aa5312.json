@@ -1,0 +1,685 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button-active-color": "#FFFFFF",
+      "--card-color-text": "#FFFFFF",
+      "--color-accent": "#020B44",
+      "--color-background": "#98BCCE",
+      "--color-fadein-accent": "#FFFFFF",
+      "--color-fadein-base": "rgba(0,0,0,0.2)",
+      "--color-fadein-text": "#000000",
+      "--color-infos-bar-background": "#E7E7E7",
+      "--color-infos-bar-text": "#000000",
+      "--color-quote-accent": "#020B44",
+      "--color-text": "#000000",
+      "--color-text-alt": "#FFFFFF",
+      "--color-text-light": "#666666",
+      "--color-toggle-button-background": "#FFFFFF",
+      "--color-toggle-button-text": "#000000"
+    },
+    "top_colors": [
+      {
+        "count": 37,
+        "value": "#fff"
+      },
+      {
+        "count": 35,
+        "value": "#ffffff"
+      },
+      {
+        "count": 31,
+        "value": "#000000"
+      },
+      {
+        "count": 22,
+        "value": "#e7e7e7"
+      },
+      {
+        "count": 21,
+        "value": "#020b44"
+      },
+      {
+        "count": 20,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#f1f1f1"
+      },
+      {
+        "count": 8,
+        "value": "#666666"
+      },
+      {
+        "count": 8,
+        "value": "#00f5f3"
+      },
+      {
+        "count": 6,
+        "value": "#666"
+      },
+      {
+        "count": 4,
+        "value": "#282828"
+      },
+      {
+        "count": 4,
+        "value": "#00000080"
+      },
+      {
+        "count": 3,
+        "value": "#f0f4f7"
+      },
+      {
+        "count": 2,
+        "value": "#98bcce"
+      },
+      {
+        "count": 2,
+        "value": "#dedede"
+      },
+      {
+        "count": 2,
+        "value": "#d4dae0"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:28:26.497Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "var(--tile-ratio, 9/5)"
+      },
+      {
+        "count": 1,
+        "value": "335/243"
+      },
+      {
+        "count": 1,
+        "value": "var(--tile-ratio, 1)"
+      },
+      {
+        "count": 1,
+        "value": "5/3"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 198,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 107,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 61,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 40,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:499px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1599px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1999px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 200,
+    "grid_rules": 47,
+    "spacing_tokens": {
+      "--border-radius": "5px",
+      "--font-size-h1": "2.25rem",
+      "--font-size-h2": "1.75rem",
+      "--font-size-h3": "1.5rem",
+      "--font-size-h4": "1.25rem",
+      "--font-size-h5": "1.125rem",
+      "--font-size-h6": "1rem",
+      "--grid-columns": "12",
+      "--grid-gutter": "20px",
+      "--grid-gutter-half": "calc(0.5 * var(--grid-gutter))",
+      "--grid-margin": "20px",
+      "--spacing-big": "150",
+      "--spacing-big-mobile": "80",
+      "--spacing-enormous": "250",
+      "--spacing-enormous-mobile": "140",
+      "--spacing-huge": "200",
+      "--spacing-huge-mobile": "100",
+      "--spacing-large": "80",
+      "--spacing-large-mobile": "52",
+      "--spacing-medium": "40",
+      "--spacing-medium-mobile": "40",
+      "--spacing-micro": "8",
+      "--spacing-micro-mobile": "8",
+      "--spacing-small": "30",
+      "--spacing-small-mobile": "30",
+      "--spacing-tiny": "20",
+      "--spacing-tiny-mobile": "20"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in app.js",
+      "name": "Vue"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 77,
+    "video": 4
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 54,
+        "value": ".45s"
+      },
+      {
+        "count": 45,
+        "value": ".3s"
+      },
+      {
+        "count": 42,
+        "value": ".6s"
+      },
+      {
+        "count": 23,
+        "value": ".15s"
+      },
+      {
+        "count": 21,
+        "value": ".9s"
+      },
+      {
+        "count": 15,
+        "value": ".25s"
+      },
+      {
+        "count": 5,
+        "value": "1.2s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "1.4s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 92,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 57,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 29,
+        "value": "ease"
+      },
+      {
+        "count": 12,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.38,.005,.215,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.24,.34,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.3,.05,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.3,.1,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.86,0,.07,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.55,0,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "clip_path": 61,
+      "css_has_selector": 45,
+      "filter": 2,
+      "mask": 4,
+      "transform_3d": 88
+    },
+    "keyframes": [
+      "rotate",
+      "fade",
+      "fade-in",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "swiper-preloader-spin",
+      "noise",
+      "revealVideoPlayerSwitch",
+      "loadableSectionSpinner",
+      "slideInUp"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 171,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1262 KB of JavaScript read, 18 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "18 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 4,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "15 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 15
+  },
+  "sources": {
+    "css_bytes": 245414,
+    "css_files": 2,
+    "inline_css_bytes": 6032,
+    "js_bytes": 1292442,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Dt6WMeGn.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_D9SOv4ZB.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_CXRE7NDV.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_AbckRc55.en.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js"
+    ]
+  },
+  "title": "Ethnocare — Air volume management solution for transtibial amputee",
+  "typography": {
+    "families_used": [
+      {
+        "count": 41,
+        "value": "HelveticaNowDisplay"
+      },
+      {
+        "count": 3,
+        "value": "PPMonumentExtended"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 20,
+      "viewport_units": 20
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "HelveticaNowDisplay",
+        "files": [
+          "HelveticaNowDisplay-Regular.woff2",
+          "HelveticaNowDisplay-Regular.woff",
+          "HelveticaNowDisplay-RegularIt.woff2",
+          "HelveticaNowDisplay-RegularIt.woff",
+          "HelveticaNowDisplay-Bold.woff2",
+          "HelveticaNowDisplay-Bold.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "normal",
+          "bold"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PPMonumentExtended",
+        "files": [
+          "PPMonumentExtended-Bold.woff2",
+          "PPMonumentExtended-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "bold"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": "14px"
+      },
+      {
+        "count": 18,
+        "value": "1rem"
+      },
+      {
+        "count": 12,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "clamp(2.25rem,4.4444444444vw,4rem)"
+      },
+      {
+        "count": 7,
+        "value": "clamp(1.5rem,2.2222222222vw,2rem)"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": ".9em"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": ".82em"
+      },
+      {
+        "count": 2,
+        "value": ".8em"
+      },
+      {
+        "count": 2,
+        "value": ".95em"
+      },
+      {
+        "count": 2,
+        "value": "1.625rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.25rem,1.6666666667vw,1.5rem)"
+      },
+      {
+        "count": 2,
+        "value": "9%"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 36,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "inherit"
+      },
+      {
+        "count": 10,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 37,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.025em"
+      },
+      {
+        "count": 2,
+        "value": "-.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "1.4"
+      },
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 12,
+        "value": "1.2"
+      },
+      {
+        "count": 8,
+        "value": "1.1"
+      },
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": ".85"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://ethnocare.ca/"
+}

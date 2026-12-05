@@ -1,0 +1,647 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--additional-green": "#248578",
+      "--additional-orange": "#cd923f",
+      "--additional-red": "#fd4346",
+      "--base-color": "#ebebeb",
+      "--grey-1": "#f2f2f2",
+      "--grey-10": "#18181a",
+      "--grey-2": "#d9d9d9",
+      "--grey-3": "#c4c4c4",
+      "--grey-4": "#a3a3a3",
+      "--grey-5": "#868686",
+      "--grey-6": "#707071",
+      "--grey-7": "#4e4e4e",
+      "--grey-8": "#333335",
+      "--grey-9": "#29292b",
+      "--highlight-color": "#f5f5f5",
+      "--neutral-brand-primary": "#000",
+      "--neutral-brand-secondary": "#1f0e36",
+      "--neutral-dark": "#000",
+      "--neutral-form-background": "#fff",
+      "--neutral-light": "#fff",
+      "--theme-color-1": "#fff",
+      "--theme-color-10": "#c6c7cf",
+      "--theme-color-11": "#c6c7cf80",
+      "--theme-color-12": "#fff",
+      "--theme-color-13": "#0000",
+      "--theme-color-14": "#fff9",
+      "--theme-color-15": "#000",
+      "--theme-color-16": "#0b0b0b",
+      "--theme-color-2": "#717170",
+      "--theme-color-3": "#353535",
+      "--theme-color-4": "#717170",
+      "--theme-color-5": "#353535",
+      "--theme-color-6": "#c6c7cf",
+      "--theme-color-7": "#fff",
+      "--theme-color-8": "#ffffff1f",
+      "--theme-color-9": "#ffffff1f"
+    },
+    "top_colors": [
+      {
+        "count": 22,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#353535"
+      },
+      {
+        "count": 3,
+        "value": "#717170"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff1f"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,0.6)"
+      },
+      {
+        "count": 2,
+        "value": "#191919"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff05"
+      },
+      {
+        "count": 2,
+        "value": "#c6c7cf"
+      },
+      {
+        "count": 2,
+        "value": "#c6c7cf80"
+      },
+      {
+        "count": 2,
+        "value": "#fff3"
+      },
+      {
+        "count": 2,
+        "value": "#71717033"
+      },
+      {
+        "count": 2,
+        "value": "#101010"
+      },
+      {
+        "count": 2,
+        "value": "#ef4444"
+      },
+      {
+        "count": 2,
+        "value": "#3b82f6"
+      },
+      {
+        "count": 2,
+        "value": "#22c55e"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:42:15.323Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 3,
+        "value": "1774/840"
+      },
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio-mobile)"
+      },
+      {
+        "count": 1,
+        "value": "600/470"
+      },
+      {
+        "count": 1,
+        "value": "var(--video-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "1920/1600"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 224,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 198,
+        "value": "max-width:952px"
+      },
+      {
+        "count": 175,
+        "value": "min-width:953px"
+      },
+      {
+        "count": 84,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1700px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 123,
+    "grid_rules": 15,
+    "spacing_tokens": {
+      "--button-invert-default-horizontal-padding": "2.1428571429em",
+      "--button-invert-default-vertical-padding": "1.4285714286em",
+      "--button-invert-small-horizontal-padding": "1.5714285714em",
+      "--button-invert-small-vertical-padding": "1em",
+      "--button-primary-default-horizontal-padding": "2.1428571429em",
+      "--button-primary-default-vertical-padding": "1.4285714286em",
+      "--button-primary-small-horizontal-padding": "1.5714285714em",
+      "--button-primary-small-vertical-padding": "1em",
+      "--button-secondary-default-horizontal-padding": "2.1428571429em",
+      "--button-secondary-default-vertical-padding": "1.4285714286em",
+      "--button-secondary-small-horizontal-padding": "1.5714285714em",
+      "--button-secondary-small-vertical-padding": "1em",
+      "--gap": "0.4166666667vw",
+      "--grid-border": "1px solid var(--line-secondary)",
+      "--grid-item-height": "30.2083333333vw",
+      "--grid-item-width": "calc(var(--grid-item-height) * var(--aspect-ratio))",
+      "--grid-media-width": "calc((580 * var(--aspect-ratio) + 2 * 32) / 1774 * 100%)",
+      "--nav-links-gap": "6.25vw",
+      "--options-gap": "12px",
+      "--options-padding-bottom": "calc(var(--padding-16) - var(--gap-12))",
+      "--padding": "calc(min(25.6vw, 165.888px) + var(--sizes-48))",
+      "--selected-gap": "0.5em",
+      "--size": "1880",
+      "--text-column-size": "50%"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in c15bf2b0-1894ff94ed039d0f.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c15bf2b0-1894ff94ed039d0f.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in bd904a5c-43338207e237b2eb.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in bd904a5c-43338207e237b2eb.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 4bd1b696-182b6b13bdad92e3.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 3,
+    "css_background_images": 13,
+    "images": 16,
+    "lottie_or_rive": false,
+    "svg_inline": 67,
+    "video": 0
+  },
+  "motion": {
+    "animations": 30,
+    "durations": [
+      {
+        "count": 28,
+        "value": ".3s"
+      },
+      {
+        "count": 19,
+        "value": ".75s"
+      },
+      {
+        "count": 12,
+        "value": ".5s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 11,
+        "value": ".25s"
+      },
+      {
+        "count": 8,
+        "value": ".85s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 6,
+        "value": ".8s"
+      },
+      {
+        "count": 5,
+        "value": "1.6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 82,
+        "value": "ease-out"
+      },
+      {
+        "count": 19,
+        "value": "ease"
+      },
+      {
+        "count": 16,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.33,0,0,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 12,
+      "clip_path": 7,
+      "filter": 3,
+      "gradient_text": 2,
+      "transform_3d": 5,
+      "will_change": 17
+    },
+    "keyframes": [
+      "react-loading-skeleton",
+      "f-spinner-rotate",
+      "f-spinner-dash",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-fadeFastIn",
+      "f-fadeFastOut",
+      "f-fadeSlowIn",
+      "f-fadeSlowOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrev",
+      "f-slideInNext",
+      "f-slideOutNext",
+      "f-slideOutPrev",
+      "f-classicInNext",
+      "f-classicInPrev",
+      "f-classicOutNext",
+      "f-classicOutPrev"
+    ],
+    "reduced_motion_rules": 18,
+    "transitions": 88,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 2934 KB of JavaScript read, 21 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "24 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 267787,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 3004111,
+    "js_files": 10,
+    "skipped": [
+      "https://lightweight.info/_next/static/css/3aa6db3e35a761d3.css?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/css/bdd8cd91c672d3a1.css?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/css/38c9d63982c0a483.css?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/b536a0f1-76074e6ae7c53a9d.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/0e5ce63c-4df34f808695ec28.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/f58c171e-18a76cc6d6d9c9fd.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/1329d575-fb9a69e1886a87f9.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/0f8af13e-5bb414bc1200fef1.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/8603-e6de4ee03ab1de03.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu",
+      "https://lightweight.info/_next/static/chunks/3985-fa09913d28d6247f.js?dpl=dpl_9qFRHPYHST7QDKS4vJtb4Ry6zhTu"
+    ]
+  },
+  "title": "Lightweight",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "abcRepro"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "abcRepro Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 7,
+      "viewport_units": 12
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "abcRepro",
+        "files": [
+          "74b0b497af16c820-s.p.woff2",
+          "a2a1ca11ab0599ae-s.p.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "abcRepro Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "16px (--typo-text-size-16)"
+      },
+      {
+        "count": 8,
+        "value": "var(--font-size-14)"
+      },
+      {
+        "count": 7,
+        "value": "14px (--typo-text-size-14)"
+      },
+      {
+        "count": 5,
+        "value": "var(--font-size-16)"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "14px (--typo-headline-size-14)"
+      },
+      {
+        "count": 2,
+        "value": "max(1.6666666667vw,calc(32 / 1920 * 1280px)) (--typo-headline-size-32)"
+      },
+      {
+        "count": 2,
+        "value": "2.5vw (--typo-headline-size-48)"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--size-t16)"
+      },
+      {
+        "count": 1,
+        "value": "5vw (--typo-headline-size-96)"
+      },
+      {
+        "count": 1,
+        "value": "4.1666666667vw (--typo-headline-size-80)"
+      },
+      {
+        "count": 1,
+        "value": "3.3333333333vw (--typo-headline-size-64)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.25vw,calc(24 / 1920 * 1280px)) (--typo-headline-size-24)"
+      },
+      {
+        "count": 1,
+        "value": "16px (--typo-headline-size-16)"
+      },
+      {
+        "count": 1,
+        "value": "12px (--typo-headline-size-12)"
+      },
+      {
+        "count": 1,
+        "value": "10px (--typo-headline-size-10)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.6666666667vw,calc(32 / 1920 * 1280px)) (--typo-text-size-32)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.4583333333vw,calc(28 / 1920 * 1280px)) (--typo-text-size-28)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.25vw,calc(24 / 1920 * 1280px)) (--typo-text-size-24)"
+      },
+      {
+        "count": 1,
+        "value": "20px (--typo-text-size-20)"
+      },
+      {
+        "count": 1,
+        "value": "18px (--typo-text-size-18)"
+      },
+      {
+        "count": 1,
+        "value": "12px (--typo-text-size-12)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.25vw,calc(24 / 1920 * 1280px)) (--typo-cta-size-24)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 34,
+        "value": "300 (--typo-text-weight-light)"
+      },
+      {
+        "count": 8,
+        "value": "400 (--typo-headline-weight-light)"
+      },
+      {
+        "count": 6,
+        "value": "600 (--typo-text-weight-strong)"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "var(--weight-regular)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--typo-text-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": ".0714285714em"
+      },
+      {
+        "count": 2,
+        "value": "-.0416666667em"
+      },
+      {
+        "count": 1,
+        "value": "-.0208333333em"
+      },
+      {
+        "count": 1,
+        "value": "-.015625em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 34,
+        "value": "135%"
+      },
+      {
+        "count": 9,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 4,
+        "value": "110%"
+      },
+      {
+        "count": 3,
+        "value": "180%"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "calc(135% + 8px)"
+      },
+      {
+        "count": 1,
+        "value": "150%"
+      },
+      {
+        "count": 1,
+        "value": "140%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 40,
+    "variable_font_axes": []
+  },
+  "url": "https://lightweight.info/"
+}

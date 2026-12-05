@@ -1,8 +1,8 @@
 # Awwwards index by award
 
-6370 sites indexed · 3314 with details · 101 inspected · data as of 2026-12-05T02:28:51.412Z
+6370 sites indexed · 5696 with details · 2527 inspected · data as of 2026-12-05T04:47:36.198Z
 
-Totals: [Site of the Year](by-award/site-of-the-year/README.md) 52 · [Site of the Month](by-award/site-of-the-month/README.md) 206 · [Site of the Day](by-award/site-of-the-day/README.md) 6331 · [Developer Award](by-award/developer-award/README.md) 3038
+Totals: [Site of the Year](by-award/site-of-the-year/README.md) 52 · [Site of the Month](by-award/site-of-the-month/README.md) 206 · [Site of the Day](by-award/site-of-the-day/README.md) 6331 · [Developer Award](by-award/developer-award/README.md) 3103
 
 A site appears under every award it holds. Year is the award date, else the Awwwards publication date.
 
@@ -17,9 +17,9 @@ A site appears under every award it holds. Year is the award date, else the Awww
 | 2020 | [5](by-award/site-of-the-year/2020.md) | [12](by-award/site-of-the-month/2020.md) | [364](by-award/site-of-the-day/2020.md) | [308](by-award/developer-award/2020.md) |
 | 2019 | [4](by-award/site-of-the-year/2019.md) | [12](by-award/site-of-the-month/2019.md) | [365](by-award/site-of-the-day/2019.md) | [263](by-award/developer-award/2019.md) |
 | 2018 | [4](by-award/site-of-the-year/2018.md) | [12](by-award/site-of-the-month/2018.md) | [365](by-award/site-of-the-day/2018.md) | [218](by-award/developer-award/2018.md) |
-| 2017 | [6](by-award/site-of-the-year/2017.md) | [12](by-award/site-of-the-month/2017.md) | [365](by-award/site-of-the-day/2017.md) | [125](by-award/developer-award/2017.md) |
-| 2016 | [4](by-award/site-of-the-year/2016.md) | [12](by-award/site-of-the-month/2016.md) | [363](by-award/site-of-the-day/2016.md) | [50](by-award/developer-award/2016.md) |
-| 2015 | [5](by-award/site-of-the-year/2015.md) | [12](by-award/site-of-the-month/2015.md) | [365](by-award/site-of-the-day/2015.md) | [45](by-award/developer-award/2015.md) |
+| 2017 | [6](by-award/site-of-the-year/2017.md) | [12](by-award/site-of-the-month/2017.md) | [365](by-award/site-of-the-day/2017.md) | [126](by-award/developer-award/2017.md) |
+| 2016 | [4](by-award/site-of-the-year/2016.md) | [12](by-award/site-of-the-month/2016.md) | [363](by-award/site-of-the-day/2016.md) | [97](by-award/developer-award/2016.md) |
+| 2015 | [5](by-award/site-of-the-year/2015.md) | [12](by-award/site-of-the-month/2015.md) | [365](by-award/site-of-the-day/2015.md) | [62](by-award/developer-award/2015.md) |
 | 2014 | [3](by-award/site-of-the-year/2014.md) | [12](by-award/site-of-the-month/2014.md) | [364](by-award/site-of-the-day/2014.md) | [51](by-award/developer-award/2014.md) |
 | 2013 | [2](by-award/site-of-the-year/2013.md) | [12](by-award/site-of-the-month/2013.md) | [365](by-award/site-of-the-day/2013.md) | [7](by-award/developer-award/2013.md) |
 | 2012 | [1](by-award/site-of-the-year/2012.md) | [12](by-award/site-of-the-month/2012.md) | [365](by-award/site-of-the-day/2012.md) |  |

@@ -1,0 +1,510 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000000",
+      "--white": "#FFFFFF"
+    },
+    "top_colors": [
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:24:05.789Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2560px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1360px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 30,
+    "grid_rules": 3,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "transform_3d": 13,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 42149,
+    "css_files": 1,
+    "inline_css_bytes": 4533,
+    "js_bytes": 326575,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Studio Sabia",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "Nimbus Sans D OT"
+      },
+      {
+        "count": 3,
+        "value": "Nimbus Sans L OT"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Nimbus Sans No4D OT"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Nimbus Sans D OT",
+        "files": [
+          "6764117175ba237e20bc689c_NimbusSansDOT-Bold.otf",
+          "6764117175ba237e20bc689d_NimbusSansDOT-Regu.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Nimbus Sans No4D OT",
+        "files": [
+          "6764117175ba237e20bc689e_NimbusSansNo4DOT-MediCond.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Nimbus Sans L OT",
+        "files": [
+          "6764117175ba237e20bc689f_NimbusSansLOT-ReguCond.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "1.3125rem"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": ".9375rem"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.5em"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "0.625vw"
+      },
+      {
+        "count": 1,
+        "value": "0.75rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.015em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "44px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.studiosabia.com/"
+}

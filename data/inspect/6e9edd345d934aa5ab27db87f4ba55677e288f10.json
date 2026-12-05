@@ -1,0 +1,506 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-black": "#000",
+      "--c-black-transparent": "rgba(0,0,0,.5)",
+      "--c-concrete": "#e6eae3",
+      "--c-concrete-transparent": "hsla(94,14%,90%,.5)",
+      "--c-dark-grey": "#474a4d",
+      "--c-dark-grey-transparent": "rgba(71,74,77,.5)",
+      "--c-dropdown": "rgba(0,0,0,.8)",
+      "--c-dropdown-transparent": "rgba(0,0,0,.5)",
+      "--c-grey": "#c0c6c9",
+      "--c-grey-transparent": "hsla(200,8%,77%,.5)",
+      "--c-line": "hsla(0,0%,100%,.2)",
+      "--c-line-transparent": "hsla(0,0%,100%,.5)",
+      "--c-mint": "#d4dcd6",
+      "--c-mint-transparent": "rgba(212,220,214,.5)",
+      "--c-overlay": "#000",
+      "--c-overlay-transparent": "rgba(0,0,0,.5)",
+      "--c-red": "#ff2936",
+      "--c-red-transparent": "rgba(255,41,54,.5)",
+      "--c-white": "#f7fcfe",
+      "--c-white-transparent": "rgba(247,252,254,.5)"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "rgba(247,252,254,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#004fe4"
+      },
+      {
+        "count": 1,
+        "value": "#f7fcfe"
+      },
+      {
+        "count": 1,
+        "value": "rgba(247,252,254,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#474a4d"
+      },
+      {
+        "count": 1,
+        "value": "rgba(71,74,77,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#c0c6c9"
+      },
+      {
+        "count": 1,
+        "value": "hsla(200,8%,77%,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#d4dcd6"
+      },
+      {
+        "count": 1,
+        "value": "rgba(212,220,214,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#e6eae3"
+      },
+      {
+        "count": 1,
+        "value": "hsla(94,14%,90%,.5)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:52:22.338Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 73,
+        "value": "max-width:575px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:100px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1023px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 33,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--gap-10": "calc((10 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-12": "calc((12 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-14": "calc((14 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-16": "calc((16 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-18": "calc((18 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-2": "calc((2 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-20": "calc((20 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-22": "calc((22 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-24": "calc((24 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-26": "calc((26 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-28": "calc((28 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-30": "calc((30 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-32": "calc((32 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-34": "calc((34 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-36": "calc((36 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-38": "calc((38 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-4": "calc((4 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-40": "calc((40 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-42": "calc((42 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-44": "calc((44 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-46": "calc((46 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-48": "calc((48 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-6": "calc((6 / var(--vw-screen)) * 100 * 1vw)",
+      "--gap-8": "calc((8 / var(--vw-screen)) * 100 * 1vw)",
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "4",
+      "--layout-columns-gap": "calc((12 / var(--vw-screen)) * 100 * 1vw)",
+      "--layout-margin": "calc((8 / var(--vw-screen)) * 100 * 1vw)",
+      "--layout-margin-about": "calc((188 / var(--vw-screen)) * 100 * 1vw)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-ebb5f315d5e19d60.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-ebb5f315d5e19d60.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-ebb5f315d5e19d60.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-052b50cd3d4947f2.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 8
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 44,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 32,
+        "value": "cubic-bezier(0.55,0.085,0.68,0.53)"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 18
+    },
+    "keyframes": [
+      "AnimateCss_fadeIn__C2F13",
+      "AnimateCss_fadeOut__1iKDK",
+      "AnimateCss_fadeTop__lvyZm",
+      "AnimateCss_scaleIn__DkvWC",
+      "AnimateCss_scaleOut___ZqGy",
+      "AnimateCss_slideFadeIn__d_dMA",
+      "AnimateCss_slideFadeOut__y0SVc"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 38,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 70953,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 675039,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "LO2S | Creative Direction, Stage Design & Visual Art",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "Geist"
+      },
+      {
+        "count": 9,
+        "value": "Geist Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 140
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Geist",
+        "files": [
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RnOI4nQ.ttf",
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RHOM4nQ.ttf",
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RwuM4nQ.ttf",
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4nQ.ttf",
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4nQ.ttf",
+          "gyBhhwUxId8gMGYQMKR3pzfaWI_RQuQ4nQ.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Geist Mono",
+        "files": [
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeE9KZ5T.ttf",
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeG9KJ5T.ttf",
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeFjKJ5T.ttf",
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeE9KJ5T.ttf",
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeEPKJ5T.ttf",
+          "or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0AbeHjL55T.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 39,
+        "value": "calc((36 / 1440)*100*1vw)"
+      },
+      {
+        "count": 38,
+        "value": "calc((12 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((32 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((24 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((14 / 1440)*100*1vw)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "calc((20 / 1440)*100*1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc((10 / 1440)*100*1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc((18 / 1440)*100*1vw)"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "calc((22 / 1440)*100*1vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc((21 / 1440)*100*1vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 40,
+        "value": "600"
+      },
+      {
+        "count": 22,
+        "value": "400"
+      },
+      {
+        "count": 22,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 58,
+        "value": "-.04em"
+      },
+      {
+        "count": 38,
+        "value": "-.02em"
+      },
+      {
+        "count": 20,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 40,
+        "value": "calc((14 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((30 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((26 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((36 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((24 / 1440)*100*1vw)"
+      },
+      {
+        "count": 19,
+        "value": "calc((18 / 1440)*100*1vw)"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.05"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://lo2s.com/"
+}

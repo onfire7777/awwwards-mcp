@@ -1,0 +1,587 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cl-aqua-300": "#d6f3ec",
+      "--cl-aqua-400": "#99dbcc",
+      "--cl-asparagus-400": "#2f4e37",
+      "--cl-banana-300": "#fce8bd",
+      "--cl-banana-400": "#ffd550",
+      "--cl-bgShape": "#f4c04e",
+      "--cl-black": "#000",
+      "--cl-blue-800": "#0e4347",
+      "--cl-bluekale-200": "#daeced",
+      "--cl-bluekale-300": "#c0d0d1",
+      "--cl-bluekale-400": "#135a60",
+      "--cl-caption": "rgba(170,146,87,.8)",
+      "--cl-cilantro-300": "#d8e0a5",
+      "--cl-cilantro-400": "#266b47",
+      "--cl-debug": "hsla(0,0%,100%,.3)",
+      "--cl-eggplant-300": "#eec6cb",
+      "--cl-eggplant-400": "#7d3e61",
+      "--cl-error": "#b83e35",
+      "--cl-fadedHead": "hsla(43,50%,73%,.5)",
+      "--cl-fadedSub": "rgba(170,146,87,.5)",
+      "--cl-green-300": "#f3edd1",
+      "--cl-green-800": "#154726",
+      "--cl-lime-400": "#97c74b",
+      "--cl-offwhite-400": "#faf3e6",
+      "--cl-purple-800": "#622a52",
+      "--cl-red-800": "#5b1a1d",
+      "--cl-strawberry-300": "#ffb9b5",
+      "--cl-strawberry-400": "#ff5b4e",
+      "--cl-tangerine-200": "#fdd7c6",
+      "--cl-tangerine-300": "#feb291",
+      "--cl-tangerine-400": "#f1753f"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#0e4347"
+      },
+      {
+        "count": 4,
+        "value": "rgba(21,71,38,.5)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(91,26,29,.6)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(91,26,29,.4)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(91,26,29,.15)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(14,67,71,.6)"
+      },
+      {
+        "count": 2,
+        "value": "#faf3e6"
+      },
+      {
+        "count": 2,
+        "value": "hsla(39,67%,94%,.4)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(21,71,38,.4)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(21,71,38,.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,213,80,.2)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,213,80,.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(91,26,29,.2)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(91,26,29,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(14,67,71,.1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(14,67,71,.35)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:45:06.934Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 32,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1536px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 4,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--grid-column-gap": "0px",
+      "--grid-column-width": "calc((var(--grid-width) - (var(--grid-columns) - 1)*var(--grid-column-gap))/var(--grid-columns))",
+      "--grid-columns": "16",
+      "--grid-max-width": "1480px",
+      "--grid-side-margin": "2rem",
+      "--grid-width": "min( var(--grid-width-input) , var(--grid-max-width) )",
+      "--grid-width-input": "calc(100vw - var(--scrollbar-width) - var(--grid-side-margin)*2)",
+      "--radius": "1rem",
+      "--un-border-spacing-x": "0",
+      "--un-border-spacing-y": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.timeline(\" in CSS",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in CSS",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in DygvWhvm.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in DygvWhvm.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in DygvWhvm.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-d6b61489\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "5000000s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-back": "cubic-bezier(.6, -.28, .735, .045)",
+      "--ease-in-cubic": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-in-out-sine": "cubic-bezier(.445, .05, .55, .95)",
+      "--ease-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-in-quart": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-out-back": "cubic-bezier(.175, .885, .32, 1.275)",
+      "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)"
+    },
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      }
+    ],
+    "effects": {
+      "transform_3d": 4
+    },
+    "keyframes": [
+      "spin-clockwise",
+      "spin-counterclockwise",
+      "dashoffset",
+      "flash",
+      "pulse",
+      "blink",
+      "bounce",
+      "slideright",
+      "redraw"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 605 KB of JavaScript read, 228 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "100 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 43269,
+    "css_files": 8,
+    "inline_css_bytes": 26,
+    "js_bytes": 619978,
+    "js_files": 10,
+    "skipped": [
+      "https://www.apeel.com/_nuxt/hamburger.BJNJ7XMB.css",
+      "https://www.apeel.com/_nuxt/the-logo._xpZknbo.css",
+      "https://www.apeel.com/_nuxt/link-main.CPQ-vASg.css",
+      "https://www.apeel.com/_nuxt/hover-underline.C7DNASl4.css",
+      "https://www.apeel.com/_nuxt/lottie-icon.CDF4JFci.css",
+      "https://www.apeel.com/_nuxt/lottie.BBDspXvb.css",
+      "https://www.apeel.com/_nuxt/the-nav-desktop.ejZI8nSZ.css",
+      "https://www.apeel.com/_nuxt/btn-main.CNb8xWkH.css",
+      "https://www.apeel.com/_nuxt/transition-wipe.6U9aP1xl.css",
+      "https://www.apeel.com/_nuxt/preloader.BGTvjiBZ.css"
+    ]
+  },
+  "title": "Plant-Based Protection Inspired by Nature",
+  "typography": {
+    "families_used": [
+      {
+        "count": 36,
+        "value": "FoundersGrotesk"
+      },
+      {
+        "count": 24,
+        "value": "acumin-pro"
+      },
+      {
+        "count": 7,
+        "value": "acumin-pro-wide"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "FoundersGrotesk",
+        "files": [
+          "founders-grotesk-medium.woff2",
+          "founders-grotesk-semibold.woff2",
+          "founders-grotesk-bold.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "acumin-pro",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "acumin-pro-wide",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "800",
+          "600",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "1.8rem"
+      },
+      {
+        "count": 7,
+        "value": "1.4rem"
+      },
+      {
+        "count": 6,
+        "value": "1.2rem"
+      },
+      {
+        "count": 6,
+        "value": "1.6rem"
+      },
+      {
+        "count": 5,
+        "value": "3.2rem"
+      },
+      {
+        "count": 4,
+        "value": "6.4rem"
+      },
+      {
+        "count": 3,
+        "value": "2.2rem"
+      },
+      {
+        "count": 3,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "2.8rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(8.5333333333px,2.6666666667vw,20.4533333333px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(6.4px,.625vw,10px)"
+      },
+      {
+        "count": 1,
+        "value": "14.2rem"
+      },
+      {
+        "count": 1,
+        "value": "11.6rem"
+      },
+      {
+        "count": 1,
+        "value": "9rem"
+      },
+      {
+        "count": 1,
+        "value": "5.2rem"
+      },
+      {
+        "count": 1,
+        "value": "5.6rem"
+      },
+      {
+        "count": 1,
+        "value": "4.8rem"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "6.7rem"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "600"
+      },
+      {
+        "count": 22,
+        "value": "400"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 27,
+        "value": "normal"
+      },
+      {
+        "count": 13,
+        "value": "-.02em"
+      },
+      {
+        "count": 7,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": ".9"
+      },
+      {
+        "count": 10,
+        "value": "1.2"
+      },
+      {
+        "count": 8,
+        "value": ".85"
+      },
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".8"
+      },
+      {
+        "count": 2,
+        "value": ".95"
+      },
+      {
+        "count": 2,
+        "value": "1.05"
+      },
+      {
+        "count": 2,
+        "value": "1.35"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://www.apeel.com/"
+}

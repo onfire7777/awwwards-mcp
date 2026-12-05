@@ -1,0 +1,531 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--plyr-color-main": "#ff0000",
+      "--swiper-navigation-color": "#000000",
+      "--swiper-pagination-color": "#000000",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 90,
+        "value": "#ffffff"
+      },
+      {
+        "count": 87,
+        "value": "#ff0000"
+      },
+      {
+        "count": 44,
+        "value": "#000000"
+      },
+      {
+        "count": 26,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#00b3ff"
+      },
+      {
+        "count": 18,
+        "value": "rgba(35,40,47,.15)"
+      },
+      {
+        "count": 18,
+        "value": "rgba(35,40,47,.2)"
+      },
+      {
+        "count": 13,
+        "value": "#000"
+      },
+      {
+        "count": 12,
+        "value": "rgba(255,255,255,.9)"
+      },
+      {
+        "count": 11,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 10,
+        "value": "#4a5464"
+      },
+      {
+        "count": 10,
+        "value": "rgba(255,255,255,.25)"
+      },
+      {
+        "count": 10,
+        "value": "rgba(193,200,209,.6)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(35,40,47,.1)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(35,40,47,.6)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:14:50.404Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 187,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 76,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in main.d3cffe7fddb0f7f93359.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.d3cffe7fddb0f7f93359.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in main.d3cffe7fddb0f7f93359.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 12,
+    "video": 1
+  },
+  "motion": {
+    "animations": 13,
+    "durations": [
+      {
+        "count": 163,
+        "value": "0.2s"
+      },
+      {
+        "count": 24,
+        "value": "0.4s"
+      },
+      {
+        "count": 16,
+        "value": "0.5s"
+      },
+      {
+        "count": 15,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": "1s"
+      },
+      {
+        "count": 6,
+        "value": "200ms"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 204,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 26,
+        "value": "ease"
+      },
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 10,
+      "filter": 5,
+      "mask": 2,
+      "transform_3d": 7,
+      "will_change": 4
+    },
+    "keyframes": [
+      "plyr-progress",
+      "plyr-popup",
+      "plyr-fade-in",
+      "swiper-preloader-spin",
+      "shift-text",
+      "shift-triangle",
+      "spinner-fade",
+      "arrow"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 135,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 230151,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1023504,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Blindsight",
+  "typography": {
+    "families_used": [
+      {
+        "count": 23,
+        "value": "Begum"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "PxGrotesk"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "PxGrotesk",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Begum",
+        "files": [
+          "Begum-Light.woff",
+          "Begum-Light.woff2",
+          "Begum-Regular.woff",
+          "Begum-Regular.woff2",
+          "Begum-Medium.woff",
+          "Begum-Medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 30,
+        "value": "0.016rem"
+      },
+      {
+        "count": 23,
+        "value": "0.008rem"
+      },
+      {
+        "count": 13,
+        "value": "0.06rem"
+      },
+      {
+        "count": 13,
+        "value": "0.032rem"
+      },
+      {
+        "count": 12,
+        "value": "0.036rem"
+      },
+      {
+        "count": 10,
+        "value": "13px"
+      },
+      {
+        "count": 8,
+        "value": "0.072rem"
+      },
+      {
+        "count": 7,
+        "value": "21px"
+      },
+      {
+        "count": 7,
+        "value": "21px (--plyr-font-size-xlarge)"
+      },
+      {
+        "count": 5,
+        "value": "0.014rem"
+      },
+      {
+        "count": 4,
+        "value": "0.01rem"
+      },
+      {
+        "count": 4,
+        "value": "0.025rem"
+      },
+      {
+        "count": 3,
+        "value": "0.03rem"
+      },
+      {
+        "count": 2,
+        "value": "13px (--plyr-font-size-small)"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "15px (--plyr-font-size-base)"
+      },
+      {
+        "count": 2,
+        "value": "0.02rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "0.32rem"
+      },
+      {
+        "count": 2,
+        "value": "0.12rem"
+      },
+      {
+        "count": 2,
+        "value": "0.012rem"
+      },
+      {
+        "count": 2,
+        "value": "0.015rem"
+      },
+      {
+        "count": 2,
+        "value": "0.011rem"
+      },
+      {
+        "count": 1,
+        "value": "9px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "700"
+      },
+      {
+        "count": 12,
+        "value": "300"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "400 (--plyr-font-weight-regular)"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": "-0.002rem"
+      },
+      {
+        "count": 13,
+        "value": "-0.004rem"
+      },
+      {
+        "count": 13,
+        "value": "-0.003rem"
+      },
+      {
+        "count": 11,
+        "value": "-1px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-0.028rem"
+      },
+      {
+        "count": 2,
+        "value": "-0.01rem"
+      },
+      {
+        "count": 1,
+        "value": "-0.008rem"
+      },
+      {
+        "count": 1,
+        "value": "-0.016rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 44,
+        "value": "1.25"
+      },
+      {
+        "count": 18,
+        "value": "0.83333333"
+      },
+      {
+        "count": 14,
+        "value": "0.91666667"
+      },
+      {
+        "count": 13,
+        "value": "0.9375"
+      },
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.875"
+      },
+      {
+        "count": 5,
+        "value": "1.42857143"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "0.9"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "normal,"
+      },
+      {
+        "count": 1,
+        "value": "\"kern\""
+      }
+    ],
+    "uppercase_rules": 47,
+    "variable_font_axes": []
+  },
+  "url": "https://blindsight.space/"
+}

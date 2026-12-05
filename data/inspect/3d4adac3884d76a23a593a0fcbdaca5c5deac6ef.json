@@ -1,0 +1,345 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--ash": "#c0bba7",
+      "--black": "#000",
+      "--buff": "#ece8e7",
+      "--charcoal": "#2d2a2b",
+      "--green": "#346c3b",
+      "--grey": "#adadb5",
+      "--overlayBackgroundColour": "#000",
+      "--overlayTextColour": "#fff",
+      "--overlayTextLinkHoverColour": "#adadb5",
+      "--textColour": "#000",
+      "--textInverse": "#fff",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#000000"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#346c3b"
+      },
+      {
+        "count": 2,
+        "value": "#adadb5"
+      },
+      {
+        "count": 2,
+        "value": "#58595b"
+      },
+      {
+        "count": 1,
+        "value": "#c9a569"
+      },
+      {
+        "count": 1,
+        "value": "#bababa"
+      },
+      {
+        "count": 1,
+        "value": "#ba670d"
+      },
+      {
+        "count": 1,
+        "value": "#5e278c"
+      },
+      {
+        "count": 1,
+        "value": "#2d2a2b"
+      },
+      {
+        "count": 1,
+        "value": "#c0bba7"
+      },
+      {
+        "count": 1,
+        "value": "#ece8e7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:11:45.680Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 101,
+        "value": "max-width:812px"
+      },
+      {
+        "count": 42,
+        "value": "max-width:1180px"
+      },
+      {
+        "count": 41,
+        "value": "max-width:1380px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 11,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--alt-gutter": "12px",
+      "--dot-size": "12px",
+      "--double-alt-gutter": "24px",
+      "--double-gutter": "24px",
+      "--gridGutter": "0px",
+      "--gridWidth": "100vw",
+      "--gutter": "12px",
+      "--half-gutter": "6px",
+      "--half-half-gutter": "4.5px",
+      "--quad-gutter": "48px",
+      "--triple-gutter": "36px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _NjxUXnw.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _NjxUXnw.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in CVxn4LqO.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in _NjxUXnw.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-b0c1c96c\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in script URLs",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 2
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 4,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://marxdesign.co.nz (plain http); inspected https://marxdesign.co.nz instead.",
+    "Library detection is likely incomplete: 428 KB of JavaScript read, 37 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "20 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 49983,
+    "css_files": 6,
+    "inline_css_bytes": 66584,
+    "js_bytes": 437900,
+    "js_files": 10,
+    "skipped": [
+      "https://marxdesign.co.nz/_nuxt/CZaJBNhx.js",
+      "https://marxdesign.co.nz/_nuxt/DXMi5NDQ.js",
+      "https://marxdesign.co.nz/_nuxt/DUQNGr_w.js",
+      "https://marxdesign.co.nz/_nuxt/BDNMzG2s.js",
+      "https://marxdesign.co.nz/_nuxt/DjDB7AQN.js",
+      "https://marxdesign.co.nz/_nuxt/f5VOs0_P.js",
+      "https://marxdesign.co.nz/_nuxt/CjI_JtEf.js",
+      "https://marxdesign.co.nz/_nuxt/QxZFmKJm.js",
+      "https://marxdesign.co.nz/_nuxt/aaXn3jc-.js",
+      "https://marxdesign.co.nz/_nuxt/uvP-9f7C.js"
+    ]
+  },
+  "title": "Marx Design Ltd",
+  "typography": {
+    "families_used": [
+      {
+        "count": 100,
+        "value": "die grotesk b medium"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "die grotesk b medium",
+        "files": [
+          "die-grotesk-b-semibold.dlWExrht.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 31,
+        "value": "19px (--body-type)"
+      },
+      {
+        "count": 19,
+        "value": "17px (--small-type)"
+      },
+      {
+        "count": 5,
+        "value": "27px (--medium-type)"
+      },
+      {
+        "count": 4,
+        "value": "108px (--large-type)"
+      },
+      {
+        "count": 2,
+        "value": "36px (--medium-typeAltNew)"
+      },
+      {
+        "count": 2,
+        "value": "100px (--huge-type)"
+      },
+      {
+        "count": 2,
+        "value": "60px (--cta-type)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 127,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 31,
+        "value": "26px (--body-type-l)"
+      },
+      {
+        "count": 19,
+        "value": "22px (--small-type-l)"
+      },
+      {
+        "count": 5,
+        "value": "31px (--medium-type-l)"
+      },
+      {
+        "count": 4,
+        "value": "108px (--large-type-l)"
+      },
+      {
+        "count": 2,
+        "value": "1.1 (--medium-typeAltNew-l)"
+      },
+      {
+        "count": 2,
+        "value": "1 (--huge-type-l)"
+      },
+      {
+        "count": 2,
+        "value": "1 (--cta-type-l)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 27,
+        "value": "\"kern\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://marxdesign.co.nz/"
+}

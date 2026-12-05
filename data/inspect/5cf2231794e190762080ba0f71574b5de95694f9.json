@@ -1,0 +1,466 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--colors-dark": "#000",
+      "--colors-light": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#0000000d"
+      },
+      {
+        "count": 3,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#0096ff"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 2,
+        "value": "rgb(var(--colors-light-rgb)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(var(--colors-dark-rgb)"
+      },
+      {
+        "count": 1,
+        "value": "#ff000029"
+      },
+      {
+        "count": 1,
+        "value": "#ddd"
+      },
+      {
+        "count": 1,
+        "value": "#000000bf"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffbf"
+      },
+      {
+        "count": 1,
+        "value": "#1da1f2"
+      },
+      {
+        "count": 1,
+        "value": "#00000059"
+      },
+      {
+        "count": 1,
+        "value": "#4aa1eb"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:07:33.633Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1020/574"
+      },
+      {
+        "count": 4,
+        "value": "370/380"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 34,
+        "value": "max-width:1079px"
+      },
+      {
+        "count": 24,
+        "value": "min-width:1080px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:719px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 20,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--colors-dark-rgb": "0 0 0",
+      "--colors-light-rgb": "255 255 255",
+      "--font-size": "16px",
+      "--gap": ".625rem",
+      "--gap-s": "calc(var(--gap) / 2)",
+      "--grid-cols": "12",
+      "--grid-gap": "calc(.5 * var(--gap))",
+      "--gutter": "20.625rem",
+      "--z-layout-grid": "200"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in BOvXGPbX.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 0.DVzAft5g.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in BOvXGPbX.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_app/immutable/\" in script URLs",
+      "name": "SvelteKit"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 35,
+    "images": 27,
+    "lottie_or_rive": false,
+    "svg_inline": 20,
+    "video": 4
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".75s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "10s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.03,.63,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 3,
+      "filter": 5,
+      "will_change": 6
+    },
+    "keyframes": [
+      "mapboxgl-spin",
+      "mapboxgl-user-location-dot-pulse",
+      "svelte-6ayoz2-breath"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 63584,
+    "css_files": 3,
+    "inline_css_bytes": 773,
+    "js_bytes": 409792,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Lifeworld by Olafur Eliasson",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "HelveticaCondensedBold"
+      },
+      {
+        "count": 2,
+        "value": "ActiefGrotesque"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ActiefGrotesque",
+        "files": [
+          "ActiefGrotesque-Regular.Bd-3uEtC.woff2",
+          "ActiefGrotesque-Light.B_Uavy5x.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "HelveticaCondensedBold",
+        "files": [
+          "HelveticaNeue-CondensedBold-05.bw9Q5U-G.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": ".75rem"
+      },
+      {
+        "count": 3,
+        "value": "2.25rem"
+      },
+      {
+        "count": 2,
+        "value": "6.875rem"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": "3.375rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "clamp(15px,16 * 100vw / 430,24px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(8px,16 * 100vw / 1920,48px)"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "3.75rem"
+      },
+      {
+        "count": 1,
+        "value": "1.625rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3125rem"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem"
+      },
+      {
+        "count": 1,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "7.375rem"
+      },
+      {
+        "count": 1,
+        "value": "4.09375rem"
+      },
+      {
+        "count": 1,
+        "value": "1.6875rem"
+      },
+      {
+        "count": 1,
+        "value": "1.05rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": ".8em"
+      },
+      {
+        "count": 2,
+        "value": "130%"
+      },
+      {
+        "count": 1,
+        "value": "1.4em"
+      },
+      {
+        "count": 1,
+        "value": ".85em"
+      },
+      {
+        "count": 1,
+        "value": "1.3em"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "140%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://lifeworld.wetransfer.com/"
+}

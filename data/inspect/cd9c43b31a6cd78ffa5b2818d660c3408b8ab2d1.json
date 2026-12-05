@@ -1,0 +1,343 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#e2e2ca"
+      },
+      {
+        "count": 1,
+        "value": "rgba(var(--bg)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:39:49.350Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 27,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 5,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--gutterLg": "0.52vw",
+      "--gutterSm": "2.67vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-31a32f82bd136c9c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-31a32f82bd136c9c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-31a32f82bd136c9c.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-31a32f82bd136c9c.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-fae63b21a27d6472.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 13,
+        "value": "cubic-bezier(.4,0,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 22525,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1871095,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Heller Studios",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "__font_5cfcd6"
+      },
+      {
+        "count": 1,
+        "value": "NeueHaasDisplay-Roman"
+      },
+      {
+        "count": 1,
+        "value": "HelveticaNowText-Regular"
+      },
+      {
+        "count": 1,
+        "value": "__font_Fallback_5cfcd6"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 7,
+      "viewport_units": 17
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "NeueHaasDisplay-Roman",
+        "files": [
+          "NeueHaasDisplay-Roman.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "HelveticaNowText-Regular",
+        "files": [
+          "HelveticaNowText-Regular.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "__font_5cfcd6",
+        "files": [
+          "47d012e608246658-s.p.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "__font_Fallback_5cfcd6",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "min(3.73vw,14px)"
+      },
+      {
+        "count": 2,
+        "value": "1.04vw"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.67vw"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "min(4.8vw,18px)"
+      },
+      {
+        "count": 1,
+        "value": "min(7.47vw,28px)"
+      },
+      {
+        "count": 1,
+        "value": "1.56vw"
+      },
+      {
+        "count": 1,
+        "value": "min(8.53vw,32px)"
+      },
+      {
+        "count": 1,
+        "value": "min(10.67vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "min(16vw,60px)"
+      },
+      {
+        "count": 1,
+        "value": "3.13vw"
+      },
+      {
+        "count": 1,
+        "value": "6.25vw"
+      },
+      {
+        "count": 1,
+        "value": "8.33vw"
+      },
+      {
+        "count": 1,
+        "value": "11.46vw"
+      },
+      {
+        "count": 1,
+        "value": ".23em"
+      },
+      {
+        "count": 1,
+        "value": "3.8vw"
+      },
+      {
+        "count": 1,
+        "value": ".8vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "120%"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "160%"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://heller.tv/"
+}

@@ -1,0 +1,641 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "color"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--beige": "#aaa6a0",
+      "--beige-transparent": "hsla(36,6%,65%,0)",
+      "--black": "#000818",
+      "--black-transparent": "rgba(0,8,24,0)",
+      "--blue": "#2e9dff",
+      "--blue-transparent": "rgba(46,157,255,0)",
+      "--dark-fire": "#4c1e2a",
+      "--dark-fire-transparent": "rgba(76,30,42,0)",
+      "--dark-gray": "#687178",
+      "--dark-gray-transparent": "hsla(206,7%,44%,0)",
+      "--fire": "#db4718",
+      "--fire-transparent": "rgba(219,71,24,0)",
+      "--gray": "#a0a8ac",
+      "--gray-transparent": "hsla(200,7%,65%,0)",
+      "--green": "#0bf191",
+      "--green-transparent": "rgba(11,241,145,0)",
+      "--light-gray": "#cdd6df",
+      "--light-gray-transparent": "rgba(205,214,223,0)",
+      "--second-white": "#cdd6df",
+      "--second-white-transparent": "rgba(205,214,223,0)",
+      "--theme-contrast": "#2e9dff",
+      "--theme-contrast-transparent": "rgba(46,157,255,0)",
+      "--theme-primary": "#000818",
+      "--theme-primary-transparent": "rgba(0,8,24,0)",
+      "--theme-secondary": "#fffdf5",
+      "--theme-secondary-transparent": "rgba(255,253,245,0)",
+      "--white": "#fffdf5",
+      "--white-transparent": "rgba(255,253,245,0)",
+      "--yellow": "#ffda59",
+      "--yellow-transparent": "rgba(255,218,89,0)"
+    },
+    "top_colors": [
+      {
+        "count": 10,
+        "value": "rgba(255,253,245,.25)"
+      },
+      {
+        "count": 9,
+        "value": "#000818"
+      },
+      {
+        "count": 9,
+        "value": "#2e9dff"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#02b0ff"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255,198,0,.2)"
+      },
+      {
+        "count": 6,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255,229,140,.3)"
+      },
+      {
+        "count": 5,
+        "value": "#fffdf5"
+      },
+      {
+        "count": 4,
+        "value": "#cdd6df"
+      },
+      {
+        "count": 4,
+        "value": "#ffda59"
+      },
+      {
+        "count": 4,
+        "value": "#aaa6a0"
+      },
+      {
+        "count": 4,
+        "value": "#0157ff"
+      },
+      {
+        "count": 3,
+        "value": "#0bf191"
+      },
+      {
+        "count": 2,
+        "value": "#a0a8ac"
+      },
+      {
+        "count": 2,
+        "value": "#687178"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:39:13.364Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "204/115"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 458,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 239,
+        "value": "max-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 144,
+    "grid_rules": 17,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "1.6666666667vw",
+      "--layout-margin": "3.3333333333vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-5305bede0460f606.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-5305bede0460f606.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-5305bede0460f606.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in 1122d140-cd7500524acd6c6e.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 1122d140-cd7500524acd6c6e.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@theatre/\" in _app-5305bede0460f606.js",
+      "name": "Theatre.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-560fb66cbb55e75e.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 57,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 23,
+    "durations": [
+      {
+        "count": 34,
+        "value": "1s"
+      },
+      {
+        "count": 25,
+        "value": ".6s"
+      },
+      {
+        "count": 22,
+        "value": ".5s"
+      },
+      {
+        "count": 20,
+        "value": "1.5s"
+      },
+      {
+        "count": 13,
+        "value": ".3s"
+      },
+      {
+        "count": 11,
+        "value": ".4s"
+      },
+      {
+        "count": 9,
+        "value": "2s"
+      },
+      {
+        "count": 9,
+        "value": ".1s"
+      },
+      {
+        "count": 7,
+        "value": "1.2s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-deso": "cubic-bezier(0.42,0,0.33,1)",
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 134,
+        "value": "cubic-bezier(0.42,0,0.33,1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(0.785,0.135,0.15,0.86)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.42,0,.33,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1,0,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 22,
+      "clip_path": 8,
+      "filter": 5,
+      "gradient_text": 4,
+      "mask": 8,
+      "transform_3d": 39,
+      "will_change": 52
+    },
+    "keyframes": [
+      "navigation_head-disappear__dxJtM",
+      "navigation_disappear__6xcgq",
+      "navigation_asideInner-disappear__7vOlz",
+      "navigation_chapters-wrapper-disappear__iJKHs",
+      "navigation_chapters-disappear__jRiFt",
+      "navigation_fade__YO1xQ",
+      "navigation_head-appear__OWkwn",
+      "navigation_headline-appear__urdks",
+      "navigation_headline-after-appear__tbEad",
+      "navigation_aside-appear__OtkyM",
+      "navigation_asideInner-appear__v5OaF",
+      "navigation_chapters-wrapper-appear__o_d2_",
+      "navigation_chapters-appear__QulB1",
+      "sub-navigation_scale__REm0b",
+      "sub-navigation_translate__A0QQr",
+      "slider_click-one__bzndk",
+      "slider_click-two__H9naK"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 124,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1778 KB of JavaScript read, 8 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "60 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 60
+  },
+  "sources": {
+    "css_bytes": 136766,
+    "css_files": 3,
+    "inline_css_bytes": 105793,
+    "js_bytes": 1821093,
+    "js_files": 10,
+    "skipped": [
+      "https://www.deso.com/_next/static/chunks/737-d3ccba71254ff7e7.js",
+      "https://www.deso.com/_next/static/chunks/597-3ddeb4c0e4d8bf7d.js",
+      "https://www.deso.com/_next/static/chunks/542-7ed388b28a7de834.js",
+      "https://www.deso.com/_next/static/chunks/858-799bc753d34b14e9.js",
+      "https://www.deso.com/_next/static/chunks/892-7a11c1eec5c6b2cc.js",
+      "https://www.deso.com/_next/static/chunks/pages/index-5fa067cc31be88d1.js",
+      "https://www.deso.com/_next/static/RbLPwzakSlAhgaLhh27oE/_buildManifest.js",
+      "https://www.deso.com/_next/static/RbLPwzakSlAhgaLhh27oE/_ssgManifest.js"
+    ]
+  },
+  "title": "DeSo - The Decentralized Social Blockchain",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "GT Planar"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Victor Narrow"
+      },
+      {
+        "count": 2,
+        "value": "Victor Serif"
+      },
+      {
+        "count": 1,
+        "value": "Space Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 80
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GT Planar",
+        "files": [
+          "GTPlanar-Regular.woff2",
+          "GTPlanar-Medium.woff2",
+          "GTPlanar-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Victor Narrow",
+        "files": [
+          "VictorNarrow-Semibold.woff2",
+          "VictorNarrow-SemiboldItalic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Victor Serif",
+        "files": [
+          "VictorSerif-60Semibold.woff2",
+          "VictorSerif-65SemiboldItalic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Space Mono",
+        "files": [
+          "SpaceMono-Regular.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "5.3333333333vw"
+      },
+      {
+        "count": 4,
+        "value": "7.3846153846vh"
+      },
+      {
+        "count": 4,
+        "value": "4vw"
+      },
+      {
+        "count": 4,
+        "value": "2vh"
+      },
+      {
+        "count": 4,
+        "value": "3.2vw"
+      },
+      {
+        "count": 4,
+        "value": ".9722222222vw"
+      },
+      {
+        "count": 4,
+        "value": "2.1333333333vw"
+      },
+      {
+        "count": 3,
+        "value": "3.0769230769vh"
+      },
+      {
+        "count": 2,
+        "value": "12.8vw"
+      },
+      {
+        "count": 2,
+        "value": "9.4444444444vw"
+      },
+      {
+        "count": 2,
+        "value": "15.1111111111vh"
+      },
+      {
+        "count": 2,
+        "value": "6.1111111111vw"
+      },
+      {
+        "count": 2,
+        "value": "9.7777777778vh"
+      },
+      {
+        "count": 2,
+        "value": "3.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "2.2222222222vw"
+      },
+      {
+        "count": 2,
+        "value": "1.5277777778vw"
+      },
+      {
+        "count": 2,
+        "value": "3.4666666667vw"
+      },
+      {
+        "count": 2,
+        "value": "1.25vw"
+      },
+      {
+        "count": 2,
+        "value": "2.6666666667vw"
+      },
+      {
+        "count": 2,
+        "value": ".6944444444vw"
+      },
+      {
+        "count": 2,
+        "value": "1.6vw"
+      },
+      {
+        "count": 2,
+        "value": ".5555555556vw"
+      },
+      {
+        "count": 2,
+        "value": ".9230769231vh"
+      },
+      {
+        "count": 2,
+        "value": ".8888888889vh"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 14,
+        "value": "-.02em"
+      },
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".25em"
+      },
+      {
+        "count": 2,
+        "value": ".01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "133%"
+      },
+      {
+        "count": 8,
+        "value": "112%"
+      },
+      {
+        "count": 4,
+        "value": "143%"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "92%"
+      },
+      {
+        "count": 2,
+        "value": "88%"
+      },
+      {
+        "count": 2,
+        "value": "86%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "127%"
+      },
+      {
+        "count": 2,
+        "value": "160%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 5,
+        "value": "\"cv01\" on"
+      },
+      {
+        "count": 2,
+        "value": "\"liga\",\"clig\""
+      }
+    ],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.deso.com/"
+}

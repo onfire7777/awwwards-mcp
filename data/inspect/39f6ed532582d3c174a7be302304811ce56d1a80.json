@@ -1,0 +1,474 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000000",
+      "--color-black-100": "#818198",
+      "--color-black-200": "#67677E",
+      "--color-black-300": "#505062",
+      "--color-black-400": "#393946",
+      "--color-black-500": "#1D1D23",
+      "--color-error": "#DB371F",
+      "--color-green-100": "#89F5DA",
+      "--color-green-200": "#13ECB6",
+      "--color-green-300": "#0FBD91",
+      "--color-light-blue-100": "#C1F3FE",
+      "--color-light-blue-200": "#5EE0FC",
+      "--color-light-blue-300": "#34B1D5",
+      "--color-red-100": "#FFCCCC",
+      "--color-red-200": "#FF8080",
+      "--color-red-300": "#FF4D4E",
+      "--color-success": "#4caf50",
+      "--color-violet-100": "#E6CCFF",
+      "--color-violet-200": "#BF80FF",
+      "--color-violet-300": "#A348FF",
+      "--color-warning": "#ffcc00",
+      "--color-white": "#ffffff",
+      "--color-white-100": "#FFFFFF",
+      "--color-white-200": "#F1F1F4",
+      "--color-white-300": "#D5D5DD",
+      "--color-white-400": "#B9B9C6",
+      "--color-white-500": "#A09DAF"
+    },
+    "top_colors": [
+      {
+        "count": 41,
+        "value": "#505062"
+      },
+      {
+        "count": 24,
+        "value": "#1d1d23"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff"
+      },
+      {
+        "count": 7,
+        "value": "#d5d5dd"
+      },
+      {
+        "count": 6,
+        "value": "#818198"
+      },
+      {
+        "count": 3,
+        "value": "#67677e"
+      },
+      {
+        "count": 3,
+        "value": "#f1f1f4"
+      },
+      {
+        "count": 3,
+        "value": "rgba(29, 29, 35, 0.1)"
+      },
+      {
+        "count": 2,
+        "value": "#a09daf"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#393946"
+      },
+      {
+        "count": 1,
+        "value": "#b9b9c6"
+      },
+      {
+        "count": 1,
+        "value": "#ff4d4e"
+      },
+      {
+        "count": 1,
+        "value": "#ff8080"
+      },
+      {
+        "count": 1,
+        "value": "#ffcccc"
+      },
+      {
+        "count": 1,
+        "value": "#a348ff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:13:26.715Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 63,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 58,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 24,
+        "value": "min-width:360px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 41,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--font-size-big": "12.5vw",
+      "--font-size-body": "max(calc(1.11vw + 0px), 16px)",
+      "--font-size-h1": "8.333vw",
+      "--font-size-h1-alt": "7.292vw",
+      "--font-size-h2": "5.833vw",
+      "--font-size-h3": "4.167vw",
+      "--font-size-h4": "3.333vw",
+      "--font-size-h5": "2.5vw",
+      "--font-size-h6": "1.944vw",
+      "--font-size-label": "max(calc(0.76vw + 0px), 11px)",
+      "--font-size-small": "max(calc(0.97vw + 0px), 14px)",
+      "--gutter-x": "30px",
+      "--gutter-y": "0",
+      "--spacer-smd": "60px",
+      "--spacer-ssm": "30px",
+      "--spacer-sxs": "15px",
+      "--spacer-sxxl": "120px",
+      "--spacer-xs": "15px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-d12d058793349820.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-d12d058793349820.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-d12d058793349820.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in _app-d12d058793349820.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in _app-d12d058793349820.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-d12d058793349820.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"react-three-fiber\" in _app-d12d058793349820.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in _app-d12d058793349820.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-74b3d7ec4c6a0d52.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 8,
+    "lottie_or_rive": false,
+    "svg_inline": 31,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 15,
+        "value": "0.6s"
+      },
+      {
+        "count": 14,
+        "value": "0.3s"
+      },
+      {
+        "count": 11,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 31,
+        "value": "cubic-bezier(0.215, 0.610, 0.355, 1.000)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.645, 0.045, 0.355, 1.000)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 36,
+      "gradient_text": 2
+    },
+    "keyframes": [
+      "animation-1pvjxsf",
+      "animation-1l35ybo"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1999 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 844,
+    "css_files": 1,
+    "inline_css_bytes": 125550,
+    "js_bytes": 2047453,
+    "js_files": 10,
+    "skipped": [
+      "https://www.digitalmosaik.com/_next/static/5l2tJlqo_tBmSCdmUMrXu/_buildManifest.js",
+      "https://www.digitalmosaik.com/_next/static/5l2tJlqo_tBmSCdmUMrXu/_ssgManifest.js"
+    ]
+  },
+  "title": "Digital Mosaik - Crafting Virtual Experiences",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "object-fit: cover"
+      },
+      {
+        "count": 4,
+        "value": "__aeonik_5e6580"
+      },
+      {
+        "count": 2,
+        "value": "__abc_499cbe"
+      },
+      {
+        "count": 1,
+        "value": "__abc_Fallback_499cbe"
+      },
+      {
+        "count": 1,
+        "value": "__aeonik_Fallback_5e6580"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "__abc_499cbe",
+        "files": [
+          "0a77fc0410080b86-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "__abc_Fallback_499cbe",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__aeonik_5e6580",
+        "files": [
+          "88187a46f957988d-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "__aeonik_Fallback_5e6580",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "16px (--font-size-body)"
+      },
+      {
+        "count": 7,
+        "value": "11px (--font-size-label)"
+      },
+      {
+        "count": 5,
+        "value": "24px (--font-size-h5)"
+      },
+      {
+        "count": 4,
+        "value": "14px (--font-size-small)"
+      },
+      {
+        "count": 3,
+        "value": "40px (--font-size-h1)"
+      },
+      {
+        "count": 3,
+        "value": "36px (--font-size-h2)"
+      },
+      {
+        "count": 3,
+        "value": "28px (--font-size-h4)"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "48px (--font-size-big)"
+      },
+      {
+        "count": 1,
+        "value": "32px (--font-size-h3)"
+      },
+      {
+        "count": 1,
+        "value": "21px (--font-size-h6)"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 37,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "-0.03em"
+      },
+      {
+        "count": 7,
+        "value": "0.1em"
+      },
+      {
+        "count": 6,
+        "value": "-0.01em"
+      },
+      {
+        "count": 4,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": "-0.04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 24,
+        "value": "1.2"
+      },
+      {
+        "count": 17,
+        "value": "1.1"
+      },
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0.9"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://www.digitalmosaik.com/"
+}

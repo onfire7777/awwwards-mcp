@@ -1,0 +1,414 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "hard-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-accent": "#184dc4",
+      "--c-bg": "#f2f1e4",
+      "--c-btn": "#fff",
+      "--c-filter": "#85a6ea",
+      "--c-text": "#184dc4"
+    },
+    "top_colors": [
+      {
+        "count": 18,
+        "value": "#184dc4"
+      },
+      {
+        "count": 12,
+        "value": "#f2f1e4"
+      },
+      {
+        "count": 6,
+        "value": "#85a6ea"
+      },
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#00f"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.7)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:25:31.866Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 59,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 26,
+        "value": "max-width:959.8px"
+      },
+      {
+        "count": 24,
+        "value": "max-width:1279.8px"
+      },
+      {
+        "count": 22,
+        "value": "max-width:374.8px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 25,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--col": "calc((var(--width) - (var(--columns) - 1)*var(--gutter))/var(--columns))",
+      "--col-1": "calc(var(--col)*1 + var(--gutter)*0)",
+      "--col-10": "calc(var(--col)*10 + var(--gutter)*9)",
+      "--col-11": "calc(var(--col)*11 + var(--gutter)*10)",
+      "--col-12": "calc(var(--col)*12 + var(--gutter)*11)",
+      "--col-2": "calc(var(--col)*2 + var(--gutter)*1)",
+      "--col-3": "calc(var(--col)*3 + var(--gutter)*2)",
+      "--col-4": "calc(var(--col)*4 + var(--gutter)*3)",
+      "--col-5": "calc(var(--col)*5 + var(--gutter)*4)",
+      "--col-6": "calc(var(--col)*6 + var(--gutter)*5)",
+      "--col-7": "calc(var(--col)*7 + var(--gutter)*6)",
+      "--col-8": "calc(var(--col)*8 + var(--gutter)*7)",
+      "--col-9": "calc(var(--col)*9 + var(--gutter)*8)",
+      "--columns": "4",
+      "--gutter": "20px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in e8b440c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in e8b440c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in e8b440c.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-1bdbdf2c\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 4
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".75s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": "1.75s"
+      },
+      {
+        "count": 1,
+        "value": "0.015s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 15,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "custom_cursor": 3,
+      "filter": 3,
+      "will_change": 12
+    },
+    "keyframes": [
+      "media-1bdbdf2c"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 46047,
+    "js_bytes": 780984,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Pizzato — Forniture Idrauliche e Termosanitarie",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "NeueMontreal-Regular"
+      },
+      {
+        "count": 4,
+        "value": "NeueMontreal-Bold"
+      },
+      {
+        "count": 4,
+        "value": "Druk"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 22,
+      "viewport_units": 43
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "NeueMontreal-Regular",
+        "files": [
+          "NeueMontreal-Regular.woff2",
+          "NeueMontreal-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "NeueMontreal-Bold",
+        "files": [
+          "NeueMontreal-Bold.woff2",
+          "NeueMontreal-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Druk",
+        "files": [
+          "Druk.woff2",
+          "Druk.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 22,
+        "value": "clamp(60px,14vw,280px)"
+      },
+      {
+        "count": 8,
+        "value": "280px"
+      },
+      {
+        "count": 6,
+        "value": "calc(.34188vw + 10.71795px)"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "25px"
+      },
+      {
+        "count": 4,
+        "value": "calc(1.45833vw + 28px)"
+      },
+      {
+        "count": 4,
+        "value": "56px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "calc(.10417vw + 13px)"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "calc(.625vw + 8px)"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.14583vw + 3px)"
+      },
+      {
+        "count": 2,
+        "value": "calc(2.90598vw + 14.10256px)"
+      },
+      {
+        "count": 2,
+        "value": "calc(2.05128vw + 22.30769px)"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "7.75vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "180%"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "90%"
+      },
+      {
+        "count": 1,
+        "value": "85%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.pizzatoits.it/"
+}

@@ -1,0 +1,498 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-black-transparent": "#0000000d",
+      "--color-gray": "#666",
+      "--color-pink": "#e886b2",
+      "--color-violet": "#94a4f9",
+      "--color-violet-rgba": "#94a4f94d",
+      "--color-white": "#fff",
+      "--link-hover-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#798df6"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#faa1b7"
+      },
+      {
+        "count": 2,
+        "value": "#ffb978"
+      },
+      {
+        "count": 2,
+        "value": "#a0e388"
+      },
+      {
+        "count": 2,
+        "value": "#fff385"
+      },
+      {
+        "count": 2,
+        "value": "#c179c3"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffb3"
+      },
+      {
+        "count": 1,
+        "value": "#0000000d"
+      },
+      {
+        "count": 1,
+        "value": "#666"
+      },
+      {
+        "count": 1,
+        "value": "#e886b2"
+      },
+      {
+        "count": 1,
+        "value": "#94a4f9"
+      },
+      {
+        "count": 1,
+        "value": "#94a4f94d"
+      },
+      {
+        "count": 1,
+        "value": "#0003"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:25:31.716Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:890px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 26,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--padding-x": "max(16px,0.8333333333vw)",
+      "--scrollbar-padding": "12px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-20913cae8ef123a6.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-20913cae8ef123a6.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-20913cae8ef123a6.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__r3f\" in _app-20913cae8ef123a6.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-20913cae8ef123a6.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-7910649aacea8d37.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in page HTML",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 8,
+    "durations": [
+      {
+        "count": 5,
+        "value": "0.25s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-out-circ": "cubic-bezier(0.175,0.885,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.175,0.885,0.32,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "custom_cursor": 1,
+      "filter": 1,
+      "will_change": 3
+    },
+    "keyframes": [
+      "drawer_fade-in__9Y1qy",
+      "drawer_fade-out__HoL_T",
+      "drawer_drawer-in__tjRN8",
+      "drawer_drawer-in-motion-reduce__5ezRV",
+      "drawer_drawer-out__qrk4l",
+      "drawer_drawer-out-motion-reduce__FFS4t"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 33521,
+    "css_files": 1,
+    "inline_css_bytes": 581,
+    "js_bytes": 1881585,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "KidSuper World",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "__abcDiatypeMono_811167"
+      },
+      {
+        "count": 2,
+        "value": "__abcDiatypeSemimono_affa96"
+      },
+      {
+        "count": 2,
+        "value": "__neueHaasGroteskDisplay_e9e136"
+      },
+      {
+        "count": 1,
+        "value": "__abcDiatypeMono_Fallback_811167"
+      },
+      {
+        "count": 1,
+        "value": "__abcDiatypeSemimono_Fallback_affa96"
+      },
+      {
+        "count": 1,
+        "value": "__neueHaasGroteskDisplay_Fallback_e9e136"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 27,
+      "viewport_units": 29
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "__abcDiatypeMono_811167",
+        "files": [
+          "cde4191b83f2f41d-s.p.woff",
+          "11a80b9f11d4656e-s.p.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "family": "__abcDiatypeMono_Fallback_811167",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__abcDiatypeSemimono_affa96",
+        "files": [
+          "8e5bc50e771da03d-s.p.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "__abcDiatypeSemimono_Fallback_affa96",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__neueHaasGroteskDisplay_e9e136",
+        "files": [
+          "027c42dcfa0542b2-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "800"
+        ]
+      },
+      {
+        "family": "__neueHaasGroteskDisplay_Fallback_e9e136",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "max(14px,.7291666667vw)"
+      },
+      {
+        "count": 4,
+        "value": "max(12px,.7291666667vw)"
+      },
+      {
+        "count": 4,
+        "value": "max(13px,.6770833333vw)"
+      },
+      {
+        "count": 3,
+        "value": "max(12px,.625vw)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "max(64px,8.53125vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(64px,6.1979166667vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(40px,4.1666666667vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(28px,4.1666666667vw)"
+      },
+      {
+        "count": 1,
+        "value": "2.6041666667vw"
+      },
+      {
+        "count": 1,
+        "value": "5.3333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "max(32px,2.5vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(16px,.8333333333vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(18px,.9375vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(10px,.5208333333vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.14px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": ".85"
+      },
+      {
+        "count": 2,
+        "value": "1.2307692308"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": ".76"
+      },
+      {
+        "count": 1,
+        "value": "1.1666666667"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"liga\",\"clig\""
+      }
+    ],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://kidsuper.world/"
+}

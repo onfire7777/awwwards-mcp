@@ -1,0 +1,576 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wfp-accent": "#71717a",
+      "--wfp-btn-artwork-color": "hsla(0,0%,100%,.9)",
+      "--wfp-btn-artwork-scrim": "rgba(0,0,0,.5)",
+      "--wfp-button-color": "rgba(0,0,0,.8)",
+      "--wfp-text-color": "#333",
+      "--wfp-text-secondary-color": "rgba(0,0,0,.6)",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 82,
+        "value": "#fff"
+      },
+      {
+        "count": 24,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 9,
+        "value": "#160930"
+      },
+      {
+        "count": 4,
+        "value": "#ddd"
+      },
+      {
+        "count": 4,
+        "value": "#949494"
+      },
+      {
+        "count": 4,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.8)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(90,90,90,.25)"
+      },
+      {
+        "count": 2,
+        "value": "#00d084"
+      },
+      {
+        "count": 2,
+        "value": "#0693e3"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,105,0,1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.13)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:35:00.577Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 21,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 18,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1140px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:600px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:782px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:781px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:960px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 73,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--wfp-btn-radius": "8px",
+      "--wfp-btn-size": "64px",
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in vendors~bundle.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision mediump float\" in page HTML",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 34,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 15,
+    "durations": [
+      {
+        "count": 26,
+        "value": ".3s"
+      },
+      {
+        "count": 24,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".12s"
+      },
+      {
+        "count": 2,
+        "value": ".01ms"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 33,
+        "value": "ease-out"
+      },
+      {
+        "count": 13,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 2,
+      "css_has_selector": 17,
+      "custom_cursor": 1,
+      "filter": 1,
+      "mask": 4,
+      "transform_3d": 2,
+      "will_change": 11
+    },
+    "keyframes": [
+      "stamp-rotation",
+      "show-content-image",
+      "turn-on-visibility",
+      "turn-off-visibility",
+      "lightbox-zoom-in",
+      "lightbox-zoom-out",
+      "overlay-menu__fade-in-animation"
+    ],
+    "reduced_motion_rules": 9,
+    "transitions": 51,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 303275,
+    "css_files": 3,
+    "inline_css_bytes": 9903,
+    "js_bytes": 518474,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Bornfight | Case Study | Sheikh Abdullah Al Salem Cultural Centre",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "PlainLight"
+      },
+      {
+        "count": 5,
+        "value": "PlainBold"
+      },
+      {
+        "count": 4,
+        "value": "Platform Web"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "family": "Platform Web",
+        "files": [
+          "Platform-Bold-Web.woff2",
+          "Platform-Bold-Web.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "PlainLight",
+        "files": [
+          "PlainLight-Regular.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "PlainBold",
+        "files": [
+          "PlainBold-Regular.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "inherit"
+      },
+      {
+        "count": 7,
+        "value": "1em"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "11px"
+      },
+      {
+        "count": 6,
+        "value": ".875em"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "1.5em"
+      },
+      {
+        "count": 3,
+        "value": ".85em"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "20px (--wp--preset--font-size--medium)"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": ".8em"
+      },
+      {
+        "count": 2,
+        "value": ".8125em"
+      },
+      {
+        "count": 2,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "calc(17.8125vw - 25.5px)"
+      },
+      {
+        "count": 1,
+        "value": "231px"
+      },
+      {
+        "count": 1,
+        "value": "55px"
+      },
+      {
+        "count": 1,
+        "value": "calc(13.02083vw - 7.5px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "-.01389vw"
+      },
+      {
+        "count": 1,
+        "value": "-.00972vw"
+      },
+      {
+        "count": 1,
+        "value": ".29861vw"
+      },
+      {
+        "count": 1,
+        "value": ".2px"
+      },
+      {
+        "count": 1,
+        "value": ".9px"
+      },
+      {
+        "count": 1,
+        "value": "-.48611vw"
+      },
+      {
+        "count": 1,
+        "value": ".29931vw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 2,
+        "value": "185px"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://ascc.bornfight.com/"
+}

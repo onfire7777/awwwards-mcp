@@ -1,0 +1,821 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background-base": "#4100f4",
+      "--background-elevated-base": "#3b00dc",
+      "--background-elevated-highlight": "#3b00dc",
+      "--background-elevated-press": "#270091",
+      "--background-highlight": "#3b00dc",
+      "--background-press": "#270091",
+      "--background-tinted-base": "#4100f4",
+      "--background-tinted-highlight": "#4100f4",
+      "--background-tinted-press": "#4100f4",
+      "--decorative-base": "#000000",
+      "--decorative-subdued": "#dedede",
+      "--encore-container-bg": "#0000",
+      "--essential-announcement": "#0d72ea",
+      "--essential-base": "#000000",
+      "--essential-bright-accent": "#4100f4",
+      "--essential-negative": "#e91429",
+      "--essential-positive": "#159542",
+      "--essential-subdued": "#818181",
+      "--essential-warning": "#bf6d00",
+      "--parents-essential-base": "#000000",
+      "--text-announcement": "#0b62c8",
+      "--text-base": "#ffffff",
+      "--text-bright-accent": "#ffffff",
+      "--text-negative": "#c91123",
+      "--text-positive": "#107434",
+      "--text-subdued": "#ffffff",
+      "--text-warning": "#955500"
+    },
+    "top_colors": [
+      {
+        "count": 226,
+        "value": "#ffffff"
+      },
+      {
+        "count": 138,
+        "value": "#000000"
+      },
+      {
+        "count": 46,
+        "value": "#1d2b3a"
+      },
+      {
+        "count": 36,
+        "value": "#c8e0fc"
+      },
+      {
+        "count": 20,
+        "value": "#ffd2d7"
+      },
+      {
+        "count": 20,
+        "value": "#590810"
+      },
+      {
+        "count": 20,
+        "value": "#ffd97e"
+      },
+      {
+        "count": 20,
+        "value": "#491e00"
+      },
+      {
+        "count": 20,
+        "value": "#96f0b6"
+      },
+      {
+        "count": 20,
+        "value": "#073116"
+      },
+      {
+        "count": 20,
+        "value": "#052a56"
+      },
+      {
+        "count": 14,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 13,
+        "value": "rgb(0 0 0/5%)"
+      },
+      {
+        "count": 13,
+        "value": "#141414"
+      },
+      {
+        "count": 10,
+        "value": "#4100f4"
+      },
+      {
+        "count": 10,
+        "value": "#ffa42b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:06:08.234Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "var(--encore-image-aspect-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 25,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 24,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 23,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 16,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1199px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 105,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--columns": "7",
+      "--encore-border-radius-rounded": "9999px",
+      "--encore-button-condensed-block-margin": "calc(var(--encore-spacing-base) * -1)",
+      "--encore-button-condensed-inline-margin": "calc(var(--encore-button-inline-padding) * -1)",
+      "--encore-button-condensed-min-block-size": "calc(var(--encore-control-size-larger) - (var(--encore-spacing-tighter-2) * 2))",
+      "--encore-button-condensed-min-inline-size": "calc(var(--encore-control-size-larger) - (var(--encore-spacing-looser-2) * 2))",
+      "--encore-button-icon-condensed-block-margin": "calc(var(--encore-spacing-tighter) * -1)",
+      "--encore-button-icon-condensed-inline-margin": "calc(var(--encore-spacing-tighter) * -1)",
+      "--encore-image-border-radius": "calc(infinity * 1px)",
+      "--encore-list-row-block-size": "6.5rem",
+      "--encore-list-row-border-radius": "0",
+      "--encore-text-size-base": "1rem",
+      "--encore-text-size-large": "1.125rem",
+      "--encore-text-size-larger": "1.25rem",
+      "--encore-text-size-larger-2": "1.5rem",
+      "--encore-text-size-larger-3": "2rem",
+      "--encore-text-size-larger-4": "2.5rem",
+      "--encore-text-size-smaller": "0.8125rem",
+      "--encore-text-size-smaller-2": "0.6875rem",
+      "--encore-text-size-smaller-3": "0.5625rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"dotlottie\" in page HTML",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"embla__\" in 4325-378dc38fac6e0582.js",
+      "name": "Embla Carousel"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-237b2eb2b26f079f.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 10,
+    "lottie_or_rive": true,
+    "svg_inline": 10,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 22,
+        "value": "250ms"
+      },
+      {
+        "count": 21,
+        "value": "50ms"
+      },
+      {
+        "count": 18,
+        "value": "150ms"
+      },
+      {
+        "count": 10,
+        "value": "200ms"
+      },
+      {
+        "count": 5,
+        "value": "100ms"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 3,
+        "value": "300ms"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "400ms"
+      },
+      {
+        "count": 1,
+        "value": "1.32s"
+      }
+    ],
+    "easing_tokens": {
+      "--encore-productive": "cubic-bezier(0.3,0,0,1)",
+      "--encore-productive-accelerate": "cubic-bezier(0.8,0,1,1)",
+      "--encore-productive-decelerate": "cubic-bezier(0,0,0.2,1)"
+    },
+    "easings": [
+      {
+        "count": 30,
+        "value": "cubic-bezier(0.3,0,0,1)"
+      },
+      {
+        "count": 22,
+        "value": "cubic-bezier(0,0,0.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.8,0,1,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.33, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1,0,.7,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.3,0,0,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 3,
+      "css_has_selector": 35,
+      "filter": 17,
+      "mask": 2,
+      "transform_3d": 1,
+      "will_change": 4
+    },
+    "keyframes": [
+      "fadeIn",
+      "encore-fade-in",
+      "progress-circle-indeterminate-animation",
+      "progress-dots-animation"
+    ],
+    "reduced_motion_rules": 7,
+    "transitions": 71,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 3417 KB of JavaScript read, 8 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "3 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 240944,
+    "css_files": 1,
+    "inline_css_bytes": 21421,
+    "js_bytes": 3498806,
+    "js_files": 10,
+    "skipped": [
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/7506-383072c5eb692dbf.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/5993-fa42b8fa60e4717e.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/5894-eb5d21a8377b5f4b.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/97-e5bdaec9dde178eb.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/5306-4137b6bbf1316d88.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/chunks/pages/%5B...urlSlug%5D-df878c18bd994327.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/XyIjNVfFRkVOoqHVLQiQz/_buildManifest.js",
+      "https://mrkt.spotifycdn.com/artists-spotify-com/_next/static/XyIjNVfFRkVOoqHVLQiQz/_ssgManifest.js"
+    ]
+  },
+  "title": "Fan Study – Homepage – Spotify for Artists",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "CircularSp-Deva"
+      },
+      {
+        "count": 3,
+        "value": "CircularSp-Grek"
+      },
+      {
+        "count": 3,
+        "value": "CircularSp-Arab"
+      },
+      {
+        "count": 3,
+        "value": "CircularSp-Cyrl"
+      },
+      {
+        "count": 3,
+        "value": "CircularSp-Hebr"
+      },
+      {
+        "count": 2,
+        "value": "SpotifyMixUI"
+      },
+      {
+        "count": 2,
+        "value": "SpotifyMixUITitle"
+      },
+      {
+        "count": 2,
+        "value": "SpotifyMixUI-Arab"
+      },
+      {
+        "count": 2,
+        "value": "SpotifyMixUITitle-Arab"
+      },
+      {
+        "count": 2,
+        "value": "SpotifyMixUI-Cyrl"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "CircularSp-Deva",
+        "files": [
+          "CircularSp-Deva-Black-574b12f3ca1769e18083e8398295c38b.woff2",
+          "CircularSp-Deva-Black-f1dca2ee660273063af0316d4b7da438.woff",
+          "CircularSp-Deva-Bold-82d3b8d301ab9dcad4f2eb1dea88e141.woff2",
+          "CircularSp-Deva-Bold-a218ed3bd8e480245847933a79f4ebfb.woff",
+          "CircularSp-Deva-Book-e8ee3298dd8cb0bae68e3ed19375a5ec.woff2",
+          "CircularSp-Deva-Book-e1dc3d746b24723f8d3dadb314b97705.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "CircularSp-Grek",
+        "files": [
+          "CircularSp-Grek-Black-4674b11f16a27c4b655bd8e95ddd0738.woff2",
+          "CircularSp-Grek-Black-49883536c1a3bfc688235ce40572731d.woff",
+          "CircularSp-Grek-Bold-d182d2d11e63b291cd25492352c02164.woff2",
+          "CircularSp-Grek-Bold-53bb923248ba22cf5554bbe5f434c5c8.woff",
+          "CircularSp-Grek-Book-6eb8fae993f5ae2fc4415a8c00e6ca61.woff2",
+          "CircularSp-Grek-Book-c9de2c0741586c1ab7b6e95541fc7807.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "CircularSp-Arab",
+        "files": [
+          "CircularSp-Arab-Black-53e88b4713d4e3ea79ef92c8c0895fdb.woff2",
+          "CircularSp-Arab-Black-9dda323448d48d7e6cabf84d2df7dc11.woff",
+          "CircularSp-Arab-Bold-e63e85e77e5b2a6fbc639717a915f006.woff2",
+          "CircularSp-Arab-Bold-47ca0fd648a183136981f28d0218cef6.woff",
+          "CircularSp-Arab-Book-ca3a6ec0431abf3a75bc7a417e33c396.woff2",
+          "CircularSp-Arab-Book-1cd31794cbdd53724469ba03e8573dba.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "CircularSp-Cyrl",
+        "files": [
+          "CircularSp-Cyrl-Black-a68f6f038e225c51fc50bd4935a3b540.woff2",
+          "CircularSp-Cyrl-Black-b4305d9bf82554f631d2636c3ef90c54.woff",
+          "CircularSp-Cyrl-Bold-d894d6c282e70d9bfbc4de10121eeb58.woff2",
+          "CircularSp-Cyrl-Bold-7e54bccaf45728c472079785d5cd4519.woff",
+          "CircularSp-Cyrl-Book-4c957473ac07ef93bf5378b9d00d270b.woff2",
+          "CircularSp-Cyrl-Book-6f078f781ee313e298ad8997fd1ffe3d.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "CircularSp-Hebr",
+        "files": [
+          "CircularSp-Hebr-Black-a9978d19a63d2b5d2ca3747e046625c4.woff2",
+          "CircularSp-Hebr-Black-f52613a9d541248805af1d0bb33102f8.woff",
+          "CircularSp-Hebr-Bold-672823043332466e211b6f8ac0b7da7c.woff2",
+          "CircularSp-Hebr-Bold-caa03e4cb8690e726ef1625c7d91a7a5.woff",
+          "CircularSp-Hebr-Book-bd691543176c385b089f6986ddf58c5f.woff2",
+          "CircularSp-Hebr-Book-d8209975eafc81a9499df8401a339ddd.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUI",
+        "files": [
+          "SpotifyMixUI-Bold-09c45a3a0ce9d2971e62cb26e97760fb.woff2",
+          "SpotifyMixUI-Bold-2a33c6f4e19b2633dc1881c56edb4327.woff",
+          "SpotifyMixUI-Regular-76c92fb1a35c462f73429fa8865163eb.woff2",
+          "SpotifyMixUI-Regular-eeefb4af8f8e186505b4ba5f04777f95.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitle",
+        "files": [
+          "SpotifyMixUITitle-Extrabold-0c5c3edc175e50c855f03b34606885ef.woff2",
+          "SpotifyMixUITitle-Extrabold-bbc646874d7bcefaf61e2455552592df.woff",
+          "SpotifyMixUITitle-Bold-2c79abf9c6697da8b2bf5af3f11e6913.woff2",
+          "SpotifyMixUITitle-Bold-a6fea0abcc03a3639d915435a28a0edf.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "800",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable",
+        "files": [
+          "SpotifyMixUITitleVariable-08bab3354d40f74e5177917b5ae80894.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable-Arab",
+        "files": [
+          "SpotifyMixUITitleVariable-Arab-8407c115e66f9d3694d7e3448c066696.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable-Cyrl",
+        "files": [
+          "SpotifyMixUITitleVariable-Cyrl-1a68c52d8ac983bdcafd2a4c213e6e76.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable-Grek",
+        "files": [
+          "SpotifyMixUITitleVariable-Grek-b80d50ae4f40efe112eebdc15ca3dafd.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable-Hebr",
+        "files": [
+          "SpotifyMixUITitleVariable-Hebr-7b03aa66f9429ffd6fbf31b1499e2b7d.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitleVariable-Thai",
+        "files": [
+          "SpotifyMixUITitleVariable-Thai-63b3fb9f2eecc90f960ddd5f8ce4bca8.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixMono",
+        "files": [
+          "SpotifyMixMono-Regular-134eeb986fc0f94a9f0acb9cedaeb584.woff2",
+          "SpotifyMixMono-Regular-1aea7c8dab3dca4d763830160db038f9.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUI-Arab",
+        "files": [
+          "SpotifyMixUI-Arab-Regular-2dcf439a90b0926508484fcfbd2e89e6.woff2",
+          "SpotifyMixUI-Arab-Regular-f5811217131dede393576b33eb1bd776.woff",
+          "SpotifyMixUI-Arab-Bold-d1e22d2c55a519588f66dd918d95fbc6.woff2",
+          "SpotifyMixUI-Arab-Bold-34d1b43f2347a0cac2b174fb05344d75.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitle-Arab",
+        "files": [
+          "SpotifyMixUITitle-Arab-Bold-073f28ff26c6768673f9a78e747bdb4d.woff2",
+          "SpotifyMixUITitle-Arab-Bold-62571a4d8bcfb08476316468a1561752.woff",
+          "SpotifyMixUITitle-Arab-Extrabold-e2d0963148748642b2f3001a1cbfe370.woff2",
+          "SpotifyMixUITitle-Arab-Extrabold-e8268d59107dbd682d6ba78a9781d808.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUI-Cyrl",
+        "files": [
+          "SpotifyMixUI-Cyrl-Regular-e0f24548345686721ae3eda6d55880ca.woff2",
+          "SpotifyMixUI-Cyrl-Regular-7dad2095decf613293d916cc31963d6b.woff",
+          "SpotifyMixUI-Cyrl-Bold-180e65dfa829628c04563b1722bdc899.woff2",
+          "SpotifyMixUI-Cyrl-Bold-5cc753bfc8b3ae3a6de597a3f1aff5ab.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitle-Cyrl",
+        "files": [
+          "SpotifyMixUITitle-Cyrl-Bold-ac83df5f172b5e44ad5ebdf704baf7f5.woff2",
+          "SpotifyMixUITitle-Cyrl-Bold-03888b6504d843c24b67284cb361e5c9.woff",
+          "SpotifyMixUITitle-Cyrl-Extrabold-a4711ab18d648e609c6e17f2bcc92c43.woff2",
+          "SpotifyMixUITitle-Cyrl-Extrabold-0b7568ff281c15939218a45bfc144b3f.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUI-Grek",
+        "files": [
+          "SpotifyMixUI-Grek-Regular-55bfb5b2304f5e5d48f318a9c6b5cb5d.woff2",
+          "SpotifyMixUI-Grek-Regular-80c3640a304c40b94e8b47dfa6942d57.woff",
+          "SpotifyMixUI-Grek-Bold-9a9ca2d3357797633d955c9b6094f33b.woff2",
+          "SpotifyMixUI-Grek-Bold-1dc5603a2a03a8fe67fcc0ee9c4736df.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SpotifyMixUITitle-Grek",
+        "files": [
+          "SpotifyMixUITitle-Grek-Bold-1be556c46c1bbeeb8a81764fa3a1a46f.woff2",
+          "SpotifyMixUITitle-Grek-Bold-114408900ffa3b331e7e733c1da35123.woff",
+          "SpotifyMixUITitle-Grek-Extrabold-9c8c786f13bc42364e9c3ba81dfb9ee5.woff2",
+          "SpotifyMixUITitle-Grek-Extrabold-bc9adf089afbcfc2588180cb0f3fccbc.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "800"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem (--encore-text-size-larger)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--encore-text-size-base)"
+      },
+      {
+        "count": 2,
+        "value": "0.8125rem (--encore-text-size-smaller)"
+      },
+      {
+        "count": 1,
+        "value": "calc(.75 * 0.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "var(--encore-list-row-text-size,var(--encore-text-size-base))"
+      },
+      {
+        "count": 1,
+        "value": "3rem (--encore-text-size-larger-5)"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem (--encore-text-size-larger-4)"
+      },
+      {
+        "count": 1,
+        "value": "2rem (--encore-text-size-larger-3)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem (--encore-text-size-larger-2)"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem (--encore-text-size-large)"
+      },
+      {
+        "count": 1,
+        "value": "0.6875rem (--encore-text-size-smaller-2)"
+      },
+      {
+        "count": 1,
+        "value": "0.5625rem (--encore-text-size-smaller-3)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "700"
+      },
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "800"
+      },
+      {
+        "count": 6,
+        "value": "100 1000"
+      },
+      {
+        "count": 1,
+        "value": "400 (--encore-text-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 4,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://fanstudy.byspotify.com/"
+}

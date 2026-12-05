@@ -1,0 +1,491 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 35,
+        "value": "#fff"
+      },
+      {
+        "count": 28,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255, 255, 255, 0.15)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 3,
+        "value": "#111010"
+      },
+      {
+        "count": 3,
+        "value": "#e1dffd"
+      },
+      {
+        "count": 2,
+        "value": "#f1f6af"
+      },
+      {
+        "count": 2,
+        "value": "#adc4ff"
+      },
+      {
+        "count": 2,
+        "value": "#ffeeb2"
+      },
+      {
+        "count": 2,
+        "value": "#b5ffd2"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 0.1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#d2ccbc"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.15)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:50:09.963Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:1080px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:780px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:720px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 47,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in gsap-latest-beta.min.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in bundle.min.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 14,
+    "lottie_or_rive": false,
+    "svg_inline": 16,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 15,
+        "value": "0.7s"
+      },
+      {
+        "count": 6,
+        "value": "0.2s"
+      },
+      {
+        "count": 4,
+        "value": "3.5s"
+      },
+      {
+        "count": 4,
+        "value": "0.4s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "7s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 20,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0, 1.01, 0.12, 1.01)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.63, -0.16, 0.26, 0.96)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 4,
+      "transform_3d": 9,
+      "will_change": 5
+    },
+    "keyframes": [
+      "opacity",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 63302,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 323609,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "PAISANA.House — Design Membership",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "neue-haas-grotesk-display"
+      },
+      {
+        "count": 5,
+        "value": "input-mono-narrow"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 14
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "input-mono-narrow",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "neue-haas-grotesk-display",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": "18px"
+      },
+      {
+        "count": 10,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "calc(24px + 2.6vw)"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "calc(24px + 8vw)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "85%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "calc(24px + 1.5vw)"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "calc(24px + 3vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(20px + 2vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(20px + 6vw)"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "calc(14px + 1.5vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-0.02rem"
+      },
+      {
+        "count": 1,
+        "value": "0.2px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "100%"
+      },
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "90%"
+      },
+      {
+        "count": 1,
+        "value": "120%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://house.paisana.studio/"
+}

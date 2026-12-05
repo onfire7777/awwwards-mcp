@@ -1,0 +1,724 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "plus-lighter"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button-background-rgb": "rgb(255 255 255)",
+      "--button-text-color-rgb": "rgb(28 28 28)",
+      "--color-animated-1": "#000",
+      "--text-color-rgb": "rgb(227 44 43)",
+      "--text-danger": "#d90707"
+    },
+    "top_colors": [
+      {
+        "count": 100,
+        "value": "rgba(0, 0, 0, 0.12)"
+      },
+      {
+        "count": 62,
+        "value": "rgba(0, 0, 0, 0.08)"
+      },
+      {
+        "count": 60,
+        "value": "#ffffff"
+      },
+      {
+        "count": 60,
+        "value": "rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "count": 60,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 59,
+        "value": "#fff"
+      },
+      {
+        "count": 49,
+        "value": "rgb(var(--text-color)"
+      },
+      {
+        "count": 40,
+        "value": "#000"
+      },
+      {
+        "count": 40,
+        "value": "rgba(0, 0, 0, 0.06)"
+      },
+      {
+        "count": 40,
+        "value": "rgba(0, 0, 0, 0.14)"
+      },
+      {
+        "count": 40,
+        "value": "rgba(0, 0, 0, 0.15)"
+      },
+      {
+        "count": 32,
+        "value": "#e32c2b"
+      },
+      {
+        "count": 27,
+        "value": "rgb(var(--background)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(0, 0, 0, 0.02)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(0, 0, 0, 0.03)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:31:15.672Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio, var(--default-aspect-ratio))"
+      },
+      {
+        "count": 1,
+        "value": "var(--image-with-text-block-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "4 / 3"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 75,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 52,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 50,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 50,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 50,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 34,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 17,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:1150px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:999px"
+      }
+    ],
+    "container_queries": 7,
+    "flex_rules": 109,
+    "grid_rules": 124,
+    "spacing_tokens": {
+      "--border-color": "217 217 217",
+      "--button-border-radius": "0.0rem",
+      "--button-letter-spacing": "0.18em",
+      "--button-text-color": "255 255 255",
+      "--checkbox-control-gap": "0.75rem",
+      "--checkbox-size": "0.875rem",
+      "--circle-button-text-color": "0 0 0",
+      "--container-gutter": "1.25rem",
+      "--fieldset-gap": "1rem",
+      "--form-control-gap": "0.625rem",
+      "--form-gap": "1.25rem",
+      "--heading-letter-spacing": "0.18em",
+      "--input-border-radius": "0.0rem",
+      "--input-padding-block": "0.65rem",
+      "--input-padding-inline": "0.8rem",
+      "--section-stack-gap": "3rem",
+      "--section-stack-gap-tight": "3rem",
+      "--section-vertical-spacing": "4rem",
+      "--section-vertical-spacing-tight": "4rem",
+      "--star-color": "28 28 28",
+      "--text-color": "28 28 28",
+      "--text-heading-size-factor": "1",
+      "--text-letter-spacing": "0.0em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"barba.js\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"id=\"swup\"\" in page HTML",
+      "name": "Swup"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 93,
+    "lottie_or_rive": false,
+    "svg_inline": 57,
+    "video": 2
+  },
+  "motion": {
+    "animations": 55,
+    "durations": [
+      {
+        "count": 62,
+        "value": ".2s"
+      },
+      {
+        "count": 20,
+        "value": "0.15s"
+      },
+      {
+        "count": 18,
+        "value": "0.12s"
+      },
+      {
+        "count": 14,
+        "value": "1.5s"
+      },
+      {
+        "count": 13,
+        "value": ".25s"
+      },
+      {
+        "count": 12,
+        "value": ".15s"
+      },
+      {
+        "count": 8,
+        "value": "0.2s"
+      },
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": "0.3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 64,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 46,
+        "value": "linear"
+      },
+      {
+        "count": 20,
+        "value": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.785,.135,.15,.86)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.4, 0, 1, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47, 0, .74, .71)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22, .61, .36, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0, .25, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 4,
+      "css_has_selector": 114,
+      "filter": 2,
+      "gradient_text": 2,
+      "text_stroke": 2,
+      "transform_3d": 33,
+      "will_change": 3
+    },
+    "keyframes": [
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "spin",
+      "burst",
+      "flashing",
+      "fade-left",
+      "fade-right",
+      "fade-up",
+      "fade-down",
+      "tada",
+      "fadein",
+      "fadeout",
+      "scalein",
+      "slidedown",
+      "slideup",
+      "fadeinleft",
+      "fadeoutleft",
+      "fadeinright",
+      "fadeoutright",
+      "fadeinup",
+      "fadeoutup",
+      "fadeindown",
+      "fadeoutdown",
+      "animate-width",
+      "flip",
+      "flipleft",
+      "flipright",
+      "flipup",
+      "zoomin",
+      "zoomindown",
+      "zoominleft",
+      "zoominright",
+      "zoominup",
+      "splide-loading",
+      "fancybox-rotate",
+      "animateIconInline",
+      "animateIconBlock",
+      "animateCircularProgress",
+      "ping"
+    ],
+    "reduced_motion_rules": 8,
+    "transitions": 105,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 508 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "10 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 6,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "17 position: sticky rules (pinned sections or headers)",
+      "6 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 17
+  },
+  "sources": {
+    "css_bytes": 701897,
+    "css_files": 8,
+    "inline_css_bytes": 29329,
+    "js_bytes": 519939,
+    "js_files": 10,
+    "skipped": [
+      "https://fitsole.shop/cdn/shop/t/54/assets/sale-nav-highlight.css?v=105044640466309205961796038543",
+      "https://cdn.shopify.com/extensions/01a2356a-2d1b-7d77-8268-ea75ffb5b09b/omnisend-66/assets/omnisend-in-shop.js",
+      "https://fitsole.shop/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://fitsole.shop/cdn/shop/t/54/assets/lenis.min.js?v=184201168486263392391796038543",
+      "https://fitsole.shop/cdn/shop/t/54/assets/barba.js?v=108494522931174363741796038543",
+      "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js",
+      "https://cdn.shopify.com/storefront/standard-actions.js"
+    ]
+  },
+  "title": "Fitsole",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Instrument Sans"
+      },
+      {
+        "count": 3,
+        "value": "Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "Roboto Mono"
+      },
+      {
+        "count": 2,
+        "value": "boxicons"
+      },
+      {
+        "count": 1,
+        "value": "Tahoma"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 12,
+      "viewport_units": 12
+    },
+    "font_faces": [
+      {
+        "display": "fallback",
+        "family": "Instrument Sans",
+        "files": [
+          "instrumentsans_n4.db86542ae5e1596dbdb28c279ae6c2086c4c5bfa.woff2",
+          "instrumentsans_n4.510f1b081e58d08c30978f465518799851ef6d8b.woff",
+          "instrumentsans_i4.028d3c3cd8d085648c808ceb20cd2fd1eb3560e5.woff2",
+          "instrumentsans_i4.7e90d82df8dee29a99237cd19cc529d2206706a2.woff",
+          "instrumentsans_n7.e4ad9032e203f9a0977786c356573ced65a7419a.woff2",
+          "instrumentsans_n7.b9e40f166fb7639074ba34738101a9d2990bb41a.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Neue Montreal",
+        "files": [
+          "NeueMontreal-Bold.woff2",
+          "NeueMontreal-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600 1000",
+          "100 500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Roboto Mono",
+        "files": [
+          "RobotoMono-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 500"
+        ]
+      },
+      {
+        "family": "boxicons",
+        "files": [
+          "boxicons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "0.75rem"
+      },
+      {
+        "count": 7,
+        "value": "0.8125rem (--text-sm)"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "3rem"
+      },
+      {
+        "count": 6,
+        "value": ".625rem"
+      },
+      {
+        "count": 5,
+        "value": "0.875rem"
+      },
+      {
+        "count": 5,
+        "value": "1.125rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.75rem"
+      },
+      {
+        "count": 5,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 5,
+        "value": ".6875rem"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "0.75rem (--text-xs)"
+      },
+      {
+        "count": 4,
+        "value": "0.875rem (--text-base)"
+      },
+      {
+        "count": 4,
+        "value": "calc(0.75rem * 1) (--text-h6)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "0.8125rem"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "max(0.6875rem, clamp(1rem, 0.9542682926829268rem + 0.1951219512195122vw, 1.125rem) * 1) (--text-h4)"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 32,
+        "value": "800"
+      },
+      {
+        "count": 14,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "400 (--heading-font-weight)"
+      },
+      {
+        "count": 3,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 32,
+        "value": "0.04em"
+      },
+      {
+        "count": 5,
+        "value": "0.18em (--heading-letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0.0em (--text-letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "0.18em (--button-letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 5,
+        "value": "1.7"
+      },
+      {
+        "count": 4,
+        "value": "1.6"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.75"
+      },
+      {
+        "count": 1,
+        "value": ".8em"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 39,
+    "variable_font_axes": []
+  },
+  "url": "https://fitsole.shop/"
+}

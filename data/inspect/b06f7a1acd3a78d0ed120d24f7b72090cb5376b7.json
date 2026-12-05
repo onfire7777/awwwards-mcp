@@ -1,0 +1,509 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--error": "#f30000",
+      "--green": "#8ad641",
+      "--grey": "#7d7d7d",
+      "--hover-color": "#fff",
+      "--main-bg-color": "#000",
+      "--success": "#00f344",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 51,
+        "value": "#000"
+      },
+      {
+        "count": 46,
+        "value": "#fff"
+      },
+      {
+        "count": 22,
+        "value": "#7d7d7d"
+      },
+      {
+        "count": 22,
+        "value": "#f30000"
+      },
+      {
+        "count": 22,
+        "value": "#00f344"
+      },
+      {
+        "count": 21,
+        "value": "#8ad641"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#8266e2"
+      },
+      {
+        "count": 1,
+        "value": "#faa562"
+      },
+      {
+        "count": 1,
+        "value": "rgba(55,83,143,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#37538f"
+      },
+      {
+        "count": 1,
+        "value": "#f49438"
+      },
+      {
+        "count": 1,
+        "value": "#d959ac"
+      },
+      {
+        "count": 1,
+        "value": "rgba(217,89,172,.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:40:52.857Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 98,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 60,
+        "value": "min-width:744px"
+      },
+      {
+        "count": 25,
+        "value": "min-width:1536px"
+      },
+      {
+        "count": 21,
+        "value": "min-width:1366px"
+      },
+      {
+        "count": 19,
+        "value": "min-width:375px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:744px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:3840px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 17,
+    "grid_rules": 11,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in theme.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in theme.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in theme.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in theme.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in theme.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 18,
+    "css_background_images": 3,
+    "images": 13,
+    "lottie_or_rive": false,
+    "svg_inline": 16,
+    "video": 2
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 11,
+        "value": "1s"
+      },
+      {
+        "count": 9,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "7s"
+      },
+      {
+        "count": 1,
+        "value": "12s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 40,
+      "gradient_text": 6,
+      "text_stroke": 4,
+      "transform_3d": 8
+    },
+    "keyframes": [
+      "gradientText",
+      "blockGradientText"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 19,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "9 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 9
+  },
+  "sources": {
+    "css_bytes": 203616,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1124042,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Crosswire",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Lausanne"
+      },
+      {
+        "count": 4,
+        "value": "Parabole"
+      },
+      {
+        "count": 1,
+        "value": "Georgia"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Parabole",
+        "files": [
+          "Parabole-Regular.woff2",
+          "Parabole-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lausanne",
+        "files": [
+          "TWKLausanne-200.woff2",
+          "TWKLausanne-200.woff",
+          "TWKLausanne-200Italic.woff2",
+          "TWKLausanne-200Italic.woff",
+          "TWKLausanne-300.woff2",
+          "TWKLausanne-300.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "1rem"
+      },
+      {
+        "count": 8,
+        "value": "2.625rem"
+      },
+      {
+        "count": 7,
+        "value": "1.125rem"
+      },
+      {
+        "count": 6,
+        "value": "2.25rem"
+      },
+      {
+        "count": 5,
+        "value": ".875rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "6.25rem"
+      },
+      {
+        "count": 3,
+        "value": ".75rem"
+      },
+      {
+        "count": 3,
+        "value": "3.75rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "9.375rem"
+      },
+      {
+        "count": 2,
+        "value": "6.375rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "calc(11.71429px + .22321vw)"
+      },
+      {
+        "count": 1,
+        "value": "20.2857px"
+      },
+      {
+        "count": 1,
+        "value": "3.125rem"
+      },
+      {
+        "count": 1,
+        "value": "3.4375rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "200"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": ".03em"
+      },
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1.33"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": "1.38"
+      },
+      {
+        "count": 3,
+        "value": ".9"
+      },
+      {
+        "count": 3,
+        "value": "1.25"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "1.29"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://crosswire.unseen.co/"
+}

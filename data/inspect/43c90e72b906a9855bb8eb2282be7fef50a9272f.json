@@ -1,0 +1,570 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "color-burn"
+      },
+      {
+        "count": 1,
+        "value": "screen"
+      },
+      {
+        "count": 1,
+        "value": "color-dodge"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#2c2c2c",
+      "--green": "#02854c",
+      "--pink": "#d68be7",
+      "--sand": "#f3ede8"
+    },
+    "top_colors": [
+      {
+        "count": 52,
+        "value": "#fff"
+      },
+      {
+        "count": 13,
+        "value": "#c6c6c6"
+      },
+      {
+        "count": 10,
+        "value": "#8d8d8d"
+      },
+      {
+        "count": 8,
+        "value": "#ccc"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#2d40ea"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:28:29.833Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:240px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 247,
+    "grid_rules": 9,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.js\" in page HTML",
+      "name": "Lottie"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 12,
+    "images": 51,
+    "lottie_or_rive": true,
+    "svg_inline": 2,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 4,
+        "value": "cubic-bezier(.68,-.55,.265,1.55)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "custom_cursor": 8,
+      "text_stroke": 16
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 20,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 145152,
+    "css_files": 1,
+    "inline_css_bytes": 7506,
+    "js_bytes": 862962,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Make HR Work | Wij verbinden HR-professionals",
+  "typography": {
+    "families_used": [
+      {
+        "count": 33,
+        "value": "Sansplomb 98"
+      },
+      {
+        "count": 14,
+        "value": "Nib Pro"
+      },
+      {
+        "count": 12,
+        "value": "Generalsans Medium"
+      },
+      {
+        "count": 7,
+        "value": "Generalsans Regular"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Great Vibes"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Generalsans Medium",
+        "files": [
+          "64a6c6e53af46a94338eae6b_GeneralSans-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Generalsans Regular",
+        "files": [
+          "64a6c6eef4b3868b2b1de504_GeneralSans-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Nib Pro",
+        "files": [
+          "64a81233473758304247c874_nib-semibold-pro.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sansplomb 98",
+        "files": [
+          "64a812404bf853c684b0e6f5_SansPlomb-98.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": "1.5rem"
+      },
+      {
+        "count": 12,
+        "value": "1.25rem"
+      },
+      {
+        "count": 10,
+        "value": "1rem"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 9,
+        "value": "5rem"
+      },
+      {
+        "count": 9,
+        "value": "3rem"
+      },
+      {
+        "count": 9,
+        "value": "24rem"
+      },
+      {
+        "count": 8,
+        "value": ".875rem"
+      },
+      {
+        "count": 8,
+        "value": "16rem"
+      },
+      {
+        "count": 7,
+        "value": "1.875rem"
+      },
+      {
+        "count": 7,
+        "value": "32rem"
+      },
+      {
+        "count": 7,
+        "value": "64rem"
+      },
+      {
+        "count": 6,
+        "value": "2.5rem"
+      },
+      {
+        "count": 6,
+        "value": "5.5rem"
+      },
+      {
+        "count": 6,
+        "value": "4rem"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "10rem"
+      },
+      {
+        "count": 5,
+        "value": "20rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": ".75rem"
+      },
+      {
+        "count": 4,
+        "value": "8rem"
+      },
+      {
+        "count": 4,
+        "value": "6rem"
+      },
+      {
+        "count": 4,
+        "value": "3.5rem"
+      },
+      {
+        "count": 4,
+        "value": "12rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "400"
+      },
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 25,
+        "value": "1"
+      },
+      {
+        "count": 19,
+        "value": "1.4"
+      },
+      {
+        "count": 17,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": ".9"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 11,
+    "variable_font_axes": []
+  },
+  "url": "https://www.makehrwork.nl/"
+}

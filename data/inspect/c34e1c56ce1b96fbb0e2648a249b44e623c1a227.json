@@ -1,0 +1,538 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "multiply"
+      },
+      {
+        "count": 2,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#151515",
+      "--black-deep": "#090805",
+      "--brown": "#903900",
+      "--dim-grey": "#5a5e57",
+      "--dim-grey-2": "#443c46",
+      "--light-grey": "#d5d0ca",
+      "--red": "#d32d08"
+    },
+    "top_colors": [
+      {
+        "count": 28,
+        "value": "#000"
+      },
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#903900"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#d5d0ca"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 5,
+        "value": "#151515"
+      },
+      {
+        "count": 5,
+        "value": "#09080580"
+      },
+      {
+        "count": 4,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#0003"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:50:40.802Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1441px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:478px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 134,
+    "grid_rules": 11,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in dist.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in dist.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in dist.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 11,
+    "images": 29,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "0.35s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "filter": 2,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 115434,
+    "css_files": 3,
+    "inline_css_bytes": 6709,
+    "js_bytes": 1078299,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Co.Bo. | Injection Moulding for Footwear Since 1984",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Whyte Inktrap"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Open Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 281
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Whyte Inktrap",
+        "files": [
+          "620bb9ebc713438f69edac95_WhyteInktrap-Book.woff2",
+          "620bb9eb616da4affbb98bd3_WhyteInktrap-Medium.woff2",
+          "621354b67eb97ca0533b7e36_WhyteInktrap-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 35,
+        "value": "2vw"
+      },
+      {
+        "count": 28,
+        "value": ".7vw"
+      },
+      {
+        "count": 28,
+        "value": "4vw"
+      },
+      {
+        "count": 23,
+        "value": "1rem"
+      },
+      {
+        "count": 22,
+        "value": "1vw"
+      },
+      {
+        "count": 21,
+        "value": "3vw"
+      },
+      {
+        "count": 19,
+        "value": "1.4vw"
+      },
+      {
+        "count": 12,
+        "value": "2.5vw"
+      },
+      {
+        "count": 10,
+        "value": ".6vw"
+      },
+      {
+        "count": 10,
+        "value": ".8vw"
+      },
+      {
+        "count": 10,
+        "value": "5vw"
+      },
+      {
+        "count": 10,
+        "value": "1.3vw"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "1.8vw"
+      },
+      {
+        "count": 8,
+        "value": "7vw"
+      },
+      {
+        "count": 8,
+        "value": "6vw"
+      },
+      {
+        "count": 7,
+        "value": "2.4vw"
+      },
+      {
+        "count": 6,
+        "value": "1.1rem"
+      },
+      {
+        "count": 6,
+        "value": "16px"
+      },
+      {
+        "count": 6,
+        "value": "1.3rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5vw"
+      },
+      {
+        "count": 5,
+        "value": "10vw"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "400"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 13,
+        "value": "-.02em"
+      },
+      {
+        "count": 6,
+        "value": ".05em"
+      },
+      {
+        "count": 5,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "-.05em"
+      },
+      {
+        "count": 3,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 35,
+        "value": "1vw"
+      },
+      {
+        "count": 27,
+        "value": "2vw"
+      },
+      {
+        "count": 26,
+        "value": "5vw"
+      },
+      {
+        "count": 15,
+        "value": "3vw"
+      },
+      {
+        "count": 13,
+        "value": "4vw"
+      },
+      {
+        "count": 10,
+        "value": ".8vw"
+      },
+      {
+        "count": 9,
+        "value": "8vw"
+      },
+      {
+        "count": 8,
+        "value": "1.4vw"
+      },
+      {
+        "count": 8,
+        "value": "6vw"
+      },
+      {
+        "count": 7,
+        "value": "1.23vw"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 20,
+    "variable_font_axes": []
+  },
+  "url": "https://cobosrl.co/"
+}

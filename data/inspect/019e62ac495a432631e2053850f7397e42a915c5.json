@@ -1,0 +1,713 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--globalnav-background": "rgba(250, 250, 252, .8)",
+      "--r-globalnav-background-opened": "#fafafc",
+      "--r-globalnav-background-opened-dark": "#161617",
+      "--r-globalnav-color": "rgba(0, 0, 0, .8)",
+      "--r-globalnav-color-hover": "#000000",
+      "--r-globalnav-color-secondary": "#333336",
+      "--r-globalnav-search-icon-active-fill": "#E8E8ED",
+      "--r-globalnav-search-icon-fill": "rgb(134, 134, 139)",
+      "--r-globalnav-search-input-placeholder-color": "rgb(134, 134, 139)",
+      "--r-globalnav-search-input-value-color": "#E8E8ED",
+      "--r-globalnav-search-list-header-color": "rgb(134, 134, 139)",
+      "--r-globalnav-search-list-item-color": "#E8E8ED",
+      "--r-globalnav-search-list-item-hover-background": "rgb(29, 29, 31)",
+      "--r-globalnav-search-list-item-hover-color": "#FFFFFF",
+      "--r-globalnav-search-list-item-icon-fill": "rgb(134, 134, 139)",
+      "--r-globalnav-search-list-item-nonsearchterm-color": "rgb(110, 110, 115)",
+      "--r-globalnav-search-list-item-searchterm-color": "#333336",
+      "--r-globalnav-submenu-header-color": "rgb(110, 110, 115)"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "rgb(255, 255, 255)"
+      },
+      {
+        "count": 23,
+        "value": "#fff"
+      },
+      {
+        "count": 22,
+        "value": "#0071e3"
+      },
+      {
+        "count": 17,
+        "value": "rgb(110, 110, 115)"
+      },
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "rgb(134, 134, 139)"
+      },
+      {
+        "count": 13,
+        "value": "#333336"
+      },
+      {
+        "count": 12,
+        "value": "rgb(29, 29, 31)"
+      },
+      {
+        "count": 11,
+        "value": "rgb(245, 245, 247)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0, 0, 0, 0.56)"
+      },
+      {
+        "count": 8,
+        "value": "#e8e8ed"
+      },
+      {
+        "count": 8,
+        "value": "rgb(250, 250, 252)"
+      },
+      {
+        "count": 8,
+        "value": "rgb(0, 102, 204)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(255, 255, 255, 0.92)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0, 0, 0, 0.16)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(255, 255, 255, 0.8)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:22:38.591Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--ac-films-video-aspect-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 156,
+        "value": "max-width:833px"
+      },
+      {
+        "count": 27,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 21,
+        "value": "min-width:834px"
+      },
+      {
+        "count": 15,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:734px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:1068px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:360px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1044px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:641px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1069px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 68,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--buystrip-content-padding": "16px",
+      "--buystrip-items-padding-bottom": "56px",
+      "--buystrip-items-padding-top": "8px",
+      "--progress-indicator-size": "55px",
+      "--r-globalnav-flyout-spacing": "88px",
+      "--r-globalnav-font-size": "17px",
+      "--r-localnav-actions-padding-end": "max(22px, var(--r-localnav-safe-area-inset-end))",
+      "--r-localnav-actions-padding-start": "max(var(--r-localnav-safe-area-inset-start), 22px)",
+      "--r-localnav-actions-padding-top": "calc(18px * var(--r-localnav-text-zoom-factor))",
+      "--r-localnav-content-padding": "16px",
+      "--r-localnav-margin-bottom": "calc((var(--r-localnav-height) + var(--r-localnav-gn-height, var(--r-globalnav-height, 44px))) * -1)",
+      "--sk-button-border-radius": "10px",
+      "--sk-button-margin-horizontal": "11px",
+      "--sk-button-margin-vertical": "11px",
+      "--sk-button-padding-horizontal": "22px",
+      "--sk-button-padding-vertical": "12px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "webgl",
+      "evidence": "\"three.min.js\" in autofilms.built.js",
+      "name": "Three.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 71,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 23,
+    "video": 0
+  },
+  "motion": {
+    "animations": 40,
+    "durations": [
+      {
+        "count": 69,
+        "value": ".24s"
+      },
+      {
+        "count": 52,
+        "value": "240ms"
+      },
+      {
+        "count": 46,
+        "value": ".4s"
+      },
+      {
+        "count": 45,
+        "value": ".25s"
+      },
+      {
+        "count": 42,
+        "value": ".5s"
+      },
+      {
+        "count": 40,
+        "value": "80ms"
+      },
+      {
+        "count": 35,
+        "value": ".3s"
+      },
+      {
+        "count": 26,
+        "value": ".32s"
+      },
+      {
+        "count": 22,
+        "value": ".05s"
+      },
+      {
+        "count": 22,
+        "value": ".19s"
+      }
+    ],
+    "easing_tokens": {
+      "--captions-selector-transition-easing": "cubic-bezier(0.4, 0, 0.6, 1)"
+    },
+    "easings": [
+      {
+        "count": 147,
+        "value": "cubic-bezier(0.4, 0, 0.6, 1)"
+      },
+      {
+        "count": 78,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      },
+      {
+        "count": 69,
+        "value": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "count": 60,
+        "value": "ease"
+      },
+      {
+        "count": 39,
+        "value": "ease-out"
+      },
+      {
+        "count": 13,
+        "value": "cubic-bezier(.25,.1,.3,1)"
+      },
+      {
+        "count": 13,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.28, 0.11, 0.32, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.4, 0, 0.3, 2)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.4, 0.1, 0.4, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1,.1,0,.3)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 51,
+      "clip_path": 18,
+      "css_has_selector": 9,
+      "custom_cursor": 4,
+      "filter": 1,
+      "mask": 20,
+      "transform_3d": 16,
+      "will_change": 11
+    },
+    "keyframes": [
+      "globalnav-chevron-slide-in-hover",
+      "globalnav-chevron-hover-off",
+      "globalnav-flyout-slide-forward-next",
+      "globalnav-flyout-slide-forward-previous",
+      "globalnav-flyout-slide-back-previous",
+      "globalnav-flyout-slide-back-next",
+      "globalnav-scrim-height-change",
+      "globalnav-fade-in",
+      "globalnav-search-fade",
+      "globalnav-search-fade-and-slide",
+      "globalnav-search-fade-and-slide-to-close",
+      "globalnav-search-slide-top-to-bottom",
+      "globalnav-search-slide-bottom-to-top",
+      "globalnav-search-input-intro",
+      "globalnav-search-input-outro",
+      "segment-out",
+      "progress-indicator-animating",
+      "captions-selector-pop-in",
+      "captions-selector-item-pop-in",
+      "captions-selector-pop-out",
+      "captions-selector-item-pop-out",
+      "loading-fade"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 253,
+    "view_transitions": false
+  },
+  "notes": [
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 520823,
+    "css_files": 4,
+    "inline_css_bytes": 0,
+    "js_bytes": 1402818,
+    "js_files": 7,
+    "skipped": [
+      "https://www.apple.com/wss/fonts?families=SF+Pro,v3|SF+Pro+Icons,v3 (Not found: /wss/fonts. Check the slug; awwwards_list_sites and awwwards_search_i)",
+      "https://www.apple.com/go/b/built/styles/main.built.css (Not found: /go/b/built/styles/main.built.css. Check the slug; awwwards_list_site)",
+      "https://www.apple.com/go/b/built/scripts/head.built.js (Not found: /go/b/built/scripts/head.built.js. Check the slug; awwwards_list_site)",
+      "https://www.apple.com/go/b/built/scripts/main.built.js (Not found: /go/b/built/scripts/main.built.js. Check the slug; awwwards_list_site)"
+    ]
+  },
+  "title": "Apple",
+  "typography": {
+    "families_used": [
+      {
+        "count": 100,
+        "value": "SF Pro HK"
+      },
+      {
+        "count": 54,
+        "value": "SF Pro Text"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro AR"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro JP"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro KR"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro TH"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro SC"
+      },
+      {
+        "count": 50,
+        "value": "SF Pro TC"
+      },
+      {
+        "count": 18,
+        "value": "SF Pro Display"
+      },
+      {
+        "count": 9,
+        "value": "Apple Legacy Chevron"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "Apple Legacy Chevron",
+        "files": [
+          "appleicons_ultralight.woff",
+          "appleicons_ultralight.ttf",
+          "appleicons_thin.woff",
+          "appleicons_thin.ttf",
+          "appleicons_text.woff",
+          "appleicons_text.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Apple Icons 100",
+        "files": [
+          "appleicons_ultralight.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 200",
+        "files": [
+          "appleicons_thin.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 300",
+        "files": [
+          "appleicons_thin.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 400",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 500",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 600",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 700",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 800",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Apple Icons 900",
+        "files": [
+          "appleicons_text.eot"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 29,
+        "value": "12px"
+      },
+      {
+        "count": 18,
+        "value": "17px"
+      },
+      {
+        "count": 12,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "28px"
+      },
+      {
+        "count": 5,
+        "value": "19px"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "21px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": ".75em"
+      },
+      {
+        "count": 1,
+        "value": ".6em"
+      },
+      {
+        "count": 1,
+        "value": ".4em"
+      },
+      {
+        "count": 1,
+        "value": "smaller"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "21.6px"
+      },
+      {
+        "count": 1,
+        "value": "16.2px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 44,
+        "value": "400"
+      },
+      {
+        "count": 38,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 151,
+        "value": "0em"
+      },
+      {
+        "count": 12,
+        "value": "-.01em"
+      },
+      {
+        "count": 12,
+        "value": "-.022em"
+      },
+      {
+        "count": 9,
+        "value": "-0.01em"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": ".012em"
+      },
+      {
+        "count": 4,
+        "value": ".009em"
+      },
+      {
+        "count": 4,
+        "value": ".011em"
+      },
+      {
+        "count": 4,
+        "value": "-0.02em"
+      },
+      {
+        "count": 3,
+        "value": ".007em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 25,
+        "value": "1.3333733333"
+      },
+      {
+        "count": 20,
+        "value": "1.3529611765"
+      },
+      {
+        "count": 14,
+        "value": "1.4166666667"
+      },
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.2353641176"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "1.1428571429"
+      },
+      {
+        "count": 4,
+        "value": "1.1666666667"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"tnum\""
+      },
+      {
+        "count": 1,
+        "value": "\"case\""
+      }
+    ],
+    "uppercase_rules": 6,
+    "variable_font_axes": []
+  },
+  "url": "https://www.apple.com/go/iwd2020"
+}

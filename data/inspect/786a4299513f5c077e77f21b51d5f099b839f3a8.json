@@ -1,0 +1,254 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-blanc": "#d4eae0",
+      "--color-blanc-forced": "#f4f3ed",
+      "--color-noir": "#171717"
+    },
+    "top_colors": [
+      {
+        "count": 38,
+        "value": "#171717"
+      },
+      {
+        "count": 38,
+        "value": "#f4f3ed"
+      },
+      {
+        "count": 38,
+        "value": "#d4eae0"
+      },
+      {
+        "count": 19,
+        "value": "#2d2d2d"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:18:30.769Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1280/892"
+      },
+      {
+        "count": 3,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 19,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 13,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 11,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 20,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--grid-column-width": "calc((var(--grid-width) - ((var(--grid-columns) - 1)*var(--grid-gutter)))/var(--grid-columns))",
+      "--grid-columns": "12",
+      "--grid-gutter": "20px",
+      "--grid-margin": "1.4vw",
+      "--grid-width": "calc(100vw - var(--grid-margin)*2)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index.4db78ffb.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.4db78ffb.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in HomepageKinetic2.1a6283e5.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-cdf3886a\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 60,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 10
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".55s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16,.03,.08,1.55)"
+      }
+    ],
+    "effects": {
+      "clip_path": 6,
+      "filter": 2,
+      "mask": 6,
+      "will_change": 5
+    },
+    "keyframes": [
+      "btnAnimation"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1156 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 37426,
+    "css_files": 2,
+    "inline_css_bytes": 4060,
+    "js_bytes": 1183454,
+    "js_files": 10,
+    "skipped": [
+      "https://rxkstudio.com/_nuxt/lowlyland.0c9e2ec5.js",
+      "https://rxkstudio.com/_nuxt/vendredi-society.15e10c1c.js"
+    ]
+  },
+  "title": "RXK©",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "NeueMontreal"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "NeueMontreal",
+        "files": [
+          "NeueMontreal-Medium.17887962.woff2",
+          "NeueMontreal-Medium.8c485e4a.woff",
+          "NeueMontreal-Bold.3d638920.woff2",
+          "NeueMontreal-Bold.bb3c8b9c.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "24vh"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": ".8"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://rxkstudio.com/"
+}

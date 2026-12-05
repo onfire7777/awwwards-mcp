@@ -1,0 +1,376 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-bg": "#0f1c21",
+      "--c-bg-alt": "#210f13",
+      "--c-bg-light": "#f5f2e9",
+      "--c-bg-t": "#0f1c21",
+      "--c-cursor": "#00f",
+      "--c-text": "#fff",
+      "--c-text-alt": "#0f1c21",
+      "--c-text-t": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#0f1c21"
+      },
+      {
+        "count": 4,
+        "value": "#00f"
+      },
+      {
+        "count": 3,
+        "value": "#f5f2e9"
+      },
+      {
+        "count": 3,
+        "value": "#210f13"
+      },
+      {
+        "count": 2,
+        "value": "#d5d7d8"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.25)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:20:19.989Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 35,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 27,
+        "value": "max-width:959.8px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1279.8px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 27,
+    "grid_rules": 13,
+    "spacing_tokens": {
+      "--col": "calc((var(--width) - (var(--columns) - 1)*var(--gutter))/var(--columns))",
+      "--col-1": "calc(var(--col)*1 + var(--gutter)*0)",
+      "--col-10": "calc(var(--col)*10 + var(--gutter)*9)",
+      "--col-11": "calc(var(--col)*11 + var(--gutter)*10)",
+      "--col-12": "calc(var(--col)*12 + var(--gutter)*11)",
+      "--col-2": "calc(var(--col)*2 + var(--gutter)*1)",
+      "--col-3": "calc(var(--col)*3 + var(--gutter)*2)",
+      "--col-4": "calc(var(--col)*4 + var(--gutter)*3)",
+      "--col-5": "calc(var(--col)*5 + var(--gutter)*4)",
+      "--col-6": "calc(var(--col)*6 + var(--gutter)*5)",
+      "--col-7": "calc(var(--col)*7 + var(--gutter)*6)",
+      "--col-8": "calc(var(--col)*8 + var(--gutter)*7)",
+      "--col-9": "calc(var(--col)*9 + var(--gutter)*8)",
+      "--columns": "12",
+      "--gutter": "28px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in fdb358a.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in fdb358a.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in fdb358a.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in fdb358a.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-2ebebb02\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 112,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".5s"
+      },
+      {
+        "count": 6,
+        "value": "2s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1.75s"
+      },
+      {
+        "count": 1,
+        "value": "1.25s"
+      },
+      {
+        "count": 1,
+        "value": "0.05s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 19,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 4,
+      "filter": 2,
+      "will_change": 11
+    },
+    "keyframes": [
+      "shine"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 32657,
+    "js_bytes": 792997,
+    "js_files": 6,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Match Studio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "neue"
+      },
+      {
+        "count": 2,
+        "value": "codec"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 18,
+      "viewport_units": 18
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "neue",
+        "files": [
+          "neue.woff2",
+          "neue.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "codec",
+        "files": [
+          "codec.woff2",
+          "codec.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "calc(clamp(7rem, 9.4vw, 26.4rem)*var(--vh))"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(1.8rem, 1vw, 2rem)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(2.2rem, 2.2vw, 4.4rem)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(8rem, 13.5vw, 30rem)*var(--vh))"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(9rem,12.5vw,32rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "unset"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.match.studio/"
+}

@@ -1,0 +1,451 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accent-2": "#ddfc23",
+      "--bg": "#000",
+      "--fg": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#a0aec0"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#959595"
+      },
+      {
+        "count": 1,
+        "value": "#e2e8f0"
+      },
+      {
+        "count": 1,
+        "value": "#ddfc23"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255,0,0,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:12:05.492Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 10,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 18,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--spacer": "2.667vw",
+      "--spacer-cuadruple": "5.556vw",
+      "--spacer-double": "2.778vw",
+      "--spacer-half": "0.6945vw",
+      "--spacer-triple": "4.167vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 9c9996eaccaaa132dfbe9491e868314a66803ca3.168411ddf340f58b4c72.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 9c9996eaccaaa132dfbe9491e868314a66803ca3.168411ddf340f58b4c72.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in ea88be26.3e483155087deb6aeadf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"new Howl(\" in ea88be26.3e483155087deb6aeadf.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework.9707fddd9ae5927c17c3.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in page HTML",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 26,
+    "lottie_or_rive": true,
+    "svg_inline": 8,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".95s"
+      },
+      {
+        "count": 5,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": "0.65s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "0.95s"
+      },
+      {
+        "count": 1,
+        "value": "0.35s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "75s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 1,
+      "filter": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "cursor_rotate__3cEx_",
+      "marquee_marquee__Fuq1c"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1111 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 13,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "13 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 28720,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1137795,
+    "js_files": 10,
+    "skipped": [
+      "https://bad-boys.studiofreight.dev/_next/static/chunks/pages/index-e0775429f48fc769b534.js",
+      "https://bad-boys.studiofreight.dev/_next/static/dRQ_dUxWboF4kTl_Rxpn_/_buildManifest.js",
+      "https://bad-boys.studiofreight.dev/_next/static/dRQ_dUxWboF4kTl_Rxpn_/_ssgManifest.js"
+    ]
+  },
+  "title": "Bad Boys Supply",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "Neue Bit"
+      },
+      {
+        "count": 1,
+        "value": "Menlo"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 29
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Neue Montreal",
+        "files": [
+          "NeueMontreal-Regular.woff2",
+          "NeueMontreal-Regular.woff",
+          "NeueMontreal-Bold.woff2",
+          "NeueMontreal-Bold.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Neue Bit",
+        "files": [
+          "NeueBit-Bold.woff2",
+          "NeueBit-Bold.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "3.733vw"
+      },
+      {
+        "count": 3,
+        "value": "4.267vw"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "3.056vw"
+      },
+      {
+        "count": 2,
+        "value": "1.667vw"
+      },
+      {
+        "count": 2,
+        "value": "1.389vw"
+      },
+      {
+        "count": 2,
+        "value": ".972vw"
+      },
+      {
+        "count": 2,
+        "value": "1.111vw"
+      },
+      {
+        "count": 2,
+        "value": "8vw"
+      },
+      {
+        "count": 2,
+        "value": "6.4vw"
+      },
+      {
+        "count": 2,
+        "value": "5.333vw"
+      },
+      {
+        "count": 2,
+        "value": "3.2vw"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "11.733vw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".833vw"
+      },
+      {
+        "count": 1,
+        "value": "2.083vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": "8.267vw"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"liga\",\"clig\""
+      },
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 6,
+    "variable_font_axes": []
+  },
+  "url": "https://bad-boys.studiofreight.dev/"
+}

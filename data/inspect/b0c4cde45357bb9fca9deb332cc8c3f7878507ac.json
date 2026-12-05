@@ -1,0 +1,533 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "color-burn"
+      },
+      {
+        "count": 1,
+        "value": "soft-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background-color": "hsla(0,0%,100%,.15)",
+      "--color": "#fff",
+      "--color-1": "#fff",
+      "--color-2": "rgba(0,0,0,.4)",
+      "--fill-color": "#ff5f00",
+      "--outline-color": "hsla(0,0%,100%,0)",
+      "--stroke-color": "#fff",
+      "--videoControls-accentColor": "rgba(255,95,0,.2)",
+      "--videoControls-backgroundColor": "#fff",
+      "--videoControls-color": "#ff5f00"
+    },
+    "top_colors": [
+      {
+        "count": 36,
+        "value": "#fff"
+      },
+      {
+        "count": 28,
+        "value": "#ff5f00"
+      },
+      {
+        "count": 13,
+        "value": "#462617"
+      },
+      {
+        "count": 10,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#f6c97d"
+      },
+      {
+        "count": 3,
+        "value": "#006845"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.4)"
+      },
+      {
+        "count": 2,
+        "value": "#105df1"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.15)"
+      },
+      {
+        "count": 2,
+        "value": "#91897d"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.65)"
+      },
+      {
+        "count": 1,
+        "value": "rgba($black,0.05)"
+      },
+      {
+        "count": 1,
+        "value": "#222"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.7)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255,95,0,.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:22:49.254Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 22,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 21,
+        "value": "max-width:743px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1290px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:743px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:413px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1700px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:412px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:412px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:413px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 31,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--border-radius": "16px",
+      "--brick-column-har-cols": "4",
+      "--grid-col-width": "6.25%",
+      "--grid-gap": "calc(var(--grid-gutter)*2)",
+      "--grid-gutter": "max(2px,-0.964px + 100vw * 0.0076)",
+      "--grid-inset": "calc(var(--grid-padding) + var(--grid-gutter))",
+      "--grid-max-width": "106.25rem",
+      "--grid-num-cols": "16",
+      "--grid-padding": "max(16px,-6.035px + 100vw * 0.0565)",
+      "--self-border-radius-300": "max(8px,6.791px + 100vw * 0.0031)",
+      "--self-border-radius-500": "max(1px,-4.758px + 100vw * 0.0122)",
+      "--size": "16px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 8c05bb2.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 24e7278.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in c1796dc.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 24e7278.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in b808381.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in c1796dc.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-04d8e692\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 11,
+    "images": 38,
+    "lottie_or_rive": true,
+    "svg_inline": 14,
+    "video": 3
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": "850ms"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 7,
+        "value": "ease"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.075,.82,.165,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 1,
+      "mask": 1,
+      "will_change": 17
+    },
+    "keyframes": [
+      "imageLoading",
+      "pulse-826c60ca",
+      "float-231d3226"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 75684,
+    "js_bytes": 1831323,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Grab&Go",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "vista-med"
+      },
+      {
+        "count": 5,
+        "value": "vista-black"
+      },
+      {
+        "count": 5,
+        "value": "vista-reg"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 18,
+      "viewport_units": 20
+    },
+    "font_faces": [
+      {
+        "family": "vista-black",
+        "files": [
+          "VistaSansBlack.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "vista-med",
+        "files": [
+          "VistaSansMed.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "vista-reg",
+        "files": [
+          "VistaSansReg.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "max(56px,19.067px + 100vw*.0947)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-49.998px + 100vw*.1282)"
+      },
+      {
+        "count": 1,
+        "value": "max(48px,26.55px + 100vw*.055)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-35.724px + 100vw*.0916)"
+      },
+      {
+        "count": 1,
+        "value": "max(40px,28.105px + 100vw*.0305)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-22.62px + 100vw*.058)"
+      },
+      {
+        "count": 1,
+        "value": "max(32px,22.484px + 100vw*.0244)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-22.035px + 100vw*.0565)"
+      },
+      {
+        "count": 1,
+        "value": "max(28px,22.033px + 100vw*.0153)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-17.277px + 100vw*.0443)"
+      },
+      {
+        "count": 1,
+        "value": "max(24px,20.412px + 100vw*.0092)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-8.931px + 100vw*.0229)"
+      },
+      {
+        "count": 1,
+        "value": "max(20px,16.412px + 100vw*.0092)"
+      },
+      {
+        "count": 1,
+        "value": "max(1px,-12.519px + 100vw*.0321)"
+      },
+      {
+        "count": 1,
+        "value": "max(20px,18.791px + 100vw*.0031)"
+      },
+      {
+        "count": 1,
+        "value": "1.4117647059vw"
+      },
+      {
+        "count": 1,
+        "value": ".9411764706vw"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "max(12px,10.206px + 100vw*.0046)"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "100"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "-.04em"
+      },
+      {
+        "count": 7,
+        "value": "-.06em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": ".9em"
+      },
+      {
+        "count": 2,
+        "value": "1.3em"
+      },
+      {
+        "count": 2,
+        "value": "1.5em"
+      },
+      {
+        "count": 2,
+        "value": ".55em"
+      },
+      {
+        "count": 2,
+        "value": ".85em"
+      },
+      {
+        "count": 2,
+        "value": ".95em"
+      },
+      {
+        "count": 1,
+        "value": "1.1em"
+      },
+      {
+        "count": 1,
+        "value": "1.2em"
+      },
+      {
+        "count": 1,
+        "value": "1.35em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://grabandgo.pt/?awwwards=true"
+}

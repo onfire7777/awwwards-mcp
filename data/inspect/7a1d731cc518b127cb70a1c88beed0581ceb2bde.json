@@ -1,0 +1,467 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "none"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "hue"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 57,
+        "value": "#fff"
+      },
+      {
+        "count": 28,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#ff5c00"
+      },
+      {
+        "count": 7,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.4)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.4)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.15)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#0084ff"
+      },
+      {
+        "count": 1,
+        "value": "#ff5c01"
+      },
+      {
+        "count": 1,
+        "value": "#ffe500"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 1,
+        "value": "#504f4a"
+      },
+      {
+        "count": 1,
+        "value": "#666"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:57:18.228Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1550px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:570px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:375px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 84,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--gap-horizontal": "10px",
+      "--mob-margin": "30px",
+      "--side-margin": "55px",
+      "--single-grid": "calc(20vw - var(--side-margin)/5 - var(--side-margin)/5)",
+      "--topbottom-padding": "15px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 2.f85f908a.chunk.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 2.f85f908a.chunk.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in 2.f85f908a.chunk.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 2.f85f908a.chunk.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 31,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.65,0,.35,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 72,
+      "filter": 1,
+      "transform_3d": 36
+    },
+    "keyframes": [
+      "glitch-anim-text",
+      "glitch-anim-contact",
+      "wave",
+      "rotate",
+      "dash"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 10,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 87945,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1903904,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Plus X Virtual Showroom",
+  "typography": {
+    "families_used": [
+      {
+        "count": 26,
+        "value": "IPM"
+      },
+      {
+        "count": 22,
+        "value": "neue-haas-grotesk-display"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "family": "IPM",
+        "files": [
+          "IBMPlexMono-Regular.235eee7a.woff2",
+          "IBMPlexMono-Text.6c3df8ca.woff2",
+          "IBMPlexMono-TextItalic.d0f0c33b.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "1.2rem"
+      },
+      {
+        "count": 12,
+        "value": "1.6rem"
+      },
+      {
+        "count": 8,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "1.4rem"
+      },
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "5rem"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "3.6rem"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "14.58vw"
+      },
+      {
+        "count": 1,
+        "value": "8.35vw"
+      },
+      {
+        "count": 1,
+        "value": "35px"
+      },
+      {
+        "count": 1,
+        "value": "8vw"
+      },
+      {
+        "count": 1,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "11.1vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 26,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 22,
+        "value": "-.02em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": "1.4"
+      },
+      {
+        "count": 7,
+        "value": "1.3"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.8rem"
+      },
+      {
+        "count": 3,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": ".7em"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "2.6rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 17,
+    "variable_font_axes": []
+  },
+  "url": "https://virtual.plus-ex.com/"
+}

@@ -1,0 +1,487 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#010614"
+      },
+      {
+        "count": 13,
+        "value": "#fcfcfc"
+      },
+      {
+        "count": 6,
+        "value": "#e6e9f2"
+      },
+      {
+        "count": 4,
+        "value": "#15112c"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#b3b3b3"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,0,0,.3)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(4,29,255,.25)"
+      },
+      {
+        "count": 1,
+        "value": "#0f0"
+      },
+      {
+        "count": 1,
+        "value": "#878787"
+      },
+      {
+        "count": 1,
+        "value": "#0ff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(1,6,20,.2)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,99%,.3)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:38:40.861Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 49,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:579px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 11,
+    "grid_rules": 18,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.8db63a63.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.8db63a63.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.scrollTo(\" in index.d0db1585.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-section\" in page HTML",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in entry.8db63a63.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in loader.392035e9.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-b9d73b7e\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in script URLs",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 2,
+    "images": 80,
+    "lottie_or_rive": true,
+    "svg_inline": 15,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 34,
+        "value": ".8s"
+      },
+      {
+        "count": 24,
+        "value": ".6s"
+      },
+      {
+        "count": 9,
+        "value": "1.2s"
+      },
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 32,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 16,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "mask": 1,
+      "transform_3d": 6,
+      "will_change": 24
+    },
+    "keyframes": [
+      "rotate",
+      "pulse",
+      "rotate-b9d73b7e",
+      "pulse-b9d73b7e"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 61,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 670 KB of JavaScript read, 9 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "10 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 7543,
+    "css_files": 4,
+    "inline_css_bytes": 60657,
+    "js_bytes": 686091,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cdn.prismic.io/prismic-toolbar/79d8e5e5/$%7Br%7D.js (static.cdn.prismic.io refused the request (HTTP 403). It may block automated cli)",
+      "https://type1ventures.com/_nuxt/index.601d9fcd.js",
+      "https://type1ventures.com/_nuxt/_slug_.c3c90228.js",
+      "https://type1ventures.com/_nuxt/index.f386953f.js",
+      "https://type1ventures.com/_nuxt/_name_.1753a282.js",
+      "https://type1ventures.com/_nuxt/index.76b6ec6f.js",
+      "https://type1ventures.com/_nuxt/vision.cee619aa.js",
+      "https://type1ventures.com/_nuxt/browser.614296bd.js",
+      "https://type1ventures.com/_nuxt/error-404.233a5dab.js",
+      "https://type1ventures.com/_nuxt/error-500.f827c2cb.js"
+    ]
+  },
+  "title": "Type One Ventures",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "PPMori"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 24,
+      "viewport_units": 24
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PPMori",
+        "files": [
+          "PPMori-Regular.87a8c06a.woff2",
+          "PPMori-Regular.b1b362d1.woff",
+          "PPMori-RegularItalic.683baac6.woff2",
+          "PPMori-RegularItalic.57ec84c7.woff",
+          "PPMori-Bold.d37ab938.woff2",
+          "PPMori-Bold.72710b48.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "max(8.5333333333vw,25px)"
+      },
+      {
+        "count": 2,
+        "value": "max(2.5vw,18px)"
+      },
+      {
+        "count": 2,
+        "value": "max(1.0416666667vw,16px)"
+      },
+      {
+        "count": 2,
+        "value": "max(3.7333333333vw,14px)"
+      },
+      {
+        "count": 2,
+        "value": "max(5.3333333333vw,18px)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "max(16.6666666667vw,42px)"
+      },
+      {
+        "count": 1,
+        "value": "max(16.5333333333vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "max(8.3333333333vw,44px)"
+      },
+      {
+        "count": 1,
+        "value": "max(12.8vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "max(6.6666666667vw,32px)"
+      },
+      {
+        "count": 1,
+        "value": "max(10.6666666667vw,30px)"
+      },
+      {
+        "count": 1,
+        "value": "max(5vw,20px)"
+      },
+      {
+        "count": 1,
+        "value": "max(6.4vw,22px)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.875vw,16px)"
+      },
+      {
+        "count": 1,
+        "value": "max(5.8666666667vw,14px)"
+      },
+      {
+        "count": 1,
+        "value": "max(.7291666667vw,14px)"
+      },
+      {
+        "count": 1,
+        "value": "max(3.2vw,12px)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.25vw,20px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "140%"
+      },
+      {
+        "count": 1,
+        "value": "200%"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.3333333333"
+      },
+      {
+        "count": 1,
+        "value": "150%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"liga\",\"kern\""
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://type1ventures.com/"
+}

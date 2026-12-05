@@ -1,0 +1,758 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 70,
+        "value": "#101010"
+      },
+      {
+        "count": 63,
+        "value": "#faf9f7"
+      },
+      {
+        "count": 18,
+        "value": "#b4b3b2"
+      },
+      {
+        "count": 8,
+        "value": "#71706f"
+      },
+      {
+        "count": 5,
+        "value": "rgba(250,249,247,1)"
+      },
+      {
+        "count": 5,
+        "value": "#565655"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "rgba(250,249,247,.9)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(16,16,16,.9)"
+      },
+      {
+        "count": 1,
+        "value": "#626261"
+      },
+      {
+        "count": 1,
+        "value": "rgba(16,16,16,.4)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(16,16,16,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#858483"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:30:56.165Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:1000.5px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:1000.5px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1650.5px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1650.5px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1350.5px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1420.5px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200.5px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1300.5px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1600.5px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1300.5px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 2,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 28,
+        "value": ".8s"
+      },
+      {
+        "count": 28,
+        "value": ".3s"
+      },
+      {
+        "count": 21,
+        "value": ".7s"
+      },
+      {
+        "count": 15,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": "1.0s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 38,
+        "value": "ease-out"
+      },
+      {
+        "count": 35,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 20,
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)"
+      },
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.61, 1, 0.88, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "filter": 2,
+      "will_change": 17
+    },
+    "keyframes": [
+      "disable-pointer-events"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 101,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "10 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 10
+  },
+  "sources": {
+    "css_bytes": 95602,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 227394,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Nikolas Type - Independent Type Foundry",
+  "typography": {
+    "families_used": [
+      {
+        "count": 17,
+        "value": "Absolut Grotesk"
+      },
+      {
+        "count": 11,
+        "value": "Solare"
+      },
+      {
+        "count": 7,
+        "value": "Absolut Grotesk Variable"
+      },
+      {
+        "count": 6,
+        "value": "Solare Intense"
+      },
+      {
+        "count": 5,
+        "value": "Cosi Times"
+      },
+      {
+        "count": 4,
+        "value": "Cosi Azure"
+      },
+      {
+        "count": 4,
+        "value": "Solare Variable"
+      },
+      {
+        "count": 3,
+        "value": "Grand Slang"
+      },
+      {
+        "count": 3,
+        "value": "Cosi Azure Stencil"
+      },
+      {
+        "count": 2,
+        "value": "Grand Slang B-Side"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "family": "Grand Slang",
+        "files": [
+          "GrandSlang-Roman.woff2",
+          "GrandSlang-Roman.woff",
+          "GrandSlang-Italic.woff2",
+          "GrandSlang-Italic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Grand Slang B-Side",
+        "files": [
+          "GrandSlang-B-Side.woff2",
+          "GrandSlang-B-Side.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Cosi Azure",
+        "files": [
+          "CosiAzure-Bold.woff2",
+          "CosiAzure-Bold.woff",
+          "CosiAzure-Black.woff2",
+          "CosiAzure-Black.woff",
+          "CosiAzure-Ultra.woff2",
+          "CosiAzure-Ultra.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cosi Azure Stencil",
+        "files": [
+          "CosiAzure-BlackStencil.woff2",
+          "CosiAzure-BlackStencil.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cosi Azure Climax",
+        "files": [
+          "CosiAzure-Climax.woff2",
+          "CosiAzure-Climax.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "family": "Cosi Times",
+        "files": [
+          "CosiTimes-Roman.woff2",
+          "CosiTimes-Roman.woff",
+          "CosiTimes-Bold.woff2",
+          "CosiTimes-Bold.woff",
+          "CosiTimes-Light.woff2",
+          "CosiTimes-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Solare",
+        "files": [
+          "Solare_Fine.woff2",
+          "Solare_Fine.woff",
+          "Solare_Light.woff2",
+          "Solare_Light.woff",
+          "Solare_Regular.woff2",
+          "Solare_Regular.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200",
+          "330",
+          "450",
+          "650",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Solare Intense",
+        "files": [
+          "Solare_FineIntense.woff2",
+          "Solare_FineIntense.woff",
+          "Solare_LightIntense.woff2",
+          "Solare_LightIntense.woff",
+          "Solare_RegularIntense.woff2",
+          "Solare_RegularIntense.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "330",
+          "450",
+          "650",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Solare Sunset",
+        "files": [
+          "Solare_SunsetLight.woff2",
+          "Solare_SunsetLight.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200"
+        ]
+      },
+      {
+        "family": "Solare Variable",
+        "files": [
+          "Solare_v.woff2",
+          "Solare_v.woff",
+          "Solare_v_Italic.woff2",
+          "Solare_v_Italic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Absolut Grotesk",
+        "files": [
+          "AbsolutGrotesk-Thin.woff2",
+          "AbsolutGrotesk-Thin.woff",
+          "AbsolutGrotesk-Light.woff2",
+          "AbsolutGrotesk-Light.woff",
+          "AbsolutGrotesk-Regular.woff2",
+          "AbsolutGrotesk-Regular.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "250",
+          "375",
+          "400",
+          "440",
+          "550",
+          "200",
+          "700",
+          "800",
+          "500"
+        ]
+      },
+      {
+        "family": "Absolut Grotesk Variable",
+        "files": [
+          "AbsolutGroteskVF.woff2",
+          "AbsolutGroteskVF.woff"
+        ],
+        "styles": [
+          "oblique 0deg 10deg"
+        ],
+        "weights": [
+          "250 800"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": "0"
+      },
+      {
+        "count": 13,
+        "value": "1.2rem"
+      },
+      {
+        "count": 12,
+        "value": "1.1rem"
+      },
+      {
+        "count": 8,
+        "value": "1.4rem"
+      },
+      {
+        "count": 8,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "1.0rem"
+      },
+      {
+        "count": 3,
+        "value": "6.5rem"
+      },
+      {
+        "count": 3,
+        "value": "4.0rem"
+      },
+      {
+        "count": 3,
+        "value": "1.3rem"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "10vw"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "2.0rem"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "8vw"
+      },
+      {
+        "count": 1,
+        "value": "5.5rem"
+      },
+      {
+        "count": 1,
+        "value": "3.2rem"
+      },
+      {
+        "count": 1,
+        "value": "3.8rem"
+      },
+      {
+        "count": 1,
+        "value": "1.45rem"
+      },
+      {
+        "count": 1,
+        "value": "5vw"
+      },
+      {
+        "count": 1,
+        "value": "6.5vw"
+      },
+      {
+        "count": 1,
+        "value": "2.2vw"
+      },
+      {
+        "count": 1,
+        "value": "7.0rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "900"
+      },
+      {
+        "count": 9,
+        "value": "normal"
+      },
+      {
+        "count": 8,
+        "value": "800"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "200"
+      },
+      {
+        "count": 7,
+        "value": "bold"
+      },
+      {
+        "count": 6,
+        "value": "450"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 17,
+        "value": ".03rem"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".05rem"
+      },
+      {
+        "count": 2,
+        "value": ".04rem"
+      },
+      {
+        "count": 2,
+        "value": "-.06rem"
+      },
+      {
+        "count": 1,
+        "value": "-.15vw"
+      },
+      {
+        "count": 1,
+        "value": "-.24rem"
+      },
+      {
+        "count": 1,
+        "value": "-2px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".12rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 15,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "1.6"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "7.5vw"
+      },
+      {
+        "count": 1,
+        "value": "15vw"
+      },
+      {
+        "count": 1,
+        "value": "7vw"
+      },
+      {
+        "count": 1,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "1.9"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 21,
+    "variable_font_axes": [
+      {
+        "count": 2,
+        "value": "\"SRFF\" 200"
+      },
+      {
+        "count": 1,
+        "value": "\"ital\" 0, \"wght\" 700, \"MONO\" 0"
+      },
+      {
+        "count": 1,
+        "value": "\"SRFF\" 700"
+      },
+      {
+        "count": 1,
+        "value": "\"ital\" 10, \"wght\" 700, \"MONO\" 100"
+      }
+    ]
+  },
+  "url": "https://www.nikolastype.com/"
+}

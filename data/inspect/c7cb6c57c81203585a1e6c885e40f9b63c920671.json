@@ -1,0 +1,616 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "overlay"
+      },
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button-background-color": "rgba(30, 110, 123, .7)",
+      "--button-background-color-hover": "#52abbc",
+      "--button-fill-color": "#1e6e7b",
+      "--button-label-color": "#1e6e7b",
+      "--button-label-color-hover": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 103,
+        "value": "#fff"
+      },
+      {
+        "count": 26,
+        "value": "#165a8a"
+      },
+      {
+        "count": 26,
+        "value": "#1e6e7b"
+      },
+      {
+        "count": 24,
+        "value": "#394e6b"
+      },
+      {
+        "count": 22,
+        "value": "#ff7e67"
+      },
+      {
+        "count": 22,
+        "value": "#5d4cc3"
+      },
+      {
+        "count": 12,
+        "value": "#3791b3"
+      },
+      {
+        "count": 11,
+        "value": "#91c5e0"
+      },
+      {
+        "count": 11,
+        "value": "#94cdd8"
+      },
+      {
+        "count": 11,
+        "value": "#ffe6e1"
+      },
+      {
+        "count": 11,
+        "value": "#dcccf6"
+      },
+      {
+        "count": 10,
+        "value": "#819fb8"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0, 0, 0, .15)"
+      },
+      {
+        "count": 9,
+        "value": "#52abbc"
+      },
+      {
+        "count": 9,
+        "value": "#fe9c8d"
+      },
+      {
+        "count": 9,
+        "value": "#8f7bc7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:46:30.463Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 96,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 52,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 24,
+        "value": "min-width:37.5em"
+      },
+      {
+        "count": 14,
+        "value": "min-width:83.75em"
+      },
+      {
+        "count": 4,
+        "value": "min-width:0em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:21.25em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:128.125em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:62.9375em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:125em"
+      },
+      {
+        "count": 2,
+        "value": "max-width:21.1875em"
+      },
+      {
+        "count": 2,
+        "value": "max-width:47.99em"
+      },
+      {
+        "count": 2,
+        "value": "min-width:71.875em"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 83,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--grid-columns": "26",
+      "--grid-edge": "52px",
+      "--grid-gutter": "20px",
+      "--grid-gutters": "25",
+      "--grid-size": "calc(100vw - 104px)",
+      "--grid-size-max": "calc(var(--grid-size) + (2 * var(--grid-edge)))",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in vendor.116e0f1e.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in vendor.116e0f1e.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in index.143d1dcc.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-1bb95cea\" in CSS",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 8,
+    "images": 1,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 80,
+    "durations": [
+      {
+        "count": 107,
+        "value": ".3s"
+      },
+      {
+        "count": 33,
+        "value": ".2s"
+      },
+      {
+        "count": 27,
+        "value": ".4s"
+      },
+      {
+        "count": 18,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": ".1s"
+      },
+      {
+        "count": 5,
+        "value": "1.4s"
+      },
+      {
+        "count": 4,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".05s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 110,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 48,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.585,0,.875,-.01)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 36,
+      "filter": 1,
+      "gradient_text": 2,
+      "mask": 10,
+      "transform_3d": 26,
+      "will_change": 4
+    },
+    "keyframes": [
+      "fade-in-95476152",
+      "fade-out-95476152",
+      "fade-y-in-95476152",
+      "ub88cof-95476152",
+      "fade-in-1b62196e",
+      "fade-out-1b62196e",
+      "fade-y-in-1b62196e",
+      "ub88cj1-1b62196e",
+      "ub88cj6-1b62196e",
+      "ub88cja-1b62196e",
+      "ub88cju-1b62196e",
+      "ub88ckq-1b62196e",
+      "ub88ckz-1b62196e",
+      "fade-in-539eb5cd",
+      "fade-out-539eb5cd",
+      "fade-y-in-539eb5cd",
+      "ub88cqd-7c18e3b8",
+      "ub88cr0-7c18e3b8",
+      "ub88crc-7c18e3b8",
+      "ub88crt-7c18e3b8",
+      "icon-scroll",
+      "fade-in-88dbbda2",
+      "fade-out-88dbbda2",
+      "fade-y-in-88dbbda2",
+      "fade-in-e1036804",
+      "fade-out-e1036804",
+      "fade-y-in-e1036804",
+      "fade-in-4c5979aa",
+      "fade-out-4c5979aa",
+      "fade-y-in-4c5979aa",
+      "fade-in-7e4738c0",
+      "fade-out-7e4738c0",
+      "fade-y-in-7e4738c0",
+      "ub88csl-7e4738c0",
+      "ub88csw-7e4738c0",
+      "os-resize-observer-dummy-animation",
+      "fade-in-53a948dc",
+      "fade-out-53a948dc",
+      "fade-y-in-53a948dc",
+      "ub88cn5-53a948dc"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 95,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1291 KB of JavaScript read, 19 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "19 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 233961,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1321479,
+    "js_files": 10,
+    "skipped": [
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-instagram.82537c2b.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-link.73344d8a.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-linkedin.6f17e32a.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-logo.53dc9df4.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-menu.0ec1a4bf.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-mouse.f43b7645.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-play.e19ea9ff.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-plus.5811daac.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-pointer-down.6e2ce65c.js",
+      "https://technology.panasonic.eu/av-digital-world/assets/icon-product.db22fe01.js"
+    ]
+  },
+  "title": "Panasonic Connect",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Silka"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "Silka",
+        "files": [
+          "Silka-Light.4dc4c4cd.woff2",
+          "Silka-Light.d736100a.woff",
+          "Silka-Regular.f66c78f1.woff2",
+          "Silka-Regular.27595a39.woff",
+          "Silka-Medium.a1058e9f.woff2",
+          "Silka-Medium.d9346f49.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": ".8125rem"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": ".9375rem"
+      },
+      {
+        "count": 3,
+        "value": ".5625rem"
+      },
+      {
+        "count": 3,
+        "value": ".6875rem"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": "1.625rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem"
+      },
+      {
+        "count": 1,
+        "value": "2.1875rem"
+      },
+      {
+        "count": 1,
+        "value": ".5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem"
+      },
+      {
+        "count": 1,
+        "value": "3.25rem"
+      },
+      {
+        "count": 1,
+        "value": "4.0625rem"
+      },
+      {
+        "count": 1,
+        "value": "1.6875rem"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5625rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "-.03em"
+      },
+      {
+        "count": 6,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": ".5em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".28em"
+      },
+      {
+        "count": 1,
+        "value": ".26em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "37px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "25px"
+      },
+      {
+        "count": 2,
+        "value": "1.5384615385"
+      },
+      {
+        "count": 2,
+        "value": "1.8333333333"
+      },
+      {
+        "count": 2,
+        "value": "1.6666666667"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://technology.panasonic.eu/av-digital-world/"
+}

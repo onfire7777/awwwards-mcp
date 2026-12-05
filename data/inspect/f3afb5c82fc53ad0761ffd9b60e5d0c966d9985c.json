@@ -1,0 +1,554 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 26,
+        "value": "#181520"
+      },
+      {
+        "count": 14,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#231b35"
+      },
+      {
+        "count": 10,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 7,
+        "value": "#ed544d"
+      },
+      {
+        "count": 4,
+        "value": "#dee7f1"
+      },
+      {
+        "count": 3,
+        "value": "#c9d2e7"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(240,9%,98%,.4)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(240,3%,94%,.4)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(233,237,245,.4)"
+      },
+      {
+        "count": 2,
+        "value": "#7e7f8f"
+      },
+      {
+        "count": 2,
+        "value": "#007aff"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.25)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:31:10.071Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 75,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 36,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 56,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.9f1f5447.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in script URLs",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in entry.9f1f5447.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in entry.9f1f5447.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-b4c2bc57\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 35,
+    "lottie_or_rive": false,
+    "svg_inline": 6,
+    "video": 0
+  },
+  "motion": {
+    "animations": 18,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".3s"
+      },
+      {
+        "count": 13,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": "3s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "10s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 26,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "steps(4)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "steps(2)"
+      },
+      {
+        "count": 1,
+        "value": "steps(8)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 8,
+      "filter": 2,
+      "mask": 4,
+      "transform_3d": 6
+    },
+    "keyframes": [
+      "scrollMove",
+      "swiper-preloader-spin",
+      "tLogoMove",
+      "preloaderSeq",
+      "hoverLine",
+      "hoverLine2",
+      "showLogo",
+      "hoverLineFooter",
+      "priteMove",
+      "moveBack",
+      "hoverLineFooter2"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 43,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1162 KB of JavaScript read, 34 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 6,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 39238,
+    "css_files": 5,
+    "inline_css_bytes": 47370,
+    "js_bytes": 1189934,
+    "js_files": 10,
+    "skipped": [
+      "https://noomoagency.com/_nuxt/smallArrowBlack.98e2fab3.js",
+      "https://noomoagency.com/_nuxt/homeContactForm.bb8fdc28.js",
+      "https://noomoagency.com/_nuxt/vee-validate.esm.26c193f7.js",
+      "https://noomoagency.com/_nuxt/homeFooter.da42ad48.js",
+      "https://noomoagency.com/_nuxt/homeNews.vue.f0ae6260.js",
+      "https://noomoagency.com/_nuxt/allNews.36486e6e.js",
+      "https://noomoagency.com/_nuxt/nuxt-img.167d464f.js",
+      "https://noomoagency.com/_nuxt/icon_eye.76ca835c.js"
+    ]
+  },
+  "title": "Digital Design & Creative Technology Agency | Noomo",
+  "typography": {
+    "families_used": [
+      {
+        "count": 24,
+        "value": "NeueRoman"
+      },
+      {
+        "count": 16,
+        "value": "NeueMachina"
+      },
+      {
+        "count": 4,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "NeueLight"
+      },
+      {
+        "count": 1,
+        "value": "Source Sans Pro"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "NeueRoman",
+        "files": [
+          "NeueHaasDisplayRoman.d8850e5c.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "NeueLight",
+        "files": [
+          "NeueHaasDisplayRoman.d8850e5c.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "NeueMachina",
+        "files": [
+          "NeueMachina-Regular.e896c98c.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "30px"
+      },
+      {
+        "count": 3,
+        "value": "80px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "60px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "clamp(22px,7vw,40px)"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(40px,10vw,60px)"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(32px,12.8vw,62px)"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "55px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "450"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": ".02em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "100%"
+      },
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "130%"
+      },
+      {
+        "count": 5,
+        "value": "120%"
+      },
+      {
+        "count": 3,
+        "value": "110%"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "140%"
+      },
+      {
+        "count": 2,
+        "value": "94%"
+      },
+      {
+        "count": 2,
+        "value": "1%"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 26,
+    "variable_font_axes": []
+  },
+  "url": "https://noomoagency.com/"
+}

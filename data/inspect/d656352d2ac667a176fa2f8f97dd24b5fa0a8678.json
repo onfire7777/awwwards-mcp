@@ -1,0 +1,596 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "overlay"
+      },
+      {
+        "count": 2,
+        "value": "saturation"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-beige": "#DDD9D4",
+      "--color-black": "rgb(18, 17, 14)",
+      "--color-black-alt": "rgb(18, 17, 14)",
+      "--color-border": "rgba(18, 17, 14, .3019607843)",
+      "--color-cream": "#FAFBF8",
+      "--color-grey": "rgb(128, 128, 128)",
+      "--color-warm-grey": "#C3BDB8",
+      "--color-yellow": "#DFFF5C"
+    },
+    "top_colors": [
+      {
+        "count": 232,
+        "value": "#fafbf8"
+      },
+      {
+        "count": 205,
+        "value": "rgb(18, 17, 14)"
+      },
+      {
+        "count": 189,
+        "value": "#dfff5c"
+      },
+      {
+        "count": 129,
+        "value": "#12110e"
+      },
+      {
+        "count": 109,
+        "value": "#ddd9d4"
+      },
+      {
+        "count": 109,
+        "value": "rgba(18, 17, 14, .3019607843)"
+      },
+      {
+        "count": 106,
+        "value": "#c3bdb8"
+      },
+      {
+        "count": 93,
+        "value": "rgb(128, 128, 128)"
+      },
+      {
+        "count": 14,
+        "value": "#dfff5c02"
+      },
+      {
+        "count": 13,
+        "value": "#12110e4d"
+      },
+      {
+        "count": 13,
+        "value": "rgb(18,17,14)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(18,17,14,.3019607843)"
+      },
+      {
+        "count": 8,
+        "value": "#dfff5cbc"
+      },
+      {
+        "count": 8,
+        "value": "#dfff5c8a"
+      },
+      {
+        "count": 8,
+        "value": "#dfff5c61"
+      },
+      {
+        "count": 8,
+        "value": "#dfff5c47"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:43:50.910Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "203/113"
+      },
+      {
+        "count": 1,
+        "value": "105/59"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "min-width:265px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:300px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:120em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:150px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1137px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:650px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:400px"
+      }
+    ],
+    "container_queries": 13,
+    "flex_rules": 132,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--grid-column-gap": "3.2rem",
+      "--grid-column-width": "calc((var(--grid-width) - var(--grid-gaps-total)) / var(--grid-columns))",
+      "--grid-columns": "12",
+      "--grid-max-outer-width": "192rem",
+      "--grid-max-width": "calc(var(--grid-max-outer-width) - (var(--grid-side-margin) * 2))",
+      "--grid-side-margin": "min(calc((2rem) + (3.2 - 2) * (100vw - 37.5rem) / 106.5), 3.2rem)",
+      "--grid-width": "min(var(--grid-width-input), var(--grid-max-width))",
+      "--grid-width-input": "calc(100vw - (var(--grid-side-margin) * 2))",
+      "--scrollbar-padding": "3px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in app-OQ_QcGrg.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app-OQ_QcGrg.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app-OQ_QcGrg.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app-OQ_QcGrg.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app-OQ_QcGrg.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in app-OQ_QcGrg.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@rive-app\" in app-OQ_QcGrg.js",
+      "name": "Rive"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.js\" in app-OQ_QcGrg.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-d7d7ae78\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 3,
+    "images": 26,
+    "lottie_or_rive": true,
+    "svg_inline": 29,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 30,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "5000s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": "5s"
+      },
+      {
+        "count": 1,
+        "value": ".22s"
+      },
+      {
+        "count": 1,
+        "value": ".18s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 26,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.78,0,.19,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 12,
+      "css_has_selector": 1,
+      "filter": 1,
+      "will_change": 10
+    },
+    "keyframes": [
+      "bg-animation-0089f1d3",
+      "bg-animation-7355f592"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 42,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1103 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 229208,
+    "css_files": 2,
+    "inline_css_bytes": 79882,
+    "js_bytes": 1129784,
+    "js_files": 10,
+    "skipped": [
+      "https://www.breakthroughenergy.org/assets/IconYT-vP3K0-hU.js"
+    ]
+  },
+  "title": "Home",
+  "typography": {
+    "families_used": [
+      {
+        "count": 389,
+        "value": "Saans"
+      },
+      {
+        "count": 142,
+        "value": "ItemsRegular"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 145,
+      "viewport_units": 162
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Saans",
+        "files": [
+          "SaansMedium-OhhNPY7B.woff2",
+          "SaansRegular-CRIy43oF.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ItemsRegular",
+        "files": [
+          "Items-Regular-R4P_z7s3.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 27,
+        "value": "min(calc((1.4rem) + (1.6 - 1.4) * (100vw - 37.5rem) / 106.5),1.6rem)"
+      },
+      {
+        "count": 19,
+        "value": "min(calc((1.8rem) + (3.2 - 1.8) * (100vw - 37.5rem) / 106.5),3.2rem)"
+      },
+      {
+        "count": 15,
+        "value": "min(calc((1.2rem) + (1.4 - 1.2) * (100vw - 37.5rem) / 106.5),1.4rem)"
+      },
+      {
+        "count": 15,
+        "value": "1.2rem"
+      },
+      {
+        "count": 10,
+        "value": "min(calc((2.2rem) + (4.8 - 2.2) * (100vw - 37.5rem) / 106.5),4.8rem)"
+      },
+      {
+        "count": 10,
+        "value": "min(calc((5.4rem) + (12 - 5.4) * (100vw - 37.5rem) / 106.5),12rem)"
+      },
+      {
+        "count": 10,
+        "value": "min(calc((1.6rem) + (2.4 - 1.6) * (100vw - 37.5rem) / 106.5),2.4rem)"
+      },
+      {
+        "count": 9,
+        "value": "min(calc((2.8rem) + (6 - 2.8) * (100vw - 37.5rem) / 106.5),6rem)"
+      },
+      {
+        "count": 6,
+        "value": "min(calc((1.4rem) + (2 - 1.4) * (100vw - 37.5rem) / 106.5),2rem)"
+      },
+      {
+        "count": 6,
+        "value": "min(calc((3.2rem) + (7.2 - 3.2) * (100vw - 37.5rem) / 106.5),7.2rem)"
+      },
+      {
+        "count": 5,
+        "value": "min(calc((8rem) + (24 - 8) * (100vw - 37.5rem) / 106.5),24rem)"
+      },
+      {
+        "count": 4,
+        "value": "62.5%"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "min(calc(1.2rem + 0*(100vw - 37.5rem)),1.2rem)"
+      },
+      {
+        "count": 3,
+        "value": "4.15vw"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "3.34vw"
+      },
+      {
+        "count": 2,
+        "value": "2.25vw"
+      },
+      {
+        "count": 2,
+        "value": "11.79vw"
+      },
+      {
+        "count": 2,
+        "value": "max(16px,1.4vw)"
+      },
+      {
+        "count": 2,
+        "value": "max(13px,1vw)"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "4.29cqw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 305,
+        "value": "400"
+      },
+      {
+        "count": 235,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "570"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 52,
+        "value": "0"
+      },
+      {
+        "count": 48,
+        "value": "-.01em"
+      },
+      {
+        "count": 40,
+        "value": "-.02em"
+      },
+      {
+        "count": 24,
+        "value": "-.04em"
+      },
+      {
+        "count": 14,
+        "value": ".12em"
+      },
+      {
+        "count": 10,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "-.24px"
+      },
+      {
+        "count": 1,
+        "value": "-1.44px"
+      },
+      {
+        "count": 1,
+        "value": "-.22px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 33,
+        "value": "min(calc((1.16em) + (1.2 - 1.16) * (100vw - 37.5rem) / 106.5),1.2em)"
+      },
+      {
+        "count": 29,
+        "value": "1.1em"
+      },
+      {
+        "count": 19,
+        "value": "1.15em"
+      },
+      {
+        "count": 19,
+        "value": "min(calc((1.07em) + (1.1 - 1.07) * (100vw - 37.5rem) / 106.5),1.1em)"
+      },
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 10,
+        "value": ".97em"
+      },
+      {
+        "count": 6,
+        "value": "clamp(.99em,calc((1.1em) + (.99 - 1.1) * (100vw - 37.5rem) / 106.5),1.1em)"
+      },
+      {
+        "count": 5,
+        "value": ".9em"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.89"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://www.breakthroughenergy.org/"
+}

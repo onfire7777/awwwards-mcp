@@ -1,0 +1,433 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--black": "#000",
+      "--color--filter": "rgb(20, 20, 20)",
+      "--color--highlight--inverted": "#2e6dff",
+      "--color--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 1,
+        "value": "rgb(20, 20, 20)"
+      },
+      {
+        "count": 1,
+        "value": "#2e6dff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, .25)"
+      },
+      {
+        "count": 1,
+        "value": "#fff3"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 1,
+        "value": "rgb(0,0,255)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.75)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255,255,255,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff4d"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:14:00.299Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 38,
+        "value": "max-width:900px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 64,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--border-color": ".1rem solid rgba(255, 255, 255, .25)",
+      "--padding": "3rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in main-ac6c8ab9.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in main-ac6c8ab9.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in main-ac6c8ab9.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in main-ac6c8ab9.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"createRoot(\" in main-ac6c8ab9.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".25s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease--backOut": "cubic-bezier(.34, 1.56, .64, 1)",
+      "--ease--expoInOut": "cubic-bezier(.87, 0, .13, 1)",
+      "--ease--expoOut": "cubic-bezier(.16, 1, .3, 1)"
+    },
+    "easings": [
+      {
+        "count": 11,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.16, 1, .3, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.34, 1.56, .64, 1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(1)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 1,
+      "filter": 4,
+      "mask": 2
+    },
+    "keyframes": [
+      "typewriter",
+      "helperPulse",
+      "typewriterPulse",
+      "b",
+      "arrow-wave",
+      "rotate"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 14,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 32663,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1442299,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "The Interactive Dictionary of Free Speech",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Material Symbols Outlined"
+      },
+      {
+        "count": 1,
+        "value": "Primary"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "Material Symbols Outlined",
+        "files": [
+          "kJF1BvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oDMzByHX9rA6RzaxHMPdY43zj-jCxv3fzvRNU22ZXGJpEpjC_1v-p_4MrImHCIJIZrDAvHOem.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200"
+        ]
+      },
+      {
+        "family": "Primary",
+        "files": [
+          "PPFormula-NarrowSemibold.woff2",
+          "PPFormula-NarrowSemibold.woff",
+          "PPFormula-NarrowSemibold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": "1.5rem (--font--small)"
+      },
+      {
+        "count": 4,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "3.2rem"
+      },
+      {
+        "count": 3,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "4.8rem"
+      },
+      {
+        "count": 2,
+        "value": "calc(2rem * 1)"
+      },
+      {
+        "count": 2,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": ".5208333333vw"
+      },
+      {
+        "count": 1,
+        "value": ".9090909091vw"
+      },
+      {
+        "count": 1,
+        "value": "8rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(8rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": "5.6rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(5.6rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(4.8rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(4rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(3.2rem * 1)"
+      },
+      {
+        "count": 1,
+        "value": "1.3rem"
+      },
+      {
+        "count": 1,
+        "value": "12rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.25"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.8"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 26,
+    "variable_font_axes": []
+  },
+  "url": "https://freespeech.gubrica.com/"
+}

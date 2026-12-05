@@ -1,0 +1,613 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--brokenWhite": "#f5f5f5",
+      "--button-background": "#fff",
+      "--button-color": "#fff",
+      "--buttonHover": "#404040",
+      "--dark": "#505050",
+      "--dark25": "#50505040",
+      "--darkGrey": "#707070",
+      "--grey": "#757575",
+      "--lightGrey": "#818181",
+      "--lighterGrey": "#e5e5e5",
+      "--primary": "#f5e31a",
+      "--white": "#fff",
+      "--white25": "hsla(0,0%,100%,.25)"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.28)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 2,
+        "value": "#d4d4d4"
+      },
+      {
+        "count": 1,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 1,
+        "value": "#6495ed"
+      },
+      {
+        "count": 1,
+        "value": "#f5e31a"
+      },
+      {
+        "count": 1,
+        "value": "#505050"
+      },
+      {
+        "count": 1,
+        "value": "#50505040"
+      },
+      {
+        "count": 1,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.25)"
+      },
+      {
+        "count": 1,
+        "value": "#e5e5e5"
+      },
+      {
+        "count": 1,
+        "value": "#757575"
+      },
+      {
+        "count": 1,
+        "value": "#707070"
+      },
+      {
+        "count": 1,
+        "value": "#818181"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:23:37.783Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect)"
+      },
+      {
+        "count": 1,
+        "value": "216/250"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 38,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 20,
+        "value": "min-width:62em"
+      },
+      {
+        "count": 10,
+        "value": "min-width:75em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:96em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:23.4375rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:30em"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 25,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--columns": "4",
+      "--gap": "12px",
+      "--grid-col-width": "calc((100vw - var(--padding)*2 - var(--gap)*(var(--columns) - 1))/var(--columns))",
+      "--grid-gap": "0 16px",
+      "--inline-padding": "12px",
+      "--marginBlock": "48px",
+      "--padding": "0px",
+      "--size": "10px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-bd11acb53898028c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-bd11acb53898028c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-64ad27b21261a9ce.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"datocms-assets.com\" in page HTML",
+      "name": "DatoCMS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 13,
+    "images": 14,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 36,
+        "value": ".25s"
+      },
+      {
+        "count": 23,
+        "value": ".12s"
+      },
+      {
+        "count": 13,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".6s"
+      },
+      {
+        "count": 8,
+        "value": "50ms"
+      },
+      {
+        "count": 7,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "220s"
+      }
+    ],
+    "easing_tokens": {
+      "--easeInExpo": "cubic-bezier(0.7,0,0.84,0)",
+      "--easeInOutExpo": "cubic-bezier(0.87,0,0.13,1)",
+      "--easeInOutQuad": "cubic-bezier(0.45,0,0.55,1)",
+      "--easeInOutQuart": "cubic-bezier(0.76,0,0.24,1)",
+      "--easeInOutQuint": "cubic-bezier(0.83,0,0.17,1)",
+      "--easeInQuad": "cubic-bezier(0.11,0,0.5,0)",
+      "--easeInQuint": "cubic-bezier(0.64,0,0.78,0)",
+      "--easeOutExpo": "cubic-bezier(0.16,1,0.3,1)",
+      "--easeOutQuad": "cubic-bezier(0.5,1,0.89,1)",
+      "--easeOutQuint": "cubic-bezier(0.22,1,0.36,1)"
+    },
+    "easings": [
+      {
+        "count": 30,
+        "value": "cubic-bezier(0.45,0,0.55,1)"
+      },
+      {
+        "count": 24,
+        "value": "ease-out"
+      },
+      {
+        "count": 9,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "css_has_selector": 41
+    },
+    "keyframes": [
+      "Screensaver_screensaver__cRm6U",
+      "Filters_fadeIn__NGR6a"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 32,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 570 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 66843,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 583653,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "WØRKS",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "HelveticaNowDisplay"
+      },
+      {
+        "count": 2,
+        "value": "FreightBig Pro"
+      },
+      {
+        "count": 2,
+        "value": "FreightBig Pro Book"
+      },
+      {
+        "count": 1,
+        "value": "Ampersand"
+      },
+      {
+        "count": 1,
+        "value": "TM Primary"
+      },
+      {
+        "count": 1,
+        "value": "TM Secondary"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 8,
+      "viewport_units": 8
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "FreightBig Pro",
+        "files": [
+          "FreightBigProLight-Italic.woff2",
+          "FreightBigProLight-Italic.woff",
+          "FreightBigProLight-Italic.ttf",
+          "FreightBigProLight-Regular.woff2",
+          "FreightBigProLight-Regular.woff",
+          "FreightBigProLight-Regular.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "HelveticaNowDisplay",
+        "files": [
+          "HelveticaNowDisplay-Medium.woff2",
+          "HelveticaNowDisplay-Medium.woff",
+          "HelveticaNowDisplay-Medium.ttf",
+          "HelveticaNowDisplay-Regular.woff2",
+          "HelveticaNowDisplay-Regular.woff",
+          "HelveticaNowDisplay-Regular.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FreightBig Pro Book",
+        "files": [
+          "FreightBigProBook-Italic.woff2",
+          "FreightBigProBook-Italic.woff",
+          "FreightBigProBook-Italic.ttf",
+          "FreightBigProBook-Regular.woff2",
+          "FreightBigProBook-Regular.woff",
+          "FreightBigProBook-Regular.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Ampersand",
+        "files": [
+          "FreightBigProLight-Italic.woff2",
+          "FreightBigProLight-Italic.woff",
+          "FreightBigProLight-Italic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "TM Primary",
+        "files": [
+          "subset-Fraunces9ptSoft-Light.woff2",
+          "subset-Fraunces9ptSoft-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "TM Secondary",
+        "files": [
+          "subset-DMSans-9ptRegular.woff2",
+          "subset-DMSans-9ptRegular.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": ".875rem"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "1.125rem"
+      },
+      {
+        "count": 4,
+        "value": "2.5rem"
+      },
+      {
+        "count": 3,
+        "value": "3.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.5rem,7vw,4.5rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2rem,4vw,5.625rem)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,10vw,3.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,4vw,2.125rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,4vw,3.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.1rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,11vw,3.5rem)"
+      },
+      {
+        "count": 1,
+        "value": ".70313rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "450"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.09px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": ".7"
+      },
+      {
+        "count": 2,
+        "value": ".8"
+      },
+      {
+        "count": 2,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": ".78"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"lnum\" 1"
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://works.studio/"
+}

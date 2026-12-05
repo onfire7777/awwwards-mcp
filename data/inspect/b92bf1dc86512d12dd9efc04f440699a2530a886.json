@@ -1,0 +1,331 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--color-background": "#fff",
+      "--color-foreground": "#000",
+      "--color-highlight": "#00ffa8",
+      "--color-highlight-inverted": "#ff00a8"
+    },
+    "top_colors": [
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#00000080"
+      },
+      {
+        "count": 2,
+        "value": "#00000010"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff10"
+      },
+      {
+        "count": 1,
+        "value": "#16abff33"
+      },
+      {
+        "count": 1,
+        "value": "#0885ff33"
+      },
+      {
+        "count": 1,
+        "value": "#54d6ff33"
+      },
+      {
+        "count": 1,
+        "value": "#0071ff33"
+      },
+      {
+        "count": 1,
+        "value": "#00000040"
+      },
+      {
+        "count": 1,
+        "value": "#00000030"
+      },
+      {
+        "count": 1,
+        "value": "#00000020"
+      },
+      {
+        "count": 1,
+        "value": "rgba(1,65,255,.4)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(1,65,255,.3)"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff40"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:54:06.113Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 12,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:481px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 12,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--border-radius": "12px",
+      "--letter-size-base": "6"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in c15bf2b0-cb472e806bc3b1e2.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c15bf2b0-cb472e806bc3b1e2.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 575-69068b7223029dc4.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 575-69068b7223029dc4.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in fd9d1056-f2bca6b2339dbd4b.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 2
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1,0,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      }
+    ],
+    "effects": {
+      "transform_3d": 3
+    },
+    "keyframes": [
+      "blink",
+      "move",
+      "blink-heart"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 3,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://yannickgregoire.nl (plain http); inspected https://yannickgregoire.nl instead.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 12352,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 625515,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Yannick Gregoire",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "LT Terminal Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 16
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "LT Terminal Mono",
+        "files": [
+          "LT-TerminalMono.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "calc(99vw/calc(16 * 6)*1.666)"
+      },
+      {
+        "count": 3,
+        "value": "calc(99vw/calc(16 * 4)*1.666)"
+      },
+      {
+        "count": 2,
+        "value": "calc(99vw/calc(16 * 8)*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/180*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/70*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/calc(16 * 2)*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/16*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/300*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/152*1.666)"
+      },
+      {
+        "count": 1,
+        "value": "calc(99vw/calc(16 * 10)*1.666)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "1.2em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://yannickgregoire.nl/"
+}

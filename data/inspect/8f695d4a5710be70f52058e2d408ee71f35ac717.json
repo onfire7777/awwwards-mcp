@@ -1,0 +1,410 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cross-color": "#CACACA",
+      "--document-background-color": "#070304"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#ff4401"
+      },
+      {
+        "count": 8,
+        "value": "#070304"
+      },
+      {
+        "count": 4,
+        "value": "#6d6d6d"
+      },
+      {
+        "count": 2,
+        "value": "#767676"
+      },
+      {
+        "count": 2,
+        "value": "#85858599"
+      },
+      {
+        "count": 1,
+        "value": "#cacaca"
+      },
+      {
+        "count": 1,
+        "value": "rgba(133,133,133,.15)"
+      },
+      {
+        "count": 1,
+        "value": "#f1f1f1"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#8585851a"
+      },
+      {
+        "count": 1,
+        "value": "#858585"
+      },
+      {
+        "count": 1,
+        "value": "#ff00001a"
+      },
+      {
+        "count": 1,
+        "value": "#85858526"
+      },
+      {
+        "count": 1,
+        "value": "#727272"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:39:33.831Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1.92/1.2"
+      },
+      {
+        "count": 1,
+        "value": "100/107"
+      },
+      {
+        "count": 1,
+        "value": "100/106.57"
+      },
+      {
+        "count": 1,
+        "value": "100/49.5"
+      },
+      {
+        "count": 1,
+        "value": "100/73.03"
+      },
+      {
+        "count": 1,
+        "value": "5.33/3.73"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 35,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 25,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 20,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 13,
+        "value": "max-width:1023.98px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:767.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 18,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--gutter": "5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in gsap-xgxdCp6f.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap-xgxdCp6f.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index-DrdrJPJD.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in three-CZcCwkUH.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three-CZcCwkUH.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": "10s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.36,.33,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 11,
+      "filter": 2,
+      "will_change": 11
+    },
+    "keyframes": [
+      "pulse",
+      "nw-marquee"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 16,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 27688,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 809817,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Corentin Bernadou · Freelance Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "H"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "H",
+        "files": [
+          "H.woff2",
+          "H.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": ".55rem"
+      },
+      {
+        "count": 2,
+        "value": ".65rem"
+      },
+      {
+        "count": 2,
+        "value": ".85rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": ".9rem"
+      },
+      {
+        "count": 1,
+        "value": "24rem"
+      },
+      {
+        "count": 1,
+        "value": "2.5vw (--fs-mobile)"
+      },
+      {
+        "count": 1,
+        "value": "calc(100vw / 768 * 10) (--fs-tablet)"
+      },
+      {
+        "count": 1,
+        "value": "calc(100vw / 1512 * 10) (--fs-laptop)"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem"
+      },
+      {
+        "count": 1,
+        "value": "1.8rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem"
+      },
+      {
+        "count": 1,
+        "value": ".7rem"
+      },
+      {
+        "count": 1,
+        "value": ".4rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "100 900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": [
+      {
+        "count": 3,
+        "value": "\"wdth\" 100,\"wght\" 600,\"opsz\" 30"
+      },
+      {
+        "count": 1,
+        "value": "\"wdth\" 100,\"wght\" 700,\"opsz\" 20"
+      },
+      {
+        "count": 1,
+        "value": "\"wdth\" 100,\"wght\" 700,\"opsz\" 30"
+      },
+      {
+        "count": 1,
+        "value": "\"wdth\" 100,\"wght\" 800,\"opsz\" 30"
+      },
+      {
+        "count": 1,
+        "value": "\"wdth\" 100,\"wght\" 351,\"opsz\" 30"
+      }
+    ]
+  },
+  "url": "https://corentinbernadou.com/"
+}

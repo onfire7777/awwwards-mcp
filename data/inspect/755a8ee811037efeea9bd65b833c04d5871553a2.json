@@ -1,0 +1,563 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button-background": "rgba(10, 26, 41, 1)",
+      "--button-color": "#fff",
+      "--button-glow-end": "rgba(31, 114, 187, .6)",
+      "--button-glow-start": "rgba(138, 255, 255, .6)",
+      "--button-shadow": "#0A1A29",
+      "--button-shine-left": "rgba(224, 242, 255, .8)",
+      "--button-shine-right": "rgba(31, 114, 187, .8)",
+      "--color-bg": "#050D15",
+      "--color-black": "#000",
+      "--color-blue": "#2274ca",
+      "--color-brand": "#050D15",
+      "--color-light-blue": "#EEF6FF",
+      "--color-text": "#fff",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 31,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#41a5ff"
+      },
+      {
+        "count": 9,
+        "value": "#8b929a"
+      },
+      {
+        "count": 8,
+        "value": "#182a3d"
+      },
+      {
+        "count": 8,
+        "value": "#abd7ff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#2274ca"
+      },
+      {
+        "count": 5,
+        "value": "rgba(255, 255, 255, 0.1)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#050d15"
+      },
+      {
+        "count": 3,
+        "value": "#ff0"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:52:39.101Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 9,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 114,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--columns": "2",
+      "--grid-columns": "12",
+      "--grid-gutter": "2rem",
+      "--grid-gutter-half": "calc(0.5 * var(--grid-gutter))",
+      "--grid-margin": "2rem",
+      "--header-margin": "2rem",
+      "--inner-padding": "2rem",
+      "--outer-padding": "1rem",
+      "--size": "0rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-taxi\" in page HTML",
+      "name": "Taxi.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 37,
+    "video": 1
+  },
+  "motion": {
+    "animations": 17,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".3s"
+      },
+      {
+        "count": 13,
+        "value": ".8s"
+      },
+      {
+        "count": 9,
+        "value": ".35s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": "2s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".55s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 14,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(0.24, 0.34, 0, 1)"
+      },
+      {
+        "count": 8,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.38, 0.005, 0.215, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.895, 0.03, 0.685, 0.22)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(5)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 7,
+      "css_has_selector": 53,
+      "filter": 11,
+      "gradient_text": 9,
+      "mask": 11,
+      "text_stroke": 2,
+      "transform_3d": 21,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin",
+      "noise-animation",
+      "arrow",
+      "lineScroll",
+      "rotate",
+      "slide",
+      "questionRotate",
+      "questionDash",
+      "questionColor",
+      "shimmer",
+      "circlePulse",
+      "slideDown",
+      "slideUp",
+      "strokeDraw",
+      "scaleUp"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 43,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 36 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 95528,
+    "css_files": 2,
+    "inline_css_bytes": 147,
+    "js_bytes": 36531,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Aether 1 Earbuds",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Azeretmono"
+      },
+      {
+        "count": 5,
+        "value": "Manrope"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Azeretmono",
+        "files": [
+          "67fd05ddb5cedbf8a4becd05_AzeretMono-SemiBold.woff2",
+          "67fd05dd85b2a9f281a89c54_AzeretMono-Regular.woff2",
+          "67fd05dd0bc10b6db7bb06d7_AzeretMono-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600",
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Manrope",
+        "files": [
+          "67fd05f884d8433d52fc6c66_Manrope-Light.woff2",
+          "67fd05f8c4e8544dae9d3e95_Manrope-Medium.woff2",
+          "67fd05f8ec35d11e87780e8b_Manrope-ExtraLight.woff2",
+          "67fd05f80a1cd60d03de976c_Manrope-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "500",
+          "200",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 22,
+        "value": "1rem"
+      },
+      {
+        "count": 7,
+        "value": ".8rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.2rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": "5.4rem"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 24,
+        "value": "400"
+      },
+      {
+        "count": 10,
+        "value": "300"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://www.aether1.ai/"
+}

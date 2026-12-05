@@ -1,0 +1,623 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-color": "#f5f1ee",
+      "--color-black": "#000",
+      "--color-blue": "#2d4fff",
+      "--color-grey-100": "#f5f1ee",
+      "--color-grey-200": "#e8e4e1",
+      "--color-grey-500": "#968b88",
+      "--color-grey-700": "#413a3a",
+      "--color-grey-800": "#241f1f",
+      "--color-grey-900": "#0a0a0a",
+      "--color-orange": "#ff5e2b",
+      "--color-outline": "#ff5e2b",
+      "--color-primary": "#ff5e2b",
+      "--color-red": "#ff362a",
+      "--color-red-error": "#db2020",
+      "--color-red-error-lighter": "#fc4646",
+      "--color-white": "#fff",
+      "--color-yellow": "#ffa41c",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 19,
+        "value": "rgb(255 255 255/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 17,
+        "value": "rgb(0 0 0/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 13,
+        "value": "rgb(255 255 255/var(--tw-bg-opacity,1)"
+      },
+      {
+        "count": 12,
+        "value": "rgb(0 0 0/var(--tw-bg-opacity,1)"
+      },
+      {
+        "count": 12,
+        "value": "rgb(255 94 43/var(--tw-bg-opacity,1)"
+      },
+      {
+        "count": 6,
+        "value": "rgb(255 255 255/var(--tw-border-opacity,1)"
+      },
+      {
+        "count": 5,
+        "value": "#ff5e2b"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 5,
+        "value": "rgb(219 32 32/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 5,
+        "value": "rgb(252 70 70/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#e8e4e1"
+      },
+      {
+        "count": 4,
+        "value": "rgb(255 94 43/var(--tw-border-opacity,1)"
+      },
+      {
+        "count": 3,
+        "value": "rgb(232 228 225/var(--tw-bg-opacity,1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:11:54.697Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "var(--ratio,1)"
+      },
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "440/520"
+      },
+      {
+        "count": 1,
+        "value": "var(--ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 45,
+        "value": "max-width:799px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1279px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1680px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:450px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 30,
+    "grid_rules": 9,
+    "spacing_tokens": {
+      "--column": "calc(10.4444vw - var(--sbw)*.1044)",
+      "--columns": "6",
+      "--grid-margin": "calc(3.5088vw - var(--sbw)*.0614)",
+      "--grid-width": "calc(89.3333vw - var(--sbw)*.8933)",
+      "--gutter": "calc(5.3333vw - var(--sbw)*.0533)",
+      "--rgb-color-black": "0,0,0",
+      "--rgb-color-blue": "45,79,255",
+      "--rgb-color-grey-100": "245,241,238",
+      "--rgb-color-grey-200": "232,228,225",
+      "--rgb-color-grey-500": "150,139,136",
+      "--rgb-color-grey-700": "65,58,58",
+      "--rgb-color-grey-800": "36,31,31",
+      "--rgb-color-grey-900": "10,10,10",
+      "--rgb-color-orange": "255,94,43",
+      "--rgb-color-outline": "255,94,43",
+      "--rgb-color-primary": "255,94,43",
+      "--rgb-color-red": "255,54,42",
+      "--rgb-color-red-error": "219,32,32",
+      "--rgb-color-red-error-lighter": "252,70,70",
+      "--rgb-color-white": "255,255,255",
+      "--rgb-color-yellow": "255,164,28"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in DPwB14MS.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in DPwB14MS.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in DPwB14MS.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in CDxoCnla.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-pan-x:\" in page HTML",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-73f96278\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"datocms-assets.com\" in page HTML",
+      "name": "DatoCMS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 17,
+    "images": 32,
+    "lottie_or_rive": false,
+    "svg_inline": 45,
+    "video": 0
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 38,
+        "value": ".4s"
+      },
+      {
+        "count": 31,
+        "value": ".1s"
+      },
+      {
+        "count": 28,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".5s"
+      },
+      {
+        "count": 11,
+        "value": "1.2s"
+      },
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": ".25s"
+      },
+      {
+        "count": 6,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 89,
+        "value": "cubic-bezier(.32,.94,.6,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.66,0,.34,1)"
+      },
+      {
+        "count": 7,
+        "value": "linear"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.68,.06)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 7,
+      "css_has_selector": 5,
+      "filter": 1,
+      "gradient_text": 2,
+      "mask": 7,
+      "transform_3d": 30,
+      "will_change": 1
+    },
+    "keyframes": [
+      "roundedMaskAnim",
+      "pulse",
+      "pulse-mobile",
+      "pulseDelay",
+      "swiper-preloader-spin",
+      "waveAnimation-0ff8947e",
+      "spinner-rotate",
+      "spinner-dash"
+    ],
+    "reduced_motion_rules": 57,
+    "transitions": 157,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 735 KB of JavaScript read, 99 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "17 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 31446,
+    "css_files": 8,
+    "inline_css_bytes": 100813,
+    "js_bytes": 752814,
+    "js_files": 10,
+    "skipped": [
+      "https://halodental.com/_nuxt/Container.D6R-TD5k.css",
+      "https://halodental.com/_nuxt/Checkbox.D_hMLV_1.css",
+      "https://halodental.com/_nuxt/Submit.BtcY3Aar.css",
+      "https://halodental.com/_nuxt/News.CX8Hjv-d.css",
+      "https://halodental.com/_nuxt/mGZgR8uN.js",
+      "https://halodental.com/_nuxt/BxgDZEBS.js",
+      "https://halodental.com/_nuxt/BXWfPm0-.js",
+      "https://halodental.com/_nuxt/BC8qR5EO.js",
+      "https://halodental.com/_nuxt/DIBqp1Uv.js",
+      "https://halodental.com/_nuxt/B3WmRdVJ.js"
+    ]
+  },
+  "title": "We all shine | Halo Dental Technologies",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "Nuckle"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 46,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Nuckle",
+        "files": [
+          "Nuckle-Thin.Cx63tr_I.woff2",
+          "Nuckle-Thin.D6c53OY9.woff",
+          "Nuckle-Medium.DdSIyu87.woff2",
+          "Nuckle-Medium.CW07dlbz.woff",
+          "Nuckle-Bold.BPJx8F65.woff2",
+          "Nuckle-Bold.DxwHL9yc.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "max(12.8px,1rem)"
+      },
+      {
+        "count": 7,
+        "value": "max(12px,.75rem)"
+      },
+      {
+        "count": 5,
+        "value": "max(19.2px,1.5rem)"
+      },
+      {
+        "count": 4,
+        "value": "max(16px,1.25rem)"
+      },
+      {
+        "count": 4,
+        "value": "max(11.2px,.875rem)"
+      },
+      {
+        "count": 3,
+        "value": "max(25.6px,2rem)"
+      },
+      {
+        "count": 3,
+        "value": "max(22.4px,1.75rem)"
+      },
+      {
+        "count": 2,
+        "value": "max(51.2px,4rem)"
+      },
+      {
+        "count": 2,
+        "value": "max(62.4px,4.875rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(10px,1.11vw - 0px * .0111,18px)"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "11.25rem"
+      },
+      {
+        "count": 1,
+        "value": "max(70.4px,5.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "max(54.4px,4.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "6.25rem"
+      },
+      {
+        "count": 1,
+        "value": "max(38.4px,3rem)"
+      },
+      {
+        "count": 1,
+        "value": "max(30.4px,2.375rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px,1.4vw - 0px * .014,17.9649px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": ".85"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".95"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://halodental.com/"
+}

@@ -1,0 +1,539 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-color": "#fff",
+      "--color-accent": "#e1ff01",
+      "--color-bg-light": "#f2f1ec",
+      "--color-bg-lighter": "#f8f8f5",
+      "--color-black": "#000",
+      "--color-dark": "#202023",
+      "--color-error": "#ff3c21",
+      "--color-gray": "#c2c1bd",
+      "--color-white": "#fff",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "hsla(49,9%,76%,.3)"
+      },
+      {
+        "count": 1,
+        "value": "#202023"
+      },
+      {
+        "count": 1,
+        "value": "#e1ff01"
+      },
+      {
+        "count": 1,
+        "value": "#f2f1ec"
+      },
+      {
+        "count": 1,
+        "value": "#f8f8f5"
+      },
+      {
+        "count": 1,
+        "value": "#ff3c21"
+      },
+      {
+        "count": 1,
+        "value": "#c2c1bd"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.15)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:24:52.681Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 123,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 105,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 103,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 99,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 57,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--border-radius": "1.2rem",
+      "--link-padding": ".4rem",
+      "--padding": "1.6rem",
+      "--size": "111.11111vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.7638c731.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.7638c731.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in entry.7638c731.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index.be430b83.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in index.be430b83.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-d75bb3ed\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 24,
+    "lottie_or_rive": true,
+    "svg_inline": 12,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "transform_3d": 2
+    },
+    "keyframes": [
+      "blink-adeb5c7e",
+      "swiper-preloader-spin",
+      "upDown-80101600"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 805 KB of JavaScript read, 29 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "12 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 35967,
+    "css_files": 8,
+    "inline_css_bytes": 39293,
+    "js_bytes": 824252,
+    "js_files": 10,
+    "skipped": [
+      "https://duck.school/_nuxt/FooterAnimation.dd844fde.css",
+      "https://duck.school/_nuxt/animateScaleX.6f0c326b.css",
+      "https://duck.school/_nuxt/dateFormatter.6ccc2ae3.js",
+      "https://duck.school/_nuxt/CABlock.10f9c28b.js",
+      "https://duck.school/_nuxt/animateSVGPath.ff9c4284.js",
+      "https://duck.school/_nuxt/FooterAnimation.b924b682.js",
+      "https://duck.school/_nuxt/animateScaleX.7522a988.js",
+      "https://duck.school/_nuxt/fetchData.05506151.js",
+      "https://duck.school/_nuxt/animateCircle.4890d7bb.js",
+      "https://duck.school/_nuxt/animateEllipseLabel.8771e778.js"
+    ]
+  },
+  "title": "We're for those who dare to achieve incredible results.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Kudryashev Display W01 Regular"
+      },
+      {
+        "count": 1,
+        "value": "Kudryashev Display W03 Regular"
+      },
+      {
+        "count": 1,
+        "value": "Kudryashev Display W05 Regular"
+      },
+      {
+        "count": 1,
+        "value": "Kudryashev Display W10 Regular"
+      },
+      {
+        "count": 1,
+        "value": "OpenSansRegular"
+      },
+      {
+        "count": 1,
+        "value": "OpenSansSemiBold"
+      },
+      {
+        "count": 1,
+        "value": "OpenSansBold"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 18
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Kudryashev Display W01 Regular",
+        "files": [
+          "29a9212e-a470-46b0-b201-8225fd67f001.ab52179e.woff2",
+          "ae56ea6d-54aa-496c-8511-7c706aa4efaa.ba33a4b1.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Kudryashev Display W03 Regular",
+        "files": [
+          "eeac6355-7022-400f-bce5-d7eb58caf1f2.06660d76.woff2",
+          "46e5a8aa-2895-48a6-9a46-bc9d70a43fe8.94efaf37.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Kudryashev Display W05 Regular",
+        "files": [
+          "43e037e4-5e26-4258-b59c-da69fc46d4e5.e481b4f7.woff2",
+          "a3951c1d-6417-4eb7-9408-ad5b933a3baf.349120ae.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Kudryashev Display W10 Regular",
+        "files": [
+          "c3111eaa-d964-4e0e-90ec-4a2bda8830cf.ef047ed2.woff2",
+          "d1f11c4c-d592-4c6f-a103-373a83225be8.f2e82684.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "OpenSansRegular",
+        "files": [
+          "OpenSans-Regular.e5c155b8.woff2",
+          "OpenSans-Regular.ee0b1fa4.woff",
+          "OpenSans-Regular.8c23cd4f.ttf",
+          "OpenSans-Regular.a975c9cc.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "OpenSansSemiBold",
+        "files": [
+          "OpenSans-SemiBold.e1a08986.woff2",
+          "OpenSans-SemiBold.776d6ff6.woff",
+          "OpenSans-SemiBold.6051acef.ttf",
+          "OpenSans-SemiBold.a1ab75a0.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "OpenSansBold",
+        "files": [
+          "OpenSans-Bold.65a19cb0.woff2",
+          "OpenSans-Bold.cea58143.woff",
+          "OpenSans-Bold.914b98c4.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "6.25vw"
+      },
+      {
+        "count": 5,
+        "value": "8rem"
+      },
+      {
+        "count": 4,
+        "value": "9.5rem"
+      },
+      {
+        "count": 4,
+        "value": "5.6rem"
+      },
+      {
+        "count": 3,
+        "value": "4.8rem"
+      },
+      {
+        "count": 2,
+        "value": "4rem"
+      },
+      {
+        "count": 2,
+        "value": "3.6rem"
+      },
+      {
+        "count": 2,
+        "value": "7.2rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25vw"
+      },
+      {
+        "count": 2,
+        "value": "1.8rem"
+      },
+      {
+        "count": 1,
+        "value": "7.5rem"
+      },
+      {
+        "count": 1,
+        "value": "4.7916666667vw"
+      },
+      {
+        "count": 1,
+        "value": "12rem"
+      },
+      {
+        "count": 1,
+        "value": "8.125vw"
+      },
+      {
+        "count": 1,
+        "value": "10.8rem"
+      },
+      {
+        "count": 1,
+        "value": "9.6rem"
+      },
+      {
+        "count": 1,
+        "value": "8.4rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "11.5rem"
+      },
+      {
+        "count": 1,
+        "value": "7.8125vw"
+      },
+      {
+        "count": 1,
+        "value": "10.4rem"
+      },
+      {
+        "count": 1,
+        "value": "8.8rem"
+      },
+      {
+        "count": 1,
+        "value": "6rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.35"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "1.05"
+      },
+      {
+        "count": 1,
+        "value": ".85"
+      },
+      {
+        "count": 1,
+        "value": "59rem (--height)"
+      },
+      {
+        "count": 1,
+        "value": ".82"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"pnum\" on,\"lnum\" on"
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://duck.school/en"
+}

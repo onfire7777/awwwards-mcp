@@ -1,0 +1,548 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "color"
+      },
+      {
+        "count": 1,
+        "value": "overlay"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-blue-dark": "#232739",
+      "--c-blue-deep": "#57566a",
+      "--c-blue-gray": "#070b20",
+      "--c-border": "#393c4d",
+      "--c-error": "#ce1d20",
+      "--c-gray": "#bdbec4",
+      "--c-gray-light": "#e3e6eb",
+      "--c-tap-highlight": "rgba(0,0,0,.2)",
+      "--c-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "rgba(var(--t-heading-rgb)"
+      },
+      {
+        "count": 14,
+        "value": "rgba(var(--t-primary-rgb)"
+      },
+      {
+        "count": 11,
+        "value": "rgba(var(--t-text-rgb)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(var(--c-blue-dark-rgb)"
+      },
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "rgba(var(--c-white-rgb)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "#070b20"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--t-background-rgb)"
+      },
+      {
+        "count": 2,
+        "value": "#e3e6eb"
+      },
+      {
+        "count": 2,
+        "value": "#ce0000"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#232739"
+      },
+      {
+        "count": 1,
+        "value": "#57566a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:30:35.888Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "unset"
+      },
+      {
+        "count": 3,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "500/270"
+      },
+      {
+        "count": 1,
+        "value": "var(--card-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,1.53) var(--n-md,1.39)"
+      },
+      {
+        "count": 1,
+        "value": "1460/780"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 124,
+        "value": "min-width:668px"
+      },
+      {
+        "count": 94,
+        "value": "max-width:667px"
+      },
+      {
+        "count": 77,
+        "value": "min-width:980px"
+      },
+      {
+        "count": 65,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 37,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 35,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 32,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 32,
+        "value": "max-width:567px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:2400px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 96,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--btn-icon-spacing": "calc(var(--scale-px) * 10)",
+      "--container-h-padding-left": "0px",
+      "--container-h-padding-right": "0px",
+      "--grid-col": "calc((var(--container-content-width) - var(--grid-gutter) * 11) / 12)",
+      "--grid-col-custom": "calc((var(--container-content-width) - var(--spacing-layout) * 2 - var(--grid-gutter) * 11) / 12)",
+      "--range-size": "calc(var(--scale-px) * 20)",
+      "--scrollable-item-gap": "calc(var(--spacing) / 2)",
+      "--scrollable-side-gap": "calc((100vw - var(--scrollable-item-width)) / 2)",
+      "--tooltip-border-radius": "0",
+      "--tooltip-padding": "calc(var(--scale-px) * 10) calc(var(--scale-px) * 15)",
+      "--word-margin": "0.16em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in shared.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 369,
+    "lottie_or_rive": false,
+    "svg_inline": 160,
+    "video": 4
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 76,
+        "value": ".5s"
+      },
+      {
+        "count": 21,
+        "value": "1s"
+      },
+      {
+        "count": 9,
+        "value": "2s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": "1ms"
+      },
+      {
+        "count": 2,
+        "value": "5000s"
+      },
+      {
+        "count": 1,
+        "value": "10ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 100,
+        "value": "cubic-bezier(.7,0,.3,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.55,0,.1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47,.04,.5,-.06)"
+      }
+    ],
+    "effects": {
+      "clip_path": 123,
+      "css_has_selector": 6,
+      "mask": 4,
+      "will_change": 10
+    },
+    "keyframes": [
+      "arrowDown",
+      "loader"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 99,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1018,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "2 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "1018 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 491499,
+    "css_files": 2,
+    "inline_css_bytes": 193,
+    "js_bytes": 594743,
+    "js_files": 3,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Class A Business Center",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "TT Norms Pro"
+      },
+      {
+        "count": 1,
+        "value": "Consolas"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "TT Norms Pro",
+        "files": [
+          "tt-norms-pro-regular.woff2",
+          "tt-norms-pro-regular.woff",
+          "tt-norms-pro-normal.woff2",
+          "tt-norms-pro-normal.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "450"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "calc(1rem * .9)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 1.4)) var(--n-xxxl,var(--xxl,calc(1rem * 1.1)) var(--n-xxl,calc(1rem * .9)))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxxl,calc(1rem * 8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 6.5)) var(--n-xxxl,var(--xxl,calc(1rem * 5)) var(--n-xxl,var(--md,calc(1rem * 4.5)) var(--n-md,calc(1rem * 1.7)))))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 3.5)) var(--n-xxxl,var(--xxl,calc(1rem * 3)) var(--n-xxl,calc(1rem * 1.7)))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxxl,calc(1rem * 8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 6.5)) var(--n-xxxl,var(--xxl,calc(1rem * 5)) var(--n-xxl,var(--md,calc(1rem * 4.5)) var(--n-md,calc(1rem * 2.7)))))"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 1.4)) var(--n-xxxl,calc(1rem * 1.1))"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 2)) var(--n-xxxxl,var(--xxxl,calc(1rem * 1.7)) var(--n-xxxl,var(--xxl,calc(1rem * 1.4)) var(--n-xxl,calc(1rem * 1.1))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.4)) var(--n-xxxl,var(--xxl,calc(1rem * 1.1)) var(--n-xxl,var(--md,calc(1rem * .9)) var(--n-md,calc(1rem * 1.1))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 2.8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 2.4)) var(--n-xxxl,var(--xxl,calc(1rem * 2)) var(--n-xxl,calc(1rem * 1.7))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 2)) var(--n-xxxl,var(--xxl,calc(1rem * 1.8)) var(--n-xxl,calc(1rem * 1.4)))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 24.3)) var(--n-xxxxl,var(--xxxl,calc(1rem * 20)) var(--n-xxxl,var(--xxl,calc(1rem * 14.3)) var(--n-xxl,var(--md,calc(1rem * 11.4)) var(--n-md,calc(1rem * 8.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 12.9)) var(--n-xxxxl,var(--xxxl,calc(1rem * 10)) var(--n-xxxl,var(--xxl,calc(1rem * 8.5)) var(--n-xxl,var(--md,calc(1rem * 7.1)) var(--n-md,calc(1rem * 4)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 12.9)) var(--n-xxxxl,var(--xxxl,calc(1rem * 10)) var(--n-xxxl,var(--xxl,calc(1rem * 8.5)) var(--n-xxl,var(--md,calc(1rem * 7.1)) var(--n-md,calc(1rem * 2.7)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 6.5)) var(--n-xxxl,var(--xxl,calc(1rem * 5)) var(--n-xxl,var(--md,calc(1rem * 4)) var(--n-md,calc(1rem * 1.7)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxl,calc(1rem * 1.6)) var(--n-xxl,calc(1rem * 1.7))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.3)"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxl,calc(1rem * 1.1)) var(--n-xxl,calc(1rem * .9))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "450"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "initial"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 12,
+        "value": ".04em"
+      },
+      {
+        "count": 10,
+        "value": "initial"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "var(--n-xxxxl, var(--n-xxxl, initial))"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"kern\" 1"
+      }
+    ],
+    "uppercase_rules": 25,
+    "variable_font_axes": []
+  },
+  "url": "https://likova.space/"
+}

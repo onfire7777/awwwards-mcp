@@ -1,0 +1,564 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#171717",
+      "--black-transparent": "hsla(0,0%,9%,0)",
+      "--blue": "#001aff",
+      "--blue-transparent": "rgba(0,26,255,0)",
+      "--footer-dark": "#4f4f4f",
+      "--footer-dark-transparent": "rgba(79,79,79,0)",
+      "--footer-light": "#bdbdbd",
+      "--footer-light-transparent": "hsla(0,0%,74%,0)",
+      "--gray-1": "#333",
+      "--gray-1-transparent": "rgba(51,51,51,0)",
+      "--gray-2": "#4f4f4f",
+      "--gray-2-transparent": "rgba(79,79,79,0)",
+      "--gray-3": "#e0e0e0",
+      "--gray-3-transparent": "hsla(0,0%,88%,0)",
+      "--gray-6": "#f2f2f2",
+      "--gray-6-transparent": "hsla(0,0%,95%,0)",
+      "--green": "#9aff4b",
+      "--green-transparent": "rgba(154,255,75,0)",
+      "--red": "#ff3d00",
+      "--red-transparent": "rgba(255,61,0,0)",
+      "--theme-bg-gray-1": "#fffffa",
+      "--theme-bg-gray-1-transparent": "rgba(255,255,250,0)",
+      "--theme-border-primary": "#4f4f4f",
+      "--theme-border-primary-transparent": "rgba(79,79,79,0)",
+      "--theme-faq-gray": "#f2f2f2",
+      "--theme-faq-gray-transparent": "hsla(0,0%,95%,0)",
+      "--theme-footer": "#bdbdbd",
+      "--theme-footer-transparent": "hsla(0,0%,74%,0)",
+      "--theme-hover": "#001aff",
+      "--theme-hover-inverted": "#feff4d",
+      "--theme-hover-inverted-transparent": "rgba(254,255,77,0)",
+      "--theme-hover-transparent": "rgba(0,26,255,0)",
+      "--theme-primary": "#fffffa",
+      "--theme-primary-transparent": "rgba(255,255,250,0)",
+      "--theme-secondary": "#171717",
+      "--theme-secondary-transparent": "hsla(0,0%,9%,0)",
+      "--white": "#fffffa",
+      "--white-transparent": "rgba(255,255,250,0)",
+      "--yellow": "#feff4d",
+      "--yellow-transparent": "rgba(254,255,77,0)"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#fffffa"
+      },
+      {
+        "count": 4,
+        "value": "#4f4f4f"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,96%,.8)"
+      },
+      {
+        "count": 3,
+        "value": "#171717"
+      },
+      {
+        "count": 3,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#feff4d"
+      },
+      {
+        "count": 3,
+        "value": "#001aff"
+      },
+      {
+        "count": 2,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 2,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 2,
+        "value": "#bdbdbd"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,61,0,.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(154,255,75,.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(254,255,77,.6)"
+      },
+      {
+        "count": 1,
+        "value": "#ff3d00"
+      },
+      {
+        "count": 1,
+        "value": "#9aff4b"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,26,255,.8)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:53:21.186Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 108,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 28,
+        "value": "max-width:800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 29,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "1.3888888889vw",
+      "--layout-margin": "6.9444444444vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-d57c3edb89290ecd.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-d57c3edb89290ecd.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-d57c3edb89290ecd.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in _app-d57c3edb89290ecd.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-0f02976f3cb5ab73.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 7,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 27,
+    "video": 7
+  },
+  "motion": {
+    "animations": 10,
+    "durations": [
+      {
+        "count": 28,
+        "value": ".6s"
+      },
+      {
+        "count": 9,
+        "value": "1s"
+      },
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": "1.2s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1.4s"
+      },
+      {
+        "count": 1,
+        "value": "1.6s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 70,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "filter": 2,
+      "mask": 27,
+      "transform_3d": 4,
+      "will_change": 7
+    },
+    "keyframes": [
+      "marquee_marquee__uZGHk",
+      "marquee_marquee-inverted__LWJcL",
+      "button_animate__39z14",
+      "footer_dash__HYqBJ",
+      "nav-mobile_open__BUO1F",
+      "nav-mobile_close__ank_Q",
+      "animated-accordion_open__RKdN2",
+      "animated-accordion_close__8TAdc",
+      "home_open__akGL_",
+      "home_close__tIXzc"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 59,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 733 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 82155,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 750324,
+    "js_files": 10,
+    "skipped": [
+      "https://wyre.studiofreight.dev/_next/static/gEL-SJekyIpmWhlDIeEzV/_buildManifest.js",
+      "https://wyre.studiofreight.dev/_next/static/gEL-SJekyIpmWhlDIeEzV/_ssgManifest.js"
+    ]
+  },
+  "title": "Wyre - Infrastructure for the New Economy",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "FK Grotesk"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "Gustavo"
+      },
+      {
+        "count": 1,
+        "value": "FK Grotesk Mono"
+      },
+      {
+        "count": 1,
+        "value": "Arthemys Display"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 29
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Gustavo",
+        "files": [
+          "Gustavo-Bold.woff2",
+          "Gustavo-Bold.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "FK Grotesk",
+        "files": [
+          "FKGrotesk-Regular.woff2",
+          "FKGrotesk-Regular.woff",
+          "FKGrotesk-Medium.woff2",
+          "FKGrotesk-Medium.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "FK Grotesk Mono",
+        "files": [
+          "FKGroteskMono-Medium.woff2",
+          "FKGroteskMono-Medium.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Arthemys Display",
+        "files": [
+          "ArthemysDisplay-Light.woff2",
+          "ArthemysDisplay-Light.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "14.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "10.7638888889vw"
+      },
+      {
+        "count": 1,
+        "value": "14.1333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "10.2777777778vw"
+      },
+      {
+        "count": 1,
+        "value": "9.6vw"
+      },
+      {
+        "count": 1,
+        "value": "6.5972222222vw"
+      },
+      {
+        "count": 1,
+        "value": "9.0666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "6.3194444444vw"
+      },
+      {
+        "count": 1,
+        "value": "7.7333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "4.0972222222vw"
+      },
+      {
+        "count": 1,
+        "value": "7.2vw"
+      },
+      {
+        "count": 1,
+        "value": "3.8888888889vw"
+      },
+      {
+        "count": 1,
+        "value": "5.8666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "2.7083333333vw"
+      },
+      {
+        "count": 1,
+        "value": "4.8vw"
+      },
+      {
+        "count": 1,
+        "value": "1.7361111111vw"
+      },
+      {
+        "count": 1,
+        "value": "4.2666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "1.3888888889vw"
+      },
+      {
+        "count": 1,
+        "value": "3.7333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "1.1111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "2.9333333333vw"
+      },
+      {
+        "count": 1,
+        "value": ".9027777778vw"
+      },
+      {
+        "count": 1,
+        "value": "2.1333333333vw"
+      },
+      {
+        "count": 1,
+        "value": ".625vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "95%"
+      },
+      {
+        "count": 4,
+        "value": "90%"
+      },
+      {
+        "count": 4,
+        "value": "135%"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "125%"
+      },
+      {
+        "count": 1,
+        "value": "145%"
+      },
+      {
+        "count": 1,
+        "value": "120%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 3,
+        "value": "\"ss01\",\"dlig\""
+      },
+      {
+        "count": 1,
+        "value": "\"liga\",\"clig\""
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://wyre.studiofreight.dev/"
+}

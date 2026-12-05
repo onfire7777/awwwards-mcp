@@ -1,0 +1,677 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-dark-gray": "#232323",
+      "--color-dark-grey": "#232323",
+      "--color-gray": "#757575",
+      "--color-green": "#adff00",
+      "--color-grey": "#757575",
+      "--color-pink": "#ca55f4",
+      "--color-purple": "#9552d8",
+      "--color-white": "#fff",
+      "--landing-blue": "#1202fe",
+      "--landing-grey": "#dcdcdc",
+      "--landing-light": "#ececec",
+      "--landing-lightblue": "#4effe4",
+      "--landing-red": "#e10000",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#00000080"
+      },
+      {
+        "count": 2,
+        "value": "#293043"
+      },
+      {
+        "count": 2,
+        "value": "#000000d9"
+      },
+      {
+        "count": 2,
+        "value": "#757575"
+      },
+      {
+        "count": 2,
+        "value": "#232323"
+      },
+      {
+        "count": 1,
+        "value": "#fff3"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#333"
+      },
+      {
+        "count": 1,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#d7d7d7"
+      },
+      {
+        "count": 1,
+        "value": "#0000008c"
+      },
+      {
+        "count": 1,
+        "value": "#969696"
+      },
+      {
+        "count": 1,
+        "value": "#9552d8"
+      },
+      {
+        "count": 1,
+        "value": "#ca55f4"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:24:36.043Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 14,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "1328/830"
+      },
+      {
+        "count": 1,
+        "value": "990/763"
+      },
+      {
+        "count": 1,
+        "value": "520/290"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 44,
+        "value": "min-width:64em"
+      },
+      {
+        "count": 27,
+        "value": "max-width:47.99em"
+      },
+      {
+        "count": 13,
+        "value": "max-width:63.99em"
+      },
+      {
+        "count": 13,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 7,
+        "value": "max-width:28.115em"
+      },
+      {
+        "count": 6,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 2,
+        "value": "max-width:650px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:899px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:350px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:28.125em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:23.74em"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 99,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--community-unlock-block-size": "16px",
+      "--grid-columns": "12",
+      "--grid-gap": "20px",
+      "--grid-gap-size": "8px",
+      "--line-sprite-columns": "4",
+      "--line-sprite-size": "calc(var(--grid-gap-size) + var(--tile-size) * .5)",
+      "--page-margin": "20px",
+      "--spacing-l": "16px",
+      "--spacing-m": "12px",
+      "--spacing-s": "8px",
+      "--spacing-xl": "24px",
+      "--spacing-xs": "4px",
+      "--spacing-xxl": "40px",
+      "--spacing-xxs": "2px",
+      "--tile-size": "8px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 3c1nqdg_e_ciw.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 3c1nqdg_e_ciw.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in 3qotusnlhpu88.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 3qotusnlhpu88.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"framer-motion\" in 1p754174xjqbh.js",
+      "name": "Motion / Framer Motion"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 16k3st5xk-xxu.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 32,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 21,
+    "video": 4
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".35s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "5s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-in-cubic": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+      "--ease-in-out-cubic": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-in-out-quint": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-in-quad": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-in-quart": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-in-quint": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-out-quint": "cubic-bezier(.23, 1, .32, 1)"
+    },
+    "easings": [
+      {
+        "count": 12,
+        "value": "cubic-bezier(0,0,.3,1)"
+      },
+      {
+        "count": 9,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 2,
+        "value": "steps(5, end)"
+      },
+      {
+        "count": 1,
+        "value": "steps(4,end)"
+      },
+      {
+        "count": 1,
+        "value": "steps(2,end)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 3,
+      "css_has_selector": 4,
+      "css_nesting_or_layers": 2,
+      "filter": 1,
+      "transform_3d": 3
+    },
+    "keyframes": [
+      "GrainOverlay-module-scss-module__UbbdhW__noise",
+      "Dashboard-module-scss-module__7-yivG__slideDown",
+      "Dashboard-module-scss-module__7-yivG__slideUp",
+      "pattern-unlock-module-scss-module__uoI-oq__animate-line",
+      "UnlockScreen-module-scss-module__HN_vBq__dots",
+      "fade-up",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 34,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.denofwolves.com (plain http); inspected https://www.denofwolves.com instead.",
+    "Library detection is likely incomplete: 753 KB of JavaScript read, 15 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "15 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 204805,
+    "css_files": 4,
+    "inline_css_bytes": 0,
+    "js_bytes": 770898,
+    "js_files": 10,
+    "skipped": [
+      "https://www.denofwolves.com/_next/static/chunks/2im7ml-t--g4b.js",
+      "https://www.denofwolves.com/_next/static/chunks/0z2cq6k15ow9-.js",
+      "https://www.denofwolves.com/_next/static/chunks/2-b5uxurm1e85.js",
+      "https://www.denofwolves.com/_next/static/chunks/1afardb0jnl7g.js",
+      "https://www.denofwolves.com/_next/static/chunks/43ua03a4ypgdc.js",
+      "https://www.denofwolves.com/_next/static/chunks/1t1_fs3amc3o4.js",
+      "https://www.denofwolves.com/_next/static/chunks/turbopack-2myvskr5cgrln.js",
+      "https://www.denofwolves.com/_next/static/chunks/0njpz61hpuy9d.js",
+      "https://www.denofwolves.com/_next/static/chunks/3r6uj0j1meddi.js",
+      "https://www.denofwolves.com/_next/static/chunks/1gkg97dufedvp.js"
+    ]
+  },
+  "title": "Den of Wolves (DoW) - The ultimate co-op FPS heist game",
+  "typography": {
+    "families_used": [
+      {
+        "count": 192,
+        "value": "Disket Mono"
+      },
+      {
+        "count": 118,
+        "value": "ABCDiatypeMono-Regular"
+      },
+      {
+        "count": 98,
+        "value": "BlockZone"
+      },
+      {
+        "count": 14,
+        "value": "Saira Condensed"
+      },
+      {
+        "count": 1,
+        "value": "Saira Condensed Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABCDiatypeMono-Regular",
+        "files": [
+          "ABCDiatypeMono-Regular.woff2",
+          "ABCDiatypeMono-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "BlockZone",
+        "files": [
+          "BlockZone.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Disket Mono",
+        "files": [
+          "Disket-Mono-Regular.woff2",
+          "Disket-Mono-Regular.woff",
+          "Disket-Mono-Bold.woff2",
+          "Disket-Mono-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Saira Condensed",
+        "files": [
+          "8b49f98ef15a1105-s.1ok3v4xpwtq0j.woff2",
+          "43bc6440ada1ba80-s.3ygul85obnvxf.woff2",
+          "5a77e7521786998f-s.p.44y80uvo06e0k.woff2",
+          "afe00a8a550fe0fa-s.2f2e_3b34a47b.woff2",
+          "d0f5eca495bd6f0e-s.2ghbzre0fc5v5.woff2",
+          "b94cfb34b9e6a2b8-s.p.3-n57bcvaz8oc.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "family": "Saira Condensed Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 23,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": ".75em"
+      },
+      {
+        "count": 5,
+        "value": "1.125em"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "2.25em"
+      },
+      {
+        "count": 4,
+        "value": "8em"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "1.875em"
+      },
+      {
+        "count": 4,
+        "value": "5em"
+      },
+      {
+        "count": 3,
+        "value": "1.625em"
+      },
+      {
+        "count": 3,
+        "value": "3.25em"
+      },
+      {
+        "count": 3,
+        "value": "1.25em"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "7px"
+      },
+      {
+        "count": 1,
+        "value": "25px"
+      },
+      {
+        "count": 1,
+        "value": "8vw"
+      },
+      {
+        "count": 1,
+        "value": "108px"
+      },
+      {
+        "count": 1,
+        "value": "9.36px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "3.5em"
+      },
+      {
+        "count": 1,
+        "value": "4.25em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 329,
+        "value": "400"
+      },
+      {
+        "count": 103,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "800"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": ".1px"
+      },
+      {
+        "count": 12,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "0%"
+      },
+      {
+        "count": 1,
+        "value": "-.66px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "14px"
+      },
+      {
+        "count": 16,
+        "value": "100%"
+      },
+      {
+        "count": 11,
+        "value": "130%"
+      },
+      {
+        "count": 10,
+        "value": "110%"
+      },
+      {
+        "count": 6,
+        "value": "140%"
+      },
+      {
+        "count": 5,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "90%"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 31,
+    "variable_font_axes": []
+  },
+  "url": "https://www.denofwolves.com/"
+}

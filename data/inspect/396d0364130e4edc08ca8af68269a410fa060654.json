@@ -1,0 +1,602 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "hard-light"
+      },
+      {
+        "count": 1,
+        "value": "soft-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#1e211e",
+      "--border": "#1e211e33",
+      "--box": "#a58f6417",
+      "--box-full-color": "#edddc3",
+      "--primary": "#888151",
+      "--primary-dark": "#7b7447",
+      "--primary-hover": "#a29a65",
+      "--red": "#8c3b28",
+      "--text-light": "#b4b4b4",
+      "--text-medium": "#1e211e",
+      "--white": "#f4e6cd"
+    },
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#fff"
+      },
+      {
+        "count": 13,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#ddd"
+      },
+      {
+        "count": 9,
+        "value": "#8f774b"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#ba9d6a"
+      },
+      {
+        "count": 5,
+        "value": "#d6bd97"
+      },
+      {
+        "count": 4,
+        "value": "#ececec"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#424242"
+      },
+      {
+        "count": 3,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:01:02.359Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "2500/2435"
+      },
+      {
+        "count": 1,
+        "value": "3.8/4"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "1920/2790"
+      },
+      {
+        "count": 1,
+        "value": "2.3"
+      },
+      {
+        "count": 1,
+        "value": "1/1.6"
+      },
+      {
+        "count": 1,
+        "value": "1/1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 157,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--border-radius": "4px",
+      "--spacing--line-height-h1": ".9em",
+      "--spacing--line-height-h2": "1em",
+      "--spacing--margin-desktop": "120px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 37,
+    "lottie_or_rive": false,
+    "svg_inline": 47,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 30,
+        "value": "1s"
+      },
+      {
+        "count": 29,
+        "value": ".3s"
+      },
+      {
+        "count": 23,
+        "value": ".6s"
+      },
+      {
+        "count": 21,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 57,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 19,
+        "value": "cubic-bezier(.25,.74,.22,.99)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.59,.12,.85,.33)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.579,.001,.175,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.86,0,.07,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.215,.61,.368,1.278)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 1,
+      "transform_3d": 13
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 97,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 506 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 121970,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 518124,
+    "js_files": 10,
+    "skipped": [
+      "https://codeblocks.eseassets.ch/keyframer/keyframer-v1.js",
+      "https://esecdn.ch/auto/footer.js"
+    ]
+  },
+  "title": "Naturopathy & Atlasology near Zurich – Leandra Isler",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "PP Neue Montreal"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Roboto Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 63
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Montreal",
+        "files": [
+          "65dbc122006b7022331500ac_PPNeueMontreal-Medium.woff2",
+          "65dbc122121420dd8b6d9951_PPNeueMontreal-Medium.woff",
+          "65dbc122d02fe53225a28fda_PPNeueMontreal-Medium.ttf",
+          "65dbc121e48a1e375cbafed0_PPNeueMontreal-Medium.otf",
+          "65dbc1219b25ef7d68f07201_PPNeueMontreal-Regular.woff2",
+          "65dbc122189e859658647593_PPNeueMontreal-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": "14px"
+      },
+      {
+        "count": 17,
+        "value": "16px"
+      },
+      {
+        "count": 16,
+        "value": "18px"
+      },
+      {
+        "count": 9,
+        "value": "12vw"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "11vw"
+      },
+      {
+        "count": 7,
+        "value": "8vw"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "10vw"
+      },
+      {
+        "count": 6,
+        "value": "30px"
+      },
+      {
+        "count": 4,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "3vw"
+      },
+      {
+        "count": 4,
+        "value": "4vw"
+      },
+      {
+        "count": 4,
+        "value": "6vw"
+      },
+      {
+        "count": 4,
+        "value": "9vw"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "5vw"
+      },
+      {
+        "count": 3,
+        "value": "60px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 27,
+        "value": "400"
+      },
+      {
+        "count": 24,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "-.045em (--spacing--letter-spacing-h1)"
+      },
+      {
+        "count": 7,
+        "value": "-.03em (--spacing--letter-spacing-h2)"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": ".9em (--spacing--line-height-h1)"
+      },
+      {
+        "count": 9,
+        "value": "1em (--spacing--line-height-h2)"
+      },
+      {
+        "count": 8,
+        "value": "1.2"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 8,
+        "value": "1.4em"
+      },
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2em"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://www.leandra-isler.ch/en"
+}

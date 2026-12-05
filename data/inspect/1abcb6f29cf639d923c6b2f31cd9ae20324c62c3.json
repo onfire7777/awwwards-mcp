@@ -1,0 +1,563 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "color-burn"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-light": "#b6cba5",
+      "--bg-pale": "#e8efe4",
+      "--dark-green": "#335c30",
+      "--light-green": "#90b96d",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#00000080"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#335c30"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:47:51.949Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "9/16"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "977/1148"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 78,
+    "grid_rules": 42,
+    "spacing_tokens": {
+      "--grid-column-width": "calc( ((var(--vw, 1vw) * 100) - (2 * var(--grid-margin))) / var(--grid-columns) - (var(--grid-gutter) * (var(--grid-columns) - 1) / var(--grid-columns)) )",
+      "--grid-columns": "12",
+      "--grid-gutter": "1.25em",
+      "--grid-margin": "2.5em",
+      "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+      "--size-container-ideal": "390",
+      "--size-container-max": "479px",
+      "--size-container-min": "320px",
+      "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+      "--size-unit": "16"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 5,
+    "images": 175,
+    "lottie_or_rive": false,
+    "svg_inline": 33,
+    "video": 3
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 59,
+        "value": ".35s"
+      },
+      {
+        "count": 58,
+        "value": ".725s"
+      },
+      {
+        "count": 45,
+        "value": ".1s"
+      },
+      {
+        "count": 39,
+        "value": ".15s"
+      },
+      {
+        "count": 19,
+        "value": ".25s"
+      },
+      {
+        "count": 10,
+        "value": ".75s"
+      },
+      {
+        "count": 8,
+        "value": ".05s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {
+      "--bouncy-ease": "cubic-bezier(.34, 1.42, .64, 1)",
+      "--default-ease": "cubic-bezier(.72, .17, .17, 1)",
+      "--elastic-ease-out": "linear( 0, .5737 7.6%, .8382 11.87%, .9463 14.19%, 1.0292 16.54%, 1.0886 18.97%, 1.1258 21.53%, 1.137 22.97%, 1.1424 24.48%, 1.1423 26.1%, 1.1366 27.86%, 1.1165 31.01%, 1.0507 38.62%, 1.0219 42.57%, .9995 46.99%, .9872 51.63%, .9842 58.77%, 1.0011 81.26%, 1 )",
+      "--smooth-ease": "cubic-bezier(.32, .72, 0, 1)"
+    },
+    "easings": [
+      {
+        "count": 78,
+        "value": "linear( 0, .5737 7.6%, .8382 11.87%, .9463 14.19%, 1.0292 16.54%, 1.0886 18.97%, 1.1258 21.53%, 1.137 22.97%, 1.1424 24.48%, 1.1423 26.1%, 1.1366 27.86%, 1.1165 31.01%, 1.0507 38.62%, 1.0219 42.57%, .9995 46.99%, .9872 51.63%, .9842 58.77%, 1.0011 81.26%, 1 )"
+      },
+      {
+        "count": 43,
+        "value": "cubic-bezier(.72, .17, .17, 1)"
+      },
+      {
+        "count": 29,
+        "value": "cubic-bezier(.32, .72, 0, 1)"
+      },
+      {
+        "count": 28,
+        "value": "ease-out"
+      },
+      {
+        "count": 20,
+        "value": "cubic-bezier(.34, 1.42, .64, 1)"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "steps(7,end)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 2,
+      "css_has_selector": 7,
+      "filter": 3,
+      "transform_3d": 2,
+      "will_change": 3
+    },
+    "keyframes": [
+      "rotation",
+      "spin",
+      "swiper-preloader-spin",
+      "wiggle"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 67,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 112443,
+    "css_files": 2,
+    "inline_css_bytes": 2524,
+    "js_bytes": 187256,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "More Nutrition - Matcha meets Protein",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Founders Grotesk Condensed"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Founders Grotesk Condensed",
+        "files": [
+          "68d3d0db2c756c9c896e272d_founders-grotesk-condensed-medium.woff2",
+          "68d3d0e39bb63e57bbfe4ab1_founders-grotesk-condensed-regular.woff2",
+          "68d3d0e9b73b1390605d01fb_founders-grotesk-condensed-semibold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "6.25em"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "1.875em"
+      },
+      {
+        "count": 4,
+        "value": "1.25em"
+      },
+      {
+        "count": 4,
+        "value": "1.125em"
+      },
+      {
+        "count": 4,
+        "value": "1.375em"
+      },
+      {
+        "count": 3,
+        "value": "2.5em"
+      },
+      {
+        "count": 3,
+        "value": "3.75em"
+      },
+      {
+        "count": 3,
+        "value": "6.875em"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "7em"
+      },
+      {
+        "count": 2,
+        "value": "1.5625em"
+      },
+      {
+        "count": 2,
+        "value": "3.25em"
+      },
+      {
+        "count": 2,
+        "value": "1.625em"
+      },
+      {
+        "count": 2,
+        "value": "5em"
+      },
+      {
+        "count": 2,
+        "value": "3em"
+      },
+      {
+        "count": 2,
+        "value": "3.375em"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(var(--size-container-min), 100vw, var(--size-container-max)) / (1440 / 16))"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 32,
+        "value": "-.03em"
+      },
+      {
+        "count": 7,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "92%"
+      },
+      {
+        "count": 11,
+        "value": "70%"
+      },
+      {
+        "count": 9,
+        "value": "80%"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://more-nutrition.webflow.io/"
+}

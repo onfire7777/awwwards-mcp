@@ -1,0 +1,612 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_c-dark-primary": "#1d1f22",
+      "--_c-dark-primary-darken": "#111214",
+      "--_c-dark-primary-lighten": "#292c30",
+      "--_c-dark-secondary": "#43464e",
+      "--_c-dark-secondary-darken": "#373a40",
+      "--_c-dark-secondary-lighten": "#4f525c",
+      "--_c-gray-accent": "#e0e0e1",
+      "--_c-gray-accent-darken": "#d3d3d4",
+      "--_c-gray-accent-lighten": "#ededee",
+      "--_c-gray-primary": "#72757e",
+      "--_c-gray-primary-darken": "#666971",
+      "--_c-gray-primary-lighten": "#7f828b",
+      "--_c-gray-secondary": "#8d8f9a",
+      "--_c-gray-secondary-darken": "#7f828e",
+      "--_c-gray-secondary-lighten": "#9b9ca6",
+      "--_c-green-primary": "#5ece7b",
+      "--_c-green-primary-darken": "#4ac86b",
+      "--_c-green-primary-lighten": "#72d48b",
+      "--_c-green-secondary": "#9ee2b0",
+      "--_c-green-secondary-darken": "#8adca0",
+      "--_c-green-secondary-lighten": "#b2e8c0",
+      "--_c-light-primary": "#f1f2f3",
+      "--_c-light-primary-darken": "#e3e5e7",
+      "--_c-light-primary-lighten": "#fff",
+      "--_c-light-secondary": "#fff",
+      "--_c-light-secondary-darken": "#f2f2f2",
+      "--_c-light-secondary-lighten": "#fff",
+      "--_c-red-primary": "#d12727",
+      "--_c-red-primary-darken": "#bc2323",
+      "--_c-red-primary-lighten": "#da3838",
+      "--_c-red-secondary": "#fcede8",
+      "--_c-red-secondary-darken": "#f9dbd1",
+      "--_c-red-secondary-lighten": "#fff",
+      "--_c-yellow-primary": "#ecc713",
+      "--_c-yellow-primary-darken": "#d4b311",
+      "--_c-yellow-primary-lighten": "#eecd2b",
+      "--c-black": "#1d1f22",
+      "--c-black-darken": "#111214",
+      "--c-black-lighten": "#292c30",
+      "--c-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 210,
+        "value": "#fff"
+      },
+      {
+        "count": 147,
+        "value": "#000"
+      },
+      {
+        "count": 54,
+        "value": "#fdeb17"
+      },
+      {
+        "count": 9,
+        "value": "#1d1f22"
+      },
+      {
+        "count": 6,
+        "value": "#43464e"
+      },
+      {
+        "count": 6,
+        "value": "#57c5e0"
+      },
+      {
+        "count": 5,
+        "value": "#5ece7b"
+      },
+      {
+        "count": 5,
+        "value": "#9ee2b0"
+      },
+      {
+        "count": 5,
+        "value": "#b2b2b2"
+      },
+      {
+        "count": 4,
+        "value": "#d82128"
+      },
+      {
+        "count": 4,
+        "value": "#fbb216"
+      },
+      {
+        "count": 4,
+        "value": "#fff10e"
+      },
+      {
+        "count": 4,
+        "value": "#add036"
+      },
+      {
+        "count": 4,
+        "value": "#71cff5"
+      },
+      {
+        "count": 4,
+        "value": "#9d76b3"
+      },
+      {
+        "count": 4,
+        "value": "#c8158c"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:09:26.579Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 345,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 52,
+        "value": "max-width:1023px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 67,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--badge-font-size": "1.14583vw",
+      "--badge-padding": ".41667vw .9375vw",
+      "--breadcrumbs-font-size": ".9375vw",
+      "--breadcrumbs-list-item-before-padding": ".625vw",
+      "--button-font-size": "3.2vw",
+      "--button-padding": "1.86667vw 2.4vw",
+      "--h1-font-size": "2.625rem",
+      "--h2-font-size": "2.625rem",
+      "--h3-font-size": "1.625rem",
+      "--h4-font-size": "1.125rem",
+      "--h5-font-size": "0.875rem",
+      "--h6-font-size": "0.625rem",
+      "--spacer-2xl": "5rem",
+      "--spacer-2xs": "0.25rem",
+      "--spacer-3xl": "10rem",
+      "--spacer-base": "1.5rem",
+      "--spacer-lg": "2rem",
+      "--spacer-sm": "1rem",
+      "--spacer-xl": "2.5rem",
+      "--spacer-xs": "0.5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 1.4187a257cc7f5ca1625d.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 1.4187a257cc7f5ca1625d.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"pixi.Application\" in 23.d6cb1836b87e09f55e4a.js",
+      "name": "PixiJS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-3da2c7d9\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 50,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 1
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".3s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".25s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".75s"
+      },
+      {
+        "count": 2,
+        "value": "150ms"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": "2.5s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 15,
+        "value": "ease-out"
+      },
+      {
+        "count": 14,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,1,0,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "transform_3d": 8,
+      "will_change": 5
+    },
+    "keyframes": [
+      "sf-bounce",
+      "sf-pulse",
+      "loading-animation",
+      "appear-disappear-animal",
+      "appear-disappear-dot-1",
+      "appear-disappear-dot-2",
+      "appear-disappear-dot-3",
+      "external-background-rows-show",
+      "external-background-rows-anim",
+      "show-row",
+      "animation",
+      "animation-ltr"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 38,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 294 KB of JavaScript read, 24 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "24 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 173971,
+    "js_bytes": 300976,
+    "js_files": 10,
+    "skipped": [
+      "https://vintageria2021.hce.it/_nuxt/36.1595d04cf8bed092ca92.js",
+      "https://vintageria2021.hce.it/_nuxt/38.91cb1e2ecbe27e1376ec.js",
+      "https://vintageria2021.hce.it/_nuxt/122.3a15e95a8a4cd5b85ce2.js",
+      "https://vintageria2021.hce.it/_nuxt/123.c9c8230f8ef28bd805d0.js",
+      "https://vintageria2021.hce.it/_nuxt/117.f3d978974b86b3f81782.js",
+      "https://vintageria2021.hce.it/_nuxt/118.086332403bb17f2fa6d0.js",
+      "https://vintageria2021.hce.it/_nuxt/170.320a9006417964579ce4.js",
+      "https://vintageria2021.hce.it/_nuxt/171.c3c0658346f35ffbe7a8.js",
+      "https://vintageria2021.hce.it/_nuxt/125.e2da188ff361f8995b7c.js",
+      "https://vintageria2021.hce.it/_nuxt/126.e0726fc3b25752a1370f.js"
+    ]
+  },
+  "title": "Vintageria | Online vintage shop | 💛 Sustainable fashion | An inclusive, fluid & playful online store",
+  "typography": {
+    "families_used": [
+      {
+        "count": 16,
+        "value": "GreycliffCF"
+      },
+      {
+        "count": 5,
+        "value": "VCROSDMono"
+      },
+      {
+        "count": 4,
+        "value": "Aromatron-New"
+      },
+      {
+        "count": 3,
+        "value": "Raleway"
+      },
+      {
+        "count": 2,
+        "value": "Roboto"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 76
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GreycliffCF",
+        "files": [
+          "font.eot"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Aromatron-New",
+        "files": [
+          "font2.eot"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "VCROSDMono",
+        "files": [
+          "VCR_OSD_MONO_1.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Raleway",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "1.04167vw"
+      },
+      {
+        "count": 7,
+        "value": "3.73333vw"
+      },
+      {
+        "count": 6,
+        "value": "3.2vw"
+      },
+      {
+        "count": 5,
+        "value": "1.25vw"
+      },
+      {
+        "count": 5,
+        "value": "4.26667vw"
+      },
+      {
+        "count": 4,
+        "value": "1.14583vw"
+      },
+      {
+        "count": 3,
+        "value": "4vw"
+      },
+      {
+        "count": 3,
+        "value": "5.33333vw"
+      },
+      {
+        "count": 3,
+        "value": "1.5625vw"
+      },
+      {
+        "count": 3,
+        "value": ".9375vw"
+      },
+      {
+        "count": 2,
+        "value": "1.375rem"
+      },
+      {
+        "count": 2,
+        "value": "1.35417vw"
+      },
+      {
+        "count": 2,
+        "value": "13.6vw"
+      },
+      {
+        "count": 2,
+        "value": "4.94792vw"
+      },
+      {
+        "count": 2,
+        "value": "4.8vw"
+      },
+      {
+        "count": 1,
+        "value": "1.375rem (--h1-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "1.375rem (--h2-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--h3-font-size)"
+      },
+      {
+        "count": 1,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem (--h4-font-size)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "0.75rem (--h5-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-size-base)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "var(--h1-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "700 (--h2-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "var(--h3-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": ".04em"
+      },
+      {
+        "count": 3,
+        "value": ".08em"
+      },
+      {
+        "count": 2,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".07em"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      },
+      {
+        "count": 1,
+        "value": ".15em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "6.25333vw"
+      },
+      {
+        "count": 1,
+        "value": "2.86458vw"
+      },
+      {
+        "count": 1,
+        "value": "4.712vw"
+      },
+      {
+        "count": 1,
+        "value": "2.37292vw"
+      },
+      {
+        "count": 1,
+        "value": "9.34933vw"
+      },
+      {
+        "count": 1,
+        "value": "5.3125vw"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 27,
+    "variable_font_axes": []
+  },
+  "url": "https://vintageria2021.hce.it/"
+}

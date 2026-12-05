@@ -1,0 +1,471 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-beige": "#f9eeda",
+      "--color-black": "#030303",
+      "--color-dark": "#1e212a",
+      "--color-light": "#cecece",
+      "--color-orange": "#ff5023",
+      "--color-red": "#c00808",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 65,
+        "value": "#fff"
+      },
+      {
+        "count": 65,
+        "value": "#030303"
+      },
+      {
+        "count": 65,
+        "value": "#cecece"
+      },
+      {
+        "count": 65,
+        "value": "#1e212a"
+      },
+      {
+        "count": 65,
+        "value": "#f9eeda"
+      },
+      {
+        "count": 65,
+        "value": "#c00808"
+      },
+      {
+        "count": 65,
+        "value": "#ff5023"
+      },
+      {
+        "count": 2,
+        "value": "#b2f366"
+      },
+      {
+        "count": 2,
+        "value": "#91c46a"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 2,
+        "value": "#353535"
+      },
+      {
+        "count": 2,
+        "value": "#050706"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#f87ad7"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#00000052"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:34:24.677Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 380,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 250,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 197,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 123,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--radius": "30"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in DyILUBPv.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in DyILUBPv.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in DyILUBPv.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in DyILUBPv.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in DyILUBPv.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-0fcc708d\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 1,
+    "css_background_images": 3,
+    "images": 132,
+    "lottie_or_rive": false,
+    "svg_inline": 31,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "filter": 7,
+      "transform_3d": 4,
+      "will_change": 1
+    },
+    "keyframes": [
+      "sinus-48514ae9"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 51337,
+    "css_files": 1,
+    "inline_css_bytes": 175133,
+    "js_bytes": 972421,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "If An A-Bomb Falls",
+  "typography": {
+    "families_used": [
+      {
+        "count": 65,
+        "value": "SerialAOutput-Regular"
+      },
+      {
+        "count": 65,
+        "value": "NeueMontreal-Regular"
+      },
+      {
+        "count": 65,
+        "value": "NeueMontreal-Medium"
+      },
+      {
+        "count": 65,
+        "value": "NittiTypewriter"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 18
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "SerialAOutput-Regular",
+        "files": [
+          "SerialAOutput-Regular.Cpr2f5Lp.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueMontreal-Regular",
+        "files": [
+          "NeueMontreal-Regular.CW_uIrMX.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueMontreal-Medium",
+        "files": [
+          "NeueMontreal-Medium.GGovUxjE.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NittiTypewriter",
+        "files": [
+          "NittiTypewriter-Normal.DgNmYCtX.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "2.2916666667vw"
+      },
+      {
+        "count": 4,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": ".8333333333vw"
+      },
+      {
+        "count": 3,
+        "value": "72px"
+      },
+      {
+        "count": 2,
+        "value": "3.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "33px"
+      },
+      {
+        "count": 2,
+        "value": ".6944444444vw"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "10.8333333333vw"
+      },
+      {
+        "count": 1,
+        "value": "120px"
+      },
+      {
+        "count": 1,
+        "value": "88px"
+      },
+      {
+        "count": 1,
+        "value": "8.6111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "96px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "7.2222222222vw"
+      },
+      {
+        "count": 1,
+        "value": "6.1111111111vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 198,
+        "value": "400"
+      },
+      {
+        "count": 65,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "88%"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": ".9722222222vw"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "1.1805555556vw"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "132%"
+      },
+      {
+        "count": 1,
+        "value": "104%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://if-an-a-bomb-falls.com/"
+}

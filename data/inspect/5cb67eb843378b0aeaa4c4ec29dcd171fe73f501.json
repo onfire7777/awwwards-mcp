@@ -1,0 +1,558 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-beige": "#ba8f71",
+      "--c-beige-background": "#998170",
+      "--c-gray": "#282828",
+      "--c-light": "#f0eae2",
+      "--c-red": "#b62f2f",
+      "--c-white": "#fff",
+      "--t-background": "#fff",
+      "--t-heading": "#000",
+      "--t-line": "#666",
+      "--t-secondary": "#000",
+      "--t-small": "#666",
+      "--t-text": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "rgba(var(--t-line-rgb)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--c-gray-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "rgba(var(--t-heading-rgb)"
+      },
+      {
+        "count": 2,
+        "value": "#666"
+      },
+      {
+        "count": 2,
+        "value": "#ce0000"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#282828"
+      },
+      {
+        "count": 1,
+        "value": "#ba8f71"
+      },
+      {
+        "count": 1,
+        "value": "#998170"
+      },
+      {
+        "count": 1,
+        "value": "#f0eae2"
+      },
+      {
+        "count": 1,
+        "value": "#b62f2f"
+      },
+      {
+        "count": 1,
+        "value": "rgba(var(--t-secondary-rgb)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:49:23.787Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "unset"
+      },
+      {
+        "count": 2,
+        "value": "var(--plan-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,1) var(--n-md,.8)"
+      },
+      {
+        "count": 1,
+        "value": "360/440"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "320/200"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 41,
+        "value": "min-width:980px"
+      },
+      {
+        "count": 40,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 38,
+        "value": "min-width:668px"
+      },
+      {
+        "count": 34,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 32,
+        "value": "max-width:567px"
+      },
+      {
+        "count": 31,
+        "value": "max-width:667px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:2400px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 80,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--btn-icon-spacing": "calc(var(--scale-px) * 10)",
+      "--container-h-padding-left": "0px",
+      "--container-h-padding-right": "0px",
+      "--cursor-size": "calc(var(--scale-px) * 10)",
+      "--grid-gutter": "0px",
+      "--range-size": "calc(var(--scale-px) * 20)",
+      "--range-size-height": "calc(var(--scale-px) * 16)",
+      "--range-size-width": "calc(var(--scale-px) * 24)",
+      "--scrollable-item-gap": "calc(var(--scale-px) * 10)",
+      "--scrollable-side-gap": "calc((100vw - var(--scrollable-item-width)) / 2)",
+      "--tooltip-border-radius": "0",
+      "--tooltip-padding": "calc(var(--scale-px) * 11)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in landing.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in shared.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in shared.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in shared.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 393,
+    "lottie_or_rive": false,
+    "svg_inline": 81,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 2,
+        "value": "1ms"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "10ms"
+      },
+      {
+        "count": 1,
+        "value": "5000s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(.7,0,.4,1)"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47,.04,.5,-.06)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "steps(11)"
+      }
+    ],
+    "effects": {
+      "clip_path": 83,
+      "css_has_selector": 2,
+      "filter": 1,
+      "mask": 2,
+      "transform_3d": 2,
+      "will_change": 19
+    },
+    "keyframes": [
+      "noise-animation"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 61,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 492,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "492 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 228310,
+    "css_files": 2,
+    "inline_css_bytes": 177,
+    "js_bytes": 1090657,
+    "js_files": 3,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Silver Pinewood Residences — a residential complex near a park",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "TTFors"
+      },
+      {
+        "count": 1,
+        "value": "Consolas"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "TTFors",
+        "files": [
+          "TTFors-Medium.woff2",
+          "TTFors-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 1.2)) var(--n-xxxl,var(--xxl,calc(1rem * 1)) var(--n-xxl,calc(1rem * .8)))"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxxl,calc(1rem * 3.6)) var(--n-xxxl,var(--xxl,calc(1rem * 2.4)) var(--n-xxl,calc(1rem * 1.6)))"
+      },
+      {
+        "count": 2,
+        "value": "var(--md,calc(1rem * 1.4)) var(--n-md,calc(1rem * 1.2))"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.6)) var(--n-xxxl,var(--xxl,calc(1rem * 1.2)) var(--n-xxl,var(--md,calc(1rem * 1)) var(--n-md,calc(1rem * 1.1))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 22)) var(--n-xxxxl,var(--xxxl,calc(1rem * 17)) var(--n-xxxl,var(--xxl,calc(1rem * 12.8)) var(--n-xxl,var(--md,calc(1rem * 9.8)) var(--n-md,calc(1rem * 4.2)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 9.8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 7.6)) var(--n-xxxl,var(--xxl,calc(1rem * 5.7)) var(--n-xxl,var(--md,calc(1rem * 4.4)) var(--n-md,calc(1rem * 3)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 17)) var(--n-xxxxl,var(--xxxl,calc(1rem * 12.8)) var(--n-xxxl,var(--xxl,calc(1rem * 9.8)) var(--n-xxl,var(--md,calc(1rem * 7.6)) var(--n-md,calc(1rem * 3)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 9.8)) var(--n-xxxxl,var(--xxxl,calc(1rem * 7.6)) var(--n-xxxl,var(--xxl,calc(1rem * 5.7)) var(--n-xxl,var(--md,calc(1rem * 4.4)) var(--n-md,calc(1rem * 2.2)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 5.7)) var(--n-xxxxl,var(--xxxl,calc(1rem * 4.4)) var(--n-xxxl,var(--xxl,calc(1rem * 3.6)) var(--n-xxl,var(--md,calc(1rem * 2.8)) var(--n-md,calc(1rem * 1.6)))))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.3)"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxl,calc(1rem * 1.2)) var(--n-xxl,var(--md,calc(1rem * 1)) var(--n-md,calc(1rem * 1.1)))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.2)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "initial"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxxl,calc(1rem * 5.7)) var(--n-xxxxl,var(--xxxl,calc(1rem * 4.4)) var(--n-xxxl,var(--xxl,calc(1rem * 3.6)) var(--n-xxl,var(--md,calc(1rem * 2.8)) var(--n-md,calc(1rem * 2.2)))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.2)) var(--n-xxxl,var(--xxl,calc(1rem * 1)) var(--n-xxl,var(--md,calc(1rem * .8)) var(--n-md,calc(1rem * 1))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,calc(1rem * 1)) var(--n-md,calc(1rem * .56736))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.2)) var(--n-xxxl,calc(1rem * 1))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": ".04em"
+      },
+      {
+        "count": 5,
+        "value": "initial"
+      },
+      {
+        "count": 4,
+        "value": "-.04em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "var(--n-xxxxl, var(--n-xxxl, initial))"
+      },
+      {
+        "count": 1,
+        "value": "-.06em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "var(--n-xxxl, var(--n-xxl, initial))"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"kern\" 1"
+      }
+    ],
+    "uppercase_rules": 20,
+    "variable_font_axes": []
+  },
+  "url": "https://silver-pinewood.com/"
+}

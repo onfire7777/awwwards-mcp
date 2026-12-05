@@ -1,0 +1,663 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--colour--micro-black": "#202020",
+      "--lightning-color": "#8898e7"
+    },
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#000"
+      },
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#222"
+      },
+      {
+        "count": 8,
+        "value": "#f6efe5"
+      },
+      {
+        "count": 7,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#ad1a1a"
+      },
+      {
+        "count": 4,
+        "value": "#383838"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#ff4c24"
+      },
+      {
+        "count": 4,
+        "value": "#efeeec1a"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#00000014"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T02:46:28.433Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "16 / 9"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "3 / 2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 81,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--_responsive-sizes---font-size--body-large": "2rem",
+      "--_responsive-sizes---font-size--body-regular": "1.1rem",
+      "--_responsive-sizes---font-size--display": "7.6vw",
+      "--_responsive-sizes---font-size--h1": "6.8vw",
+      "--_responsive-sizes---font-size--h2": "5.5rem",
+      "--_responsive-sizes---font-size--h3": "5.2vw",
+      "--_responsive-sizes---font-size--h4": "3.8rem",
+      "--_responsive-sizes---font-size--h5": "2.5rem",
+      "--_responsive-sizes---font-size--h6": "1.4rem",
+      "--_responsive-sizes---font-size--subheading": ".9rem",
+      "--_responsive-sizes---spacing--base": "1.5rem",
+      "--_responsive-sizes---spacing--l": "14rem",
+      "--_responsive-sizes---spacing--m": "8rem",
+      "--_responsive-sizes---spacing--radius": ".15rem",
+      "--_responsive-sizes---spacing--s": "3rem",
+      "--_responsive-sizes---spacing--xl": "22rem",
+      "--_responsive-sizes---spacing--xs": ".8rem",
+      "--_typography-styles---letter-spacing": "0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.timeline(\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in page HTML",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in page HTML",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 20,
+    "lottie_or_rive": false,
+    "svg_inline": 37,
+    "video": 5
+  },
+  "motion": {
+    "animations": 38,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".32s"
+      },
+      {
+        "count": 6,
+        "value": "1.2s"
+      },
+      {
+        "count": 4,
+        "value": "0.9s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": ".26s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": "2.25s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-in-expo": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-in-out-circ": "cubic-bezier(.785, .135, .15, .86)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-power1": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-in-out-power2": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-in-out-power3": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-in-out-power4": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-in-power1": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-in-power2": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-in-power3": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-in-power4": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-in-sine": "cubic-bezier(.47, 0, .745, .715)",
+      "--ease-out-circ": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-out-expo": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-out-power1": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-out-power2": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-out-power3": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-out-power4": "cubic-bezier(.23, 1, .32, 1)",
+      "--ease-out-sine": "cubic-bezier(.39, .575, .565, 1)"
+    },
+    "easings": [
+      {
+        "count": 14,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.645, .045, .355, 1)"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77, 0, .175, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 12,
+      "clip_path": 1,
+      "css_has_selector": 1,
+      "gradient_text": 4,
+      "mask": 4,
+      "transform_3d": 1,
+      "will_change": 3
+    },
+    "keyframes": [
+      "console-log",
+      "scale-in",
+      "spin",
+      "color-blink-in",
+      "text-fade-in",
+      "blink",
+      "subline-move-in",
+      "nav-bar-move-in",
+      "button-blink-in",
+      "button-dark-blink-in",
+      "fade-out",
+      "color-fade-out",
+      "blink-in",
+      "moving-stroke",
+      "move-bg",
+      "marquee",
+      "move-divider-bg",
+      "char-move",
+      "number-blink-in",
+      "opacity-blinking"
+    ],
+    "reduced_motion_rules": 37,
+    "transitions": 18,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 125424,
+    "css_files": 2,
+    "inline_css_bytes": 4772,
+    "js_bytes": 165725,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "TitanGate Equity | A New Class of Ownership",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Supply Sans"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Fellix"
+      },
+      {
+        "count": 2,
+        "value": "Fellix Trial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "arial narrow fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fellix",
+        "files": [
+          "68f0f5e5f2f06b2f0ce509cb_Fellix-Regular.woff2",
+          "68f0f5d69f563962a80b6c16_Fellix-Regular.woff",
+          "68f0f5fa5af557d42b56cd1e_Fellix-Medium.woff2",
+          "68f0f5f1ec614bac6572fc56_Fellix-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Supply Sans",
+        "files": [
+          "68e3d9a98f52b3d10d4c44a8_PPSupplySans-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fellix Trial",
+        "files": [
+          "68e3d9bbd6eadbf8cc664074_Fellix-TRIAL-Light.ttf",
+          "68e3d9c86ec16b073240ef31_Fellix-TRIAL-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "family": "arial narrow fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 18,
+        "value": "1.1rem (--_typography-styles---font-size)"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "6vw"
+      },
+      {
+        "count": 3,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": ".6rem"
+      },
+      {
+        "count": 2,
+        "value": ".7rem"
+      },
+      {
+        "count": 2,
+        "value": "14vw"
+      },
+      {
+        "count": 2,
+        "value": "12vw"
+      },
+      {
+        "count": 2,
+        "value": "9vw"
+      },
+      {
+        "count": 2,
+        "value": "1.2rem"
+      },
+      {
+        "count": 2,
+        "value": "8vw"
+      },
+      {
+        "count": 1,
+        "value": "0.6rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "400 (--_typography-styles---font-weight)"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": "0px (--_typography-styles---letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".2rem"
+      },
+      {
+        "count": 3,
+        "value": "-.3vw"
+      },
+      {
+        "count": 2,
+        "value": "-.2vw"
+      },
+      {
+        "count": 1,
+        "value": "0.08rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".6em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": ".08rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 19,
+        "value": "1.4 (--_typography-styles---line-height)"
+      },
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://titangatequity.com/"
+}

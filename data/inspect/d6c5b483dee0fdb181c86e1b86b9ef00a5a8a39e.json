@@ -1,0 +1,499 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--gainsboro": "#d9d9d9",
+      "--vicio-red": "#ff1e0b"
+    },
+    "top_colors": [
+      {
+        "count": 45,
+        "value": "#000"
+      },
+      {
+        "count": 39,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#ededed"
+      },
+      {
+        "count": 6,
+        "value": "#dddddd"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 4,
+        "value": "#cccccc"
+      },
+      {
+        "count": 4,
+        "value": "#222222"
+      },
+      {
+        "count": 3,
+        "value": "#333333"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#ff1e0b"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#222"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:33:34.565Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 166,
+    "grid_rules": 3,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger-3.10.4.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"webflow.js\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 5,
+    "canvas": 0,
+    "css_background_images": 343,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 5
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 8,
+        "value": "0.2s"
+      },
+      {
+        "count": 5,
+        "value": "0.1s"
+      },
+      {
+        "count": 3,
+        "value": "0.4s"
+      },
+      {
+        "count": 2,
+        "value": "100ms"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "0.25s"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": "0.8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "filter": 2,
+      "transform_3d": 23
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 899 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 255471,
+    "css_files": 4,
+    "inline_css_bytes": 1044,
+    "js_bytes": 920757,
+    "js_files": 10,
+    "skipped": [
+      "https://www.ganasdevicio.com/vendor/gsap/InertiaPlugin.min.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "VICIO™ | Hamburguesas en España",
+  "typography": {
+    "families_used": [
+      {
+        "count": 82,
+        "value": "Helvetica Neue Condensed"
+      },
+      {
+        "count": 42,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 13,
+        "value": "Recoleta"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "recoleta"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 167
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Neue Condensed",
+        "files": [
+          "helvetica-neue-condensed-bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Neue",
+        "files": [
+          "helvetica-neue.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "recoleta",
+        "files": [
+          "recoleta-black.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 21,
+        "value": "1.4vh"
+      },
+      {
+        "count": 18,
+        "value": "1.29vh"
+      },
+      {
+        "count": 15,
+        "value": "1.08vh"
+      },
+      {
+        "count": 13,
+        "value": "3.46vw"
+      },
+      {
+        "count": 12,
+        "value": "3.2vw"
+      },
+      {
+        "count": 9,
+        "value": "2.4vw"
+      },
+      {
+        "count": 9,
+        "value": "3vw"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.72vh"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "1.51vh"
+      },
+      {
+        "count": 4,
+        "value": "3.24vh"
+      },
+      {
+        "count": 4,
+        "value": "0.97vh"
+      },
+      {
+        "count": 4,
+        "value": "2.93vw"
+      },
+      {
+        "count": 4,
+        "value": "4.26vw"
+      },
+      {
+        "count": 3,
+        "value": "10.81vh"
+      },
+      {
+        "count": 3,
+        "value": "11.12vw"
+      },
+      {
+        "count": 3,
+        "value": "5.33vw"
+      },
+      {
+        "count": 3,
+        "value": "8vw"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 97,
+        "value": "700"
+      },
+      {
+        "count": 37,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "bold"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0.1em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 35,
+        "value": "1.51vh"
+      },
+      {
+        "count": 16,
+        "value": "3.2vw"
+      },
+      {
+        "count": 10,
+        "value": "3.73vw"
+      },
+      {
+        "count": 10,
+        "value": "4.26vw"
+      },
+      {
+        "count": 8,
+        "value": "1.72vh"
+      },
+      {
+        "count": 6,
+        "value": "1.29vh"
+      },
+      {
+        "count": 6,
+        "value": "3vw"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "1.83vh"
+      },
+      {
+        "count": 4,
+        "value": "1.32vh"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 85,
+    "variable_font_axes": []
+  },
+  "url": "https://www.ganasdevicio.com/"
+}

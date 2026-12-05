@@ -1,0 +1,484 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 29,
+        "value": "#000"
+      },
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#edc4be"
+      },
+      {
+        "count": 8,
+        "value": "#fcf2f9"
+      },
+      {
+        "count": 3,
+        "value": "#edc4be4d"
+      },
+      {
+        "count": 2,
+        "value": "#edc4be66"
+      },
+      {
+        "count": 2,
+        "value": "#ffe1dd"
+      },
+      {
+        "count": 1,
+        "value": "#ffe1dd4d"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 1,
+        "value": "#a90000"
+      },
+      {
+        "count": 1,
+        "value": "#fcf2f9d9"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:06:24.995Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 86,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 64,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 23,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1140px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:350px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 36,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.668c7e.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.668c7e.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.668c7e.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.668c7e.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"splitting.js\" in app.668c7e.js",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 107,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".3s"
+      },
+      {
+        "count": 11,
+        "value": ".6s"
+      },
+      {
+        "count": 10,
+        "value": ".4s"
+      },
+      {
+        "count": 10,
+        "value": "1s"
+      },
+      {
+        "count": 10,
+        "value": ".65s"
+      },
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": "1.2s"
+      },
+      {
+        "count": 4,
+        "value": "1.4s"
+      },
+      {
+        "count": 2,
+        "value": "1.3s"
+      },
+      {
+        "count": 2,
+        "value": ".27s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 61,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.32,0,.67,0)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "custom_cursor": 1,
+      "transform_3d": 2,
+      "will_change": 4
+    },
+    "keyframes": [
+      "backgroundColor"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 56,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 44,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "44 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 158959,
+    "css_files": 2,
+    "inline_css_bytes": 360,
+    "js_bytes": 849053,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Rénovation Architecture d’intérieur et Décoration • Architecture CRAIE CRAIE",
+  "typography": {
+    "families_used": [
+      {
+        "count": 42,
+        "value": "Butler"
+      },
+      {
+        "count": 7,
+        "value": "Montserrat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Montserrat",
+        "files": [
+          "Montserrat-Regular.0f4fbd.woff2",
+          "Montserrat-Light.ff2e27.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Butler",
+        "files": [
+          "Butler-Light.eec258.woff2",
+          "Butler.bc9c4e.woff2",
+          "Butler-UltraLight.226570.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "200"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "120px"
+      },
+      {
+        "count": 5,
+        "value": "100px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 4,
+        "value": "42px"
+      },
+      {
+        "count": 3,
+        "value": "70px"
+      },
+      {
+        "count": 3,
+        "value": "90px"
+      },
+      {
+        "count": 3,
+        "value": "130px"
+      },
+      {
+        "count": 3,
+        "value": "52px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "400px"
+      },
+      {
+        "count": 2,
+        "value": "500px"
+      },
+      {
+        "count": 2,
+        "value": "160px"
+      },
+      {
+        "count": 2,
+        "value": "200px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "175px"
+      },
+      {
+        "count": 2,
+        "value": "150px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "220px"
+      },
+      {
+        "count": 1,
+        "value": "370px"
+      },
+      {
+        "count": 1,
+        "value": "600px"
+      },
+      {
+        "count": 1,
+        "value": "280px"
+      },
+      {
+        "count": 1,
+        "value": "320px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "400"
+      },
+      {
+        "count": 18,
+        "value": "100"
+      },
+      {
+        "count": 16,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "light"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 16,
+        "value": "1px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "130px"
+      },
+      {
+        "count": 3,
+        "value": "52px"
+      },
+      {
+        "count": 2,
+        "value": "260px"
+      },
+      {
+        "count": 2,
+        "value": "70px"
+      },
+      {
+        "count": 2,
+        "value": "160px"
+      },
+      {
+        "count": 2,
+        "value": "200px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "100px"
+      },
+      {
+        "count": 2,
+        "value": "43px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 27,
+    "variable_font_axes": []
+  },
+  "url": "https://craiecraie.com/"
+}

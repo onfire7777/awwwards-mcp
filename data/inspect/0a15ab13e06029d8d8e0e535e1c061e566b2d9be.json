@@ -1,0 +1,339 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-color": "#b9b9b9"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ababab"
+      },
+      {
+        "count": 5,
+        "value": "#727272"
+      },
+      {
+        "count": 3,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 3,
+        "value": "#3fa3ff"
+      },
+      {
+        "count": 3,
+        "value": "#fff500"
+      },
+      {
+        "count": 3,
+        "value": "#bc7aff"
+      },
+      {
+        "count": 2,
+        "value": "#105df1"
+      },
+      {
+        "count": 2,
+        "value": "#22fa3c"
+      },
+      {
+        "count": 1,
+        "value": "rgba($black,0.05)"
+      },
+      {
+        "count": 1,
+        "value": "#222"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "#adff2f"
+      },
+      {
+        "count": 1,
+        "value": "#b9b9b9"
+      },
+      {
+        "count": 1,
+        "value": "#ff4b4b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:45:35.692Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 20,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1290px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1700px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:743px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:410px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 15,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--grid-col-width": "8.3333333333%",
+      "--grid-gutter": "max(5px,calc(4.493px + 0.13vw))",
+      "--grid-inset": "calc(var(--grid-padding) + var(--grid-gutter))",
+      "--grid-max-width": "106.25rem",
+      "--grid-num-cols": "12",
+      "--grid-padding": "max(6px,calc(0.15px + 1.5vw))",
+      "--main-header-padding": "1.5vw",
+      "--self-border-radius-300": "max(8px,calc(6.986px + 0.26vw))",
+      "--self-border-radius-500": "max(1px,calc(-4.095px + 1.05vw))"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in 037f67c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 9c2fa53.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 037f67c.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-48cfb4c2\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 8
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".34s"
+      },
+      {
+        "count": 1,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "custom_cursor": 1,
+      "mask": 1,
+      "will_change": 3
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 8,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 655 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 45991,
+    "js_bytes": 670667,
+    "js_files": 10,
+    "skipped": [
+      "https://www.humanastudio.com/_nuxt/3dae11f.js"
+    ]
+  },
+  "title": "Humana Studio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "suisse-reg"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 5,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "suisse-reg",
+        "files": [
+          "SuisseIntl-Regular.woff2",
+          "SuisseIntl-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "max(37px,calc(32.671px + 1.11vw))"
+      },
+      {
+        "count": 1,
+        "value": "max(26px,calc(24.986px + .26vw))"
+      },
+      {
+        "count": 1,
+        "value": "max(20px,calc(18.986px + .26vw))"
+      },
+      {
+        "count": 1,
+        "value": "max(12px,calc(11.493px + .13vw))"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "max(16px,calc(15.493px + .13vw))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.1em"
+      },
+      {
+        "count": 1,
+        "value": "1.2em"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.humanastudio.com/"
+}

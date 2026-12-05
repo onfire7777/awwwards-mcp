@@ -1,0 +1,662 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--btn-hover-clr-20": "#494948",
+      "--button-background": "#ede9e8",
+      "--button-background-active": "#fff",
+      "--button-background-hover": "#d5d2d1",
+      "--button-color": "#11232f",
+      "--button-color-active": "#010101",
+      "--button-color-hover": "#11232f",
+      "--color": "#fff",
+      "--color-bg": "#ff5432",
+      "--outline-color": "#11232f",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--tw-ring-color": "#3b82f680",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 99,
+        "value": "#1c1c1a"
+      },
+      {
+        "count": 91,
+        "value": "#fff"
+      },
+      {
+        "count": 37,
+        "value": "#11232f"
+      },
+      {
+        "count": 29,
+        "value": "#010101"
+      },
+      {
+        "count": 26,
+        "value": "#ff5432"
+      },
+      {
+        "count": 25,
+        "value": "rgb(255 255 255/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 20,
+        "value": "rgb(0 0 0/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 18,
+        "value": "rgb(88 88 86/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 18,
+        "value": "rgb(255 84 50/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 15,
+        "value": "#0000001a"
+      },
+      {
+        "count": 14,
+        "value": "rgb(28 28 26/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 14,
+        "value": "rgb(234 234 234/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 14,
+        "value": "rgb(98 98 98/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 13,
+        "value": "rgb(219 219 219/var(--tw-border-opacity,1)"
+      },
+      {
+        "count": 12,
+        "value": "rgb(219 219 219/var(--tw-text-opacity,1)"
+      },
+      {
+        "count": 11,
+        "value": "rgb(219 219 219/var(--tw-bg-opacity,1)"
+      }
+    ]
+  },
+  "generator": "Astro v7.4.11",
+  "inspected_at": "2026-12-05T03:04:52.994Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "1.73"
+      },
+      {
+        "count": 1,
+        "value": "1/.614"
+      },
+      {
+        "count": 1,
+        "value": "304/188"
+      },
+      {
+        "count": 1,
+        "value": "352/140"
+      },
+      {
+        "count": 1,
+        "value": "361/242"
+      },
+      {
+        "count": 1,
+        "value": "4/5"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 110,
+    "grid_rules": 17,
+    "spacing_tokens": {
+      "--button-font-size": "12px",
+      "--button-gap": "25px",
+      "--button-padding": "20px 72px",
+      "--button-radius": "2px",
+      "--container-full-margin": "16px",
+      "--container-large-margin": "clamp(1rem, .43rem + 2.86vw, 3rem)",
+      "--container-margin": "clamp(1rem, -.5rem + 7.5vw, 6.25rem)",
+      "--grid-columns": "12",
+      "--grid-gutter": ".25rem",
+      "--grid-margin": "clamp(1rem, -.5rem + 7.5vw, 6.25rem)",
+      "--menu-item-radius": "6px",
+      "--padding-h": "clamp(2.5rem, 2.21rem + 1.43vw, 3.5rem)",
+      "--swiper-navigation-size": "44px",
+      "--treadmill-margin": "calc((1 - (var(--progress,0))) * var(--grid-margin))",
+      "--tw-border-spacing-x": "0",
+      "--tw-border-spacing-y": "0",
+      "--tw-shadow-colored": "0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color)",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in Menu.astro_astro_type_script_index_0_lang.DG4bk6AT.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in SplitLines.astro_astro_type_script_index_0_lang.BL4Jy8g8.js",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-bg-opacity:\" in page HTML",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"ctfassets.net\" in page HTML",
+      "name": "Contentful"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 11,
+    "images": 29,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 2
+  },
+  "motion": {
+    "animations": 23,
+    "durations": [
+      {
+        "count": 48,
+        "value": ".4s"
+      },
+      {
+        "count": 29,
+        "value": ".2s"
+      },
+      {
+        "count": 28,
+        "value": ".3s"
+      },
+      {
+        "count": 25,
+        "value": ".6s"
+      },
+      {
+        "count": 15,
+        "value": "1s"
+      },
+      {
+        "count": 10,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".8s"
+      },
+      {
+        "count": 5,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      }
+    ],
+    "easing_tokens": {
+      "--cinematic-key-hide-ease": "cubic-bezier(.455, .03, .515, .955)",
+      "--cinematic-key-reveal-ease": "cubic-bezier(.23, 1, .32, 1)"
+    },
+    "easings": [
+      {
+        "count": 92,
+        "value": "cubic-bezier(.38, .005, .215, 1)"
+      },
+      {
+        "count": 65,
+        "value": "cubic-bezier(.38,.005,.215,1)"
+      },
+      {
+        "count": 24,
+        "value": "linear"
+      },
+      {
+        "count": 23,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.23, 1, .32, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.455, .03, .515, .955)"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "clip_path": 24,
+      "css_has_selector": 11,
+      "filter": 3,
+      "mask": 7,
+      "transform_3d": 12
+    },
+    "keyframes": [
+      "u-pulse",
+      "u-spin",
+      "swiper-preloader-spin",
+      "rightFadeIn",
+      "sunRise",
+      "showPreloader",
+      "preloaderSpinner",
+      "marquee",
+      "loading",
+      "strapMarquee",
+      "pulse",
+      "spin",
+      "revolver",
+      "zoom-in-zoom-out-1",
+      "zoom-in-zoom-out-2",
+      "slide-in-fwd",
+      "slide-out-bck",
+      "fadeIn"
+    ],
+    "reduced_motion_rules": 8,
+    "transitions": 167,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 152 KB of JavaScript read, 12 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 6,
+    "scroll_snap": 4,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "10 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "6 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 10
+  },
+  "sources": {
+    "css_bytes": 323995,
+    "css_files": 1,
+    "inline_css_bytes": 2886,
+    "js_bytes": 155715,
+    "js_files": 10,
+    "skipped": [
+      "https://www.scoutmotors.com/_astro/Layout.astro_astro_type_script_index_2_lang.B8FkLmbk.js",
+      "https://www.scoutmotors.com/_astro/Layout.astro_astro_type_script_index_3_lang.DI-Hu7A3.js"
+    ]
+  },
+  "title": "Scout Motors",
+  "typography": {
+    "families_used": [
+      {
+        "count": 49,
+        "value": "scout-sans-regular"
+      },
+      {
+        "count": 48,
+        "value": "scout-sans-medium"
+      },
+      {
+        "count": 40,
+        "value": "scout-ibm-plex-mono"
+      },
+      {
+        "count": 20,
+        "value": "scout-sans-wide-medium"
+      },
+      {
+        "count": 5,
+        "value": "scout-sans-semicond-bold"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 53,
+      "viewport_units": 63
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "scout-sans-regular",
+        "files": [
+          "ScoutSansV4-Regular_ttf.CZacwWkl.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "scout-sans-medium",
+        "files": [
+          "ScoutSansV4-Medium_ttf.QRzFl59X.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "scout-sans-semicond-bold",
+        "files": [
+          "ScoutSansSemiCondV4-Bold_ttf.WBP1120t.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "scout-sans-wide-medium",
+        "files": [
+          "ScoutSansWideV4-Medium_ttf.B8CZd3N1.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "scout-ibm-plex-mono",
+        "files": [
+          "IBMPlexMono-Regular.DnOCTJxH.woff2",
+          "IBMPlexMono-Medium.BfFHg8JO.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 32,
+        "value": "16px"
+      },
+      {
+        "count": 27,
+        "value": "14px"
+      },
+      {
+        "count": 26,
+        "value": ".875rem"
+      },
+      {
+        "count": 21,
+        "value": ".75rem"
+      },
+      {
+        "count": 17,
+        "value": ".625rem"
+      },
+      {
+        "count": 15,
+        "value": "1rem"
+      },
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "clamp(1rem,.93rem + .36vw,1.25rem)"
+      },
+      {
+        "count": 7,
+        "value": "11px"
+      },
+      {
+        "count": 7,
+        "value": "10px"
+      },
+      {
+        "count": 7,
+        "value": "1.25rem"
+      },
+      {
+        "count": 6,
+        "value": "clamp(2.5rem,1.93rem + 2.86vw,4.5rem)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.5rem,1.43rem + .36vw,1.75rem)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.25rem,1.18rem + .36vw,1.5rem)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.75rem,1.68rem + .36vw,2rem)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1rem,.95rem + .27vw,1.1875rem)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(2rem,1.71rem + 1.43vw,3rem)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(3.75rem,1.96rem + 8.93vw,10rem)"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.875rem"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 81,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "350"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "650"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 59,
+        "value": "-.02em"
+      },
+      {
+        "count": 18,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "-.3px"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      },
+      {
+        "count": 1,
+        "value": "-.5px"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 82,
+        "value": "1.2"
+      },
+      {
+        "count": 50,
+        "value": "1.25"
+      },
+      {
+        "count": 24,
+        "value": "1.1"
+      },
+      {
+        "count": 13,
+        "value": "1.5rem"
+      },
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": ".75rem"
+      },
+      {
+        "count": 7,
+        "value": "1.25rem"
+      },
+      {
+        "count": 6,
+        "value": "clamp(2.25rem,1.74rem + 2.57vw,4.05rem)"
+      },
+      {
+        "count": 5,
+        "value": ".8"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 44,
+    "variable_font_axes": []
+  },
+  "url": "https://www.scoutmotors.com/"
+}

@@ -1,0 +1,527 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-black": "#1f1f1f",
+      "--c-gray-0": "#e8e8e8",
+      "--c-gray-1": "#f4f4f4",
+      "--c-gray-2": "#ececec",
+      "--c-gray-3": "#e4e4e4",
+      "--c-gray-4": "#dcdcdc",
+      "--c-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "rgba(var(--c-r)"
+      },
+      {
+        "count": 2,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 2,
+        "value": "#e8e8e8"
+      },
+      {
+        "count": 2,
+        "value": "#ececec"
+      },
+      {
+        "count": 2,
+        "value": "#e4e4e4"
+      },
+      {
+        "count": 2,
+        "value": "#dcdcdc"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#f4f4f4"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:22:30.501Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "2/1"
+      },
+      {
+        "count": 1,
+        "value": "1/4"
+      },
+      {
+        "count": 1,
+        "value": "680/40"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1720px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 36,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--g-padding-x": "15px",
+      "--g-padding-y": "15px",
+      "--padding-x": "15px",
+      "--padding-y": "15px",
+      "--s-padding-x": "15px",
+      "--s-padding-y": "30px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.64561077.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.64561077.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in entry.64561077.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in entry.64561077.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in entry.64561077.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-ring-inset:\" in error-404.b733c66e.js",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in entry.64561077.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 7,
+        "value": "1.4s"
+      },
+      {
+        "count": 6,
+        "value": "0.8s"
+      },
+      {
+        "count": 5,
+        "value": "0.3s"
+      },
+      {
+        "count": 5,
+        "value": "1.6s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": "1.2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": "0.4s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "10s"
+      }
+    ],
+    "easing_tokens": {
+      "--e-expo-in": "cubic-bezier(0.66,0,0.86,0)",
+      "--e-expo-in-out": "cubic-bezier(0.9,0,0.1,1)",
+      "--e-expo-out": "cubic-bezier(0.14,1,0.34,1)",
+      "--e-power2-in": "cubic-bezier(0.4,0,0.68,0.06)",
+      "--e-power2-in-out": "cubic-bezier(0.66,0,0.34,1)",
+      "--e-power2-out": "cubic-bezier(0.32,0.94,0.6,1)",
+      "--e-power3-in": "cubic-bezier(0.52,0,0.74,0)",
+      "--e-power3-in-out": "cubic-bezier(0.76,0,0.24,1)",
+      "--e-power3-out": "cubic-bezier(0.26,1,0.48,1)",
+      "--e-power4-in": "cubic-bezier(0.64,0,0.78,0)",
+      "--e-power4-in-out": "cubic-bezier(0.84,0,0.16,1)",
+      "--e-power4-out": "cubic-bezier(0.22,1,0.36,1)"
+    },
+    "easings": [
+      {
+        "count": 9,
+        "value": "cubic-bezier(0.66,0,0.34,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(0.32,0.94,0.6,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.76,0,0.24,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.14,1,0.34,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.22,1,0.36,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "text_stroke": 3,
+      "will_change": 18
+    },
+    "keyframes": [
+      "marquee",
+      "single_marquee",
+      "wave"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 32,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 50505,
+    "js_bytes": 1024315,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Yuen Ye v.3 - Run free in the wilderness",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "DM_Mono"
+      },
+      {
+        "count": 2,
+        "value": "GayaItalic"
+      },
+      {
+        "count": 2,
+        "value": "SerialA"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 10,
+      "viewport_units": 16
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GayaItalic",
+        "files": [
+          "GayaItalic-Web.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM_Mono",
+        "files": [
+          "DMMono-Regular.woff2",
+          "DMMono-Italic.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SerialA",
+        "files": [
+          "SerialA-Input.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "max(.937vw,13px)"
+      },
+      {
+        "count": 2,
+        "value": "32.000000004px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "18.75vw"
+      },
+      {
+        "count": 1,
+        "value": "15.625vw"
+      },
+      {
+        "count": 1,
+        "value": "max(8.854vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "max(7.291vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.875vw,22px)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.25vw,18px)"
+      },
+      {
+        "count": 1,
+        "value": "max(1.041vw,13px)"
+      },
+      {
+        "count": 1,
+        "value": "max(.729vw,13px)"
+      },
+      {
+        "count": 1,
+        "value": "3.333vh"
+      },
+      {
+        "count": 1,
+        "value": "21.333333336px"
+      },
+      {
+        "count": 1,
+        "value": "17.77777778px"
+      },
+      {
+        "count": 1,
+        "value": "16.000000002px"
+      },
+      {
+        "count": 1,
+        "value": "12.444444446px"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "min(8.854vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "min(7.291vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "31.25vw"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".075em"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": ".0125em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".8"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": ".95"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://yuenye.com/"
+}

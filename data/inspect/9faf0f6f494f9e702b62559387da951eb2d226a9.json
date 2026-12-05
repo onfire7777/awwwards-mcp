@@ -1,0 +1,382 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--system-background-color": "#ffffff",
+      "--system-color": "#222222",
+      "--system-white": "#eeeeee"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#000000b3"
+      },
+      {
+        "count": 2,
+        "value": "#555"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#1d1d1d"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "#696969"
+      },
+      {
+        "count": 1,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 1,
+        "value": "#222222"
+      },
+      {
+        "count": 1,
+        "value": "#eeeeee"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      }
+    ]
+  },
+  "generator": "Astro v5.13.3",
+  "inspected_at": "2026-12-05T02:55:45.524Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 27,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 16,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:450px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1366px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1300px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1250px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1170px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 19,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--app-grid-col": "12",
+      "--app-grid-col-gap": "10px",
+      "--app-grid-padding": "20px",
+      "--app-grid-row": "4",
+      "--app-grid-row-gap": "10px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.scrollTo(\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in Layout.astro_astro_type_script_index_0_lang.Ct7m71T1.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 57,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 4,
+      "filter": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 9,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 18980,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 754923,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Faint Film",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "PP Neue Montreal Medium"
+      },
+      {
+        "count": 1,
+        "value": "PP Neue Montreal Book"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "PP Neue Montreal Medium",
+        "files": [
+          "ppneuemontreal-medium.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "PP Neue Montreal Book",
+        "files": [
+          "ppneuemontreal-book.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": ".7320644217vw"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "2.6666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "var(--sm)"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.faint-film.com/"
+}

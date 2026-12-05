@@ -1,0 +1,751 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#111111",
+      "--color-collab-blue": "#1d3176",
+      "--color-collab-grey": "#dadada",
+      "--color-collab-red": "#e30613",
+      "--color-cream": "#ededed",
+      "--color-custom-travel-guide-background": "#f6f2f0",
+      "--color-custom-travel-guide-background-secondary": "#dcd5cd",
+      "--color-custom-travel-guide-text": "#d3cdc5",
+      "--color-light-grey": "#acacac",
+      "--color-map-background": "#e4f9ff",
+      "--color-map-region-default": "#ffffff",
+      "--color-map-region-disable": "#f3f3f3",
+      "--color-map-region-hover": "#4c565a",
+      "--color-map-region-hover-stroke": "#393939",
+      "--color-map-region-stroke": "#c6dbe3",
+      "--color-pure-black": "#000",
+      "--color-pure-white": "#fff",
+      "--color-red-netflix": "#e50914"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.19)"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 2,
+        "value": "#dfdfdf"
+      },
+      {
+        "count": 1,
+        "value": "#ededed"
+      },
+      {
+        "count": 1,
+        "value": "#111111"
+      },
+      {
+        "count": 1,
+        "value": "#e50914"
+      },
+      {
+        "count": 1,
+        "value": "#acacac"
+      },
+      {
+        "count": 1,
+        "value": "#1d3176"
+      },
+      {
+        "count": 1,
+        "value": "#dadada"
+      },
+      {
+        "count": 1,
+        "value": "#e30613"
+      },
+      {
+        "count": 1,
+        "value": "#e4f9ff"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f3f3f3"
+      },
+      {
+        "count": 1,
+        "value": "#c6dbe3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:22:37.237Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "var(--webgl-card-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "3 / 4"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 260,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 95,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--font-size": ".07142857vw",
+      "--grid-column-1": "8rem",
+      "--grid-column-10": "calc(var(--grid-column-1) * 10)",
+      "--grid-column-11": "calc(var(--grid-column-1) * 11)",
+      "--grid-column-12": "calc(var(--grid-column-1) * 12)",
+      "--grid-column-13": "calc(var(--grid-column-1) * 13)",
+      "--grid-column-14": "calc(var(--grid-column-1) * 14)",
+      "--grid-column-15": "calc(var(--grid-column-1) * 15)",
+      "--grid-column-16": "calc(var(--grid-column-1) * 16)",
+      "--grid-column-17": "calc(var(--grid-column-1) * 17)",
+      "--grid-column-18": "calc(var(--grid-column-1) * 18)",
+      "--grid-column-2": "calc(var(--grid-column-1) * 2)",
+      "--grid-column-3": "calc(var(--grid-column-1) * 3)",
+      "--grid-column-4": "calc(var(--grid-column-1) * 4)",
+      "--grid-column-5": "calc(var(--grid-column-1) * 5)",
+      "--grid-column-6": "calc(var(--grid-column-1) * 6)",
+      "--grid-column-7": "calc(var(--grid-column-1) * 7)",
+      "--grid-column-8": "calc(var(--grid-column-1) * 8)",
+      "--grid-column-9": "calc(var(--grid-column-1) * 9)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index-legacy-e7240947.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index-legacy-e7240947.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in index-legacy-e7240947.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index-legacy-e7240947.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.js\" in index-legacy-e7240947.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in index-legacy-e7240947.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 8,
+    "video": 1
+  },
+  "motion": {
+    "animations": 10,
+    "durations": [
+      {
+        "count": 33,
+        "value": ".1s"
+      },
+      {
+        "count": 16,
+        "value": ".25s"
+      },
+      {
+        "count": 15,
+        "value": ".4s"
+      },
+      {
+        "count": 10,
+        "value": "1s"
+      },
+      {
+        "count": 9,
+        "value": ".75s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-circ-in": "cubic-bezier(.6, .04, .98, .335)",
+      "--ease-circ-in-out": "cubic-bezier(.785, .135, .15, .86)",
+      "--ease-circ-out": "cubic-bezier(.075, .82, .165, 1)",
+      "--ease-expo-in": "cubic-bezier(.95, .05, .795, .035)",
+      "--ease-expo-in-out": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-expo-out": "cubic-bezier(.19, 1, .22, 1)",
+      "--ease-power1-in": "cubic-bezier(.55, .085, .68, .53)",
+      "--ease-power1-in-out": "cubic-bezier(.455, .03, .515, .955)",
+      "--ease-power1-out": "cubic-bezier(.25, .46, .45, .94)",
+      "--ease-power2-in": "cubic-bezier(.55, .055, .675, .19)",
+      "--ease-power2-in-out": "cubic-bezier(.645, .045, .355, 1)",
+      "--ease-power2-out": "cubic-bezier(.215, .61, .355, 1)",
+      "--ease-power3-in": "cubic-bezier(.895, .03, .685, .22)",
+      "--ease-power3-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-power3-out": "cubic-bezier(.165, .84, .44, 1)",
+      "--ease-power4-in": "cubic-bezier(.755, .05, .855, .06)",
+      "--ease-power4-in-out": "cubic-bezier(.86, 0, .07, 1)",
+      "--ease-power4-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--ease-sine-in": "cubic-bezier(.47, 0, .745, .715)",
+      "--ease-sine-out": "cubic-bezier(.39, .575, .565, 1)"
+    },
+    "easings": [
+      {
+        "count": 47,
+        "value": "cubic-bezier(.25, .46, .45, .94)"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.165, .84, .44, 1)"
+      },
+      {
+        "count": 8,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.55, .085, .68, .53)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.77, 0, .175, 1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.645, .045, .355, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23, 1, .32, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.39, .575, .565, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 3,
+      "will_change": 1
+    },
+    "keyframes": [
+      "ShareButton-module__share-out__nClju",
+      "ShareButton-module__share-in__kU8OZ",
+      "ScrollIndicator-module__scroller__e0JaL",
+      "DownloadButton-module__arrow__nmHYF",
+      "GuideGeneratorStep3Page-module__rotateAnimation__fbFgP",
+      "PopinIframe-module__pulse__2eoox"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 61,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 141014,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 2856007,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Voyage en France - Netflix",
+  "typography": {
+    "families_used": [
+      {
+        "count": 27,
+        "value": "garamond-black-cond-ita"
+      },
+      {
+        "count": 25,
+        "value": "netflix-cond-bold"
+      },
+      {
+        "count": 10,
+        "value": "garamond-light"
+      },
+      {
+        "count": 7,
+        "value": "netflix-cond-bold-ita"
+      },
+      {
+        "count": 6,
+        "value": "garamond-black"
+      },
+      {
+        "count": 6,
+        "value": "netflix-regular"
+      },
+      {
+        "count": 4,
+        "value": "garamond-black-cond"
+      },
+      {
+        "count": 3,
+        "value": "garamond-bold"
+      },
+      {
+        "count": 3,
+        "value": "garamond-light-cond"
+      },
+      {
+        "count": 3,
+        "value": "netflix-cond-med"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "roboto-regular",
+        "files": [
+          "roboto-regular-8cef0863.woff2",
+          "roboto-regular-18ab5ae4.woff",
+          "roboto-regular-b122d9b1.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-black-cond-ita",
+        "files": [
+          "garamond-black-cond-ita-e09f8db1.woff2",
+          "garamond-black-cond-ita-1db101a5.woff",
+          "garamond-black-cond-ita-4803d181.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-black-cond",
+        "files": [
+          "garamond-black-cond-d7c864c1.woff2",
+          "garamond-black-cond-d99b54a0.woff",
+          "garamond-black-cond-12d6ba93.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-black",
+        "files": [
+          "garamond-black-2fdcf055.woff2",
+          "garamond-black-b15482ad.woff",
+          "garamond-black-67d496ec.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-bold-italic",
+        "files": [
+          "garamond-bold-italic-b072f63e.woff2",
+          "garamond-bold-italic-8e549bda.woff",
+          "garamond-bold-italic-8aea6d66.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-bold",
+        "files": [
+          "garamond-bold-02a82896.woff2",
+          "garamond-bold-62654f8d.woff",
+          "garamond-bold-cdd05161.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-light-cond",
+        "files": [
+          "garamond-light-cond-827b5b60.woff2",
+          "garamond-light-cond-4de510fe.woff",
+          "garamond-light-cond-7d3784f6.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "garamond-light",
+        "files": [
+          "garamond-light-71eb0427.woff2",
+          "garamond-light-51fd757f.woff",
+          "garamond-light-3b69734f.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-black-ita",
+        "files": [
+          "netflix-black-ita-be463644.woff2",
+          "netflix-black-ita-563a10a5.woff",
+          "netflix-black-ita-b902d509.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-bold",
+        "files": [
+          "netflix-bold-7f403b40.woff2",
+          "netflix-bold-9114675e.woff",
+          "netflix-bold-fa5abace.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-cond-bold-ita",
+        "files": [
+          "netflix-cond-bold-ita-6bbb94df.woff2",
+          "netflix-cond-bold-ita-6899a95f.woff",
+          "netflix-cond-bold-ita-0d4414f5.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-cond-bold",
+        "files": [
+          "netflix-cond-bold-bf498ea3.woff2",
+          "netflix-cond-bold-b3937ffa.woff",
+          "netflix-cond-bold-fff29157.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-cond-med",
+        "files": [
+          "netflix-cond-med-1138d5b2.woff2",
+          "netflix-cond-med-b7c49227.woff",
+          "netflix-cond-med-c2dab22d.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "netflix-regular",
+        "files": [
+          "netflix-regular-2e180013.woff2",
+          "netflix-regular-dea1ddc8.woff",
+          "netflix-regular-4df04fe4.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "15rem"
+      },
+      {
+        "count": 13,
+        "value": "20rem"
+      },
+      {
+        "count": 12,
+        "value": "12rem"
+      },
+      {
+        "count": 7,
+        "value": "1em"
+      },
+      {
+        "count": 7,
+        "value": "30rem"
+      },
+      {
+        "count": 6,
+        "value": "16rem"
+      },
+      {
+        "count": 6,
+        "value": "100rem"
+      },
+      {
+        "count": 5,
+        "value": "22rem"
+      },
+      {
+        "count": 5,
+        "value": "60rem"
+      },
+      {
+        "count": 4,
+        "value": "40rem"
+      },
+      {
+        "count": 4,
+        "value": "10rem"
+      },
+      {
+        "count": 4,
+        "value": "33rem"
+      },
+      {
+        "count": 3,
+        "value": "80rem"
+      },
+      {
+        "count": 3,
+        "value": "25rem"
+      },
+      {
+        "count": 3,
+        "value": "18rem"
+      },
+      {
+        "count": 3,
+        "value": "11.2rem"
+      },
+      {
+        "count": 3,
+        "value": "50rem"
+      },
+      {
+        "count": 3,
+        "value": "14rem"
+      },
+      {
+        "count": 3,
+        "value": "36rem"
+      },
+      {
+        "count": 3,
+        "value": "38rem"
+      },
+      {
+        "count": 2,
+        "value": "32rem"
+      },
+      {
+        "count": 2,
+        "value": "65rem"
+      },
+      {
+        "count": 2,
+        "value": "110rem"
+      },
+      {
+        "count": 2,
+        "value": "42.25rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 17,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 19,
+        "value": "20rem"
+      },
+      {
+        "count": 11,
+        "value": "15rem"
+      },
+      {
+        "count": 7,
+        "value": "90rem"
+      },
+      {
+        "count": 5,
+        "value": "25rem"
+      },
+      {
+        "count": 5,
+        "value": "14rem"
+      },
+      {
+        "count": 5,
+        "value": "60rem"
+      },
+      {
+        "count": 4,
+        "value": "50rem"
+      },
+      {
+        "count": 3,
+        "value": ".8"
+      },
+      {
+        "count": 3,
+        "value": "70rem"
+      },
+      {
+        "count": 3,
+        "value": "35rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 46,
+    "variable_font_axes": []
+  },
+  "url": "https://netflix-en-france.fr/"
+}

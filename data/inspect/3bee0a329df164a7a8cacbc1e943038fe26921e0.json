@@ -1,0 +1,498 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--f-arrow-bg": "rgba(54, 54, 54, .65)",
+      "--f-arrow-color": "#ddd",
+      "--f-arrow-hover-color": "#fff",
+      "--f-button-bg": "rgba(255, 255, 255, .85)",
+      "--f-button-color": "#333",
+      "--f-button-hover-color": "#000",
+      "--f-button-outline-color": "rgba(0, 0, 0, .85)",
+      "--f-caption-color": "#333",
+      "--f-close-button-color": "#fff",
+      "--f-close-button-hover-color": "#fff",
+      "--f-error-bg": "#fff",
+      "--f-error-color": "#555",
+      "--f-html-bg": "#fff",
+      "--f-html-color": "#222",
+      "--f-progressbar-color": "rgba(111, 111, 116)",
+      "--f-scrollbar-thumb-bg": "#ddd",
+      "--f-scrollbar-track-bg": "#444",
+      "--f-spinner-color-1": "rgba(0, 0, 0, .2)",
+      "--f-spinner-color-2": "rgba(0, 0, 0, .8)",
+      "--f-toolbar-color": "#ddd",
+      "--f-video-bg": "#fff",
+      "--fancybox-backdrop-bg": "rgba(255, 255, 255, .97)",
+      "--fancybox-color": "#222"
+    },
+    "top_colors": [
+      {
+        "count": 18,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff"
+      },
+      {
+        "count": 5,
+        "value": "#f2572c"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, .1)"
+      },
+      {
+        "count": 2,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "#444"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, .2)"
+      },
+      {
+        "count": 2,
+        "value": "#555"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, .85)"
+      },
+      {
+        "count": 2,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#374151"
+      },
+      {
+        "count": 1,
+        "value": "#f8f8f8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T04:04:23.761Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--f-video-aspect-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 62,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 42,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 27,
+        "value": "min-width:1300px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1500px"
+      },
+      {
+        "count": 21,
+        "value": "min-width:375px"
+      },
+      {
+        "count": 21,
+        "value": "min-width:550px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 26,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--f-arrow-border-radius": "50%",
+      "--f-button-border-radius": "0",
+      "--f-caption-margin": "0",
+      "--f-caption-padding": "16px 8px",
+      "--f-carousel-gap": "17px",
+      "--f-carousel-slide-padding": "0",
+      "--f-close-border-radius": "4px",
+      "--f-counter-gap": "4px",
+      "--f-counter-margin": "0",
+      "--f-counter-padding": "0px 10px",
+      "--f-spinner-border-radius": "50%",
+      "--f-thumb-border-radius": "4px",
+      "--f-thumb-extra-gap": "16px",
+      "--f-thumbs-gap": "8px",
+      "--f-thumbs-margin": "0px",
+      "--f-thumbs-padding-x": "0",
+      "--f-thumbs-padding-y": "0",
+      "--f-thumbs-viewport-padding-x": "0px",
+      "--f-thumbs-viewport-padding-y": "0px",
+      "--f-toolbar-font-size": "16px",
+      "--f-toolbar-gap": "0",
+      "--f-toolbar-margin": "0",
+      "--f-toolbar-padding": "8px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in Layout.astro_astro_type_script_index_0_lang.G_dNmseb.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_0_lang.G_dNmseb.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Layout.astro_astro_type_script_index_0_lang.G_dNmseb.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in Swup.DHq3IxW6.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"datocms-assets.com\" in page HTML",
+      "name": "DatoCMS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 54,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 24,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".25s"
+      },
+      {
+        "count": 20,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".45s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 13,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(1,0,0,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 3,
+      "filter": 1,
+      "transform_3d": 7,
+      "will_change": 26
+    },
+    "keyframes": [
+      "f-spinner",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrevX",
+      "f-slideInNextX",
+      "f-slideOutNextX",
+      "f-slideOutPrevX",
+      "f-slideInPrevY",
+      "f-slideInNextY",
+      "f-slideOutNextY",
+      "f-slideOutPrevY",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-progressbar",
+      "fadeout",
+      "swipeup"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 34,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 76338,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1102735,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Photographer, director and creative director — Julia Johnson",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Helvetica"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Helvetica",
+        "files": [
+          "7ce0a2f5-eb00-46aa-919c-5b3f3667646c.woff2",
+          "cad22c74-45b4-4c49-9e6a-0cd3768a7bc7.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 21,
+        "value": "18px"
+      },
+      {
+        "count": 21,
+        "value": "1.8rem"
+      },
+      {
+        "count": 5,
+        "value": "58px"
+      },
+      {
+        "count": 5,
+        "value": "5.8rem"
+      },
+      {
+        "count": 4,
+        "value": "28px"
+      },
+      {
+        "count": 4,
+        "value": "2.8rem"
+      },
+      {
+        "count": 4,
+        "value": "50px"
+      },
+      {
+        "count": 4,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "16px (--f-toolbar-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      },
+      {
+        "count": 1,
+        "value": "4.8rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "500 (--f-toolbar-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.02em"
+      },
+      {
+        "count": 5,
+        "value": "-.04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "30px"
+      },
+      {
+        "count": 4,
+        "value": "50px"
+      },
+      {
+        "count": 4,
+        "value": "58px"
+      },
+      {
+        "count": 2,
+        "value": "35px"
+      },
+      {
+        "count": 2,
+        "value": "68px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "1.375 (--f-caption-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "40px (--f-toolbar-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "40px (--f-counter-line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.juliajohnson.com/"
+}

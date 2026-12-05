@@ -1,0 +1,509 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 36,
+        "value": "#fff"
+      },
+      {
+        "count": 32,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ffc400"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255,255,255,.205)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.15)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.25)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#090909"
+      },
+      {
+        "count": 1,
+        "value": "#707070"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.4)"
+      },
+      {
+        "count": 1,
+        "value": "#cec7c7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:55:56.547Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 127,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 27,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 41,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in CSS",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in main.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in main.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 6,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "14s"
+      },
+      {
+        "count": 1,
+        "value": "300ms"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "filter": 5,
+      "mask": 1,
+      "transform_3d": 8,
+      "will_change": 14
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "marquee",
+      "marquee2"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 21,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 57483,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1021341,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Silvia Sguotti",
+  "typography": {
+    "families_used": [
+      {
+        "count": 37,
+        "value": "Lausanne-regular"
+      },
+      {
+        "count": 10,
+        "value": "Sometimes-regular"
+      },
+      {
+        "count": 5,
+        "value": "Slack-light"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Slack-Light"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lausanne-regular",
+        "files": [
+          "04bd1f366a6e2aaeb3706c5cb7a5d92a.woff2",
+          "5bee5efbc8a12040499e3388a63d3bab.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Slack-Light",
+        "files": [
+          "5e8296c719055ef2803a5daa8df27ff4.woff2",
+          "ae957a247cee494d3d3cd26f58fe04d7.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sometimes-regular",
+        "files": [
+          "111eefa65e88933c9d27c8df92b1a7bc.woff2",
+          "156d907e60705d9201ef68ff144b92e9.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.6rem"
+      },
+      {
+        "count": 9,
+        "value": "3.2rem"
+      },
+      {
+        "count": 9,
+        "value": "4rem"
+      },
+      {
+        "count": 9,
+        "value": "6rem"
+      },
+      {
+        "count": 8,
+        "value": "2rem"
+      },
+      {
+        "count": 8,
+        "value": "20rem"
+      },
+      {
+        "count": 6,
+        "value": "17rem"
+      },
+      {
+        "count": 4,
+        "value": "5rem"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "1.8rem"
+      },
+      {
+        "count": 4,
+        "value": "3.6rem"
+      },
+      {
+        "count": 2,
+        "value": "10rem"
+      },
+      {
+        "count": 2,
+        "value": "2.8rem"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 2,
+        "value": "14rem"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": ".5208333333vw"
+      },
+      {
+        "count": 1,
+        "value": "1.2315270936vw"
+      },
+      {
+        "count": 1,
+        "value": "8rem"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem"
+      },
+      {
+        "count": 1,
+        "value": "4.5rem"
+      },
+      {
+        "count": 1,
+        "value": "0rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-1.1rem"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-0.12rem"
+      },
+      {
+        "count": 1,
+        "value": "-1rem"
+      },
+      {
+        "count": 1,
+        "value": ".1rem"
+      },
+      {
+        "count": 1,
+        "value": "-6px"
+      },
+      {
+        "count": 1,
+        "value": ".54px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "6rem"
+      },
+      {
+        "count": 3,
+        "value": "2"
+      },
+      {
+        "count": 3,
+        "value": "4.8rem"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": ".72"
+      },
+      {
+        "count": 2,
+        "value": "2.8rem"
+      },
+      {
+        "count": 2,
+        "value": "3.8rem"
+      },
+      {
+        "count": 2,
+        "value": "16rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://silviasguotti.design/"
+}

@@ -1,0 +1,489 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-classic-delay": "#bdb1d7",
+      "--color-classic-easing": "#aab8eb",
+      "--color-lesson-delay": "#d2c8e8",
+      "--color-lesson-dimension": "#e8c8c8",
+      "--color-lesson-easing": "#c8cfe8",
+      "--color-lesson-fade": "#e4e8c8",
+      "--color-lesson-masking": "#e8c8e5",
+      "--color-lesson-morph": "#c8e8e8",
+      "--color-lesson-parallax": "#d6e8c8",
+      "--color-lesson-zoom": "#c2d5d7",
+      "--color-neutral-0": "#fdfcfa",
+      "--color-neutral-1000": "#0c0b0b",
+      "--color-neutral-800": "#3d3c3c"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fdfcfa33"
+      },
+      {
+        "count": 2,
+        "value": "#0c0b0b"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 1,
+        "value": "#fdfcfa"
+      },
+      {
+        "count": 1,
+        "value": "#3d3c3c"
+      },
+      {
+        "count": 1,
+        "value": "#c8cfe8"
+      },
+      {
+        "count": 1,
+        "value": "#d2c8e8"
+      },
+      {
+        "count": 1,
+        "value": "#e4e8c8"
+      },
+      {
+        "count": 1,
+        "value": "#c8e8e8"
+      },
+      {
+        "count": 1,
+        "value": "#e8c8e5"
+      },
+      {
+        "count": 1,
+        "value": "#e8c8c8"
+      },
+      {
+        "count": 1,
+        "value": "#d6e8c8"
+      },
+      {
+        "count": 1,
+        "value": "#c2d5d7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:37:21.874Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "282/543"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 83,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--radius-8": ".08rem",
+      "--radius-full": "9.99rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in Base.astro_astro_type_script_index_0_lang.Me_Tk3Z3.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Base.astro_astro_type_script_index_0_lang.Me_Tk3Z3.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Base.astro_astro_type_script_index_0_lang.Me_Tk3Z3.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in lottie_light.min.CpunRL4t.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"Matter.Engine\" in sphere.D3xXOl_0.js",
+      "name": "Matter.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 46,
+    "images": 65,
+    "lottie_or_rive": true,
+    "svg_inline": 69,
+    "video": 39
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".24s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "mask": 2,
+      "transform_3d": 2
+    },
+    "keyframes": [
+      "lesson-noise"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 7,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "8 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 8
+  },
+  "sources": {
+    "css_bytes": 57362,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 468359,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Motion Graphic Design & Animation Principles Website - Zajno Digital Studio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Neue Machina Inktrap"
+      },
+      {
+        "count": 1,
+        "value": "Magilio"
+      },
+      {
+        "count": 1,
+        "value": "PP Neue Machina Plain"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Magilio",
+        "files": [
+          "Magilio-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Machina Plain",
+        "files": [
+          "PPNeueMachina-PlainRegular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Neue Machina Inktrap",
+        "files": [
+          "PPNeueMachina-InktrapRegular.woff2",
+          "PPNeueMachina-InktrapBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": ".16rem"
+      },
+      {
+        "count": 4,
+        "value": ".14rem"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "2.15rem (--text-215)"
+      },
+      {
+        "count": 2,
+        "value": ".44rem"
+      },
+      {
+        "count": 2,
+        "value": ".24rem"
+      },
+      {
+        "count": 2,
+        "value": ".13rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "calc(10000vw / 1440)"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem (--text-160)"
+      },
+      {
+        "count": 1,
+        "value": "1.4rem (--text-140)"
+      },
+      {
+        "count": 1,
+        "value": "1.15rem (--text-115)"
+      },
+      {
+        "count": 1,
+        "value": ".74rem (--text-74)"
+      },
+      {
+        "count": 1,
+        "value": ".54rem (--text-54)"
+      },
+      {
+        "count": 1,
+        "value": ".28rem (--text-28)"
+      },
+      {
+        "count": 1,
+        "value": ".18rem (--text-18)"
+      },
+      {
+        "count": 1,
+        "value": ".16rem (--text-16)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "400 (--weight-regular)"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700 (--weight-bold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-.04em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "-.0048rem"
+      },
+      {
+        "count": 2,
+        "value": "-.005rem"
+      },
+      {
+        "count": 1,
+        "value": "-.0357em"
+      },
+      {
+        "count": 1,
+        "value": "-.0174em"
+      },
+      {
+        "count": 1,
+        "value": "-.007rem"
+      },
+      {
+        "count": 1,
+        "value": "-.04rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": ".24rem"
+      },
+      {
+        "count": 3,
+        "value": ".32rem"
+      },
+      {
+        "count": 3,
+        "value": ".16rem"
+      },
+      {
+        "count": 3,
+        "value": ".28rem"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1.1111"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://motion.zajno.com/"
+}

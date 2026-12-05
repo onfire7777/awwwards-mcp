@@ -1,0 +1,339 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:38:07.088Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "min-width:75em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:48em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:0em"
+      },
+      {
+        "count": 1,
+        "value": "min-width:87.5em"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 0,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--grid-columns": "16",
+      "--grid-edge": "60px",
+      "--grid-gutter": "0px",
+      "--grid-gutters": "15",
+      "--grid-size": "100vw",
+      "--grid-size-max": "calc(var(--grid-size) + var(--grid-edge)*2)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.3e07ed2f.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.3e07ed2f.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in entry.3e07ed2f.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in entry.3e07ed2f.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      }
+    ],
+    "effects": {},
+    "keyframes": [
+      "fade-out-x",
+      "fade-in-x"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 2,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 925 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 6111,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 946710,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://preparetopioneer.com/_nuxt/tweakpane-plugin-essentials.0bb003d9.js",
+      "https://preparetopioneer.com/_nuxt/tweakpane-image-plugin.ae119bf8.js",
+      "https://preparetopioneer.com/_nuxt/default.e7d114d3.js",
+      "https://preparetopioneer.com/_nuxt/gui.26909887.js",
+      "https://preparetopioneer.com/_nuxt/error-component.cba1d32a.js"
+    ]
+  },
+  "title": "DEPT Pioneering",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Maison Neue"
+      },
+      {
+        "count": 4,
+        "value": "Fraktion Mono"
+      },
+      {
+        "count": 3,
+        "value": "Maison Neue Extended"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "fallback",
+        "family": "Maison Neue",
+        "files": [
+          "MaisonNeue-Light.67400499.woff2",
+          "MaisonNeue-Light.a7ddce3c.woff",
+          "MaisonNeue-Book.42fb4103.woff2",
+          "MaisonNeue-Book.cfcca254.woff",
+          "MaisonNeue-Medium.5531d1fa.woff2",
+          "MaisonNeue-Medium.82049efc.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "fallback",
+        "family": "Maison Neue Extended",
+        "files": [
+          "MaisonNeueExtended-Medium.0cd3dd89.woff2",
+          "MaisonNeueExtended-Medium.a3ebd6b5.woff",
+          "MaisonNeueExtended-Book.c0d22936.woff2",
+          "MaisonNeueExtended-Book.6b288e5c.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "fallback",
+        "family": "Fraktion Mono",
+        "files": [
+          "PPFraktionMono-Regular.af13fc57.woff2",
+          "PPFraktionMono-Regular.797b4379.woff",
+          "PPFraktionMono-Bold.0384bb16.woff2",
+          "PPFraktionMono-Bold.06812cfc.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "4.25rem"
+      },
+      {
+        "count": 1,
+        "value": "5.625rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": ".625rem"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem"
+      },
+      {
+        "count": 1,
+        "value": ".6875rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".01em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".15em"
+      },
+      {
+        "count": 1,
+        "value": ".09em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.2857142857"
+      },
+      {
+        "count": 1,
+        "value": "1.3333333333"
+      },
+      {
+        "count": 1,
+        "value": "1.6"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://preparetopioneer.com/"
+}

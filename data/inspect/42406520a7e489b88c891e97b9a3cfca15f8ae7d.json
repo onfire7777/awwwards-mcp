@@ -1,0 +1,511 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#ffffff",
+      "--color-black-semitransparent": "rgba(255, 255, 255, .2)",
+      "--color-black-translucent": "rgba(255, 255, 255, .5)",
+      "--color-card-black": "#000000",
+      "--color-card-white": "#ffffff",
+      "--color-theme": "#000000",
+      "--color-white": "#000000",
+      "--color-white-semitransparent": "rgba(0, 0, 0, .2)",
+      "--color-white-translucent": "rgba(0, 0, 0, .5)",
+      "--tp-base-background-color": "hsl(230, 7%, 17%)",
+      "--tp-base-shadow-color": "hsla(0, 0%, 0%, .2)",
+      "--tp-button-background-color": "hsl(230, 7%, 70%)",
+      "--tp-button-background-color-active": "hsl(230, 7%, 85%)",
+      "--tp-button-background-color-focus": "hsl(230, 7%, 80%)",
+      "--tp-button-background-color-hover": "hsl(230, 7%, 75%)",
+      "--tp-button-foreground-color": "hsl(230, 7%, 17%)",
+      "--tp-container-background-color": "hsla(230, 7%, 75%, .1)",
+      "--tp-container-background-color-active": "hsla(230, 7%, 75%, .25)",
+      "--tp-container-background-color-focus": "hsla(230, 7%, 75%, .2)",
+      "--tp-container-background-color-hover": "hsla(230, 7%, 75%, .15)",
+      "--tp-container-foreground-color": "hsl(230, 7%, 75%)",
+      "--tp-groove-foreground-color": "hsla(230, 7%, 75%, .1)",
+      "--tp-input-background-color": "hsla(230, 7%, 75%, .1)",
+      "--tp-input-background-color-active": "hsla(230, 7%, 75%, .25)",
+      "--tp-input-background-color-focus": "hsla(230, 7%, 75%, .2)",
+      "--tp-input-background-color-hover": "hsla(230, 7%, 75%, .15)",
+      "--tp-input-foreground-color": "hsl(198, 100%, 50%)",
+      "--tp-label-foreground-color": "hsla(230, 7%, 75%, .7)",
+      "--tp-monitor-background-color": "hsla(0, 0%, 0%, .2)",
+      "--tp-monitor-foreground-color": "hsla(230, 7%, 75%, .7)"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "hsla(230, 7%, 75%, .1)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, .5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, .5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, .2)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, .2)"
+      },
+      {
+        "count": 2,
+        "value": "hsl(230, 7%, 17%)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0, 0%, 0%, .2)"
+      },
+      {
+        "count": 2,
+        "value": "hsl(230, 7%, 75%)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(230, 7%, 75%, .25)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(230, 7%, 75%, .2)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(230, 7%, 75%, .15)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(230, 7%, 75%, .7)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:36:57.800Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1 / 1.27"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1.52"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 79,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 41,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 41,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1450px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 57,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--padding-top": "3rem",
+      "--screen-margin": "1.8rem",
+      "--size": "8rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index.f4419199.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in index.f4419199.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index.f4419199.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in index.f4419199.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".25s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".125s"
+      },
+      {
+        "count": 1,
+        "value": "1000s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 20,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.785,.135,.15,.86)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "filter": 2
+    },
+    "keyframes": [
+      "looperino",
+      "pulse",
+      "moveX"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 32,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 50061,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1466939,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Lusion Labs",
+  "typography": {
+    "families_used": [
+      {
+        "count": 13,
+        "value": "Aeonik"
+      },
+      {
+        "count": 9,
+        "value": "IBMPlexMono-Medium"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "Aeonik",
+        "files": [
+          "Aeonik-Regular.ttf",
+          "Aeonik-RegularItalic.ttf",
+          "Aeonik-Medium.ttf",
+          "Aeonik-Black.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "900"
+        ]
+      },
+      {
+        "family": "IBMPlexMono-Medium",
+        "files": [
+          "IBMPlexMono-Medium.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "1.17rem"
+      },
+      {
+        "count": 15,
+        "value": "1rem"
+      },
+      {
+        "count": 10,
+        "value": "1.45rem"
+      },
+      {
+        "count": 7,
+        "value": "2.5rem"
+      },
+      {
+        "count": 7,
+        "value": ".8rem"
+      },
+      {
+        "count": 7,
+        "value": "1.8rem"
+      },
+      {
+        "count": 6,
+        "value": "1.34rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "6.15rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "15rem"
+      },
+      {
+        "count": 2,
+        "value": "7.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(100vw / 3840 * 32),16px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(100vw / 2482 * 40),16px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(100vw / 1125 * 32),16px)"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": "10rem"
+      },
+      {
+        "count": 1,
+        "value": "6.4rem"
+      },
+      {
+        "count": 1,
+        "value": "4.8rem"
+      },
+      {
+        "count": 1,
+        "value": "3rem"
+      },
+      {
+        "count": 1,
+        "value": "1.375rem"
+      },
+      {
+        "count": 1,
+        "value": "3.835rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": ".05em"
+      },
+      {
+        "count": 7,
+        "value": ".02em"
+      },
+      {
+        "count": 3,
+        "value": ".1em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "100%"
+      },
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "140%"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "103%"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 27,
+    "variable_font_axes": []
+  },
+  "url": "https://labs.lusion.co/"
+}

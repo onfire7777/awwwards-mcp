@@ -1,0 +1,519 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#141414"
+      },
+      {
+        "count": 18,
+        "value": "#fcfcfc"
+      },
+      {
+        "count": 18,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 9,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 3,
+        "value": "#9d9d9d"
+      },
+      {
+        "count": 2,
+        "value": "#ff0000"
+      },
+      {
+        "count": 2,
+        "value": "#2e2e2e"
+      },
+      {
+        "count": 1,
+        "value": "#1769ff"
+      },
+      {
+        "count": 1,
+        "value": "#ea4c89"
+      },
+      {
+        "count": 1,
+        "value": "#1877f2"
+      },
+      {
+        "count": 1,
+        "value": "#e4405f"
+      },
+      {
+        "count": 1,
+        "value": "#0077b5"
+      },
+      {
+        "count": 1,
+        "value": "#006567"
+      },
+      {
+        "count": 1,
+        "value": "#f00"
+      },
+      {
+        "count": 1,
+        "value": "#cccccc"
+      },
+      {
+        "count": 1,
+        "value": "rgba(252, 252, 252, 0.25)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:55:48.298Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "480/320"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "11/10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 190,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 41,
+        "value": "max-width:639px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:640px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 48,
+    "grid_rules": 1,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in scripts.min.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 13,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 6,
+        "value": "0.7s"
+      },
+      {
+        "count": 4,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "0.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.9, 0.1, 0.1, 0.9)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0, 0, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0, 0, 0.9)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 18,
+      "transform_3d": 1,
+      "will_change": 2
+    },
+    "keyframes": [
+      "navi-hover"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 15,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 9,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "9 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 158423,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 355883,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Balance | Home",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "Inter Tight"
+      },
+      {
+        "count": 5,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "icomoon"
+      },
+      {
+        "count": 2,
+        "value": "Trebuchet MS"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "icomoon",
+        "files": [
+          "icomoon.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter Tight",
+        "files": [
+          "inter-tight-regular.woff2",
+          "inter-tight-700.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "inter-regular.woff2",
+          "inter-500.woff2",
+          "inter-700.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal",
+          "500",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "7.81rem"
+      },
+      {
+        "count": 3,
+        "value": "0.99rem"
+      },
+      {
+        "count": 3,
+        "value": "2.6rem"
+      },
+      {
+        "count": 3,
+        "value": "14.47rem"
+      },
+      {
+        "count": 3,
+        "value": "3.13rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "1.5vw"
+      },
+      {
+        "count": 2,
+        "value": "3.68rem"
+      },
+      {
+        "count": 2,
+        "value": "15rem"
+      },
+      {
+        "count": 2,
+        "value": "7.63rem"
+      },
+      {
+        "count": 2,
+        "value": "2.03rem"
+      },
+      {
+        "count": 2,
+        "value": "1.15rem"
+      },
+      {
+        "count": 2,
+        "value": "6.58rem"
+      },
+      {
+        "count": 2,
+        "value": "6.09rem"
+      },
+      {
+        "count": 2,
+        "value": "5.79rem"
+      },
+      {
+        "count": 2,
+        "value": "5.26rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1vw"
+      },
+      {
+        "count": 1,
+        "value": "0.8vw"
+      },
+      {
+        "count": 1,
+        "value": "0.9vw"
+      },
+      {
+        "count": 1,
+        "value": "1.1vw"
+      },
+      {
+        "count": 1,
+        "value": "1.25vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "700"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-0.04em"
+      },
+      {
+        "count": 1,
+        "value": "0.015em"
+      },
+      {
+        "count": 1,
+        "value": "-0.025em"
+      },
+      {
+        "count": 1,
+        "value": "-0.05em"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "1.35"
+      },
+      {
+        "count": 3,
+        "value": "1.33"
+      },
+      {
+        "count": 3,
+        "value": "1.05em"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1.1em"
+      },
+      {
+        "count": 2,
+        "value": "0.72em"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "0.85em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://balance.michael-aust.com/"
+}

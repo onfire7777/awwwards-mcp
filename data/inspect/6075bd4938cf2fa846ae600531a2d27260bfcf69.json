@@ -1,0 +1,612 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 43,
+        "value": "#222"
+      },
+      {
+        "count": 34,
+        "value": "#eeff04"
+      },
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#2b2b2b"
+      },
+      {
+        "count": 2,
+        "value": "#b3d4fc"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "rgba(34,34,34,.9)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.3)"
+      },
+      {
+        "count": 1,
+        "value": "#4f4f4f"
+      },
+      {
+        "count": 1,
+        "value": "#9f9f9f"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 1,
+        "value": "#a59f9f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T03:57:04.966Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 410,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 174,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 164,
+        "value": "min-width:1700px"
+      },
+      {
+        "count": 58,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 24,
+        "value": "max-width:1100px"
+      },
+      {
+        "count": 24,
+        "value": "max-width:835px"
+      },
+      {
+        "count": 22,
+        "value": "max-width:1300px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:361px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1194px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1650px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 27,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in ed1209b.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in a08d856.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ed1209b.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in ed1209b.js",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in ed1209b.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-01d2d988\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 40,
+    "lottie_or_rive": true,
+    "svg_inline": 43,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 36,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "transform_3d": 9,
+      "will_change": 5
+    },
+    "keyframes": [
+      "moveArrow-5c6cc1d1",
+      "rotating-f314f7d6"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 36,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1480 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 140039,
+    "js_bytes": 1515146,
+    "js_files": 10,
+    "skipped": [
+      "https://altsdigital.com/_nuxt/e187b42.js"
+    ]
+  },
+  "title": "Alts Digital",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "telegraf-light"
+      },
+      {
+        "count": 11,
+        "value": "recife-light"
+      },
+      {
+        "count": 6,
+        "value": "alts-grotesk"
+      },
+      {
+        "count": 4,
+        "value": "bw-light"
+      },
+      {
+        "count": 4,
+        "value": "bw-regular"
+      },
+      {
+        "count": 3,
+        "value": "recife-light-italic"
+      },
+      {
+        "count": 2,
+        "value": "telegraf-semibold"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica"
+      },
+      {
+        "count": 1,
+        "value": "recife-book"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 50
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "bw-light",
+        "files": [
+          "BwGradual-Light.05c9a23.woff2",
+          "BwGradual-Light.40f1042.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "bw-regular",
+        "files": [
+          "BwGradual-Regular.bcff2f5.woff2",
+          "BwGradual-Regular.98811e6.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "alts-grotesk",
+        "files": [
+          "AltsGrotesk-Regular.df98c82.woff2",
+          "AltsGrotesk-Regular.080ec18.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "recife-book",
+        "files": [
+          "RecifeDisplay-Book.918bf3d.woff2",
+          "RecifeDisplay-Book.884a3d3.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "recife-light",
+        "files": [
+          "RecifeDisplay-Light.dd7791c.woff2",
+          "RecifeDisplay-Light.2a82e37.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "recife-light-italic",
+        "files": [
+          "RecifeDisplay-LightItalic.5e5f3dc.woff2",
+          "RecifeDisplay-LightItalic.26487ad.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "telegraf-light",
+        "files": [
+          "Telegraf-Light.feabe18.woff2",
+          "Telegraf-Light.851adfe.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "telegraf-semibold",
+        "files": [
+          "Telegraf-SemiBold.3c390d8.woff2",
+          "Telegraf-SemiBold.62658b7.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "calc(1.275rem + .13333vw)"
+      },
+      {
+        "count": 8,
+        "value": "1.375rem"
+      },
+      {
+        "count": 4,
+        "value": "22px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "calc(2rem + 4vw)"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "26px"
+      },
+      {
+        "count": 3,
+        "value": "1.1875rem"
+      },
+      {
+        "count": 3,
+        "value": "calc(2.25rem + 5.33333vw)"
+      },
+      {
+        "count": 3,
+        "value": "6.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.2941176471vw"
+      },
+      {
+        "count": 3,
+        "value": "calc(1.2875rem + .2vw)"
+      },
+      {
+        "count": 3,
+        "value": "1.4375rem"
+      },
+      {
+        "count": 2,
+        "value": "calc(2.375rem + 6vw)"
+      },
+      {
+        "count": 2,
+        "value": "6.875rem"
+      },
+      {
+        "count": 2,
+        "value": "55px"
+      },
+      {
+        "count": 2,
+        "value": "70px"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "80px"
+      },
+      {
+        "count": 2,
+        "value": "56px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "0"
+      },
+      {
+        "count": 8,
+        "value": "-.02em"
+      },
+      {
+        "count": 4,
+        "value": ".01em"
+      },
+      {
+        "count": 3,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": ".04em"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 12,
+        "value": "1.1em"
+      },
+      {
+        "count": 5,
+        "value": "1.3em"
+      },
+      {
+        "count": 3,
+        "value": "1.2em"
+      },
+      {
+        "count": 3,
+        "value": ".9em"
+      },
+      {
+        "count": 3,
+        "value": "1.4em"
+      },
+      {
+        "count": 2,
+        "value": "55px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 10,
+    "variable_font_axes": []
+  },
+  "url": "https://altsdigital.com/"
+}

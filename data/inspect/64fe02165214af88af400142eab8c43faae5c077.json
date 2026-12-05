@@ -1,0 +1,631 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-bg-dark-transparent": "rgba(0,0,0,0.7)",
+      "--color-bg-light-transparent": "rgba(50,50,50,0.7)",
+      "--color-bg-white-light-transparent": "rgba(255,255,255,0.1)",
+      "--color-bg-white-transparent": "rgba(255,255,255,0.1)",
+      "--color-black": "#080808",
+      "--color-black-2": "#1c1c1c",
+      "--color-dark-blue": "#081225",
+      "--color-gray-purple": "#5e5d69",
+      "--color-light-blue": "#cfd9e0",
+      "--color-light-gray": "#dcdcdc",
+      "--color-text-light-blue-transparent": "rgba(207,217,224,0.85)",
+      "--color-text-light-blue-transparent-2": "rgba(207,217,224,0.5)",
+      "--color-white": "#f8f8f8"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#080808"
+      },
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "rgba(8,8,8,.5)"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#cfd9e0"
+      },
+      {
+        "count": 5,
+        "value": "rgba(207,217,224,.5)"
+      },
+      {
+        "count": 5,
+        "value": "#daf4f7"
+      },
+      {
+        "count": 4,
+        "value": "#dcdcdc"
+      },
+      {
+        "count": 4,
+        "value": "#5e5d69"
+      },
+      {
+        "count": 4,
+        "value": "#081225"
+      },
+      {
+        "count": 4,
+        "value": "rgba(218,244,247,.75)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(218,244,247,.5)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(218,244,247,.25)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.11)"
+      },
+      {
+        "count": 3,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 3,
+        "value": "rgba(8,8,8,.41)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:38:33.403Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "var(--body-ratio)"
+      },
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "1.52"
+      },
+      {
+        "count": 1,
+        "value": "1440/970"
+      },
+      {
+        "count": 1,
+        "value": "1440/570"
+      },
+      {
+        "count": 1,
+        "value": "37/23"
+      },
+      {
+        "count": 1,
+        "value": "690/690"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 226,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 92,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--grid-column-number": "12",
+      "--grid-column-width": "calc((var(--viewport-width) - var(--margins) - var(--gutters)) / var(--grid-column-number))",
+      "--grid-column-width-value": "98",
+      "--grid-gutter-width": "calc(20 * var(--vr))",
+      "--grid-gutter-width-value": "20",
+      "--grid-margin-left": "calc(20 * var(--vr))",
+      "--grid-margin-right": "calc(20 * var(--vr))",
+      "--grid-margin-width": "calc(20 * var(--vr))",
+      "--grid-total-width": "calc(var(--grid-column-width) * var(--grid-column-number) + var(--gutters))",
+      "--gutters": "calc(var(--grid-gutter-width) * (var(--grid-column-number) - 1))",
+      "--margins": "calc(var(--grid-margin-left) + var(--grid-margin-right))",
+      "--size-height": "933",
+      "--size-width": "1440"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-365316b3b9c55c62.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-365316b3b9c55c62.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-365316b3b9c55c62.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in _app-365316b3b9c55c62.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-365316b3b9c55c62.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__r3f\" in _app-365316b3b9c55c62.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_FragColor\" in _app-365316b3b9c55c62.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in framework-8ffc1b8921e868b1.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in _app-365316b3b9c55c62.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-8ffc1b8921e868b1.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 3,
+    "css_background_images": 0,
+    "images": 39,
+    "lottie_or_rive": true,
+    "svg_inline": 45,
+    "video": 5
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 26,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 32,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.445,.05,.55,.95)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 20,
+      "clip_path": 3,
+      "css_nesting_or_layers": 1,
+      "filter": 7,
+      "mask": 1,
+      "transform_3d": 13,
+      "will_change": 44
+    },
+    "keyframes": [
+      "DialogTriggerButton_dialogtrigger-glow__Cf_MW"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 52,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 2049 KB of JavaScript read, 9 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "9 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 4,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "8 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 8
+  },
+  "sources": {
+    "css_bytes": 168704,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 2098189,
+    "js_files": 10,
+    "skipped": [
+      "https://www.icomat.co.uk/_next/static/chunks/143-fa06c64a388c1af6.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/686-ff53a9aabbcf1510.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/849-79580cae4fed5d69.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/851-089b4a5968364174.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/158-2314ef1b5a89914c.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/581-74ca20d5b3b1bd5f.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/chunks/pages/index-7ddc2743f4cb0683.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/8LU8OEgE_cqUVU0bq5-NI/_buildManifest.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c",
+      "https://www.icomat.co.uk/_next/static/8LU8OEgE_cqUVU0bq5-NI/_ssgManifest.js?dpl=dpl_6Qx61fUZiNNS6FcP2w6SGAtE3W8c"
+    ]
+  },
+  "title": "ICOMAT - Engineer Without Limits™",
+  "typography": {
+    "families_used": [
+      {
+        "count": 106,
+        "value": "LayGrotesk-Semibold"
+      },
+      {
+        "count": 27,
+        "value": "AkkuratMono"
+      },
+      {
+        "count": 3,
+        "value": "Doto-VariableFont-opti"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 113
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "LayGrotesk-Semibold",
+        "files": [
+          "LayGrotesk-Semibold.woff2",
+          "LayGrotesk-Semibold.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "AkkuratMono",
+        "files": [
+          "AkkuratMono.woff2",
+          "AkkuratMono.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Doto-VariableFont-opti",
+        "files": [
+          "Doto-VariableFont-opti.woff2",
+          "Doto-VariableFont-opti.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 28,
+        "value": "calc(35*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 20,
+        "value": "calc(48*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 18,
+        "value": "calc(12*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 8,
+        "value": "calc(74*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 6,
+        "value": "calc(11*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 5,
+        "value": "calc(18*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 3,
+        "value": "calc(30*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 3,
+        "value": "calc(35*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 3,
+        "value": "calc(24*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 2,
+        "value": "calc(11*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 2,
+        "value": "calc(14*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 2,
+        "value": "calc(60*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 2,
+        "value": "calc(18*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 2,
+        "value": "calc(14*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.8)"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "calc(35*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.8)"
+      },
+      {
+        "count": 1,
+        "value": "calc(16*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 1,
+        "value": "11px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "calc(30*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 1,
+        "value": "calc(68*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(30*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.8)"
+      },
+      {
+        "count": 1,
+        "value": "calc(30*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.7)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 107,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "463"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 96,
+        "value": "calc(0*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 20,
+        "value": "calc(-.48*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 18,
+        "value": "calc(.24*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 8,
+        "value": "calc(.22*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 8,
+        "value": "calc(0*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 8,
+        "value": "calc(-1.11*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 6,
+        "value": "calc(-.45*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 4,
+        "value": "calc(0*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.8)"
+      },
+      {
+        "count": 3,
+        "value": "calc(-.124*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      },
+      {
+        "count": 2,
+        "value": "calc(.2*calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 28,
+        "value": "calc(98/100*35*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 20,
+        "value": "calc(98/100*48*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 18,
+        "value": "calc(98/100*12*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 8,
+        "value": "calc(96/100*74*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 6,
+        "value": "calc(91/100*11*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 5,
+        "value": "1.6"
+      },
+      {
+        "count": 5,
+        "value": "calc(103/100*18*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 3,
+        "value": "calc(88/100*30*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      },
+      {
+        "count": 3,
+        "value": "calc(98/100*35*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*.9)"
+      },
+      {
+        "count": 3,
+        "value": "calc(102/100*24*calc(1 * calc((100vw / 393 * 16 * 0.5 + (1 - 0.5) * 16px + 100vh / 812 * 16 * 0.5 + (1 - 0.5) * 16px) / 2 / 16))*1)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 23,
+    "variable_font_axes": []
+  },
+  "url": "https://www.icomat.co.uk/"
+}

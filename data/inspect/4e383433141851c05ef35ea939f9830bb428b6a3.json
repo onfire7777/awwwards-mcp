@@ -1,0 +1,607 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 274,
+        "value": "#231f20"
+      },
+      {
+        "count": 139,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 29,
+        "value": "#e3e3e3"
+      },
+      {
+        "count": 27,
+        "value": "#6a6a6a"
+      },
+      {
+        "count": 24,
+        "value": "#03a77e"
+      },
+      {
+        "count": 10,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#dedcdc"
+      },
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#90a39b"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 3,
+        "value": "#aca988"
+      },
+      {
+        "count": 3,
+        "value": "#ac8888"
+      },
+      {
+        "count": 3,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "#9188ac"
+      },
+      {
+        "count": 2,
+        "value": "#ac9988"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-05T03:19:32.830Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 480,
+        "value": "max-width:570px"
+      },
+      {
+        "count": 17,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:570px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:1450px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1700px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:571px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1701px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1921px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 388,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--wp--preset--font-size--desc-12": "12px",
+      "--wp--preset--font-size--desc-16-b": "16.5px",
+      "--wp--preset--font-size--desc-16-r": "16px",
+      "--wp--preset--font-size--desc-20": "20px",
+      "--wp--preset--font-size--desc-20-sk-b": "20.2px",
+      "--wp--preset--font-size--desc-20-sk-r": "20.1px",
+      "--wp--preset--font-size--desc-30-b": "30.5px",
+      "--wp--preset--font-size--desc-30-r": "30px",
+      "--wp--preset--font-size--desc-30-sk-b": "30.7px",
+      "--wp--preset--font-size--desc-30-sk-r": "30.6px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--mini-11-b": "11.6px",
+      "--wp--preset--font-size--mini-11-m": "11.3px",
+      "--wp--preset--font-size--mini-11-r": "11px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--title-100": "100px",
+      "--wp--preset--font-size--title-200": "200px",
+      "--wp--preset--font-size--title-70": "70px",
+      "--wp--preset--font-size--title-70-r": "70.5px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 46,
+    "lottie_or_rive": false,
+    "svg_inline": 30,
+    "video": 1
+  },
+  "motion": {
+    "animations": 8,
+    "durations": [
+      {
+        "count": 80,
+        "value": "1.5s"
+      },
+      {
+        "count": 47,
+        "value": ".5s"
+      },
+      {
+        "count": 12,
+        "value": "1s"
+      },
+      {
+        "count": 12,
+        "value": "1000ms"
+      },
+      {
+        "count": 11,
+        "value": ".75s"
+      },
+      {
+        "count": 10,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": "800ms"
+      },
+      {
+        "count": 6,
+        "value": "200ms"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 170,
+        "value": "cubic-bezier(0.2, 1, 0.2, 1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0, 0.45, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(1, 0, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0, 0, 0)"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 16,
+      "filter": 24,
+      "text_stroke": 1,
+      "transform_3d": 30,
+      "will_change": 35
+    },
+    "keyframes": [
+      "move",
+      "slidUp",
+      "flash",
+      "slideUp",
+      "slideUpMob",
+      "scrolling",
+      "flip"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 173,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 42 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 18,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "18 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 434299,
+    "css_files": 4,
+    "inline_css_bytes": 12261,
+    "js_bytes": 43380,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Home | Lyon béton concrete furniture and accessories official website",
+  "typography": {
+    "families_used": [
+      {
+        "count": 13,
+        "value": "sk-modernist"
+      },
+      {
+        "count": 13,
+        "value": "neue-montreal"
+      },
+      {
+        "count": 7,
+        "value": "Inter"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 17
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "sk-modernist",
+        "files": [
+          "Sk-Modernist-Regular.woff",
+          "Sk-Modernist-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "neue-montreal",
+        "files": [
+          "NeueMontreal-Regular.woff",
+          "NeueMontreal-Italic.woff",
+          "NeueMontreal-Medium.woff",
+          "NeueMontreal-MediumItalic.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "normal",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 25,
+        "value": "5rem"
+      },
+      {
+        "count": 13,
+        "value": "4rem"
+      },
+      {
+        "count": 11,
+        "value": "2.5rem"
+      },
+      {
+        "count": 10,
+        "value": "3rem"
+      },
+      {
+        "count": 9,
+        "value": "1px"
+      },
+      {
+        "count": 8,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "7rem"
+      },
+      {
+        "count": 5,
+        "value": "1.1rem"
+      },
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 4,
+        "value": "10rem"
+      },
+      {
+        "count": 4,
+        "value": "1.6rem"
+      },
+      {
+        "count": 3,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": ".5208333333vw"
+      },
+      {
+        "count": 2,
+        "value": "1.7rem"
+      },
+      {
+        "count": 2,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "200px"
+      },
+      {
+        "count": 1,
+        "value": "100px"
+      },
+      {
+        "count": 1,
+        "value": "70px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "500"
+      },
+      {
+        "count": 18,
+        "value": "400"
+      },
+      {
+        "count": 14,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "-0.05em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1px"
+      },
+      {
+        "count": 9,
+        "value": "34px"
+      },
+      {
+        "count": 5,
+        "value": "80%"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "130%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "19px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 133,
+    "variable_font_axes": []
+  },
+  "url": "https://lyon-beton.com/"
+}

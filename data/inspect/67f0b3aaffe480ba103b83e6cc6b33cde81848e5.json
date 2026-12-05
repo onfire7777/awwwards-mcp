@@ -1,0 +1,392 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#0e0e0e",
+      "--color-jumbo": "#86868b",
+      "--color-placeholder": "#f5f5f7",
+      "--color-tundora": "#424242",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 40,
+        "value": "#0e0e0e"
+      },
+      {
+        "count": 40,
+        "value": "#fff"
+      },
+      {
+        "count": 40,
+        "value": "#86868b"
+      },
+      {
+        "count": 40,
+        "value": "#424242"
+      },
+      {
+        "count": 40,
+        "value": "#f5f5f7"
+      },
+      {
+        "count": 4,
+        "value": "#fff3"
+      },
+      {
+        "count": 2,
+        "value": "#ff00001a"
+      },
+      {
+        "count": 2,
+        "value": "#8080804d"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T02:52:33.851Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "354/191"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 174,
+        "value": "min-width:601px"
+      },
+      {
+        "count": 163,
+        "value": "max-width:600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 46,
+    "grid_rules": 8,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in zmcvM7aS.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in zmcvM7aS.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in zmcvM7aS.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in zmcvM7aS.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in zmcvM7aS.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in zmcvM7aS.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in zmcvM7aS.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-b8b37754\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 4,
+    "lottie_or_rive": false,
+    "svg_inline": 32,
+    "video": 1
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-out-cubic": "cubic-bezier(.645,.045,.355,1)",
+      "--ease-in-out-quad": "cubic-bezier(.455,.03,.515,.955)",
+      "--ease-in-out-quart": "cubic-bezier(.77,0,.175,1)",
+      "--ease-none": "cubic-bezier(.25,.25,.75,.75)",
+      "--ease-out-cubic": "cubic-bezier(.215,.61,.355,1)",
+      "--ease-out-quad": "cubic-bezier(.25,.46,.45,.94)",
+      "--ease-out-quart": "cubic-bezier(.165,.84,.44,1)"
+    },
+    "easings": [
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(1,0,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 1,
+      "will_change": 13
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 14,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1444 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 38644,
+    "css_files": 6,
+    "inline_css_bytes": 41216,
+    "js_bytes": 1478154,
+    "js_files": 10,
+    "skipped": [
+      "https://clayboan.com/_nuxt/CFVQ4OP9.js",
+      "https://clayboan.com/_nuxt/ReTtZuiK.js",
+      "https://clayboan.com/_nuxt/DcCdDI0i.js",
+      "https://clayboan.com/_nuxt/8-TsF7jL.js",
+      "https://clayboan.com/_nuxt/DJdmpX-V.js"
+    ]
+  },
+  "title": "Clay Boan — Multidisciplinary Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Aeonik Pro"
+      },
+      {
+        "count": 1,
+        "value": "Emeritus Display"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 58
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Emeritus Display",
+        "files": [
+          "Emeritus-Display.BcQjuf31.woff2",
+          "Emeritus-Display.Cym7ahMe.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Aeonik Pro",
+        "files": [
+          "AeonikPro-Regular.k9spFqt0.woff2",
+          "AeonikPro-Regular.CY3-Y3tr.woff",
+          "AeonikPro-Medium.D0Lg_vQS.woff2",
+          "AeonikPro-Medium.DMt2dpHd.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 21,
+        "value": ".875vw"
+      },
+      {
+        "count": 19,
+        "value": "3.5623409669vw"
+      },
+      {
+        "count": 4,
+        "value": "11.25vw"
+      },
+      {
+        "count": 2,
+        "value": "23.4096692112vw"
+      },
+      {
+        "count": 2,
+        "value": "10.6870229008vw"
+      },
+      {
+        "count": 2,
+        "value": "30.534351145vw"
+      },
+      {
+        "count": 2,
+        "value": "26.25vw"
+      },
+      {
+        "count": 2,
+        "value": "17.3027989822vw"
+      },
+      {
+        "count": 2,
+        "value": "18.320610687vw"
+      },
+      {
+        "count": 2,
+        "value": "12.5vw"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 30,
+        "value": "500"
+      },
+      {
+        "count": 13,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "-.0391304348em"
+      },
+      {
+        "count": 2,
+        "value": "-.0476190476em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.0397058824em"
+      },
+      {
+        "count": 2,
+        "value": "-.0388888889em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "22.9007633588vw"
+      },
+      {
+        "count": 2,
+        "value": "10.9375vw"
+      },
+      {
+        "count": 2,
+        "value": "6.106870229vw"
+      },
+      {
+        "count": 2,
+        "value": "1.5vw"
+      },
+      {
+        "count": 2,
+        "value": "9.9236641221vw"
+      },
+      {
+        "count": 2,
+        "value": "15.2671755725vw"
+      },
+      {
+        "count": 2,
+        "value": "12.5vw"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 30,
+    "variable_font_axes": []
+  },
+  "url": "https://clayboan.com/"
+}
