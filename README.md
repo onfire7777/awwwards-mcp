@@ -149,7 +149,7 @@ npm run data:push     # export, commit data/ and push, only when something chang
 ```
 
 The raw page cache (`http/`, about 150 MB, re-fetchable), `state.json`, `crawl-state.json` and logs are not exported.
-This is material derived from awwwards.com and the sites it awards, for personal research: keep the repository private.
+This data is derived from awwwards.com and the sites it awards, collected for design research. Awwwards and each site's creators own their content, including scores, descriptions and linked images. This project is not affiliated with or endorsed by Awwwards. Rights holders who want something removed can open an issue.
 
 ## Limits set by Awwwards
 

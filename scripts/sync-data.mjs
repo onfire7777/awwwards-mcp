@@ -112,8 +112,7 @@ ${Object.entries(manifest.folders).map(([name, text]) => `- \`${name}\`: ${text}
 
 Load it into a fresh data dir with \`npm run data:import\`.
 
-This is material derived from awwwards.com and the sites it awards, kept for personal design research.
-Keep this repository private and do not republish it.
+This data is derived from awwwards.com and the sites it awards, collected for design research. Awwwards and each site's creators own their content, including scores, descriptions and linked images. This project is not affiliated with or endorsed by Awwwards. Rights holders who want something removed can open an issue.
 `
   );
   console.log(`Exported ${counts.sites} sites, ${counts.elements} element categories, ${counts.inspect} inspection reports to ${OUT}${skipped ? `; skipped ${skipped} file(s) being written` : ""}.`);
@@ -158,7 +157,16 @@ function pushData() {
     // staged changes present
   }
   git("commit", "-m", `Update crawled Awwwards data (${manifest.sites} sites, ${manifest.sites_with_details} with details)`, "-m", "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", "--", "data");
-  git("push", "origin", "HEAD");
+  // The remote may have moved (a push from another machine): rebase onto it, and retry the push once.
+  for (let attempt = 1; ; attempt++) {
+    try {
+      git("pull", "--rebase", "--autostash", "origin", "main");
+      git("push", "origin", "HEAD");
+      break;
+    } catch (error) {
+      if (attempt >= 2) throw error;
+    }
+  }
   console.log(git("log", "--oneline", "-1").trim());
 }
 
