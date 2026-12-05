@@ -8,8 +8,10 @@ description: Use when improving or designing a website's frontend and you want e
 Study what the best current sites actually do, name the patterns, and translate them into changes for the
 project in front of you. The `awwwards_*` MCP tools supply the evidence; this skill is the method.
 
-If the `awwwards_*` tools are not available, say so and stop: the server has to be added to Claude Code first
-(see the awwwards-mcp-server README).
+Prefer the `awwwards_*` MCP tools, and `awwwards_search_index` above all, when they are available. If they are not,
+the awwwards-mcp repository's `data/sites.jsonl` (one site per line: scores, developer scores, palette, tags,
+highlighted elements, inspection summary) and `data/inspect/*.json` can be read or grepped directly; say that you
+are working from that snapshot and give its date from `data/manifest.json`. With neither available, say so and stop.
 
 ## Ground rules
 

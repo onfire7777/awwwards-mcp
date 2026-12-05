@@ -272,3 +272,41 @@ test("crawl CLI walks listings and details, stops at --max-requests, and resumes
   assert.match(second.stdout, /elements: skipped\. .*AWWWARDS_MCP_IGNORE_ROBOTS=1/);
   assert.match(second.stdout, /Crawl finished\. Index: 3 sites, 2 with details/);
 });
+
+test("data export writes sites, jsonl and manifest; import adds missing or newer records only", async () => {
+  const run = promisify(execFile);
+  const from = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-data-from-"));
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-data-out-"));
+  const into = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-data-into-"));
+  try {
+    const write = (dir: string, file: string, value: unknown) => {
+      fs.mkdirSync(path.join(dir, path.dirname(file)), { recursive: true });
+      fs.writeFileSync(path.join(dir, file), typeof value === "string" ? value : JSON.stringify(value));
+    };
+    write(from, "sites/a.json", { slug: "a", seen_in: ["sites_of_the_day"], updated_at: "2026-12-05T01:00:00Z", card: { date: "2026-12-01" }, detail: { title: "A", score: 7.5, dev_score: 7.2, colors: [{ hex: "#FFF" }], tags: [{ name: "Portfolio", slug: "portfolio" }], elements: [{ title: "Menu", category: "Menu" }] } });
+    write(from, "sites/b.json", { slug: "b", seen_in: ["developer"], updated_at: "2026-12-05T00:00:00Z", card: { date: "2026-11-01", title: "B" } });
+    write(from, "sites/half.json", '{"slug":"ha'); // a file the crawl is still writing
+    write(from, "elements/menu.json", [{ slug: "m1" }, { slug: "m2" }]);
+    write(from, "inspect/r1.json", { url: "https://a.example/" });
+    write(from, "http/x.gz", "raw cache");
+    write(from, "state.json", { budgets: {} });
+    const env = { ...process.env, AWWWARDS_MCP_DATA_DIR: from, AWWWARDS_MCP_EXPORT_DIR: out };
+    const exported = await run("node", ["scripts/sync-data.mjs", "export"], { env });
+    assert.match(exported.stdout, /Exported 2 sites, 1 element categories, 1 inspection reports .*skipped 1 file/);
+    const manifest = JSON.parse(fs.readFileSync(path.join(out, "manifest.json"), "utf8"));
+    assert.deepEqual([manifest.sites, manifest.sites_with_details, manifest.element_cards, manifest.published_on_awwwards], [2, 1, 2, { from: "2026-11-01", to: "2026-12-01" }]);
+    const lines = fs.readFileSync(path.join(out, "sites.jsonl"), "utf8").trim().split("\n").map(line => JSON.parse(line));
+    assert.deepEqual(lines[0].elements, ["Menu [Menu]"]);
+    assert.deepEqual([lines[0].dev_score, lines[0].tags, lines[1].title], [7.2, ["Portfolio"], "B"]);
+    assert.ok(!fs.existsSync(path.join(out, "http")) && !fs.existsSync(path.join(out, "state.json")), "cache and state stay out");
+    assert.match(fs.readFileSync(path.join(out, "sites", "a.json"), "utf8"), /^\{\n  "card"/, "pretty, sorted keys");
+
+    write(into, "sites/a.json", { slug: "a", seen_in: [], updated_at: "2026-12-06T00:00:00Z", local: true }); // newer locally
+    const imported = await run("node", ["scripts/sync-data.mjs", "import"], { env: { ...env, AWWWARDS_MCP_DATA_DIR: into } });
+    assert.match(imported.stdout, /Imported 3 file\(s\).* 1 already up to date/);
+    assert.equal(JSON.parse(fs.readFileSync(path.join(into, "sites", "a.json"), "utf8")).local, true, "newer local data is kept");
+    assert.equal(JSON.parse(fs.readFileSync(path.join(into, "sites", "b.json"), "utf8")).slug, "b");
+  } finally {
+    for (const dir of [from, out, into]) fs.rmSync(dir, { recursive: true, force: true });
+  }
+});

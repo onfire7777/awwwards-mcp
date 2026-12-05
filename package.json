@@ -16,7 +16,10 @@
     "start": "node dist/index.js",
     "test": "tsx --test test/*.test.ts",
     "smoke": "node scripts/smoke.mjs",
-    "crawl": "node scripts/crawl.mjs"
+    "crawl": "node scripts/crawl.mjs",
+    "data:export": "node scripts/sync-data.mjs export",
+    "data:import": "node scripts/sync-data.mjs import",
+    "data:push": "node scripts/sync-data.mjs push"
   },
   "engines": {
     "node": ">=20.3"

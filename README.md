@@ -131,6 +131,26 @@ kill <pid>        # stops cleanly and saves state; rerun the same command to res
 Note: the nominees and honorable listings are long. With a `--max-requests` cap, listings can use the whole cap
 before details start; pass `--filters` to keep a run focused.
 
+## Data
+
+`data/` holds the crawled, parsed knowledge so a clone has it without crawling:
+
+- `data/sites/*.json`: one file per site as the server stores it (listing card, parsed detail page with scores,
+  developer scores, palette, tags and highlighted elements, the filters it was seen under, inspection summary)
+- `data/elements/<category>.json`: element cards per element category
+- `data/inspect/*.json`: full `awwwards_inspect_site` reports
+- `data/sites.jsonl`: one compact line per site, for reading or grepping without the server
+- `data/manifest.json` and `data/README.md`: counts and crawl date range
+
+```bash
+npm run data:export   # data dir (~/.awwwards-mcp) -> data/, safe while a crawl is writing
+npm run data:import   # data/ -> data dir: adds missing or newer records, never deletes
+npm run data:push     # export, commit data/ and push, only when something changed
+```
+
+The raw page cache (`http/`, about 150 MB, re-fetchable), `state.json`, `crawl-state.json` and logs are not exported.
+This is material derived from awwwards.com and the sites it awards, for personal research: keep the repository private.
+
 ## Limits set by Awwwards
 
 Checked on 2026-12-04; re-read both before relying on them.
