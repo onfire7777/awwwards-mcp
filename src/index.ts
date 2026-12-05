@@ -8,6 +8,7 @@ import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import * as z from "zod/v4";
 import { BASE, CHARACTER_LIMIT, DATA_DIR, IGNORE_ROBOTS, TTL, VERSION } from "./constants.js";
 import { FetchError } from "./http.js";
+import { AWARDS, awardRank, awardsOf, canonicalAward } from "./awards.js";
 import type { InspectReport } from "./inspect.js";
 import { dom, fetcher, inspectAndStore, loadElementCategories, loadElements, loadListing, loadSite, slugOf, store } from "./loaders.js";
 import { parseCollection, parseCollectionsIndex, parseElement, parseFilters, type Card, type SiteDetail } from "./parse.js";
@@ -413,7 +414,9 @@ Examples:
         min_score: z.number().min(0).max(10).optional().describe("Minimum jury score out of 10 (needs site details)"),
         color: z.string().regex(/^#?[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?$/).optional().describe("Hex colour; keeps sites whose palette has a close colour (needs site details)"),
         details_only: z.boolean().default(false).describe("Only sites whose detail page has been fetched"),
-        sort: z.enum(["score", "date"]).default("date").describe("'date' for newest first, 'score' for highest jury score first"),
+        award: z.string().max(40).optional().describe("Only sites holding this award: 'Site of the Year', 'Site of the Month', 'Site of the Day', 'Developer Award', 'Honorable Mention', 'Nominee' (or sotd, sotm, soty, developer)"),
+        year: z.number().int().min(2009).max(2100).optional().describe("Only sites whose award (or publication) year is this"),
+        sort: z.enum(["score", "date", "award"]).default("date").describe("'date' for newest first, 'score' for highest jury score first, 'award' for the highest award tier first (Site of the Year down to Nominee)"),
         limit: z.number().int().min(1).max(50).default(20).describe("Maximum sites to return"),
         offset: z.number().int().min(0).default(0).describe("Matches to skip, for pagination"),
         response_format: format
@@ -421,12 +424,18 @@ Examples:
       annotations: { ...READ_ONLY, openWorldHint: false }
     },
     async ({ limit, offset, response_format, ...query }) => {
-      const matches = store.search(query);
+      let matches: SiteRecord[];
+      try {
+        matches = store.search(query);
+      } catch (error) {
+        return { isError: true, content: [{ type: "text" as const, text: error instanceof Error ? error.message : String(error) }] };
+      }
       const line = (record: SiteRecord) => {
         const detail = record.detail;
         const title = detail?.title ?? record.card?.title ?? record.slug;
         const tags = detail?.tags.map(tag => tag.name) ?? record.card?.tags ?? [];
-        return `- **${title}** (\`${record.slug}\`)${detail?.score !== undefined ? ` · ${detail.score}/10` : ""}${record.card?.date ? ` · ${record.card.date}` : ""} · ${detail?.live_url ?? record.card?.live_url ?? ""}${detail ? "" : " · no details yet"}\n  ${tags.join(", ")}${record.inspection ? `\n  Inspected: fonts ${record.inspection.fonts.join(", ") || "?"}; ${record.inspection.libraries.join(", ")}` : ""}`;
+        const top = awardsOf(record).top_award;
+        return `- **${title}** (\`${record.slug}\`)${top ? ` [${top}]` : ""}${detail?.score !== undefined ? ` · ${detail.score}/10` : ""}${record.card?.date ? ` · ${record.card.date}` : ""} · ${detail?.live_url ?? record.card?.live_url ?? ""}${detail ? "" : " · no details yet"}\n  ${tags.join(", ")}${record.inspection ? `\n  Inspected: fonts ${record.inspection.fonts.join(", ") || "?"}; ${record.inspection.libraries.join(", ")}` : ""}`;
       };
       const build = (records: SiteRecord[]) => {
         const nextOffset = offset + records.length;
@@ -441,6 +450,62 @@ Examples:
       };
       const records = fit(matches.slice(offset, offset + limit), text);
       return reply(response_format, build(records), () => text(records));
+    }
+  );
+
+  server.registerTool(
+    "awwwards_browse_awards",
+    {
+      title: "Browse the index by award",
+      description: `Browse the local index organized by award, offline. Without an award it returns how many indexed sites hold each award per year (Site of the Year, Site of the Month, Site of the Day, Developer Award, Honorable Mention, Nominee). With an award (and optionally a year) it lists those sites, newest first, with their scores and top award.
+
+Makes no network request. Counts cover only what has been crawled into the index so far.`,
+      inputSchema: z.strictObject({
+        award: z.string().max(40).optional().describe("Award name or slug, e.g. 'Site of the Year', 'sotm', 'developer'"),
+        year: z.number().int().min(2009).max(2100).optional().describe("Only this year"),
+        limit: z.number().int().min(1).max(50).default(20).describe("Maximum sites to return"),
+        offset: z.number().int().min(0).default(0).describe("Sites to skip, for pagination"),
+        response_format: format
+      }),
+      annotations: { ...READ_ONLY, openWorldHint: false }
+    },
+    async ({ award, year, limit, offset, response_format }) => {
+      const all = store.all().map(record => ({ record, info: awardsOf(record) }));
+      if (!award) {
+        const counts: Record<string, Record<string, number>> = {};
+        for (const { info } of all) for (const entry of info.awards) {
+          const y = String(info.year ?? "unknown");
+          if (year && y !== String(year)) continue;
+          (counts[entry.award] ??= {})[y] = (counts[entry.award][y] ?? 0) + 1;
+        }
+        const totals = Object.fromEntries(AWARDS.map(name => [name, Object.values(counts[name] ?? {}).reduce((a, b) => a + b, 0)]));
+        return reply(response_format, { sites: all.length, totals, counts }, () =>
+          [`# Index by award (${all.length} sites indexed)`, ...AWARDS.filter(name => counts[name]).map(name => `- **${name}**: ${totals[name]} · ${Object.entries(counts[name]).sort(([a], [b]) => b.localeCompare(a)).map(([y, n]) => `${y}: ${n}`).join(", ")}`), "", "Next: call again with award (and year) to list the sites."].join("\n")
+        );
+      }
+      const name = canonicalAward(award);
+      if (!name) return { isError: true, content: [{ type: "text" as const, text: `Unknown award '${award}'. Use one of: ${AWARDS.join(", ")}.` }] };
+      const matches = all
+        .filter(({ info }) => info.awards.some(entry => entry.award === name) && (!year || info.year === year))
+        .sort((a, b) => (b.info.awards.find(e => e.award === name)?.date ?? b.record.card?.date ?? "").localeCompare(a.info.awards.find(e => e.award === name)?.date ?? a.record.card?.date ?? "") || awardRank(a.info.top_award) - awardRank(b.info.top_award));
+      const page = matches.slice(offset, offset + limit).map(({ record, info }) => ({
+        slug: record.slug,
+        title: record.detail?.title ?? record.card?.title ?? record.slug,
+        date: info.awards.find(entry => entry.award === name)?.date ?? record.card?.date,
+        awards: info.awards.map(entry => entry.award),
+        top_award: info.top_award,
+        score: record.detail?.score,
+        dev_score: record.detail?.dev_score,
+        live_url: record.detail?.live_url ?? record.card?.live_url
+      }));
+      const next = offset + page.length < matches.length ? offset + page.length : undefined;
+      return reply(response_format, { award: name, year, total: matches.length, offset, sites: page, ...(next !== undefined ? { next_offset: next } : {}) }, () =>
+        [
+          `# ${name}${year ? ` ${year}` : ""}: ${matches.length} site(s) in the index`,
+          ...page.map(site => `- ${site.date ?? "?"} **${site.title}** (\`${site.slug}\`)${site.score !== undefined ? ` · ${site.score}/10` : ""}${site.dev_score !== undefined ? ` · dev ${site.dev_score}` : ""} · ${site.awards.join(", ")} · ${site.live_url ?? ""}`),
+          next !== undefined ? `\nMore: call again with offset=${next}.` : ""
+        ].join("\n")
+      );
     }
   );
 

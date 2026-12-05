@@ -27,7 +27,8 @@ export const AWWWARDS_INTERVAL_MS = num("AWWWARDS_MCP_MIN_INTERVAL_MS", 3000, 10
 /** Gap between two requests to the same awarded (third-party) host. */
 export const OTHER_INTERVAL_MS = 1000;
 /** Whose hourly budget this process spends: the crawl CLI sets "crawl"; the MCP server is "server". */
-export const ROLE = process.env.AWWWARDS_MCP_ROLE === "crawl" ? "crawl" : "server";
+export const ROLE: "server" | "crawl" | "inspect" =
+  process.env.AWWWARDS_MCP_ROLE === "crawl" ? "crawl" : process.env.AWWWARDS_MCP_ROLE === "inspect" ? "inspect" : "server";
 /** Rolling-hour cap on uncached requests to awwwards.com, counted per ROLE. */
 export const AWWWARDS_HOURLY_BUDGET = num("AWWWARDS_MCP_HOURLY_BUDGET", 120, 1);
 const HOUR = 3_600_000;

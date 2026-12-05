@@ -19,7 +19,10 @@
     "crawl": "node scripts/crawl.mjs",
     "data:export": "node scripts/sync-data.mjs export",
     "data:import": "node scripts/sync-data.mjs import",
-    "data:push": "node scripts/sync-data.mjs push"
+    "data:push": "node scripts/sync-data.mjs push",
+    "crawl:status": "node scripts/status.mjs",
+    "crawl:supervise": "node scripts/supervise.mjs",
+    "inspect:worker": "node scripts/inspect-worker.mjs"
   },
   "engines": {
     "node": ">=20.3"

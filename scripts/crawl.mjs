@@ -12,8 +12,10 @@
  *   --inspect           inspect the live site of every site with details and no inspection
  *   --max-requests N    stop cleanly after N uncached requests (default: no limit)
  *   --no-resume         ignore <data dir>/crawl-state.json and start over
+ *   --refresh           refetch page 1 of each filter first, to pick up new winners
  *
- * Exit codes: 0 finished or --max-requests reached, 2 awwwards.com refused (403/429/challenge), 130 interrupted.
+ * A file named STOP in the data dir stops the run cleanly before its next request.
+ * Exit codes: 0 finished or --max-requests reached, 2 awwwards.com refused (403/429/challenge), 3 stop file, 130 interrupted.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -24,7 +26,7 @@ const option = name => {
   const at = argv.indexOf(`--${name}`);
   return at >= 0 ? argv[at + 1] : undefined;
 };
-const known = new Set(["--filters", "--all-filters", "--details", "--elements", "--inspect", "--max-requests", "--resume", "--no-resume"]);
+const known = new Set(["--filters", "--all-filters", "--details", "--elements", "--inspect", "--max-requests", "--resume", "--no-resume", "--refresh"]);
 for (const [i, arg] of argv.entries()) {
   if (arg.startsWith("--") && !known.has(arg)) fail(`Unknown flag ${arg}. See the header of scripts/crawl.mjs.`);
   if (!arg.startsWith("--") && !["--filters", "--max-requests"].includes(argv[i - 1])) fail(`Unexpected argument ${arg}.`);
@@ -95,6 +97,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 async function step(label, task) {
   for (;;) {
     if (interrupted) finish(130, "Interrupted.");
+    if (fs.existsSync(path.join(DATA_DIR, "STOP"))) finish(3, "Stop file found; stopping.");
     if (used >= maxRequests) finish(0, `Reached --max-requests ${maxRequests}; run the same command again to continue.`);
     try {
       await task();
@@ -125,6 +128,12 @@ if (flag("all-filters")) {
   });
 }
 for (const filter of filters) {
+  if (flag("refresh")) {
+    await step(`refresh ${filter}`, async () => {
+      const { sites } = await loaders.loadListing(filter, 1, signal, true);
+      log(`refresh ${filter} p1: ${sites.length} sites`);
+    });
+  }
   const progress = (state.listings[filter] ??= { next_page: 1, done: false, sites: 0 });
   while (!progress.done) {
     const ok = await step(`listing ${filter} p${progress.next_page}`, async () => {

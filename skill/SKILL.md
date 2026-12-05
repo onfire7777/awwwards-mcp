@@ -45,6 +45,10 @@ existing project, read its tokens and CSS first so the research is aimed at real
 
 ### 3. Shortlist
 
+When the brief asks for "the best", go down the award tiers: start from Site of the Year and Site of the Month
+(`awwwards_browse_awards` with `award` and `year`, or `awwwards_search_index` with `sort="award"`), then Sites of
+the Day, then Developer Award for build quality. Say which award tier each site you cite holds.
+
 `awwwards_search_index` with `sort="score"` and tags or text from the brief. Pick 5 to 8 sites that are close to
 the project's type and ambition, not just the highest scores. Call `awwwards_get_site` on each and note:
 

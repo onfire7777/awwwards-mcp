@@ -24,7 +24,7 @@ const call = async (name, args = {}) => {
 };
 
 const { tools } = await client.listTools();
-assert.equal(tools.length, 11);
+assert.equal(tools.length, 12);
 
 const filters = await call("awwwards_list_filters");
 const groups = {};

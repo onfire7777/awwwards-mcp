@@ -13,15 +13,18 @@ import { after, before, test } from "node:test";
 import { Client } from "@modelcontextprotocol/client";
 import { getDefaultEnvironment, StdioClientTransport } from "@modelcontextprotocol/client/stdio";
 import * as fx from "./fixtures.js";
+import { awardsOf } from "../src/awards.js";
 
 let origin = "";
 let hits: string[] = [];
+let blocked = false; // makes the mock answer 403 on listings, like a refusal from awwwards.com
 const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-mcp-test-"));
 const client = new Client({ name: "test", version: "1.0.0" });
 
 const mock = http.createServer((req, res) => {
   const url = new URL(req.url ?? "/", origin);
   hits.push(url.pathname + url.search);
+  if (blocked && url.pathname.startsWith("/websites/")) return res.writeHead(403).end("Forbidden");
   const send = (body: string, type = "text/html") => {
     res.writeHead(200, { "content-type": type });
     res.end(body.replaceAll("LIVE_ORIGIN", origin + "/live"));
@@ -84,7 +87,7 @@ after(async () => {
 test("lists every tool", async () => {
   const { tools } = await client.listTools();
   assert.deepEqual(tools.map(tool => tool.name).sort(), [
-    "awwwards_crawl_status", "awwwards_get_collection", "awwwards_get_element", "awwwards_get_site", "awwwards_inspect_site",
+    "awwwards_browse_awards", "awwwards_crawl_status", "awwwards_get_collection", "awwwards_get_element", "awwwards_get_site", "awwwards_inspect_site",
     "awwwards_list_collections", "awwwards_list_elements", "awwwards_list_filters", "awwwards_list_sites", "awwwards_search_index", "awwwards_sync_sites"
   ]);
 });
@@ -299,6 +302,10 @@ test("data export writes sites, jsonl and manifest; import adds missing or newer
     assert.deepEqual(lines[0].elements, ["Menu [Menu]"]);
     assert.deepEqual([lines[0].dev_score, lines[0].tags, lines[1].title], [7.2, ["Portfolio"], "B"]);
     assert.ok(!fs.existsSync(path.join(out, "http")) && !fs.existsSync(path.join(out, "state.json")), "cache and state stay out");
+    assert.match(fs.readFileSync(path.join(out, "INDEX.md"), "utf8"), /\| 2026 \| \[1\]\(by-award\/site-of-the-day\/2026\.md\)/);
+    assert.match(fs.readFileSync(path.join(out, "by-award", "site-of-the-day", "2026.md"), "utf8"), /\| 2026-12-01 \| \[A\]\(https:\/\/www\.awwwards\.com\/sites\/a\)/);
+    const all = fs.readFileSync(path.join(out, "by-award", "all.jsonl"), "utf8").trim().split("\n").map(line => JSON.parse(line));
+    assert.deepEqual(all.map(row => [row.slug, row.top_award]), [["a", "Site of the Day"], ["b", "Developer Award"]]);
     assert.match(fs.readFileSync(path.join(out, "sites", "a.json"), "utf8"), /^\{\n  "card"/, "pretty, sorted keys");
 
     write(into, "sites/a.json", { slug: "a", seen_in: [], updated_at: "2026-12-06T00:00:00Z", local: true }); // newer locally
@@ -308,5 +315,87 @@ test("data export writes sites, jsonl and manifest; import adds missing or newer
     assert.equal(JSON.parse(fs.readFileSync(path.join(into, "sites", "b.json"), "utf8")).slug, "b");
   } finally {
     for (const dir of [from, out, into]) fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("award model merges listings, detail awards and the developer score", () => {
+  const base = { slug: "x", updated_at: "" };
+  const many = awardsOf({ ...base, seen_in: ["sites_of_the_day", "sites_of_the_year", "developer", "nominees"], detail: { awards: [{ award: "Site of the Day", date: "Dec 4, 2026" }], dev_score: 7.3 } as any });
+  assert.deepEqual(many, {
+    awards: [{ award: "Site of the Year" }, { award: "Site of the Day", date: "2026-12-04" }, { award: "Developer Award" }, { award: "Nominee" }],
+    top_award: "Site of the Year",
+    year: 2026
+  });
+  assert.deepEqual(awardsOf({ ...base, seen_in: ["nominees"], card: { date: "2019-03-02" } as any }), { awards: [{ award: "Nominee" }], top_award: "Nominee", year: 2019 });
+  const dev = awardsOf({ ...base, seen_in: [], detail: { awards: [], dev_score: 7.1 } as any });
+  assert.deepEqual([dev.top_award, dev.awards.length], ["Developer Award", 1]);
+});
+
+test("browse by award and search with award, year and sort=award", async () => {
+  const counts = await call("awwwards_browse_awards", { response_format: "json" });
+  assert.equal(counts.data.totals["Site of the Day"], 4, "three listed sites and http-only, whose page names its Site of the Day award");
+  assert.equal(counts.data.totals["Developer Award"], 3, "the three detail pages built from the fixture carry a developer score");
+  const list = await call("awwwards_browse_awards", { award: "developer", response_format: "json" });
+  assert.deepEqual(list.data.sites.find((s: any) => s.slug === "garcy-studio").awards, ["Site of the Day", "Developer Award"]);
+  assert.ok(!list.data.sites.some((s: any) => s.slug === "third-site"), "no details, no dev score, not in the developer listing");
+  const search = await call("awwwards_search_index", { award: "sotd", year: 2026, sort: "award", response_format: "json" });
+  assert.equal(search.data.sites[0].slug, "garcy-studio");
+  const bad = await call("awwwards_search_index", { award: "best in show" });
+  assert.equal(bad.isError, true);
+});
+
+test("inspect-only worker inspects stored sites, never awwwards.com, and parks failures", async () => {
+  const run = promisify(execFile);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-inspect-"));
+  try {
+    fs.mkdirSync(path.join(dir, "sites"));
+    const site = (slug: string, live: string, date: string) =>
+      fs.writeFileSync(path.join(dir, "sites", `${slug}.json`), JSON.stringify({ slug, seen_in: ["sites_of_the_day"], updated_at: "", detail: { slug, title: slug, live_url: live, awards: [{ award: "Site of the Day", date }], colors: [], tags: [], elements: [], screenshots: [] } }));
+    site("good", `${origin}/live/`, "Dec 4, 2026");
+    site("gone", "http://gone.invalid/", "Jan 1, 2010");
+    fs.writeFileSync(path.join(dir, "sites", "nodetail.json"), JSON.stringify({ slug: "nodetail", seen_in: [], updated_at: "" }));
+    const before = hits.length;
+    const first = await run("node", ["scripts/inspect-worker.mjs", "--once"], { env: env(dir) });
+    assert.match(first.stdout, /2 site\(s\) to inspect/);
+    assert.match(first.stdout, /ok good/);
+    assert.match(first.stdout, /fail gone .*: http_only/);
+    assert.ok(hits.slice(before).every(hit => hit.startsWith("/live/") || hit === "/robots.txt"), `only the live site was fetched: ${hits.slice(before)}`);
+    assert.ok(JSON.parse(fs.readFileSync(path.join(dir, "sites", "good.json"), "utf8")).inspection.libraries.includes("GSAP"));
+    const failure = JSON.parse(fs.readFileSync(path.join(dir, "inspect-failures.json"), "utf8")).gone;
+    assert.equal(failure.reason, "http_only");
+    const second = await run("node", ["scripts/inspect-worker.mjs", "--once"], { env: env(dir) });
+    assert.doesNotMatch(second.stdout, /to inspect/, "a failed site waits 14 days");
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("supervisor stops on a stop file, on two refusals in a row, and over the data limit", async () => {
+  const run = promisify(execFile);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-supervise-"));
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "awwwards-supervise-out-"));
+  const supervise = (extra: Record<string, string> = {}) =>
+    run("node", ["scripts/supervise.mjs"], {
+      env: env(dir, { AWWWARDS_MCP_EXPORT_DIR: out, AWWWARDS_MCP_SUPERVISOR_PUSH: "0", AWWWARDS_MCP_SUPERVISOR_INSPECT: "0", AWWWARDS_MCP_SUPERVISOR_HANDOVER: "0", AWWWARDS_MCP_BLOCK_WAIT_MS: "100", AWWWARDS_MCP_RUN_REQUESTS: "2", ...extra })
+    });
+  const reason = () => JSON.parse(fs.readFileSync(path.join(dir, "supervisor-status.json"), "utf8")).stop_reason;
+  try {
+    fs.writeFileSync(path.join(dir, "STOP"), "");
+    await supervise();
+    assert.match(reason(), /stop file/);
+    fs.rmSync(path.join(dir, "STOP"));
+
+    blocked = true;
+    const refused = await supervise();
+    blocked = false;
+    assert.match(refused.stdout, /Refused once; waiting/);
+    assert.match(reason(), /refused twice in a row/);
+
+    fs.rmSync(path.join(dir, "supervisor-status.json"));
+    await supervise({ AWWWARDS_MCP_DATA_LIMIT_MB: "0" });
+    assert.match(reason(), /over the 0 MB limit; not pushed/);
+  } finally {
+    blocked = false;
+    for (const d of [dir, out]) fs.rmSync(d, { recursive: true, force: true });
   }
 });

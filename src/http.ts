@@ -73,7 +73,7 @@ const STATE_FILE = path.join(DATA_DIR, "state.json");
  * this process's parts and replace the file atomically, so the two processes do not erase each other.
  */
 interface SharedState {
-  budgets?: Partial<Record<"server" | "crawl", number[]>>;
+  budgets?: Partial<Record<"server" | "crawl" | "inspect", number[]>>;
   pausedUntil?: number;
   lastRequest?: Record<string, number>;
 }

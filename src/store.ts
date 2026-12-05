@@ -1,6 +1,7 @@
 /** Local index of everything fetched so far: one JSON file per site, so the knowledge base grows incrementally. */
 import fs from "node:fs";
 import path from "node:path";
+import { awardRank, awardsOf, canonicalAward } from "./awards.js";
 import { DATA_DIR } from "./constants.js";
 import type { Card, SiteDetail } from "./parse.js";
 
@@ -22,7 +23,10 @@ export interface SearchQuery {
   min_score?: number;
   color?: string;
   details_only?: boolean;
-  sort: "score" | "date";
+  /** Canonical award name, slug or listing filter, e.g. "Site of the Month", "sotm", "developer". */
+  award?: string;
+  year?: number;
+  sort: "score" | "date" | "award";
 }
 
 const SITES_DIR = path.join(DATA_DIR, "sites");
@@ -45,7 +49,10 @@ export class Store {
     const record = this.get(slug) ?? { slug, seen_in: [], updated_at: "" };
     change(record);
     record.updated_at = new Date().toISOString();
-    fs.writeFileSync(file(slug), JSON.stringify(record));
+    // Atomic replace: the crawl, the inspect worker and the server may write site files at the same time.
+    const tmp = `${file(slug)}.${process.pid}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(record));
+    fs.renameSync(tmp, file(slug));
     return record;
   }
 
@@ -76,7 +83,14 @@ export class Store {
     const words = (query.text ?? "").toLowerCase().split(/\s+/).filter(Boolean);
     const wanted = (query.tags ?? []).map(norm);
     const target = query.color ? rgb(query.color) : undefined;
+    const award = query.award ? canonicalAward(query.award) : undefined;
+    if (query.award && !award) throw new Error(`Unknown award '${query.award}'. Use Site of the Year, Site of the Month, Site of the Day, Developer Award, Honorable Mention or Nominee.`);
     const matches = this.all().filter(record => {
+      if (award || query.year) {
+        const info = awardsOf(record);
+        if (award && !info.awards.some(entry => entry.award === award)) return false;
+        if (query.year && info.year !== query.year) return false;
+      }
       if (query.details_only && !record.detail) return false;
       if (query.seen_in && !record.seen_in.includes(query.seen_in)) return false;
       if (query.min_score !== undefined && (record.detail?.score ?? 0) < query.min_score) return false;
@@ -88,6 +102,10 @@ export class Store {
       return words.every(word => haystack.includes(word));
     });
     const date = (record: SiteRecord) => record.card?.date ?? "";
+    if (query.sort === "award") {
+      const rank = new Map(matches.map(record => [record.slug, awardRank(awardsOf(record).top_award)]));
+      return matches.sort((a, b) => rank.get(a.slug)! - rank.get(b.slug)! || date(b).localeCompare(date(a)));
+    }
     return matches.sort((a, b) =>
       query.sort === "score" ? (b.detail?.score ?? 0) - (a.detail?.score ?? 0) || date(b).localeCompare(date(a)) : date(b).localeCompare(date(a))
     );

@@ -19,7 +19,7 @@ npm run build
 claude mcp add --scope user awwwards -- node "$HOME/code/awwwards-mcp/dist/index.js"
 ```
 
-Then start `claude` and run `/mcp`; `awwwards` should show as connected with 11 tools.
+Then start `claude` and run `/mcp`; `awwwards` should show as connected with 12 tools.
 
 Install the skill so Claude knows how to use the tools for design work:
 
@@ -51,7 +51,8 @@ npm i playwright && npx playwright install chromium
 | `awwwards_list_elements` | One page of an element category (`menu`, `hero_image`, `scroll`, ...). **Needs the robots.txt switch** |
 | `awwwards_list_collections` / `awwwards_get_collection` | Curated collections (free fonts, CSS animations, ...) |
 | `awwwards_sync_sites` | Walk a listing and fetch missing site details into the local index, a few at a time |
-| `awwwards_search_index` | Offline search over everything fetched so far (text, tags, score, colour, detected libraries) |
+| `awwwards_search_index` | Offline search over everything fetched so far (text, tags, score, colour, detected libraries, award, year; sort by date, score or award tier) |
+| `awwwards_browse_awards` | Offline: counts per award per year, or the sites holding one award in one year |
 | `awwwards_inspect_site` | Read the live site's HTML, CSS and JS for typography, colour, layout, motion, scroll craft, libraries |
 | `awwwards_crawl_status` | Budget left, cache size, politeness rules |
 
@@ -131,6 +132,31 @@ kill <pid>        # stops cleanly and saves state; rerun the same command to res
 Note: the nominees and honorable listings are long. With a `--max-requests` cap, listings can use the whole cap
 before details start; pass `--filters` to keep a run focused.
 
+## Running it unattended: supervisor, inspect worker, status
+
+```bash
+caffeinate -i node scripts/supervise.mjs >> ~/.awwwards-mcp/supervisor.log 2>&1 &   # start once
+npm run crawl:status                                                                 # what is running, counts, last push
+touch ~/.awwwards-mcp/STOP                                                           # pause: everything ends cleanly
+rm ~/.awwwards-mcp/STOP && caffeinate -i node scripts/supervise.mjs >> ~/.awwwards-mcp/supervisor.log 2>&1 &   # resume
+```
+
+The **supervisor** (`scripts/supervise.mjs`) runs crawl runs back to back, one awwwards.com crawl at a time and
+3000 requests each, and runs `npm run data:push` after every run. Work order: details for the four winner
+listings, then every element category, then the `honorable` and `nominees` listings with their details. It
+refreshes page 1 of the winner listings once a day, and resumes its phase after a restart. It keeps one
+**inspect worker** alive. If a crawl it did not start is running, it waits for that one first.
+It stops everything and writes the reason to `~/.awwwards-mcp/supervisor-status.json` when awwwards.com refuses
+twice in a row (after waiting out the pause once), when `~/.awwwards-mcp/STOP` exists, when `data/` would pass
+500 MB, or when no work is left. One summary line per run goes to `~/.awwwards-mcp/supervisor.log`.
+
+The **inspect worker** (`scripts/inspect-worker.mjs`, `--once` to drain and exit) inspects the live site of every
+site that has details and no inspection, newest award first, up to 3 at a time and never two on the same host.
+It never requests awwwards.com and has its own request budget. A failure (dead domain, timeout, robots, bot
+check or 403, http only) is recorded with a reason in `~/.awwwards-mcp/inspect-failures.json`, and the site is not retried for 14 days.
+
+The politeness rules above apply to every process unchanged.
+
 ## Data
 
 `data/` holds the crawled, parsed knowledge so a clone has it without crawling:
@@ -140,6 +166,9 @@ before details start; pass `--filters` to keep a run focused.
 - `data/elements/<category>.json`: element cards per element category
 - `data/inspect/*.json`: full `awwwards_inspect_site` reports
 - `data/sites.jsonl`: one compact line per site, for reading or grepping without the server
+- `data/INDEX.md`: counts per award per year, linking to `data/by-award/<award>/<year>.md` and `.jsonl`
+  (date, site, Awwwards and live links, jury and developer scores, palette, tags, fonts, libraries), and
+  `data/by-award/all.jsonl` (every site, best award first)
 - `data/manifest.json` and `data/README.md`: counts and crawl date range
 
 ```bash
@@ -150,6 +179,14 @@ npm run data:push     # export, commit data/ and push, only when something chang
 
 The raw page cache (`http/`, about 150 MB, re-fetchable), `state.json`, `crawl-state.json` and logs are not exported.
 This data is derived from awwwards.com and the sites it awards, collected for design research. Awwwards and each site's creators own their content, including scores, descriptions and linked images. This project is not affiliated with or endorsed by Awwwards. Rights holders who want something removed can open an issue.
+
+### Awards
+
+Every site gets one award model: `awards` (canonical names Site of the Year, Site of the Month, Site of the Day,
+Developer Award, Honorable Mention, Nominee, each with a date when known), `top_award` in that order, and `year`.
+It merges the listings a site was seen in, the awards named on its detail page, and its developer score
+(a published dev score means the developer jury awarded it). The year comes from the dated award, which on
+the detail page is the Site of the Day date, else the Awwwards publication date.
 
 ## Limits set by Awwwards
 
