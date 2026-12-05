@@ -1,0 +1,178 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 1,
+        "value": "rgb(150, 150, 150)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:24:31.845Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 1,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in bundle.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in bundle.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in bundle.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in bundle.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in bundle.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"Matter.Engine\" in bundle.js",
+      "name": "Matter.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 1,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [],
+    "easing_tokens": {},
+    "easings": [],
+    "effects": {},
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 0,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "Very little CSS was found. The site may inject styles from JavaScript (CSS-in-JS); try render=true for computed styles."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 1482,
+    "js_bytes": 547018,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Adrian Vlasov — morisinc.net",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "LogoPixies"
+      },
+      {
+        "count": 1,
+        "value": "DotGothic16"
+      },
+      {
+        "count": 1,
+        "value": "PP Neue Montreal Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "LogoPixies",
+        "files": [
+          "Logopixies-subset.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DotGothic16",
+        "files": [
+          "DotGothic16-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "0.75em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://morisinc.net/"
+}

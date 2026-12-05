@@ -1,0 +1,552 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-black": "#000",
+      "--c-black-20": "rgba(0,0,0,.2)",
+      "--c-black-30": "rgba(0,0,0,.3)",
+      "--c-brown": "#89685c",
+      "--c-brown-20": "rgba(137,104,92,.2)",
+      "--c-brown-30": "rgba(137,104,92,.3)",
+      "--c-brown-40": "rgba(137,104,92,.4)",
+      "--c-dark-brown": "#201c1b",
+      "--c-error": "#89685c",
+      "--c-white": "#fff",
+      "--c-white-20": "hsla(0,0%,100%,.2)",
+      "--c-white-40": "hsla(0,0%,100%,.4)",
+      "--t-background": "#fff",
+      "--t-heading": "#000",
+      "--t-line": "#666",
+      "--t-small": "#666",
+      "--t-text": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--t-heading-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(var(--t-background-rgb)"
+      },
+      {
+        "count": 2,
+        "value": "#89685c"
+      },
+      {
+        "count": 2,
+        "value": "#666"
+      },
+      {
+        "count": 2,
+        "value": "#ce0000"
+      },
+      {
+        "count": 2,
+        "value": "rgba(var(--t-background-alt-rgb)"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#201c1b"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.4)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(137,104,92,.4)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(137,104,92,.3)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(137,104,92,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:27:41.585Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "var(--md,1.44444) var(--n-md,1.6)"
+      },
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--card-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "var(--md,1.52941) var(--n-md,1.6)"
+      },
+      {
+        "count": 1,
+        "value": "3270/4096"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,.75) var(--n-xxxl,var(--md,.6) var(--n-md,.5625))"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 86,
+        "value": "min-width:668px"
+      },
+      {
+        "count": 70,
+        "value": "max-width:667px"
+      },
+      {
+        "count": 69,
+        "value": "min-width:980px"
+      },
+      {
+        "count": 46,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 45,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 34,
+        "value": "max-width:979px"
+      },
+      {
+        "count": 22,
+        "value": "max-width:567px"
+      },
+      {
+        "count": 18,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 15,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:1px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1199px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 45,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--btn-icon-spacing": "0px",
+      "--container-h-padding-left": "0px",
+      "--container-h-padding-right": "0px",
+      "--grid-col": "calc((var(--container-content-width) - var(--grid-gutter) * 11) / 12)",
+      "--grid-gutter": "0vw",
+      "--scrollable-item-gap": "0",
+      "--scrollable-side-gap": "calc((100vw - var(--scrollable-item-width)) / 2)",
+      "--tooltip-border-radius": "0",
+      "--tooltip-padding": "calc(var(--scale-px) * 22) calc(var(--scale-px) * 20) calc(var(--scale-px) * 24)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in landing.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in landing.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in shared.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 202,
+    "lottie_or_rive": false,
+    "svg_inline": 114,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 60,
+        "value": "1.6s"
+      },
+      {
+        "count": 23,
+        "value": ".4s"
+      },
+      {
+        "count": 10,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": "2.4s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "5000s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "5.4s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 49,
+        "value": "cubic-bezier(.25,.74,.22,1)"
+      },
+      {
+        "count": 20,
+        "value": "cubic-bezier(.55,0,.1,1)"
+      },
+      {
+        "count": 19,
+        "value": "cubic-bezier(.7,0,.3,1)"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.47,.04,.5,-.06)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.29,.73,.45,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 164,
+      "css_has_selector": 5,
+      "transform_3d": 6,
+      "will_change": 27
+    },
+    "keyframes": [
+      "audio-animated-line",
+      "rotate",
+      "dash",
+      "benefitsBackgroundMobile"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 125,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 227,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "3 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "227 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 369708,
+    "css_files": 2,
+    "inline_css_bytes": 187,
+    "js_bytes": 1200860,
+    "js_files": 4,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Plastic surgery in Dubai — Dr. Nikolai Grigoriak | Doctor Grigoriak",
+  "typography": {
+    "families_used": [
+      {
+        "count": 15,
+        "value": "Factor A Web"
+      },
+      {
+        "count": 7,
+        "value": "Moniqa"
+      },
+      {
+        "count": 1,
+        "value": "Consolas"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "Factor A Web",
+        "files": [
+          "FactorA-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Moniqa",
+        "files": [
+          "Moniqa-ExtLtNarrowHeading.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "var(--xxxl,calc(1rem * 1.6)) var(--n-xxxl,var(--xxl,calc(1rem * 1.3)) var(--n-xxl,calc(1rem * 1)))"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "var(--xxl,calc(1rem * 2)) var(--n-xxl,var(--md,calc(1rem * 1.6)) var(--n-md,calc(1rem * 1.3)))"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.3)) var(--n-xxxl,var(--xxl,calc(1rem * 1)) var(--n-xxl,calc(1rem * .8)))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.3)) var(--n-xxxl,calc(1rem * 1))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 2.4)) var(--n-xxxl,var(--xxl,calc(1rem * 2)) var(--n-xxl,var(--md,calc(1rem * 1.6)) var(--n-md,calc(1rem * 1.3))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 45.8)) var(--n-xxxl,var(--xxl,calc(1rem * 34.4)) var(--n-xxl,var(--md,calc(1rem * 22.9)) var(--n-md,calc(1rem * 11.4))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 22.9)) var(--n-xxxl,var(--xxl,calc(1rem * 17.2)) var(--n-xxl,var(--md,calc(1rem * 11.4)) var(--n-md,calc(1rem * 7.2))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 22.9)) var(--n-xxxl,var(--xxl,calc(1rem * 17.2)) var(--n-xxl,var(--md,calc(1rem * 11.4)) var(--n-md,calc(1rem * 5.7))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 17.2)) var(--n-xxxl,var(--xxl,calc(1rem * 11.4)) var(--n-xxl,var(--md,calc(1rem * 7.2)) var(--n-md,calc(1rem * 4.3))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 11.4)) var(--n-xxxl,var(--xxl,calc(1rem * 7.2)) var(--n-xxl,var(--md,calc(1rem * 5.7)) var(--n-md,calc(1rem * 4.3))))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 2.2)) var(--n-xxxl,var(--md,calc(1rem * 1.8)) var(--n-md,calc(1rem * 1.4)))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.3)"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 1.2)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1px * 11)"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 1.6)) var(--n-xxxl,var(--md,calc(1rem * 1.3)) var(--n-md,calc(1rem * 1)))"
+      },
+      {
+        "count": 1,
+        "value": "var(--xxxl,calc(1rem * 2.4)) var(--n-xxxl,var(--lg,calc(1rem * 2)) var(--n-lg,var(--md,calc(1rem * 1.6)) var(--n-md,calc(1rem * 1))))"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem * 7.2)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "200"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "initial"
+      },
+      {
+        "count": 8,
+        "value": ".05em"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "var(--n-xxxl, initial)"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "calc(1px * 16)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 6,
+        "value": "\"salt\" on"
+      },
+      {
+        "count": 1,
+        "value": "\"kern\" 1"
+      }
+    ],
+    "uppercase_rules": 19,
+    "variable_font_axes": []
+  },
+  "url": "https://grigoriak.doctor/"
+}

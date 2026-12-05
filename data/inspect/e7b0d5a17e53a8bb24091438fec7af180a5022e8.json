@@ -1,0 +1,658 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      },
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-black-20": "#0003",
+      "--color-black-30": "#0000004d",
+      "--color-black-40": "#0006",
+      "--color-black-45": "#00000073",
+      "--color-blue-light": "#d1e7ff",
+      "--color-collection-tan-mobile": "#caa580",
+      "--color-cyan": "#52a6e2",
+      "--color-green": "#29eb18",
+      "--color-green-deep": "#19b50b",
+      "--color-grey-45": "#8c8c8c",
+      "--color-membership-gallery": "#d3e5e8",
+      "--color-membership-museum": "#f7e5f2",
+      "--color-orange": "#ff7042",
+      "--color-orange-bright": "#ff8e1d",
+      "--color-orange-light": "#ff8c53",
+      "--color-pink": "#eb5990",
+      "--color-pink-pale": "#fdbde0",
+      "--color-scrim": "#fffc",
+      "--color-tan": "#cda97e",
+      "--color-white": "#fff",
+      "--color-white-55": "#ffffff8c",
+      "--color-white-soft": "#fefefc",
+      "--color-yellow": "#f7ff68",
+      "--color-yellow-deep": "#ffd400",
+      "--color-yellow-pale": "#ffeb9c"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#8c8c8c"
+      },
+      {
+        "count": 1,
+        "value": "#fefefc"
+      },
+      {
+        "count": 1,
+        "value": "#00000073"
+      },
+      {
+        "count": 1,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#0003"
+      },
+      {
+        "count": 1,
+        "value": "#29eb18"
+      },
+      {
+        "count": 1,
+        "value": "#19b50b"
+      },
+      {
+        "count": 1,
+        "value": "#52a6e2"
+      },
+      {
+        "count": 1,
+        "value": "#d1e7ff"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff8c"
+      },
+      {
+        "count": 1,
+        "value": "#eb5990"
+      },
+      {
+        "count": 1,
+        "value": "#fdbde0"
+      },
+      {
+        "count": 1,
+        "value": "#ff7042"
+      },
+      {
+        "count": 1,
+        "value": "#ff8c53"
+      }
+    ]
+  },
+  "generator": "Astro v7.1.4",
+  "inspected_at": "2026-12-05T17:47:25.803Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-banner)"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      },
+      {
+        "count": 1,
+        "value": "17/27"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-video)"
+      },
+      {
+        "count": 1,
+        "value": "297/433"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 33,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:6.625rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:21.625rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:63.999rem"
+      }
+    ],
+    "container_queries": 2,
+    "flex_rules": 37,
+    "grid_rules": 35,
+    "spacing_tokens": {
+      "--collection-image-desktop": "calc(242 / 696)",
+      "--collection-image-mobile": "63.2353%",
+      "--header-collapsed": "1",
+      "--spacing": ".25rem",
+      "--spacing-card": "1.25rem",
+      "--spacing-collection-arrow": ".9375rem",
+      "--spacing-collection-caption-summary": "2.5625rem",
+      "--spacing-collection-heading": "6.375rem",
+      "--spacing-gutter": ".625rem",
+      "--spacing-header-fade": "4.75rem",
+      "--spacing-home-intro": "5.625rem",
+      "--spacing-list-end": "15rem",
+      "--spacing-list-link": "7.1875rem",
+      "--spacing-list-mobile": "5.625rem",
+      "--spacing-mobile-menu": "42.5rem",
+      "--spacing-mobile-menu-column": "9.0625rem",
+      "--spacing-nav": "2.75rem",
+      "--spacing-nav-hover": "5.25rem",
+      "--spacing-nav-inset": ".8125rem",
+      "--spacing-nav-mobile-collapsed": "2.125rem",
+      "--spacing-topbar": "2.25rem",
+      "--tw-space-y-reverse": "0",
+      "--type-b1--letter-spacing": "0",
+      "--type-b2--letter-spacing": "0",
+      "--type-b3--letter-spacing": "0",
+      "--type-b4--letter-spacing": "0",
+      "--type-b5--letter-spacing": "0",
+      "--type-h1--letter-spacing": "0",
+      "--type-h2--letter-spacing": ".03125em",
+      "--type-h5--letter-spacing": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 42,
+    "lottie_or_rive": false,
+    "svg_inline": 32,
+    "video": 0
+  },
+  "motion": {
+    "animations": 21,
+    "durations": [
+      {
+        "count": 45,
+        "value": ".3s"
+      },
+      {
+        "count": 17,
+        "value": ".45s"
+      },
+      {
+        "count": 17,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".625s"
+      },
+      {
+        "count": 2,
+        "value": ".18s"
+      },
+      {
+        "count": 1,
+        "value": "1.25s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "40s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-default": "cubic-bezier(.22, -.01, .13, .99)",
+      "--ease-out": "cubic-bezier(.23, 1, .32, 1)"
+    },
+    "easings": [
+      {
+        "count": 74,
+        "value": "cubic-bezier(.22, -.01, .13, .99)"
+      },
+      {
+        "count": 10,
+        "value": "ease"
+      },
+      {
+        "count": 8,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 13,
+      "css_has_selector": 33,
+      "css_nesting_or_layers": 5,
+      "filter": 3,
+      "mask": 3
+    },
+    "keyframes": [
+      "astroFadeInOut",
+      "astroFadeIn",
+      "astroFadeOut",
+      "astroSlideFromRight",
+      "astroSlideFromLeft",
+      "astroSlideToRight",
+      "astroSlideToLeft",
+      "svelte-96nnl8-menu-language-label-in",
+      "tile-out",
+      "tile-in",
+      "header-collapse",
+      "header-collapse-flag",
+      "header-fade-out",
+      "header-cart-reveal",
+      "collage-rise",
+      "cart-announce",
+      "accordion-down",
+      "accordion-up",
+      "marquee"
+    ],
+    "reduced_motion_rules": 34,
+    "transitions": 87,
+    "view_transitions": true
+  },
+  "notes": [
+    "No script bundle could be read, so library detection rests on URLs and HTML only.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 18,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "CSS scroll-driven animations (18 animation-timeline / view-timeline uses)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 185499,
+    "css_files": 2,
+    "inline_css_bytes": 1194,
+    "js_bytes": 0,
+    "js_files": 0,
+    "skipped": [
+      "https://rokowhiria.org.nz/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CyNdkh3G.js?dpl=dpl_GugMqh3sdbXNwp7jDyJ8DgNTcWwR (Could not reach rokowhiria.org.nz: fetch failed)",
+      "https://rokowhiria.org.nz/_astro/Splash.astro_astro_type_script_index_0_lang.CfwCjpRN.js?dpl=dpl_GugMqh3sdbXNwp7jDyJ8DgNTcWwR (Could not reach rokowhiria.org.nz: fetch failed)",
+      "https://rokowhiria.org.nz/_astro/Header.astro_astro_type_script_index_0_lang.CpBF-7MH.js?dpl=dpl_GugMqh3sdbXNwp7jDyJ8DgNTcWwR (Could not reach rokowhiria.org.nz: fetch failed)"
+    ]
+  },
+  "title": "Home - Rokowhiria Art & Heritage",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Die Grotesk A"
+      },
+      {
+        "count": 2,
+        "value": "Die Grotesk B"
+      },
+      {
+        "count": 2,
+        "value": "Die Grotesk C"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Die Grotesk A",
+        "files": [
+          "die-grotesk-a-medium.DWdC34pg.woff2",
+          "die-grotesk-a-medium-italic.Dh1_v7UI.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Die Grotesk B",
+        "files": [
+          "die-grotesk-b-medium.D3UFJRS4.woff2",
+          "die-grotesk-b-medium-italic.K87RSShq.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Die Grotesk C",
+        "files": [
+          "die-grotesk-c-medium.CQVmBPk5.woff2",
+          "die-grotesk-c-medium-italic.FvzyGkCQ.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": "1rem (--type-b1)"
+      },
+      {
+        "count": 20,
+        "value": ".75rem (--type-b3)"
+      },
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 11,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "1.25rem (--type-h4)"
+      },
+      {
+        "count": 8,
+        "value": "2rem (--type-h2)"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem (--type-h3)"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": ".625rem (--type-b5)"
+      },
+      {
+        "count": 2,
+        "value": "1.08438rem (--type-mobile-menu)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "3.75rem (--type-h1)"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem (--type-h5)"
+      },
+      {
+        "count": 1,
+        "value": ".875rem (--type-b2)"
+      },
+      {
+        "count": 1,
+        "value": ".5rem (--type-b4)"
+      },
+      {
+        "count": 1,
+        "value": "12.9px"
+      },
+      {
+        "count": 1,
+        "value": "2.45456rem (--type-list-link)"
+      },
+      {
+        "count": 1,
+        "value": "3rem (--type-form-museum-title)"
+      },
+      {
+        "count": 1,
+        "value": "48px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "-.01em"
+      },
+      {
+        "count": 9,
+        "value": ".01em"
+      },
+      {
+        "count": 7,
+        "value": "0 (--type-b1--letter-spacing)"
+      },
+      {
+        "count": 7,
+        "value": "-.005em (--type-h4--letter-spacing)"
+      },
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": ".03125em (--type-h2--letter-spacing)"
+      },
+      {
+        "count": 4,
+        "value": "0 (--type-b3--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "-.1px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "-.12px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "1.15"
+      },
+      {
+        "count": 12,
+        "value": "1.2 (--type-b1--line-height)"
+      },
+      {
+        "count": 10,
+        "value": "1.1"
+      },
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.15 (--type-b3--line-height)"
+      },
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 7,
+        "value": "1.15 (--type-h4--line-height)"
+      },
+      {
+        "count": 5,
+        "value": "1 (--type-h2--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.1 (--type-h3--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "calc(.75rem + .625rem)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "\"lnum\" 1,\"pnum\" 1"
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://rokowhiria.org.nz/"
+}

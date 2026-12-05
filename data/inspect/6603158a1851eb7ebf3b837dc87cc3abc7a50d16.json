@@ -1,0 +1,533 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "soft-light"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--fallback-accent": "#b39b82ad",
+      "--fallback-base-high": "#8d8176",
+      "--fallback-base-low": "#11100f",
+      "--fallback-base-mid": "#35302c",
+      "--fallback-hole": "#050506",
+      "--fallback-secondary": "#dbcdb86b",
+      "--fallback-shadow": "#030303",
+      "--fallback-specular": "#fff9efdb",
+      "--journey-muted": "#f4f6faa8",
+      "--journey-white": "#f5f4ef",
+      "--store-line": "#cfcdc6",
+      "--store-muted": "#706d67"
+    },
+    "top_colors": [
+      {
+        "count": 28,
+        "value": "#000"
+      },
+      {
+        "count": 27,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#111"
+      },
+      {
+        "count": 8,
+        "value": "#f5f4ef"
+      },
+      {
+        "count": 8,
+        "value": "#151515"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff73"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffc7"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffeb"
+      },
+      {
+        "count": 4,
+        "value": "#050506"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff94"
+      },
+      {
+        "count": 4,
+        "value": "#dedbd4"
+      },
+      {
+        "count": 3,
+        "value": "#f5fdff"
+      },
+      {
+        "count": 3,
+        "value": "#ffffffd1"
+      },
+      {
+        "count": 3,
+        "value": "#0000003d"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff0f"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff75"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:30:05.128Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 42,
+    "grid_rules": 49,
+    "spacing_tokens": {
+      "--environment-object-size": "min(72vw, calc(100svh - var(--journey-stage-top-inset) - var(--journey-stage-bottom-inset)), 30rem)",
+      "--environment-wheel-size": "min(36vw, max(7rem, calc(100svh - 16.4rem)), 24rem)",
+      "--hero-heading-size": "clamp(1.55rem, 2.25vw, 2.5rem)",
+      "--journey-choice-name-size": "clamp(.78rem, 1vw, 1rem)",
+      "--journey-copy-gap": "clamp(.75rem, 1.8svh, 1.25rem)",
+      "--journey-hud-gap": "clamp(1.15rem, 1.8vw, 1.65rem)",
+      "--journey-title-size": "clamp(1.2rem, 4.25vw, 1.8rem)",
+      "--material-preview-size": "3.15rem",
+      "--page-gutter": "clamp(1.25rem, 4vw, 4rem)",
+      "--store-cover-radius": "4rem",
+      "--store-gutter": "clamp(.75rem, 3.5vw, 1.1rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in JourneyController-CeHJysu6.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in JourneyController-CeHJysu6.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in three.core-BnZ9XVtl.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.core-BnZ9XVtl.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 6,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 2
+  },
+  "motion": {
+    "animations": 16,
+    "durations": [
+      {
+        "count": 34,
+        "value": ".18s"
+      },
+      {
+        "count": 13,
+        "value": ".2s"
+      },
+      {
+        "count": 13,
+        "value": ".32s"
+      },
+      {
+        "count": 9,
+        "value": ".16s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": ".24s"
+      },
+      {
+        "count": 5,
+        "value": ".22s"
+      },
+      {
+        "count": 4,
+        "value": ".42s"
+      },
+      {
+        "count": 4,
+        "value": ".62s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 14,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.8,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.45,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 12,
+      "css_has_selector": 27,
+      "filter": 22,
+      "mask": 6,
+      "transform_3d": 2,
+      "will_change": 9
+    },
+    "keyframes": [
+      "launch-loader-exit",
+      "launch-loader-watchdog",
+      "hero-scroll-cue-bob",
+      "environment-exposure-dip",
+      "environment-black-dip",
+      "environment-azimuth-ring",
+      "environment-azimuth-sweep",
+      "environment-pending-trace",
+      "environment-pending-spin"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 70,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 123585,
+    "css_files": 1,
+    "inline_css_bytes": 60,
+    "js_bytes": 611661,
+    "js_files": 6,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "DEPTH — Studio-quality 3D renders in Figma",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Inter"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 69,
+      "viewport_units": 69
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "InterVariable-D7br5pcB.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": ".68rem"
+      },
+      {
+        "count": 5,
+        "value": ".62rem"
+      },
+      {
+        "count": 4,
+        "value": ".65rem"
+      },
+      {
+        "count": 4,
+        "value": ".72rem"
+      },
+      {
+        "count": 4,
+        "value": ".5rem"
+      },
+      {
+        "count": 3,
+        "value": ".625rem"
+      },
+      {
+        "count": 3,
+        "value": ".7rem"
+      },
+      {
+        "count": 3,
+        "value": ".725rem"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.6rem, 3.1vw, 3.4rem) (--journey-title-size)"
+      },
+      {
+        "count": 3,
+        "value": ".58rem"
+      },
+      {
+        "count": 3,
+        "value": ".54rem"
+      },
+      {
+        "count": 3,
+        "value": ".6rem"
+      },
+      {
+        "count": 3,
+        "value": ".56rem"
+      },
+      {
+        "count": 3,
+        "value": "clamp(.72rem,3.25vw,.95rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.55rem, 2.25vw, 2.5rem) (--hero-heading-size)"
+      },
+      {
+        "count": 2,
+        "value": ".675rem"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.78rem, 1vw, 1rem) (--journey-choice-name-size)"
+      },
+      {
+        "count": 2,
+        "value": ".78rem"
+      },
+      {
+        "count": 2,
+        "value": ".52rem"
+      },
+      {
+        "count": 2,
+        "value": ".63rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.1rem,10vw,3.1rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.7rem,1.6vw,.88rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.58rem,.68vw,.78rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "560"
+      },
+      {
+        "count": 5,
+        "value": "430"
+      },
+      {
+        "count": 3,
+        "value": "590"
+      },
+      {
+        "count": 2,
+        "value": "650"
+      },
+      {
+        "count": 2,
+        "value": "330"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "390"
+      },
+      {
+        "count": 2,
+        "value": "640"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": ".045em"
+      },
+      {
+        "count": 5,
+        "value": ".025em"
+      },
+      {
+        "count": 5,
+        "value": ".13em"
+      },
+      {
+        "count": 5,
+        "value": ".1em"
+      },
+      {
+        "count": 4,
+        "value": ".14em"
+      },
+      {
+        "count": 4,
+        "value": ".12em"
+      },
+      {
+        "count": 3,
+        "value": ".015em"
+      },
+      {
+        "count": 3,
+        "value": ".08em"
+      },
+      {
+        "count": 2,
+        "value": ".16em"
+      },
+      {
+        "count": 2,
+        "value": ".06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.08"
+      },
+      {
+        "count": 4,
+        "value": "1.45"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.55"
+      },
+      {
+        "count": 2,
+        "value": "1.35"
+      },
+      {
+        "count": 2,
+        "value": "1.25"
+      },
+      {
+        "count": 1,
+        "value": ".86"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.48"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 25,
+    "variable_font_axes": []
+  },
+  "url": "https://depth.fyi/"
+}

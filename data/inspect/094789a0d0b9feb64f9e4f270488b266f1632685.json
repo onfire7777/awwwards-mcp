@@ -1,0 +1,546 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 29,
+        "value": "#030303"
+      },
+      {
+        "count": 22,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#bbb9b9"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "rgba(187, 185, 185, .5)"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "rgba(187, 185, 185, .3)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0, 0, 0, .5)"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#999"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#494949"
+      },
+      {
+        "count": 4,
+        "value": "#797979"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, .2)"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:56:08.924Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:479px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 88,
+    "grid_rules": 2,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.module.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.module.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.loadAnimation\" in composition_master.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"new Howl(\" in composition_master.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-wf-site\" in page HTML",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 1,
+    "css_background_images": 7,
+    "images": 6,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "0.18s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "0.28s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 7,
+      "gradient_text": 7,
+      "transform_3d": 961,
+      "will_change": 1
+    },
+    "keyframes": [
+      "heroScrollFadeUp",
+      "spin",
+      "instructionKeyAnimation",
+      "instructionMouseAnimation"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 9,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 2846 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 150429,
+    "css_files": 1,
+    "inline_css_bytes": 28842,
+    "js_bytes": 2914106,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/three@0.150.0/examples/jsm/postprocessing/EffectComposer.js",
+      "https://cdn.jsdelivr.net/npm/three@0.150.0/examples/jsm/postprocessing/ShaderPass.js",
+      "https://cdn.jsdelivr.net/npm/three@0.150.0/examples/jsm/shaders/LuminosityShader.js",
+      "https://cdn.jsdelivr.net/npm/three@0.150.0/examples/jsm/shaders/SobelOperatorShader.js"
+    ]
+  },
+  "title": "Negotiated Intelligence | The Wrong Biennale 7th Edition",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Proxy Mono"
+      },
+      {
+        "count": 5,
+        "value": "Nbarchitektstdneue"
+      },
+      {
+        "count": 4,
+        "value": "GT America"
+      },
+      {
+        "count": 2,
+        "value": "PingFang SC"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Segoe UI"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 133
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "2vw"
+      },
+      {
+        "count": 14,
+        "value": "4vw"
+      },
+      {
+        "count": 10,
+        "value": "3vw"
+      },
+      {
+        "count": 9,
+        "value": "5vw"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "2.5vw"
+      },
+      {
+        "count": 6,
+        "value": "6vw"
+      },
+      {
+        "count": 6,
+        "value": ".8vw"
+      },
+      {
+        "count": 6,
+        "value": "1.5vw"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": ".9vw"
+      },
+      {
+        "count": 4,
+        "value": "1.3vw"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "7vw"
+      },
+      {
+        "count": 3,
+        "value": "1.125vw"
+      },
+      {
+        "count": 3,
+        "value": "1.2vw"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "2.5vh"
+      },
+      {
+        "count": 3,
+        "value": "3vh"
+      },
+      {
+        "count": 3,
+        "value": "2.8vw"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "14vw"
+      },
+      {
+        "count": 2,
+        "value": "4vh"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 9,
+        "value": "300"
+      },
+      {
+        "count": 9,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "0.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.07em"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": "0.2em"
+      },
+      {
+        "count": 1,
+        "value": "0.04em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 15,
+        "value": "4vw"
+      },
+      {
+        "count": 14,
+        "value": "2vw"
+      },
+      {
+        "count": 12,
+        "value": "1.5"
+      },
+      {
+        "count": 10,
+        "value": "3vw"
+      },
+      {
+        "count": 9,
+        "value": "5vw"
+      },
+      {
+        "count": 8,
+        "value": "6vw"
+      },
+      {
+        "count": 5,
+        "value": "3vh"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 13,
+    "variable_font_axes": []
+  },
+  "url": "https://negotiated-intelligence.org/"
+}

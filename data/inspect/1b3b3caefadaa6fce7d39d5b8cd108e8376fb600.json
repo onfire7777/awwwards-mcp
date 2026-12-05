@@ -1,0 +1,679 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 2,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "color-burn"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      },
+      {
+        "count": 1,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background-black": "#0003",
+      "--colors--accent": "#c1f85c",
+      "--colors--accent-secondary": "#edf9da",
+      "--colors--black-primary": "#141513",
+      "--colors--black-secondary": "#252422",
+      "--colors--grey-1": "#666",
+      "--colors--white-primary": "#f9f9f9",
+      "--colors--white-secondary": "#e9e5e4",
+      "--grey-2": "#f4f4f4"
+    },
+    "top_colors": [
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#c1f85c"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#f9f9f9"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#141513"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#3898ec"
+      },
+      {
+        "count": 4,
+        "value": "#666"
+      },
+      {
+        "count": 4,
+        "value": "#e9e5e4"
+      },
+      {
+        "count": 4,
+        "value": "#252422"
+      },
+      {
+        "count": 4,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 4,
+        "value": "#edf9da"
+      },
+      {
+        "count": 3,
+        "value": "#0e0f0c"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T20:02:10.478Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "16/9"
+      },
+      {
+        "count": 5,
+        "value": "4/5"
+      },
+      {
+        "count": 4,
+        "value": "2/3"
+      },
+      {
+        "count": 3,
+        "value": "3/2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "5/7"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 168,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--_spacings---gaps--gap-1": "clamp(.25rem,calc(.1675rem + .3518vw),.75rem)",
+      "--_spacings---gaps--gap-3": "clamp(2rem,calc(1.6702rem + 1.4072vw),3.9217rem)",
+      "--_spacings---gaps--gap-4": "clamp(2.5rem,calc(2.0053rem + 2.1108vw),5.3826rem)",
+      "--_spacings---gaps--gap-5": "clamp(3rem,calc(2.1755rem + 3.518vw),7.8043rem)",
+      "--_spacings---gaps--gap-6": "clamp(4rem,calc(2.8457rem + 4.9252vw),10.726rem)",
+      "--_spacings---gaps--gap-7": "clamp(5rem,calc(3.5158rem + 6.3325vw),13.6478rem)",
+      "--border-radius": "2rem",
+      "--border-radius-small": ".25rem",
+      "--grid--column-width": "clamp(1.6586rem,7.0767vw,11.3228rem)",
+      "--grid--gutter-gap": "1.25rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.min.js\" in script URLs",
+      "name": "Howler.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 18,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": "0.5s"
+      },
+      {
+        "count": 4,
+        "value": "0.15s"
+      },
+      {
+        "count": 3,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": "0.25s"
+      },
+      {
+        "count": 3,
+        "value": ".45s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 2,
+        "value": ".75s"
+      },
+      {
+        "count": 2,
+        "value": "0.6s"
+      }
+    ],
+    "easing_tokens": {
+      "--color-ease": "cubic-bezier(.215, .61, .355, 1)",
+      "--elastic-ease-out": "linear(\n    0,\n    0.5737 7.6%,\n    0.8382 11.87%,\n    0.9463 14.19%,\n    1.0292 16.54%,\n    1.0886 18.97%,\n    1.1258 21.53%,\n    1.137 22.97%,\n    1.1424 24.48%,\n    1.1423 26.1%,\n    1.1366 27.86%,\n    1.1165 31.01%,\n    1.0507 38.62%,\n    1.0219 42.57%,\n    0.9995 46.99%,\n    0.9872 51.63%,\n    0.9842 58.77%,\n    1.0011 81.26%,\n    1\n  )",
+      "--smooth-ease": "cubic-bezier(.32, .72, 0, 1)"
+    },
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(0.625, 0.05, 0, 1)"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.7, 0, .3, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.32, .72, 0, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "linear( 0, 0.5737 7.6%, 0.8382 11.87%, 0.9463 14.19%, 1.0292 16.54%, 1.0886 18.97%, 1.1258 21.53%, 1.137 22.97%, 1.1424 24.48%, 1.1423 26.1%, 1.1366 27.86%, 1.1165 31.01%, 1.0507 38.62%, 1.0219 42.57%, 0.9995 46.99%, 0.9872 51.63%, 0.9842 58.77%, 1.0011 81.26%, 1 )"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.75, 0, .25, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.7, 0.05, 0.13, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 9,
+      "css_has_selector": 7,
+      "filter": 1,
+      "transform_3d": 3,
+      "will_change": 7
+    },
+    "keyframes": [
+      "translateXCursor",
+      "translateX",
+      "translateXFlipped",
+      "noise",
+      "eq-bounce",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 41,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 357 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "7 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 132440,
+    "css_files": 2,
+    "inline_css_bytes": 21289,
+    "js_bytes": 365926,
+    "js_files": 10,
+    "skipped": [
+      "https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js",
+      "https://assets.slater.app/slater/19628.js"
+    ]
+  },
+  "title": "cmd+zest - Find Your Creative Shortcut",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "IBM Plex Mono"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Mona Sans"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "GT Flexa"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 36,
+      "viewport_units": 39
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Mona Sans",
+        "files": [
+          "684b1faada917cfd547c3b46_MonaSansCondensed-Bold.woff2",
+          "684b1fa5204c72b4f20da0aa_MonaSansCondensed-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GT Flexa",
+        "files": [
+          "687f7988e2bebc574ce91dfb_GT-Flexa-Standard-Medium.woff2",
+          "687f7988a337cb8143ea24a2_GT-Flexa-Standard-Medium.woff",
+          "687f7988a499e9e52eef43a5_GT-Flexa-Standard-Medium.ttf",
+          "687f798813e5ef1aa9fa6061_GT-Flexa-Standard-Medium.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "clamp(.75rem,calc(.7175rem + .3518vw),1.4804rem) (--_typography---flexa--body-small)"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.125rem,calc(1.0013rem + .5277vw),1.8456rem) (--_typography---flexa--body-medium)"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.25rem,calc(1.0851rem + .7036vw),2.2109rem) (--_typography---flexa--body-large)"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(3rem,calc(1.6807rem + 5.6288vw),10.6869rem) (--_typography---flexa--h1-flexa)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(4.5rem,calc(2.686rem + 7.7397vw),15.0695rem) (--_typography---mona--h2-mona)"
+      },
+      {
+        "count": 2,
+        "value": "1.125em"
+      },
+      {
+        "count": 2,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "3em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.06em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.07em"
+      },
+      {
+        "count": 1,
+        "value": "0.02em"
+      },
+      {
+        "count": 1,
+        "value": "0.08em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "120%"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "80%"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "95%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "'ss01' on, 'ss02' on, 'ss03' on"
+      },
+      {
+        "count": 1,
+        "value": "'ss01' off, 'ss09' off"
+      }
+    ],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://www.wearesour.studio/cmd-zest"
+}

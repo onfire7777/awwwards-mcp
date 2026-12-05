@@ -1,0 +1,392 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      },
+      {
+        "count": 3,
+        "value": "multiply"
+      },
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "lighten"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accent-srgb": "#f9290e",
+      "--bg": "#111",
+      "--default-handle-color": "#fff",
+      "--divider-color": "#fff",
+      "--line": "rgba(255, 255, 255, .09)",
+      "--text": "#f3f3f3"
+    },
+    "top_colors": [
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#111"
+      },
+      {
+        "count": 6,
+        "value": "#f3f3f3"
+      },
+      {
+        "count": 1,
+        "value": "#0009"
+      },
+      {
+        "count": 1,
+        "value": "#000c"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, .09)"
+      },
+      {
+        "count": 1,
+        "value": "#f9290e"
+      },
+      {
+        "count": 1,
+        "value": "color(display-p3 1 1 1)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T18:06:08.318Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "var(--grid-aspect, 1)"
+      },
+      {
+        "count": 1,
+        "value": "3 / 4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 12,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:800px"
+      }
+    ],
+    "container_queries": 1,
+    "flex_rules": 17,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--column-outdent": "100%",
+      "--content-padding": "clamp(1rem, 5vw, 5rem)",
+      "--header-padding": "clamp(1rem, 5vw, 2rem)",
+      "--heading-size": "1.2em",
+      "--nav-item-gap": ".275s",
+      "--play-pause-size": "1.75rem",
+      "--slider-gap": "2rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 7,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".275s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      }
+    ],
+    "easing_tokens": {
+      "--nav-ease": "cubic-bezier(.65, 0, .35, 1)"
+    },
+    "easings": [
+      {
+        "count": 10,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.65, 0, .35, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.6,.2,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 11,
+      "css_has_selector": 8,
+      "css_nesting_or_layers": 1,
+      "filter": 4
+    },
+    "keyframes": [
+      "astroFadeInOut",
+      "astroFadeIn",
+      "astroFadeOut",
+      "astroSlideFromRight",
+      "astroSlideFromLeft",
+      "astroSlideToRight",
+      "astroSlideToLeft"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 13,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 15 KB of JavaScript read, 14 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 4,
+    "signals": [
+      "4 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 28860,
+    "css_files": 2,
+    "inline_css_bytes": 4378,
+    "js_bytes": 15773,
+    "js_files": 10,
+    "skipped": [
+      "https://littlewebsite.co/_astro/Testimonials.astro_astro_type_script_index_0_lang.CzlcHZrO.js",
+      "https://littlewebsite.co/_astro/CaseStudies.astro_astro_type_script_index_0_lang.L7uwkx4_.js",
+      "https://littlewebsite.co/_astro/Cta.astro_astro_type_script_index_0_lang.B3WtPPJL.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "Web Design & Development, Essex — Little Website Co.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Geist"
+      },
+      {
+        "count": 1,
+        "value": "Saans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Saans",
+        "files": [
+          "SaansMedium.woff2",
+          "SaansMedium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Geist",
+        "files": [
+          "GeistVariable.woff2",
+          "GeistVariable-Italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "1.2em (--heading-size)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "1.2em"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.8rem,3vw,1.8rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.8rem,3cqi,4.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.12rem,1.4vw,1.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.8rem,4.5cqi,4.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "1.4em"
+      },
+      {
+        "count": 1,
+        "value": ".9rem"
+      },
+      {
+        "count": 1,
+        "value": "1.1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3rem"
+      },
+      {
+        "count": 1,
+        "value": ".75em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.5rem,7cqi,6.4rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,1.6vw,1.25rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.05"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.3em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://littlewebsite.co/"
+}

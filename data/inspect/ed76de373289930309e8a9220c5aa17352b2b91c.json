@@ -1,0 +1,327 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--gridbg-hrule-color": "#faf9f5",
+      "--gridbg-line-color": "#faf9f5",
+      "--off-color-border": "#B3B1A9",
+      "--off-color-dark": "#2E2D2A",
+      "--off-color-grey": "#9B9B9B",
+      "--off-color-light": "#FAF9F5"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#2e2d2a"
+      },
+      {
+        "count": 6,
+        "value": "#faf9f5"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "rgb(0 0 0 / 1)"
+      },
+      {
+        "count": 1,
+        "value": "#b3b1a9"
+      },
+      {
+        "count": 1,
+        "value": "#9b9b9b"
+      },
+      {
+        "count": 1,
+        "value": "#242320"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:17:02.913Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--off-aspect-square)"
+      },
+      {
+        "count": 1,
+        "value": "var(--off-aspect-portrait)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1199px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 10,
+    "grid_rules": 15,
+    "spacing_tokens": {
+      "--gridbg-mx": "50%",
+      "--gridbg-my": "50%",
+      "--image-fx-radius": "0.5",
+      "--off-gap-0": "8px",
+      "--off-gap-1": "16px",
+      "--off-gap-2": "24px",
+      "--off-gap-3": "32px",
+      "--off-gap-4": "64px",
+      "--off-gap-5": "128px",
+      "--off-grid-columns": "16",
+      "--off-index-col-gap-mobile": "16px",
+      "--off-index-row-gap-mobile": "24px",
+      "--off-index-size-desktop": "12px",
+      "--off-index-size-mobile": "14px",
+      "--off-section-padding-block": "16px",
+      "--off-section-padding-inline": "16px",
+      "--off-text-medium-size": "16px",
+      "--off-text-small-size": "12px",
+      "--off-zone-gap-bottom": "50px",
+      "--off-zone-gap-top": "100px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in image-fx.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 13
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 5,
+        "value": "220ms"
+      },
+      {
+        "count": 2,
+        "value": "2000ms"
+      },
+      {
+        "count": 2,
+        "value": "0.01ms"
+      },
+      {
+        "count": 2,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": "250ms"
+      },
+      {
+        "count": 2,
+        "value": "120ms"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "350ms"
+      },
+      {
+        "count": 1,
+        "value": "20s"
+      }
+    ],
+    "easing_tokens": {
+      "--reveal-ease": "cubic-bezier(0.65, 0, 0.35, 1)"
+    },
+    "easings": [
+      {
+        "count": 12,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 20,
+      "filter": 2,
+      "mask": 8,
+      "transform_3d": 2,
+      "will_change": 2
+    },
+    "keyframes": [
+      "off-grid-bg-grad"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 11,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 74 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "1 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 23419,
+    "css_files": 5,
+    "inline_css_bytes": 28389,
+    "js_bytes": 75809,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Offporter — eCommerce Agency & Merchant of Record for Fashion",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Lusitana"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Lusitana",
+        "files": [
+          "lusitana-400.woff2",
+          "lusitana-700.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "14px (--off-index-size-mobile)"
+      },
+      {
+        "count": 1,
+        "value": "12px (--off-index-size-desktop)"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "12px (--off-text-small-size)"
+      },
+      {
+        "count": 1,
+        "value": "16px (--off-text-medium-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "400 (--off-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "16px (--off-text-small-lh)"
+      },
+      {
+        "count": 1,
+        "value": "21px (--off-text-medium-lh)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://offporter.com/"
+}

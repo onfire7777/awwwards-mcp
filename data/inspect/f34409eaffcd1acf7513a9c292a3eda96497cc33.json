@@ -1,0 +1,576 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent-hover": "#445a41",
+      "--color-accent-on-dark": "#9dbe95",
+      "--color-accent-text": "#556b51",
+      "--color-available": "#6bb700",
+      "--color-caution": "#d98e6a",
+      "--color-caution-light": "#f6e4dc",
+      "--color-caution-text": "#96482a",
+      "--color-charcoal": "#252525",
+      "--color-mark": "#cddcc7",
+      "--color-muted-gray": "#5c5f5c",
+      "--color-muted-light": "#e5e5dd",
+      "--color-rule": "#d0d0c8",
+      "--color-scrim": "#141412",
+      "--color-slate": "#56718c",
+      "--color-tag-border": "#e5e5e0",
+      "--color-tea-light": "#e8ede5",
+      "--color-warm": "#f5f5f0",
+      "--color-white": "#ffffff",
+      "--device-chrome": "#1b1d22",
+      "--ink-on-dark-muted": "rgba(245, 245, 240, 0.55)",
+      "--ink-on-dark-secondary": "rgba(245, 245, 240, 0.75)",
+      "--rule-card": "rgba(37, 37, 37, 0.24)",
+      "--rule-hairline": "rgba(37, 37, 37, 0.10)",
+      "--rule-on-dark": "rgba(245, 245, 240, 0.14)",
+      "--rule-on-dark-strong": "rgba(245, 245, 240, 0.40)",
+      "--rule-strong": "rgba(37, 37, 37, 0.16)",
+      "--story-bg": "#ded7ca",
+      "--story-plate": "rgba(255, 255, 255, 0.78)",
+      "--wash-on-dark": "rgba(245, 245, 240, 0.06)",
+      "--wash-on-dark-hover": "rgba(245, 245, 240, 0.12)",
+      "--wash-on-light-hover": "rgba(37, 37, 37, 0.06)"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,0.06)"
+      },
+      {
+        "count": 2,
+        "value": "#e5e5dd"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,0.16)"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f5f5f0"
+      },
+      {
+        "count": 1,
+        "value": "#e8ede5"
+      },
+      {
+        "count": 1,
+        "value": "#252525"
+      },
+      {
+        "count": 1,
+        "value": "#5c5f5c"
+      },
+      {
+        "count": 1,
+        "value": "#556b51"
+      },
+      {
+        "count": 1,
+        "value": "#9dbe95"
+      },
+      {
+        "count": 1,
+        "value": "#445a41"
+      },
+      {
+        "count": 1,
+        "value": "#cddcc7"
+      },
+      {
+        "count": 1,
+        "value": "#e5e5e0"
+      },
+      {
+        "count": 1,
+        "value": "#d0d0c8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:56:59.665Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 6,
+        "value": "16 / 9"
+      },
+      {
+        "count": 6,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "3 / 2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "4 / 3"
+      },
+      {
+        "count": 2,
+        "value": "390 / 844"
+      },
+      {
+        "count": 1,
+        "value": "4 / 5"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 45,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:900px"
+      },
+      {
+        "count": 11,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:899px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:30rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:34rem"
+      },
+      {
+        "count": 4,
+        "value": "max-width:29.99rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:56rem"
+      }
+    ],
+    "container_queries": 16,
+    "flex_rules": 68,
+    "grid_rules": 76,
+    "spacing_tokens": {
+      "--col-full": "min(var(--container-max) - 2 * var(--gutter), 100vw - 2 * var(--gutter))",
+      "--col-wide": "min(52rem, 100vw - 2 * var(--gutter))",
+      "--gutter": "clamp(1.5rem, calc(1.5rem + 0.5 * (100vw - 25rem) / 55), 2rem)",
+      "--loop-disc-size": "calc(var(--loop-icon-size) + var(--loop-icon-pad) * 2)",
+      "--radius-pill": "9999px",
+      "--radius-xl": "20px",
+      "--shell-radius": "26px",
+      "--space-2xl": "2rem",
+      "--space-2xs": "0.25rem",
+      "--space-3xl": "2.5rem",
+      "--space-4xl": "3rem",
+      "--space-block": "clamp(3rem,   calc(3rem   + 1.5 * (100vw - 25rem) / 55), 4.5rem)",
+      "--space-lg": "1.25rem",
+      "--space-md": "1rem",
+      "--space-section": "clamp(4rem,   calc(4rem   + 2   * (100vw - 25rem) / 55), 6rem)",
+      "--space-section-lg": "clamp(5rem,   calc(5rem   + 3   * (100vw - 25rem) / 55), 8rem)",
+      "--space-sm": "0.75rem",
+      "--space-xl": "1.5rem",
+      "--space-xs": "0.5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in CSS",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"anime.js\" in CSS",
+      "name": "Anime.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 30,
+    "lottie_or_rive": false,
+    "svg_inline": 29,
+    "video": 2
+  },
+  "motion": {
+    "animations": 28,
+    "durations": [
+      {
+        "count": 56,
+        "value": "200ms"
+      },
+      {
+        "count": 26,
+        "value": "500ms"
+      },
+      {
+        "count": 21,
+        "value": "300ms"
+      },
+      {
+        "count": 10,
+        "value": "1000ms"
+      },
+      {
+        "count": 8,
+        "value": "900ms"
+      },
+      {
+        "count": 2,
+        "value": "0.01ms"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "80ms"
+      },
+      {
+        "count": 1,
+        "value": "5.5s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "--ease-enter": "cubic-bezier(0.22, 1, 0.36, 1)"
+    },
+    "easings": [
+      {
+        "count": 102,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 13,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "css_has_selector": 23,
+      "custom_cursor": 1,
+      "mask": 2,
+      "transform_3d": 3,
+      "will_change": 3
+    },
+    "keyframes": [
+      "loop-in",
+      "loop-fade",
+      "loop-land",
+      "loop-run",
+      "leafSway",
+      "ssm-draw",
+      "ssm-pop",
+      "charIn",
+      "eng3-draw",
+      "glance-draw",
+      "glance-rail"
+    ],
+    "reduced_motion_rules": 25,
+    "transitions": 96,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 25 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "4 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 486928,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 25924,
+    "js_files": 4,
+    "skipped": [
+      "https://adamhickey.com/writing/shift.css?v=62"
+    ]
+  },
+  "title": "Adam Hickey | Senior Product Designer for Enterprise Software and Design Systems",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Montserrat"
+      },
+      {
+        "count": 2,
+        "value": "Crimson Text"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 20,
+      "viewport_units": 20
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Crimson Text",
+        "files": [
+          "wlpogwHKFkZgtmSR3NB0oRJfaghW.ttf",
+          "wlp2gwHKFkZgtmSR3NB0oRJvaA.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Montserrat",
+        "files": [
+          "JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf",
+          "JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtZ6Ew-.ttf",
+          "JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf",
+          "JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 43,
+        "value": "0.75rem (--text-xs)"
+      },
+      {
+        "count": 39,
+        "value": "1rem (--text-base)"
+      },
+      {
+        "count": 37,
+        "value": "0.875rem (--text-sm)"
+      },
+      {
+        "count": 20,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 11,
+        "value": "1.25rem (--text-xl)"
+      },
+      {
+        "count": 11,
+        "value": "1.5rem (--text-2xl)"
+      },
+      {
+        "count": 11,
+        "value": "1.75rem (--text-3xl)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.5rem, calc(1.5rem + 0.625 * (100vw - 25rem) / 55), 2.125rem) (--type-subsection)"
+      },
+      {
+        "count": 6,
+        "value": "2.125rem (--text-4xl)"
+      },
+      {
+        "count": 5,
+        "value": "0.6875rem (--text-2xs)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(2.125rem, calc(2.125rem + 2.125 * (100vw - 25rem) / 55), 4.25rem) (--type-title)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.25rem, calc(1.25rem + 0.25 * (100vw - 25rem) / 55), 1.5rem) (--type-lede)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.75rem, calc(1.75rem + 1.25 * (100vw - 25rem) / 55), 3rem) (--type-section)"
+      },
+      {
+        "count": 2,
+        "value": "max(clamp(1.75rem, calc(1.75rem + 1.25 * (100vw - 25rem) / 55), 3rem), 2.125rem)"
+      },
+      {
+        "count": 2,
+        "value": "max(clamp(1.5rem, calc(1.5rem + 0.625 * (100vw - 25rem) / 55), 2.125rem), 1.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.25rem, calc(2.25rem + 1.75 * (100vw - 48rem) / 32), 4rem) (--type-title-inset)"
+      },
+      {
+        "count": 1,
+        "value": "0.875em"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem (--text-5xl)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 41,
+        "value": "600"
+      },
+      {
+        "count": 33,
+        "value": "600 (--weight-semibold)"
+      },
+      {
+        "count": 17,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "400 (--weight-regular)"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 25,
+        "value": "0.12em (--tracking-caps)"
+      },
+      {
+        "count": 16,
+        "value": "-0.01em (--tracking-heading)"
+      },
+      {
+        "count": 16,
+        "value": "0 (--tracking-normal)"
+      },
+      {
+        "count": 6,
+        "value": "-0.02em (--tracking-display)"
+      },
+      {
+        "count": 5,
+        "value": "-0.015em (--tracking-title)"
+      },
+      {
+        "count": 2,
+        "value": "-0.01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 46,
+        "value": "1.45 (--leading-ui)"
+      },
+      {
+        "count": 32,
+        "value": "1.6 (--leading-body)"
+      },
+      {
+        "count": 20,
+        "value": "1.35 (--leading-tight)"
+      },
+      {
+        "count": 20,
+        "value": "1.15 (--leading-heading)"
+      },
+      {
+        "count": 6,
+        "value": "1.05 (--leading-display)"
+      },
+      {
+        "count": 6,
+        "value": "1.7 (--leading-reading)"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 22,
+    "variable_font_axes": []
+  },
+  "url": "https://adamhickey.com/"
+}

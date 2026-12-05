@@ -1,0 +1,616 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 10,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--cc-bg": "#161a1c",
+      "--cc-btn-primary-bg": "#c2d0e0",
+      "--cc-btn-primary-color": "#fff",
+      "--cc-btn-primary-hover-bg": "#98a7b6",
+      "--cc-btn-primary-hover-color": "#000",
+      "--cc-btn-secondary-bg": "#242c31",
+      "--cc-btn-secondary-hover-bg": "#353d43",
+      "--cc-btn-secondary-hover-border-color": "#d4dae0",
+      "--cc-btn-secondary-hover-color": "#fff",
+      "--cc-cookie-category-block-bg": "#f0f4f7",
+      "--cc-cookie-category-block-border": "#f0f4f7",
+      "--cc-cookie-category-block-hover-bg": "#e9eff4",
+      "--cc-cookie-category-block-hover-border": "#e9eff4",
+      "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+      "--cc-footer-border-color": "#e4eaed",
+      "--cc-overlay-bg": "rgba(0,0,0,.65)",
+      "--cc-primary-color": "#ebf3f6",
+      "--cc-secondary-color": "#aebbc5",
+      "--cc-separator-border-color": "#222a30",
+      "--cc-toggle-off-bg": "#525f6b",
+      "--cc-toggle-on-knob-bg": "#fff",
+      "--cc-toggle-readonly-bg": "#343e45",
+      "--cc-toggle-readonly-knob-bg": "#5f6b72",
+      "--grid-color": "#e73434",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 25,
+        "value": "#0c0c0c"
+      },
+      {
+        "count": 10,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#c6bfae"
+      },
+      {
+        "count": 6,
+        "value": "#182d23"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#f0f4f7"
+      },
+      {
+        "count": 3,
+        "value": "rgb(166.402173913, 155.5217391304, 129.097826087)"
+      },
+      {
+        "count": 2,
+        "value": "#d4dae0"
+      },
+      {
+        "count": 2,
+        "value": "#e9eff4"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.65)"
+      },
+      {
+        "count": 2,
+        "value": "#242c31"
+      },
+      {
+        "count": 2,
+        "value": "#1e2428"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 2, 0.3)"
+      },
+      {
+        "count": 2,
+        "value": "#d9dbdb"
+      },
+      {
+        "count": 2,
+        "value": "rgba(12, 12, 12, 0.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:56:49.103Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "0.8687258687"
+      },
+      {
+        "count": 1,
+        "value": "var(--icon-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "1.6"
+      },
+      {
+        "count": 1,
+        "value": "0.7318087318"
+      },
+      {
+        "count": 1,
+        "value": "0.7789"
+      },
+      {
+        "count": 1,
+        "value": "0.78"
+      },
+      {
+        "count": 1,
+        "value": "var(--m-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 89,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 47,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:499px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 63,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--cc-btn-border-radius": ".4rem",
+      "--cc-modal-border-radius": ".5rem",
+      "--cc-modal-margin": ".5em",
+      "--cc-pm-toggle-border-radius": "4em",
+      "--font-size": "18px",
+      "--grid-columns": "8",
+      "--grid-gutter": "2vw",
+      "--grid-margin": "2vw",
+      "--section-padding": "12.5rem",
+      "--spacing-lg": "200",
+      "--spacing-md": "140",
+      "--spacing-sm": "90",
+      "--spacing-xl": "280",
+      "--spacing-xs": "60"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in app.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"locomotive-scroll\" in app.js",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in page HTML",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 36,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 23,
+        "value": "0.15s"
+      },
+      {
+        "count": 13,
+        "value": "0.25s"
+      },
+      {
+        "count": 10,
+        "value": "0.8s"
+      },
+      {
+        "count": 10,
+        "value": "0.2s"
+      },
+      {
+        "count": 9,
+        "value": "0.6s"
+      },
+      {
+        "count": 6,
+        "value": ".25s"
+      },
+      {
+        "count": 5,
+        "value": "0.4s"
+      },
+      {
+        "count": 4,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": "1.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 27,
+        "value": "linear"
+      },
+      {
+        "count": 26,
+        "value": "ease"
+      },
+      {
+        "count": 21,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 14,
+      "transform_3d": 3,
+      "will_change": 19
+    },
+    "keyframes": [
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 61,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "18 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 18
+  },
+  "sources": {
+    "css_bytes": 138388,
+    "css_files": 1,
+    "inline_css_bytes": 86,
+    "js_bytes": 395054,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "ACOR / Haroun Sadek / Maitre d’œuvre & Architecture",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "Hatton"
+      },
+      {
+        "count": 8,
+        "value": "Regola Pro"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Regola Pro",
+        "files": [
+          "RegolaPro-Book.woff2",
+          "RegolaPro-Book.woff",
+          "RegolaPro-Regular.woff2",
+          "RegolaPro-Regular.woff",
+          "RegolaPro-Bold.woff2",
+          "RegolaPro-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Hatton",
+        "files": [
+          "Hatton-Light.woff2",
+          "Hatton-Light.woff",
+          "Hatton-Regular.woff2",
+          "Hatton-Regular.woff",
+          "Hatton-Medium.woff2",
+          "Hatton-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "0.875rem"
+      },
+      {
+        "count": 7,
+        "value": "1.25rem"
+      },
+      {
+        "count": 5,
+        "value": "1.875rem"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "3.125rem"
+      },
+      {
+        "count": 3,
+        "value": "0.9em"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem"
+      },
+      {
+        "count": 3,
+        "value": "4.375rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "0.82em"
+      },
+      {
+        "count": 2,
+        "value": "0.8em"
+      },
+      {
+        "count": 2,
+        "value": "0.95em"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "0.8125rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "14px (--font-size)"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.05em"
+      },
+      {
+        "count": 1,
+        "value": "3.75rem"
+      },
+      {
+        "count": 1,
+        "value": "2.625rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "600"
+      },
+      {
+        "count": 9,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.6"
+      },
+      {
+        "count": 7,
+        "value": "1.3"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.15"
+      },
+      {
+        "count": 3,
+        "value": "0.9"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "1.33"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 14,
+    "variable_font_axes": []
+  },
+  "url": "https://acor-moe.fr/"
+}

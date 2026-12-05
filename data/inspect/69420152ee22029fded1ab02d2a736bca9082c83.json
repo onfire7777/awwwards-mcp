@@ -1,0 +1,898 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--COLOR-PRIMARY-LIGHTEN-DARKEN-ALPHA-20": "rgba(234, 221, 204, 0.2)",
+      "--COLOR-PRIMARY-LIGHTEN-DARKEN-ALPHA-30": "rgba(234, 221, 204, 0.3)",
+      "--COLOR-PRIMARY-OPPOSITE": "#000000",
+      "--COLOR-PRIMARY-OPPOSITE-ALPHA-20": "rgba(0, 0, 0, 0.2)",
+      "--COLOR-SECONDARY-LIGHTEN-DARKEN-ALPHA-20": "rgba(72, 87, 44, 0.2)",
+      "--COLOR-SECONDARY-LIGHTEN-DARKEN-ALPHA-30": "rgba(72, 87, 44, 0.3)",
+      "--COLOR-SECONDARY-OPPOSITE": "#ffffff",
+      "--COLOR-SECONDARY-OPPOSITE-ALPHA-20": "rgba(255, 255, 255, 0.2)",
+      "--OUTLINE-BUTTONS-PRIMARY-TEXT": "#f9f5f0",
+      "--PRIMARY-BUTTONS-COLOR-ALPHA-05": "rgba(249, 245, 240, 0.05)",
+      "--PRIMARY-BUTTONS-COLOR-ALPHA-10": "rgba(249, 245, 240, 0.1)",
+      "--PRIMARY-BUTTONS-COLOR-ALPHA-50": "rgba(249, 245, 240, 0.5)",
+      "--PRIMARY-BUTTONS-COLOR-BG": "#f9f5f0",
+      "--PRIMARY-BUTTONS-COLOR-BORDER": "#f9f5f0",
+      "--PRIMARY-BUTTONS-COLOR-LIGHTEN-DARKEN": "#eaddcc",
+      "--PRIMARY-BUTTONS-COLOR-TEXT": "#000000",
+      "--SECONDARY-BUTTONS-COLOR-ALPHA-05": "rgba(44, 53, 27, 0.05)",
+      "--SECONDARY-BUTTONS-COLOR-ALPHA-10": "rgba(44, 53, 27, 0.1)",
+      "--SECONDARY-BUTTONS-COLOR-ALPHA-50": "rgba(44, 53, 27, 0.5)",
+      "--SECONDARY-BUTTONS-COLOR-BG": "#2c351b",
+      "--SECONDARY-BUTTONS-COLOR-BORDER": "#2c351b",
+      "--SECONDARY-BUTTONS-COLOR-TEXT": "#ffffff",
+      "--sb-thumb-color": "#c3c3c3",
+      "--sb-track-color": "#FFFFFF00",
+      "--text-alpha-50": "rgb(0 0 0 / 50%)"
+    },
+    "top_colors": [
+      {
+        "count": 106,
+        "value": "#f9f5f0"
+      },
+      {
+        "count": 104,
+        "value": "#2c351b"
+      },
+      {
+        "count": 59,
+        "value": "#000"
+      },
+      {
+        "count": 50,
+        "value": "#303030"
+      },
+      {
+        "count": 48,
+        "value": "#fff"
+      },
+      {
+        "count": 28,
+        "value": "#707070"
+      },
+      {
+        "count": 27,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 22,
+        "value": "#faf5ef"
+      },
+      {
+        "count": 18,
+        "value": "#2b2b2b"
+      },
+      {
+        "count": 11,
+        "value": "#333"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff"
+      },
+      {
+        "count": 10,
+        "value": "#d43747"
+      },
+      {
+        "count": 9,
+        "value": "#c3c3c3"
+      },
+      {
+        "count": 9,
+        "value": "#ece2cd"
+      },
+      {
+        "count": 9,
+        "value": "#b2b2b2"
+      },
+      {
+        "count": 9,
+        "value": "#000000"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:48:19.057Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "59/76"
+      },
+      {
+        "count": 2,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 810,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 472,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 284,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 218,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 189,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 61,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 42,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 27,
+        "value": "max-width:450px"
+      },
+      {
+        "count": 25,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:968px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:7670px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 620,
+    "grid_rules": 98,
+    "spacing_tokens": {
+      "--arrow-size": "54px",
+      "--heading-size": "calc(1rem * var(--adjust-heading))",
+      "--icon-size": "26px",
+      "--padding-bottom": "calc(var(--PB) * 0.6)",
+      "--padding-top": "calc(var(--PT) * 0.6)",
+      "--sb-size": "5px",
+      "--text-size": "calc(1.25rem * var(--adjust-body))"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 167,
+    "lottie_or_rive": false,
+    "svg_inline": 122,
+    "video": 0
+  },
+  "motion": {
+    "animations": 130,
+    "durations": [
+      {
+        "count": 160,
+        "value": ".3s"
+      },
+      {
+        "count": 75,
+        "value": ".2s"
+      },
+      {
+        "count": 56,
+        "value": ".5s"
+      },
+      {
+        "count": 46,
+        "value": ".4s"
+      },
+      {
+        "count": 31,
+        "value": ".1s"
+      },
+      {
+        "count": 28,
+        "value": "1s"
+      },
+      {
+        "count": 21,
+        "value": ".6s"
+      },
+      {
+        "count": 20,
+        "value": ".8s"
+      },
+      {
+        "count": 16,
+        "value": ".15s"
+      },
+      {
+        "count": 15,
+        "value": "1.1s"
+      }
+    ],
+    "easing_tokens": {
+      "--easing": "cubic-bezier(0.25, 0.6, 0.5, 0.95)"
+    },
+    "easings": [
+      {
+        "count": 192,
+        "value": "ease"
+      },
+      {
+        "count": 66,
+        "value": "linear"
+      },
+      {
+        "count": 30,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 19,
+        "value": "ease-out"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.19, 1, .22, 1)"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(0.25, 0.6, 0.5, 0.95)"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 7,
+        "value": "ease-in"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4, 0, .22, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.29,0,.2,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.46, 0.01, 0.32, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.75, -.01, 0, 1.22)"
+      }
+    ],
+    "effects": {
+      "clip_path": 22,
+      "css_has_selector": 338,
+      "filter": 17,
+      "gradient_text": 3,
+      "mask": 14,
+      "text_stroke": 1,
+      "transform_3d": 37,
+      "will_change": 73
+    },
+    "keyframes": [
+      "fadeOut",
+      "animate-svg",
+      "shimmer",
+      "shimmerBgOut",
+      "quick-view-spin",
+      "mmfadeOut",
+      "mmslideOut",
+      "skeleton-animation",
+      "spin",
+      "rivo-spinner",
+      "oke-spin",
+      "oke-fade-in",
+      "fadeInOut",
+      "fadeIn",
+      "menuFadeIn",
+      "fadeInOutError",
+      "move",
+      "blink",
+      "showCompactHeader",
+      "hideCompactHeader",
+      "pulse",
+      "pulseOut",
+      "pulseOutFast",
+      "pulseInOutSubtle",
+      "progressBar",
+      "ticker",
+      "rotate",
+      "fadeInUp",
+      "pressFadeInUp",
+      "pressFadeOutDown",
+      "cartItemRemoved",
+      "slideInFromLeft",
+      "clipPathFromLeft",
+      "clipPathFromRight",
+      "sliderRightToLeft",
+      "sliderRightToLeftOneSlide",
+      "imageInSlide",
+      "zoomOut",
+      "zoomIn",
+      "expandAccordion"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 315,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1015 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "9 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 14,
+    "signals": [
+      "12 position: sticky rules (pinned sections or headers)",
+      "14 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 862981,
+    "css_files": 6,
+    "inline_css_bytes": 319879,
+    "js_bytes": 1039004,
+    "js_files": 10,
+    "skipped": [
+      "https://p.typekit.net/p.css?s=1&k=hro2lfx&ht=tk&f=39562.39563.39564.39567.39570&a=141211717&app=typekit&e=css (Could not reach p.typekit.net: fetch failed)",
+      "https://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js",
+      "https://static.klaviyo.com/onsite/js/TdxN4u/klaviyo.js?company_id=TdxN4u",
+      "https://cdn.shopify.com/extensions/01a243b0-8784-7115-902a-c2d0a7f1f96c/rivo-loyalty-rewards-referrals-843/assets/rivo-app-embed.js",
+      "https://www.toadandco.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://www.toadandco.com/renderbetter-analytics/rb-analytics.js?onetrust-consent",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.shop-login-button.en.esm.js",
+      "https://cdn.shopify.com/storefront/standard-actions.js",
+      "https://www.toadandco.com/rb-script/preload-image-checker.js?v=4c43a58c"
+    ]
+  },
+  "title": "Toad&Co | Sustainable, Organic & Eco Friendly Clothing",
+  "typography": {
+    "families_used": [
+      {
+        "count": 22,
+        "value": "unicons-line"
+      },
+      {
+        "count": 13,
+        "value": "DM Sans"
+      },
+      {
+        "count": 11,
+        "value": "Sequoia Bold"
+      },
+      {
+        "count": 9,
+        "value": "DM Mono"
+      },
+      {
+        "count": 8,
+        "value": "Gotham Book"
+      },
+      {
+        "count": 5,
+        "value": "Libre Franklin"
+      },
+      {
+        "count": 5,
+        "value": "oke-widget-icons"
+      },
+      {
+        "count": 4,
+        "value": "Toad Marker"
+      },
+      {
+        "count": 4,
+        "value": "plantin-condensed"
+      },
+      {
+        "count": 4,
+        "value": "plantin"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 9,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Sequoia Bold",
+        "files": [
+          "MCSequoia-Bold.woff2",
+          "MCSequoia-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Gotham Ultra",
+        "files": [
+          "Gotham-Ultra.woff2",
+          "Gotham-Ultra.woff",
+          "Gotham-Ultra.ttf",
+          "Gotham-Ultra.svg%23Gotham-Ultra"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Gotham Bold",
+        "files": [
+          "Gotham-Bold.woff2",
+          "Gotham-Bold.woff",
+          "Gotham-Bold.ttf",
+          "Gotham-Bold.svg%23Gotham-Bold"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Gotham Book",
+        "files": [
+          "Gotham-Book.woff2",
+          "Gotham-Book.woff",
+          "Gotham-Book.ttf",
+          "Gotham-Book.svg%23Gotham-Book"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Gotham Medium",
+        "files": [
+          "Gotham-Medium.woff2",
+          "Gotham-Medium.woff",
+          "Gotham-Medium.ttf",
+          "Gotham-Medium.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Toad Marker",
+        "files": [
+          "ToadMarker-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Libre Baskerville",
+        "files": [
+          "librebaskerville_n4.2ec9ee517e3ce28d5f1e6c6e75efd8a97e59c189.woff2",
+          "librebaskerville_n4.323789551b85098885c8eccedfb1bd8f25f56007.woff",
+          "librebaskerville_n7.eb83ab550f8363268d3cb412ad3d4776b2bc22b9.woff2",
+          "librebaskerville_n7.5bb0de4f2b64b2f68c7e0de8d18bc3455494f553.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Libre Franklin",
+        "files": [
+          "librefranklin_n3.8cafdf02f3a4e5567b74224f139d214e665e34e1.woff2",
+          "librefranklin_n3.cdf6db8de35eb51473c109b271bf04f2b0561d68.woff",
+          "librefranklin_n1.9f839789d6c6b5c467c54458436e9531bae765a9.woff2",
+          "librefranklin_n1.26997ce8e37eecab80019fbfa59382ab803089c9.woff",
+          "librefranklin_n4.a9b0508e1ffb743a0fd6d0614768959c54a27d86.woff2",
+          "librefranklin_n4.948f6f27caf8552b1a9560176e3f14eeb2c6f202.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "100",
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "oke-widget-icons",
+        "files": [
+          "oke-widget-icons.fbb067ad.ttf",
+          "oke-widget-icons.64db83c3.woff",
+          "oke-widget-icons.bc0d6b0a.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Sans",
+        "files": [
+          "DMSans-Regular.woff2",
+          "DMSans-Regular.woff",
+          "DMSans-Medium.woff2",
+          "DMSans-Medium.woff",
+          "DMSans-Bold.woff2",
+          "DMSans-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Mono",
+        "files": [
+          "DMMono-Regular.woff2",
+          "DMMono-Regular.woff",
+          "DMMono-Medium.woff2",
+          "DMMono-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "plantin",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "plantin-condensed",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "unicons-line",
+        "files": [
+          "unicons-0.eot",
+          "unicons-1.eot",
+          "unicons-10.eot",
+          "unicons-11.eot",
+          "unicons-12.eot",
+          "unicons-13.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 36,
+        "value": "inherit"
+      },
+      {
+        "count": 29,
+        "value": "calc(1rem * 1.0)"
+      },
+      {
+        "count": 28,
+        "value": "13px"
+      },
+      {
+        "count": 26,
+        "value": "12px"
+      },
+      {
+        "count": 26,
+        "value": "calc(.75rem * 1.0)"
+      },
+      {
+        "count": 25,
+        "value": "18px"
+      },
+      {
+        "count": 25,
+        "value": "calc(.875rem * 1.0)"
+      },
+      {
+        "count": 23,
+        "value": "16px"
+      },
+      {
+        "count": 21,
+        "value": "calc(1.25rem * var(--FONT-ADJUST-BODY))"
+      },
+      {
+        "count": 18,
+        "value": "30px (--h1-size-mobile)"
+      },
+      {
+        "count": 18,
+        "value": ".55rem"
+      },
+      {
+        "count": 17,
+        "value": "calc(.75rem*1.0)"
+      },
+      {
+        "count": 15,
+        "value": "22px"
+      },
+      {
+        "count": 15,
+        "value": "14px"
+      },
+      {
+        "count": 14,
+        "value": "calc(.815rem * 1.0)"
+      },
+      {
+        "count": 13,
+        "value": "15px"
+      },
+      {
+        "count": 13,
+        "value": "12px (--text-xs)"
+      },
+      {
+        "count": 10,
+        "value": "calc(.9rem * 1.0)"
+      },
+      {
+        "count": 9,
+        "value": "30px (--h2-size-mobile)"
+      },
+      {
+        "count": 9,
+        "value": "22px (--h3-size-mobile)"
+      },
+      {
+        "count": 9,
+        "value": "calc(1.28rem * var(--FONT-ADJUST-HEADING))"
+      },
+      {
+        "count": 9,
+        "value": "18px (--text-lg)"
+      },
+      {
+        "count": 9,
+        "value": "calc(.8rem * 1.0)"
+      },
+      {
+        "count": 9,
+        "value": "14px (--text-sm)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 44,
+        "value": "400"
+      },
+      {
+        "count": 32,
+        "value": "normal"
+      },
+      {
+        "count": 27,
+        "value": "300 (--FONT-WEIGHT-BODY)"
+      },
+      {
+        "count": 26,
+        "value": "700"
+      },
+      {
+        "count": 25,
+        "value": "500"
+      },
+      {
+        "count": 17,
+        "value": "600"
+      },
+      {
+        "count": 10,
+        "value": "400 (--FONT-WEIGHT-BODY-BOLD)"
+      },
+      {
+        "count": 9,
+        "value": "400 (--FONT-WEIGHT-HEADING)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": "0.0em (--LETTER-SPACING-BUTTON)"
+      },
+      {
+        "count": 7,
+        "value": "-.05em"
+      },
+      {
+        "count": 5,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "0.025em (--LETTER-SPACING-SUBHEADING)"
+      },
+      {
+        "count": 4,
+        "value": "initial"
+      },
+      {
+        "count": 4,
+        "value": ".02em"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "-1.5px"
+      },
+      {
+        "count": 3,
+        "value": "0.0em (--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".08em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 36,
+        "value": "1"
+      },
+      {
+        "count": 19,
+        "value": "normal"
+      },
+      {
+        "count": 16,
+        "value": "1.2"
+      },
+      {
+        "count": 15,
+        "value": "1.3"
+      },
+      {
+        "count": 14,
+        "value": "1.25"
+      },
+      {
+        "count": 11,
+        "value": "1.5"
+      },
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 7,
+        "value": "1.5625"
+      },
+      {
+        "count": 7,
+        "value": "1.4 (--line-height)"
+      },
+      {
+        "count": 5,
+        "value": "1.53"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 27,
+    "variable_font_axes": []
+  },
+  "url": "https://www.toadandco.com/"
+}

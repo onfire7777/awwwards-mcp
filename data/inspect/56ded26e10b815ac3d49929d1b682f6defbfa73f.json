@@ -1,0 +1,620 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg": "#000",
+      "--blue": "#0c477f",
+      "--cyan": "#17c1fe",
+      "--line": "#17c1fe73",
+      "--muted": "#afb1b6",
+      "--transition-surface": "#080d14",
+      "--white": "#f5f5f2"
+    },
+    "top_colors": [
+      {
+        "count": 19,
+        "value": "#000"
+      },
+      {
+        "count": 12,
+        "value": "#ffffff05"
+      },
+      {
+        "count": 12,
+        "value": "#ffffff30"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff18"
+      },
+      {
+        "count": 2,
+        "value": "#17c1fe20"
+      },
+      {
+        "count": 2,
+        "value": "#000e"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff16"
+      },
+      {
+        "count": 2,
+        "value": "#ffb4b4"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 1,
+        "value": "#f5f5f2"
+      },
+      {
+        "count": 1,
+        "value": "#afb1b6"
+      },
+      {
+        "count": 1,
+        "value": "#0c477f"
+      },
+      {
+        "count": 1,
+        "value": "#17c1fe"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff0b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:22:18.233Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "4/5"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "560/542.648"
+      },
+      {
+        "count": 1,
+        "value": "2560/1707"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "660/550"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 18,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 11,
+        "value": "min-width:801px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:360px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1150px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1050px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:950px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:380px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1100px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 55,
+    "grid_rules": 58,
+    "spacing_tokens": {
+      "--caption-gap": "16px",
+      "--client-gap": "40px",
+      "--content-columns": "4",
+      "--gallery-row-gap": "48px",
+      "--grid-columns": "4",
+      "--grid-track": "calc((100% - 2 * var(--margin)) / var(--grid-columns))",
+      "--gutter": "16px",
+      "--header-gap": "12px",
+      "--heading-gap": "32px",
+      "--margin": "max(24px, env(safe-area-inset-left,0px), env(safe-area-inset-right,0px))",
+      "--palette-card-columns": "2",
+      "--palette-column": "calc(100cqw / var(--content-columns))",
+      "--palette-sample-size": "clamp(56px, calc(var(--palette-open-width) * .65), 160px)",
+      "--text-section-space": "160px",
+      "--work-gap": "48px",
+      "--work-section-gap": "80px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 3sl3j5smw94ls.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 0nmzuvaui4izd.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 3sl3j5smw94ls.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in 2z072pniue07_.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 2z072pniue07_.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 16rrq21t4_0ho.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in 2dnpk9fuxfu9x.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 29,
+    "lottie_or_rive": false,
+    "svg_inline": 33,
+    "video": 3
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".25s"
+      },
+      {
+        "count": 12,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": ".45s"
+      },
+      {
+        "count": 2,
+        "value": ".32s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".18s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "cubic-bezier(.2,.7,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.2,.65,.3,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.65,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(10,end)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 12,
+      "clip_path": 2,
+      "css_has_selector": 18,
+      "custom_cursor": 1,
+      "filter": 1,
+      "mask": 10,
+      "will_change": 3
+    },
+    "keyframes": [
+      "background-grain-shift",
+      "clients-scroll"
+    ],
+    "reduced_motion_rules": 12,
+    "transitions": 35,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 686 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 75705,
+    "css_files": 5,
+    "inline_css_bytes": 0,
+    "js_bytes": 702712,
+    "js_files": 10,
+    "skipped": [
+      "https://aerukart.com/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "https://aerukart.com/_next/static/immutable/chunks/21d5whprk1-59.js"
+    ]
+  },
+  "title": "Aeruk | Doomin Park - Freelance UX/UI Designer & Art Director",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "sans"
+      },
+      {
+        "count": 1,
+        "value": "sans Fallback"
+      },
+      {
+        "count": 1,
+        "value": "serif Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 31,
+      "viewport_units": 32
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "sans",
+        "files": [
+          "Satoshi_Regular-s.p.28ykt2zs4vcg7.woff2",
+          "Satoshi_Medium-s.p.0jr2qncl9xe_d.woff2",
+          "Satoshi_Bold-s.p.16s2_l3ishn86.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "family": "sans Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "serif",
+        "files": [
+          "cormorant_garamond_latin_400_italic-s.p.3vgpwwuad6sup.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "serif Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": "16px"
+      },
+      {
+        "count": 18,
+        "value": "14px"
+      },
+      {
+        "count": 16,
+        "value": "12px"
+      },
+      {
+        "count": 11,
+        "value": "18px"
+      },
+      {
+        "count": 8,
+        "value": "13px"
+      },
+      {
+        "count": 4,
+        "value": "1.367em"
+      },
+      {
+        "count": 4,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "56px"
+      },
+      {
+        "count": 3,
+        "value": "76px"
+      },
+      {
+        "count": 3,
+        "value": "1.37em"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "23px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "78px"
+      },
+      {
+        "count": 2,
+        "value": "1.3em"
+      },
+      {
+        "count": 2,
+        "value": "21px"
+      },
+      {
+        "count": 2,
+        "value": "42px"
+      },
+      {
+        "count": 2,
+        "value": "26px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.25em"
+      },
+      {
+        "count": 2,
+        "value": "clamp(28px,7.5vw,40px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "700"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 15,
+        "value": "-.04em"
+      },
+      {
+        "count": 3,
+        "value": "-.035em"
+      },
+      {
+        "count": 1,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": ".015em"
+      },
+      {
+        "count": 1,
+        "value": "-.015em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.075em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "1.5"
+      },
+      {
+        "count": 12,
+        "value": "1.4"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 5,
+        "value": "1.55"
+      },
+      {
+        "count": 5,
+        "value": "1.15"
+      },
+      {
+        "count": 4,
+        "value": "1.064"
+      },
+      {
+        "count": 4,
+        "value": "1.45"
+      },
+      {
+        "count": 4,
+        "value": "1.65"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://aerukart.com/"
+}

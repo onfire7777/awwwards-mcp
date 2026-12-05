@@ -1,0 +1,802 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--terminal-bg": "rgba(5, 2, 0, .98)",
+      "--terminal-glow": "rgba(239, 135, 30, .4)",
+      "--terminal-orange": "#ef871e"
+    },
+    "top_colors": [
+      {
+        "count": 53,
+        "value": "#ef871e"
+      },
+      {
+        "count": 49,
+        "value": "#fff"
+      },
+      {
+        "count": 17,
+        "value": "rgba(255,255,255,.1)"
+      },
+      {
+        "count": 13,
+        "value": "#ffffff0d"
+      },
+      {
+        "count": 10,
+        "value": "rgba(255,255,255,.05)"
+      },
+      {
+        "count": 6,
+        "value": "#fff9"
+      },
+      {
+        "count": 5,
+        "value": "#888"
+      },
+      {
+        "count": 5,
+        "value": "#0d0d0d"
+      },
+      {
+        "count": 5,
+        "value": "#030001"
+      },
+      {
+        "count": 5,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#0000004d"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 4,
+        "value": "#ef871e80"
+      },
+      {
+        "count": 4,
+        "value": "#fff6"
+      },
+      {
+        "count": 4,
+        "value": "#ef871e4d"
+      },
+      {
+        "count": 4,
+        "value": "#ffffffb3"
+      }
+    ]
+  },
+  "generator": "Astro v5.17.3",
+  "inspected_at": "2026-12-05T19:54:16.305Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1073 / 1543"
+      },
+      {
+        "count": 1,
+        "value": "16 / 10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 78,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--content-padding": "clamp(15px, 3vw, 25px)",
+      "--header-padding-x": "clamp(15px, 2vw, 20px)",
+      "--header-padding-y": "clamp(8px, 1vh, 10px)",
+      "--tab-font-size": "clamp(12px, 1.2vw, 17px)",
+      "--tab-padding-x": "clamp(12px, 2vw, 20px)",
+      "--tab-padding-y": "clamp(10px, 1.8vh, 15px)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.module.min.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 12,
+    "images": 12,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 18,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".3s"
+      },
+      {
+        "count": 16,
+        "value": ".4s"
+      },
+      {
+        "count": 14,
+        "value": ".8s"
+      },
+      {
+        "count": 7,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": "1.1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 28,
+        "value": "ease"
+      },
+      {
+        "count": 17,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.175,.885,.32,1.275)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4, 0, .6, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.175,.885,.32,1.2)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.28, .84, .42, 1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(8)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 12,
+      "clip_path": 1,
+      "css_has_selector": 1,
+      "filter": 23,
+      "gradient_text": 2,
+      "mask": 2,
+      "text_stroke": 2,
+      "transform_3d": 11,
+      "will_change": 7
+    },
+    "keyframes": [
+      "fa-beat",
+      "fa-bounce",
+      "fa-fade",
+      "fa-beat-fade",
+      "fa-flip",
+      "fa-shake",
+      "fa-spin",
+      "pulse-create",
+      "neonAppear",
+      "neonDistortion",
+      "flicker",
+      "terminalTextType",
+      "blinkDots",
+      "fillProgress",
+      "pulse",
+      "legalFadeIn",
+      "explorerFadeIn"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 53,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 222 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 79953,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 227456,
+    "js_files": 10,
+    "skipped": [
+      "https://bitfalk.com/js/ruler_carousel.js",
+      "https://bitfalk.com/js/cookie_logic.js",
+      "https://bitfalk.com/js/audio_engine.js",
+      "https://bitfalk.com/js/premium_ui.js",
+      "https://bitfalk.com/js/main.js",
+      "https://bitfalk.com/js/explorer_logic.js",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    ]
+  },
+  "title": "Bitfalk Systems - Humanovation | Web & App Entwicklung | Development",
+  "typography": {
+    "families_used": [
+      {
+        "count": 40,
+        "value": "Glacier Indifference"
+      },
+      {
+        "count": 9,
+        "value": "Lustria"
+      },
+      {
+        "count": 6,
+        "value": "Kanit"
+      },
+      {
+        "count": 4,
+        "value": "Moon Time"
+      },
+      {
+        "count": 4,
+        "value": "FontAwesome"
+      },
+      {
+        "count": 4,
+        "value": "Inter"
+      },
+      {
+        "count": 3,
+        "value": "Neoneon"
+      },
+      {
+        "count": 3,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Brands"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 5 Free"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 45,
+      "viewport_units": 47
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Glacier Indifference",
+        "files": [
+          "GlacialIndifference-Regular.woff2",
+          "GlacialIndifference-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Neoneon",
+        "files": [
+          "Neoneon.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Moon Time",
+        "files": [
+          "moon-time-regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400-subset.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-regular-400-subset.woff2",
+          "fa-solid-900-subset.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400-subset.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Free",
+        "files": [
+          "fa-solid-900-subset.woff2",
+          "fa-regular-400-subset.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "900",
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900-subset.woff2",
+          "fa-brands-400-subset.woff2",
+          "fa-regular-400-subset.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Kanit",
+        "files": [
+          "Kanit-w300.woff2",
+          "Kanit-w400.woff2",
+          "Kanit-w600.woff2",
+          "Kanit-w700.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lustria",
+        "files": [
+          "Lustria-w400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "Inter-Regular.woff2",
+          "Inter-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans SC",
+        "files": [
+          "NotoSansSC-w400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "NotoSansJP-w400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans KR",
+        "files": [
+          "NotoSansKR-w400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Kufi Arabic",
+        "files": [
+          "NotoKufiArabic-w400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "85px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(50px,8vw,300px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px,1.5vw,40px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(18px,1.67vw,32px)"
+      },
+      {
+        "count": 1,
+        "value": ".73vw"
+      },
+      {
+        "count": 1,
+        "value": ".65vw"
+      },
+      {
+        "count": 1,
+        "value": "clamp(40px,10vw,250px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px,1.15vw,28px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(80px,15vw,250px)"
+      },
+      {
+        "count": 1,
+        "value": "3rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 38,
+        "value": "700"
+      },
+      {
+        "count": 21,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "900 (--fa-style)"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "2px"
+      },
+      {
+        "count": 5,
+        "value": "1px"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".05em"
+      },
+      {
+        "count": 3,
+        "value": ".4em"
+      },
+      {
+        "count": 2,
+        "value": "3px"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".1vw"
+      },
+      {
+        "count": 1,
+        "value": ".15vw"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1.6"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": ".7"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".08333em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 32,
+    "variable_font_axes": []
+  },
+  "url": "https://bitfalk.com/"
+}

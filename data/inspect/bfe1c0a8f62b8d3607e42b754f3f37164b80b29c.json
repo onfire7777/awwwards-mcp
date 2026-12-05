@@ -1,0 +1,721 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-beige": "#f1eee6",
+      "--color-brown": "#6b5942",
+      "--color-dark": "#111",
+      "--color-dark-beige": "#26201a",
+      "--color-dark-brown": "#403931",
+      "--color-dark-gray": "#0b0b0b",
+      "--color-dark-green": "#192520",
+      "--color-gray": "#1a1a1a",
+      "--color-green": "#52584d",
+      "--color-light": "#fff",
+      "--color-light-beige": "#faf1e6",
+      "--color-light-brown": "#7a6955",
+      "--color-light-gray": "#d2d2d2"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 7,
+        "value": "#fff3"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 6,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#000c"
+      },
+      {
+        "count": 2,
+        "value": "#f1eee6"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#00000080"
+      },
+      {
+        "count": 1,
+        "value": "#00000020"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 1,
+        "value": "#fff6"
+      },
+      {
+        "count": 1,
+        "value": "#f9f5ef"
+      },
+      {
+        "count": 1,
+        "value": "#111"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:59:02.299Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "315/405"
+      },
+      {
+        "count": 1,
+        "value": "210/260"
+      },
+      {
+        "count": 1,
+        "value": "390/320"
+      },
+      {
+        "count": 1,
+        "value": "390/660"
+      },
+      {
+        "count": 1,
+        "value": "415/520"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 137,
+    "grid_rules": 6,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.css\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 54,
+    "lottie_or_rive": false,
+    "svg_inline": 29,
+    "video": 5
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 52,
+        "value": ".4s"
+      },
+      {
+        "count": 23,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 37,
+        "value": "ease-out"
+      },
+      {
+        "count": 22,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 13,
+        "value": "cubic-bezier(.125,.425,.27,1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.39,.09,.27,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.625,.05,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "will_change": 4
+    },
+    "keyframes": [
+      "pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 68,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 16,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "16 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 102243,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1226897,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Airfield La Caminera",
+  "typography": {
+    "families_used": [
+      {
+        "count": 18,
+        "value": "Forma DJR Deck"
+      },
+      {
+        "count": 18,
+        "value": "Forma DJR Display"
+      },
+      {
+        "count": 18,
+        "value": "Forma DJR Banner"
+      },
+      {
+        "count": 14,
+        "value": "Forma DJR Micro"
+      },
+      {
+        "count": 14,
+        "value": "Forma DJR Text"
+      },
+      {
+        "count": 4,
+        "value": "Ivy Presto Display"
+      },
+      {
+        "count": 4,
+        "value": "Ivy Presto Headline"
+      },
+      {
+        "count": 4,
+        "value": "Ivy Presto Text"
+      },
+      {
+        "count": 2,
+        "value": "Forma DJR Variable"
+      },
+      {
+        "count": 1,
+        "value": "Spectral"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "Ivy Presto Display",
+        "files": [
+          "ivy-presto-display-thin.otf",
+          "ivy-presto-display-light.otf",
+          "ivy-presto-display-regular.otf",
+          "ivy-presto-display-semibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "300",
+          "400",
+          "600"
+        ]
+      },
+      {
+        "family": "Ivy Presto Headline",
+        "files": [
+          "ivy-presto-headline-thin.otf",
+          "ivy-presto-headline-light.otf",
+          "ivy-presto-headline-regular.otf",
+          "ivy-presto-headline-semibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "300",
+          "400",
+          "600"
+        ]
+      },
+      {
+        "family": "Ivy Presto Text",
+        "files": [
+          "ivy-presto-text-thin.otf",
+          "ivy-presto-text-light.otf",
+          "ivy-presto-text-regular.otf",
+          "ivy-presto-text-semibold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "300",
+          "400",
+          "600"
+        ]
+      },
+      {
+        "family": "Forma DJR Variable",
+        "files": [
+          "FormaDJRVariable-VF-Testing.woff2",
+          "FormaDJRVariable-VF-Testing.woff",
+          "FormaDJRVariable-Italic-VF-Testing.woff2",
+          "FormaDJRVariable-Italic-VF-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "Forma DJR Micro",
+        "files": [
+          "FormaDJRMicro-ExtraLight-Testing.woff2",
+          "FormaDJRMicro-ExtraLight-Testing.woff",
+          "FormaDJRMicro-ExtraLightItalic-Testing.woff2",
+          "FormaDJRMicro-ExtraLightItalic-Testing.woff",
+          "FormaDJRMicro-Light-Testing.woff2",
+          "FormaDJRMicro-Light-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "275",
+          "300",
+          "normal",
+          "500",
+          "bold",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Forma DJR Text",
+        "files": [
+          "FormaDJRText-ExtraLight-Testing.woff2",
+          "FormaDJRText-ExtraLight-Testing.woff",
+          "FormaDJRText-ExtraLightItalic-Testing.woff2",
+          "FormaDJRText-ExtraLightItalic-Testing.woff",
+          "FormaDJRText-Light-Testing.woff2",
+          "FormaDJRText-Light-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "275",
+          "300",
+          "normal",
+          "500",
+          "bold",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Forma DJR Deck",
+        "files": [
+          "FormaDJRDeck-Hairline-Testing.woff2",
+          "FormaDJRDeck-Hairline-Testing.woff",
+          "FormaDJRDeck-HairlineItalic-Testing.woff2",
+          "FormaDJRDeck-HairlineItalic-Testing.woff",
+          "FormaDJRDeck-Thin-Testing.woff2",
+          "FormaDJRDeck-Thin-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "1",
+          "100",
+          "275",
+          "300",
+          "normal",
+          "500",
+          "bold",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Forma DJR Display",
+        "files": [
+          "FormaDJRDisplay-Hairline-Testing.woff2",
+          "FormaDJRDisplay-Hairline-Testing.woff",
+          "FormaDJRDisplay-HairlineItalic-Testing.woff2",
+          "FormaDJRDisplay-HairlineItalic-Testing.woff",
+          "FormaDJRDisplay-Thin-Testing.woff2",
+          "FormaDJRDisplay-Thin-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200",
+          "100",
+          "275",
+          "300",
+          "normal",
+          "500",
+          "bold",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Forma DJR Banner",
+        "files": [
+          "FormaDJRBanner-Hairline-Testing.woff2",
+          "FormaDJRBanner-Hairline-Testing.woff",
+          "FormaDJRBanner-HairlineItalic-Testing.woff2",
+          "FormaDJRBanner-HairlineItalic-Testing.woff",
+          "FormaDJRBanner-Thin-Testing.woff2",
+          "FormaDJRBanner-Thin-Testing.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "1",
+          "100",
+          "275",
+          "300",
+          "normal",
+          "500",
+          "bold",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "Spectral",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 33,
+        "value": "1.2rem (--text-12)"
+      },
+      {
+        "count": 8,
+        "value": "2.4rem (--title-24)"
+      },
+      {
+        "count": 7,
+        "value": "1.2rem"
+      },
+      {
+        "count": 7,
+        "value": "1.4rem (--text-14)"
+      },
+      {
+        "count": 6,
+        "value": "1.1rem (--text-11)"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem (--text-15)"
+      },
+      {
+        "count": 4,
+        "value": "1rem (--text-10)"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "var(--title-20)"
+      },
+      {
+        "count": 4,
+        "value": "4rem (--title-40)"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem (--text-16)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "50%"
+      },
+      {
+        "count": 2,
+        "value": "1.8rem (--text-18)"
+      },
+      {
+        "count": 2,
+        "value": ".8rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "4.2rem"
+      },
+      {
+        "count": 1,
+        "value": "var(--title-18)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 29,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "500"
+      },
+      {
+        "count": 13,
+        "value": "100"
+      },
+      {
+        "count": 13,
+        "value": "300"
+      },
+      {
+        "count": 12,
+        "value": "normal"
+      },
+      {
+        "count": 10,
+        "value": "275"
+      },
+      {
+        "count": 10,
+        "value": "bold"
+      },
+      {
+        "count": 10,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 21,
+        "value": ".12rem"
+      },
+      {
+        "count": 6,
+        "value": ".24rem"
+      },
+      {
+        "count": 5,
+        "value": ".06rem"
+      },
+      {
+        "count": 5,
+        "value": ".2rem"
+      },
+      {
+        "count": 3,
+        "value": ".11rem"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": "-.02rem"
+      },
+      {
+        "count": 1,
+        "value": ".1rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "1.2"
+      },
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 11,
+        "value": "1.6"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "1.8"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 49,
+    "variable_font_axes": []
+  },
+  "url": "https://airfieldlacaminera.com/"
+}

@@ -1,0 +1,524 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--beige": "#dfd7c9",
+      "--beige-2nd": "#f2eada",
+      "--black": "#303030",
+      "--dark-green": "#112617",
+      "--green": "#20462b"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "#30303026"
+      },
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#dfd7c9a6"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#dfd7c940"
+      },
+      {
+        "count": 5,
+        "value": "#3030301a"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#30303040"
+      },
+      {
+        "count": 4,
+        "value": "#dfd7c926"
+      },
+      {
+        "count": 4,
+        "value": "#2c2c2c"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:39:04.878Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 193,
+    "grid_rules": 15,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 1,
+    "css_background_images": 8,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".45s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "custom_cursor": 1,
+      "filter": 1,
+      "will_change": 3
+    },
+    "keyframes": [
+      "arrows-bounce",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 118299,
+    "css_files": 2,
+    "inline_css_bytes": 3046,
+    "js_bytes": 131073,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "Diamond Rose Sanctuary • Nature Retreat & Wellness Center",
+  "typography": {
+    "families_used": [
+      {
+        "count": 40,
+        "value": "NM"
+      },
+      {
+        "count": 8,
+        "value": "Aime"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Aime",
+        "files": [
+          "69b8466047c084579c4e82f2_Aime-Light.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NM",
+        "files": [
+          "69b84660ea69eaaf52dc52df_PPNeueMontreal-Regular.woff2",
+          "69b8466042b640cb3977a10d_PPNeueMontreal-Regular.woff",
+          "69b84660ed42a6d77975c8cb_PPNeueMontreal-Medium.woff2",
+          "69b84660238647e3f8ba3925_PPNeueMontreal-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 27,
+        "value": "3.5em"
+      },
+      {
+        "count": 27,
+        "value": "2.15em"
+      },
+      {
+        "count": 21,
+        "value": "1.35em"
+      },
+      {
+        "count": 16,
+        "value": "4em"
+      },
+      {
+        "count": 13,
+        "value": ".9em"
+      },
+      {
+        "count": 13,
+        "value": "3.8em"
+      },
+      {
+        "count": 13,
+        "value": ".85em"
+      },
+      {
+        "count": 13,
+        "value": "1.5em"
+      },
+      {
+        "count": 10,
+        "value": "2em"
+      },
+      {
+        "count": 10,
+        "value": "2.5em"
+      },
+      {
+        "count": 10,
+        "value": "8em"
+      },
+      {
+        "count": 10,
+        "value": "5em"
+      },
+      {
+        "count": 10,
+        "value": "1.85em"
+      },
+      {
+        "count": 8,
+        "value": "6em"
+      },
+      {
+        "count": 8,
+        "value": "7em"
+      },
+      {
+        "count": 7,
+        "value": ".8em"
+      },
+      {
+        "count": 7,
+        "value": "4.8em"
+      },
+      {
+        "count": 7,
+        "value": "2.35em"
+      },
+      {
+        "count": 7,
+        "value": "11em"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.2em"
+      },
+      {
+        "count": 6,
+        "value": "3.2em"
+      },
+      {
+        "count": 6,
+        "value": "6.5em"
+      },
+      {
+        "count": 6,
+        "value": "10em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 44,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 29,
+        "value": "0"
+      },
+      {
+        "count": 16,
+        "value": "-.01em"
+      },
+      {
+        "count": 10,
+        "value": "-.03em"
+      },
+      {
+        "count": 9,
+        "value": "-.02em"
+      },
+      {
+        "count": 7,
+        "value": ".01em"
+      },
+      {
+        "count": 5,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "-.05em"
+      },
+      {
+        "count": 2,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": ".9"
+      },
+      {
+        "count": 7,
+        "value": "1.1"
+      },
+      {
+        "count": 7,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": ".8"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": ".85"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 12,
+    "variable_font_axes": []
+  },
+  "url": "https://diamondrosesanctuary.com/"
+}

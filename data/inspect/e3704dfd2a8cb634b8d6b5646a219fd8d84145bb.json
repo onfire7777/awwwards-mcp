@@ -1,0 +1,528 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--brand": "#f5ecd7",
+      "--surface": "#d4a373",
+      "--surface-green": "#6a994e",
+      "--surface-red": "#bc4749",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#f5ecd7"
+      },
+      {
+        "count": 1,
+        "value": "#d4a373"
+      },
+      {
+        "count": 1,
+        "value": "#bc4749"
+      },
+      {
+        "count": 1,
+        "value": "#6a994e"
+      },
+      {
+        "count": 1,
+        "value": "rgb(34, 34, 34)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "count": 1,
+        "value": "#b48b61"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.15)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:54:30.409Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1 / 1"
+      },
+      {
+        "count": 2,
+        "value": "2/3"
+      },
+      {
+        "count": 2,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "3 / 4"
+      },
+      {
+        "count": 1,
+        "value": "4 / 3"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "3 / 2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:1800px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1439px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1366px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:740px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:679px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:540px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 57,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--glb-col-gap": "1.5rem",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in script.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 43,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "filter": 1,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 204521,
+    "css_files": 5,
+    "inline_css_bytes": 0,
+    "js_bytes": 305080,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Bánh Mì Vietnam",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Asap condensed"
+      },
+      {
+        "count": 3,
+        "value": "Poppins"
+      },
+      {
+        "count": 2,
+        "value": "Asap Condensed"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "Phosphor"
+      },
+      {
+        "count": 2,
+        "value": "Phosphor-Fill"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Asap Condensed",
+        "files": [
+          "pxidypY1o9NHyXh3WvSbGSggdNeL.ttf",
+          "pxieypY1o9NHyXh3WvSbGSggdO83TWlE.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Poppins",
+        "files": [
+          "pxiEyp8kv8JHgFVrFJA.ttf",
+          "pxiByp8kv8JHgFVrLCz7V1s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Phosphor",
+        "files": [
+          "Phosphor.woff2",
+          "Phosphor.woff",
+          "Phosphor.ttf",
+          "Phosphor.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Phosphor-Fill",
+        "files": [
+          "Phosphor-Fill.woff2",
+          "Phosphor-Fill.woff",
+          "Phosphor-Fill.ttf",
+          "Phosphor-Fill.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "0.875rem"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "1.65rem"
+      },
+      {
+        "count": 2,
+        "value": "10rem"
+      },
+      {
+        "count": 2,
+        "value": "7rem"
+      },
+      {
+        "count": 2,
+        "value": "8rem"
+      },
+      {
+        "count": 2,
+        "value": "5.5rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "7.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2.5rem"
+      },
+      {
+        "count": 1,
+        "value": "15rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "6rem"
+      },
+      {
+        "count": 1,
+        "value": "11.5rem"
+      },
+      {
+        "count": 1,
+        "value": "6.8rem"
+      },
+      {
+        "count": 1,
+        "value": "4rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "0.7"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "\"liga\""
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://banhmivietnam.xyz/"
+}

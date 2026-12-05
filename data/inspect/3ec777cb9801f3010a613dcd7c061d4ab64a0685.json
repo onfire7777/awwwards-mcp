@@ -1,0 +1,664 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg": "#0a0a0a",
+      "--color-oz-mint": "#96ffd3",
+      "--color-oz-pink": "#ff96ff",
+      "--color-oz-rose": "#ff96bb",
+      "--color-white": "#fff",
+      "--fg": "#fff",
+      "--goo-fill": "#1e1e1e",
+      "--goo-fill-hover": "#2f2f2f",
+      "--muted": "#9c9c9c",
+      "--placeholder": "#9c9c9c",
+      "--rule": "#ffffff14",
+      "--rule-strong": "#ffffff2e",
+      "--surface": "#111",
+      "--surface-highest": "#282828",
+      "--surface-raised": "#191919",
+      "--text": "#a0a0a0",
+      "--text-secondary": "#b0b0b0",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 27,
+        "value": "#fff"
+      },
+      {
+        "count": 26,
+        "value": "#5e5e5e"
+      },
+      {
+        "count": 10,
+        "value": "#0a0a0af0"
+      },
+      {
+        "count": 7,
+        "value": "#ffffff14"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff2e"
+      },
+      {
+        "count": 4,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff9e"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff29"
+      },
+      {
+        "count": 4,
+        "value": "#0a0a0aeb"
+      },
+      {
+        "count": 3,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 3,
+        "value": "#fff6"
+      },
+      {
+        "count": 2,
+        "value": "#9c9c9c"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#878787"
+      },
+      {
+        "count": 2,
+        "value": "#f3ff96"
+      }
+    ]
+  },
+  "generator": "Astro v7.4.13",
+  "inspected_at": "2026-12-05T20:17:57.648Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 26,
+        "value": "72/48"
+      },
+      {
+        "count": 4,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "3/2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-video)"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 1,
+    "flex_rules": 105,
+    "grid_rules": 40,
+    "spacing_tokens": {
+      "--collab-gap": ".75rem",
+      "--goo-gap": "12",
+      "--grid-gutter": "clamp(1rem, 2vw, 1.5rem)",
+      "--orbit-size": "20px",
+      "--radius-md": ".375rem",
+      "--spacing": ".25rem",
+      "--tw-space-y-reverse": "0",
+      "--way-gap": ".75rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in Motion.astro_astro_type_script_index_0_lang.CeAVZvEI.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Motion.astro_astro_type_script_index_0_lang.CeAVZvEI.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Motion.astro_astro_type_script_index_0_lang.CeAVZvEI.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in HeroStatement.astro_astro_type_script_index_0_lang.CC44eMVn.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"Matter.Engine\" in matter.Dc6ox9CJ.js",
+      "name": "Matter.js"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in page HTML",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 15,
+    "css_background_images": 1,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 131,
+    "video": 2
+  },
+  "motion": {
+    "animations": 139,
+    "durations": [
+      {
+        "count": 93,
+        "value": ".22s"
+      },
+      {
+        "count": 36,
+        "value": ".15s"
+      },
+      {
+        "count": 32,
+        "value": ".3s"
+      },
+      {
+        "count": 30,
+        "value": ".7s"
+      },
+      {
+        "count": 30,
+        "value": ".16s"
+      },
+      {
+        "count": 27,
+        "value": ".26s"
+      },
+      {
+        "count": 26,
+        "value": ".12s"
+      },
+      {
+        "count": 21,
+        "value": ".2s"
+      },
+      {
+        "count": 18,
+        "value": ".4s"
+      },
+      {
+        "count": 16,
+        "value": ".35s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease": "cubic-bezier(.22, 1, .36, 1)",
+      "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+      "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+      "--intro-ease": "cubic-bezier(.33, 1, .68, 1)",
+      "--intro-ease-strong": "cubic-bezier(.25, 1, .5, 1)",
+      "--mind-ease": "cubic-bezier(.22, 1, .36, 1)",
+      "--tw-ease": "cubic-bezier(.87,0,.13,1)"
+    },
+    "easings": [
+      {
+        "count": 94,
+        "value": "ease-out"
+      },
+      {
+        "count": 85,
+        "value": "cubic-bezier(.25,1,.5,1)"
+      },
+      {
+        "count": 44,
+        "value": "cubic-bezier(.2, .8, .2, 1)"
+      },
+      {
+        "count": 41,
+        "value": "linear"
+      },
+      {
+        "count": 30,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 18,
+        "value": "cubic-bezier(.33, 1, .68, 1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.25, 1, .5, 1)"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.22, 1, .36, 1)"
+      },
+      {
+        "count": 7,
+        "value": "steps(2,jump-none)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 7,
+      "clip_path": 19,
+      "css_has_selector": 26,
+      "css_nesting_or_layers": 5,
+      "custom_cursor": 2,
+      "filter": 25,
+      "gradient_text": 2,
+      "mask": 6,
+      "text_stroke": 2,
+      "transform_3d": 6,
+      "will_change": 17
+    },
+    "keyframes": [
+      "reticule-draw",
+      "reticule-flicker",
+      "ring-sweep",
+      "pulse",
+      "rise",
+      "blink",
+      "shimmer",
+      "caret",
+      "elastic-rise",
+      "way-spin",
+      "way-arrow-loop",
+      "pw-trace-top",
+      "pw-trace-right",
+      "pw-trace-bottom",
+      "pw-trace-left",
+      "pw-jolt-body",
+      "pw-jolt-shackle",
+      "project-crop-blink",
+      "take-arrow-blink",
+      "wf-pulse",
+      "tinker-orbit-turn",
+      "tinker-orbit-dot",
+      "tinker-caret",
+      "tinker-slot",
+      "intro-fade",
+      "intro-rise-6",
+      "intro-rise-12",
+      "intro-rise-masked",
+      "intro-scale-x",
+      "intro-scale-y",
+      "intro-arrow",
+      "purpose-breathe",
+      "purpose-bar",
+      "purpose-rise",
+      "purpose-glide",
+      "flex-carousel-title",
+      "flex-carousel-reveal",
+      "fi-draw",
+      "fi-edge-w",
+      "fi-edge-h"
+    ],
+    "reduced_motion_rules": 44,
+    "transitions": 218,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 235685,
+    "js_bytes": 337339,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Oz Gultekin — Product Experience Designer Portfolio ⊹ Montreal, Canada",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Geist Variable"
+      },
+      {
+        "count": 2,
+        "value": "Hiragino Sans"
+      },
+      {
+        "count": 1,
+        "value": "Geist Mono Variable"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 11,
+      "viewport_units": 15
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "Geist Variable",
+        "files": [
+          "e3b0a1.woff2",
+          "e3b0a2.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Geist Mono Variable",
+        "files": [
+          "g4m0n1.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": ".8125rem (--text-mono-xs)"
+      },
+      {
+        "count": 11,
+        "value": ".9375rem"
+      },
+      {
+        "count": 9,
+        "value": ".8125rem"
+      },
+      {
+        "count": 7,
+        "value": ".875rem"
+      },
+      {
+        "count": 6,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": ".875rem (--text-mono-sm)"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      },
+      {
+        "count": 4,
+        "value": ".625rem"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": ".875rem (--text-sm)"
+      },
+      {
+        "count": 2,
+        "value": "1.75rem (--text-2xl)"
+      },
+      {
+        "count": 2,
+        "value": "2.25rem (--text-3xl)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.5rem, 4vw, 3.5rem) (--text-4xl)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(3rem, 6vw, 5rem) (--text-5xl)"
+      },
+      {
+        "count": 2,
+        "value": "1.375rem (--text-xl)"
+      },
+      {
+        "count": 2,
+        "value": "min(clamp(2.75rem, 7vw, 6rem), calc((100vw - 2 * clamp(1.25rem, 4vw, 2.5rem) - 1rem) / 8))"
+      },
+      {
+        "count": 2,
+        "value": "clamp(8rem,28vh,26rem)"
+      },
+      {
+        "count": 2,
+        "value": "2.85cqw"
+      },
+      {
+        "count": 2,
+        "value": "3.8cqw"
+      },
+      {
+        "count": 2,
+        "value": ".72em"
+      },
+      {
+        "count": 2,
+        "value": "1.0625rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "500"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "100 900"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 12,
+        "value": ".08em"
+      },
+      {
+        "count": 7,
+        "value": ".02em"
+      },
+      {
+        "count": 6,
+        "value": "-.02em"
+      },
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.025em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".06em"
+      },
+      {
+        "count": 1,
+        "value": "-.005em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.5"
+      },
+      {
+        "count": 6,
+        "value": "1.6"
+      },
+      {
+        "count": 6,
+        "value": "1.35"
+      },
+      {
+        "count": 4,
+        "value": "1.55"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "initial"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(2 / 1.5))"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(2.25 / 1.875))"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 5,
+        "value": "\"ss01\""
+      },
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "\"ss01\", \"ss02\", \"cv11\""
+      },
+      {
+        "count": 1,
+        "value": "\"ss01\", \"ss02\""
+      }
+    ],
+    "uppercase_rules": 15,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://ozgur.design/"
+}

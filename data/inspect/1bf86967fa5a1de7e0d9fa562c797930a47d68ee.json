@@ -1,0 +1,627 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--brand-100": "#e0dedb",
+      "--brand-200": "#e2caae",
+      "--brand-300": "#e5b682",
+      "--brand-400": "#e8a356",
+      "--brand-500": "#ed8008",
+      "--brand-600": "#c36c0c",
+      "--brand-700": "#995810",
+      "--brand-800": "#704414",
+      "--brand-900": "#463018",
+      "--brand-primary": "#ed8008",
+      "--brand-secondary": "#dfe3e6",
+      "--brand-tertiary": "#1c1c1c",
+      "--grey-100": "#fdfefe",
+      "--grey-150": "#fcfcfc",
+      "--grey-200": "#f9f9fa",
+      "--grey-225": "#f7f7f7",
+      "--grey-250": "#f5f7f7",
+      "--grey-300": "#f2f4f5",
+      "--grey-350": "#eff1f3",
+      "--grey-400": "#eceef0",
+      "--grey-450": "#e7eaec",
+      "--grey-500": "#dfe3e6",
+      "--grey-550": "#c9cccf",
+      "--grey-600": "#b2b6b8",
+      "--grey-650": "#9c9fa1",
+      "--grey-700": "#86888a",
+      "--grey-750": "#5d6061",
+      "--grey-800": "#424344",
+      "--grey-850": "#232425",
+      "--grey-900": "#1a1a1b",
+      "--state-alert": "#ffb300",
+      "--state-alert-light": "#fff7dc",
+      "--state-error": "#e0191f",
+      "--state-error-light": "#ffeaea",
+      "--state-info": "#0078c2",
+      "--state-info-light": "#e3f8ff",
+      "--state-success": "#00a16c",
+      "--state-success-light": "#dbfaef",
+      "--state-warning": "#ff6b00",
+      "--state-warning-light": "#fff0e6"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#313d43"
+      },
+      {
+        "count": 4,
+        "value": "#f6f7f7"
+      },
+      {
+        "count": 4,
+        "value": "#00000014"
+      },
+      {
+        "count": 3,
+        "value": "#57a1f9"
+      },
+      {
+        "count": 3,
+        "value": "#0000000d"
+      },
+      {
+        "count": 3,
+        "value": "#e8e9ea"
+      },
+      {
+        "count": 2,
+        "value": "#ed8008"
+      },
+      {
+        "count": 2,
+        "value": "#dfe3e6"
+      },
+      {
+        "count": 2,
+        "value": "#00a16c"
+      },
+      {
+        "count": 2,
+        "value": "#ffb300"
+      },
+      {
+        "count": 2,
+        "value": "#ff6b00"
+      },
+      {
+        "count": 2,
+        "value": "#e0191f"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#98c6ff"
+      },
+      {
+        "count": 2,
+        "value": "#1a7be0"
+      }
+    ]
+  },
+  "generator": "Next.js",
+  "inspected_at": "2026-12-05T20:32:07.777Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "960/450"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 32,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 32,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--space-0": "0px",
+      "--space-12": "calc(var(--space-base) * 4)",
+      "--space-128": "calc(var(--space-base) * 64)",
+      "--space-16": "calc(var(--space-base) * 5.33)",
+      "--space-160": "calc(var(--space-base) * 80)",
+      "--space-192": "calc(var(--space-base) * 96)",
+      "--space-2": "calc(var(--space-base) * .67)",
+      "--space-20": "calc(var(--space-base) * 6.67)",
+      "--space-224": "calc(var(--space-base) * 112)",
+      "--space-24": "calc(var(--space-base) * 8)",
+      "--space-256": "calc(var(--space-base) * 128)",
+      "--space-32": "calc(var(--space-base) * 10.67)",
+      "--space-4": "calc(var(--space-base) * 1.33)",
+      "--space-40": "calc(var(--space-base) * 20)",
+      "--space-48": "calc(var(--space-base) * 24)",
+      "--space-6": "calc(var(--space-base) * 2)",
+      "--space-64": "calc(var(--space-base) * 32)",
+      "--space-8": "calc(var(--space-base) * 2.67)",
+      "--space-80": "calc(var(--space-base) * 40)",
+      "--space-96": "calc(var(--space-base) * 48)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 1n6ea-haxi4y3.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 1n6ea-haxi4y3.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 1n6ea-haxi4y3.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 10etzwgtd2i0a.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"createRoot(\" in 10etzwgtd2i0a.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in 0r1qsf0cs87x2.js",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 1,
+    "lottie_or_rive": false,
+    "svg_inline": 12,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": ".25s"
+      },
+      {
+        "count": 5,
+        "value": "60ms"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".16s"
+      },
+      {
+        "count": 4,
+        "value": ".26s"
+      },
+      {
+        "count": 4,
+        "value": ".12s"
+      },
+      {
+        "count": 3,
+        "value": ".45s"
+      },
+      {
+        "count": 3,
+        "value": "18ms"
+      }
+    ],
+    "easing_tokens": {
+      "--button-custom-ease": "cubic-bezier(.16, 1, .3, 1)",
+      "--ease-custom": "cubic-bezier(.615, .19, .305, .91)",
+      "--ease-out": "cubic-bezier(.17, .84, .44, 1)",
+      "--shot-about-spring": "linear(0, .091, .287, .506, .702, .853, .956, 1.018, 1.047, 1.054, 1.049, 1.039, 1.027, 1.016, 1.008, 1.002, .999, .997, .997, .997, .998, .999, .999, 1, 1)",
+      "--shot-switch-ease": "cubic-bezier(.16, 1, .3, 1)",
+      "--site-theme-switch-ease": "cubic-bezier(.16, 1, .3, 1)"
+    },
+    "easings": [
+      {
+        "count": 17,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.16, 1, .3, 1)"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "linear(0, .091, .287, .506, .702, .853, .956, 1.018, 1.047, 1.054, 1.049, 1.039, 1.027, 1.016, 1.008, 1.002, .999, .997, .997, .997, .998, .999, .999, 1, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.33, 0, 0, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.55,0,1,.45)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.7,0,.84,0)"
+      }
+    ],
+    "effects": {
+      "clip_path": 8,
+      "css_has_selector": 5,
+      "will_change": 3
+    },
+    "keyframes": [
+      "cover-failsafe",
+      "cover-digit-in",
+      "cover-digit-out",
+      "cover-counter-in"
+    ],
+    "reduced_motion_rules": 10,
+    "transitions": 34,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 923 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "12 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 89181,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 945506,
+    "js_files": 10,
+    "skipped": [
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/05nz_bvxqsofz.css",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/13_2c6cfxo-4w.css",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/1qlt_gt1m3v4j.css",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/36-asdae99igw.css",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/0hjqpbdlg-li8.css",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/1pg2mtcv1fu6w.js",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/084i-428zd56u.js",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/1-r28dwk0zy9e.js",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/0c8y7u3rywysy.js",
+      "https://shotoniphone.lorenzobocchi.com/_next/static/immutable/chunks/1e46krqq5tz9z.js"
+    ]
+  },
+  "title": "Nero — Black & White Photography by Lorenzo Bocchi",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "GeistSans"
+      },
+      {
+        "count": 2,
+        "value": "GeistMono"
+      },
+      {
+        "count": 1,
+        "value": "GeistSans Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GeistSans",
+        "files": [
+          "Geist_Variable-s.p.2f6gsmzeok7d9.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "GeistSans Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "GeistMono",
+        "files": [
+          "GeistMono_Variable.p.3x4ptlur59b2g.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "16px (--size-body)"
+      },
+      {
+        "count": 3,
+        "value": "20px (--size-title6)"
+      },
+      {
+        "count": 3,
+        "value": "14px (--size-label)"
+      },
+      {
+        "count": 2,
+        "value": "72px (--size-title1)"
+      },
+      {
+        "count": 2,
+        "value": "56px (--size-title2)"
+      },
+      {
+        "count": 2,
+        "value": "48px (--size-title3)"
+      },
+      {
+        "count": 2,
+        "value": "32px (--size-title4)"
+      },
+      {
+        "count": 2,
+        "value": "28px (--size-title5)"
+      },
+      {
+        "count": 2,
+        "value": "18px (--size-copy)"
+      },
+      {
+        "count": 2,
+        "value": "12px (--size-overline)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "12px (--shortcut-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "148px (--size-hero)"
+      },
+      {
+        "count": 1,
+        "value": "14px (--size-caption)"
+      },
+      {
+        "count": 1,
+        "value": "12px (--size-small)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "calc(calc(var(--space-base) * 16) * .375)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "300 (--font-weight-display)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--weight-body)"
+      },
+      {
+        "count": 3,
+        "value": "300 (--weight-title6)"
+      },
+      {
+        "count": 3,
+        "value": "300 (--weight-label)"
+      },
+      {
+        "count": 3,
+        "value": "300 (--weight-overline)"
+      },
+      {
+        "count": 2,
+        "value": "100 900"
+      },
+      {
+        "count": 2,
+        "value": "300 (--weight-title1)"
+      },
+      {
+        "count": 2,
+        "value": "300 (--weight-title2)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "calc(0px + -.02em)"
+      },
+      {
+        "count": 4,
+        "value": "0px (--spacing-body)"
+      },
+      {
+        "count": 3,
+        "value": "0px (--spacing-title6)"
+      },
+      {
+        "count": 3,
+        "value": "0px (--spacing-label)"
+      },
+      {
+        "count": 3,
+        "value": "calc(-2px + -.02em)"
+      },
+      {
+        "count": 2,
+        "value": "-2px (--spacing-title1)"
+      },
+      {
+        "count": 2,
+        "value": "-2px (--spacing-title2)"
+      },
+      {
+        "count": 2,
+        "value": "-2px (--spacing-title3)"
+      },
+      {
+        "count": 2,
+        "value": "0px (--spacing-title4)"
+      },
+      {
+        "count": 2,
+        "value": "0px (--spacing-title5)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "120% (--line-body)"
+      },
+      {
+        "count": 3,
+        "value": "140% (--line-title6)"
+      },
+      {
+        "count": 3,
+        "value": "120% (--line-label)"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "111% (--line-title1)"
+      },
+      {
+        "count": 2,
+        "value": "107% (--line-title2)"
+      },
+      {
+        "count": 2,
+        "value": "113% (--line-title3)"
+      },
+      {
+        "count": 2,
+        "value": "131% (--line-title4)"
+      },
+      {
+        "count": 2,
+        "value": "129% (--line-title5)"
+      },
+      {
+        "count": 2,
+        "value": "120% (--line-copy)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 2,
+        "value": "var(--font-features-mono)"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-features-sans)"
+      },
+      {
+        "count": 1,
+        "value": "var(--font-features-sans), \"case\" 1"
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://shotoniphone.lorenzobocchi.com/"
+}

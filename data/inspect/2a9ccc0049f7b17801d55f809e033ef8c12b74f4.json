@@ -1,0 +1,779 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "darken"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 261,
+        "value": "#2d2f31"
+      },
+      {
+        "count": 245,
+        "value": "#f04b00"
+      },
+      {
+        "count": 214,
+        "value": "#fff"
+      },
+      {
+        "count": 63,
+        "value": "#4b1800"
+      },
+      {
+        "count": 42,
+        "value": "#f1ece8"
+      },
+      {
+        "count": 20,
+        "value": "#e1dad4"
+      },
+      {
+        "count": 18,
+        "value": "rgba(255,255,255,.2)"
+      },
+      {
+        "count": 16,
+        "value": "#c69676"
+      },
+      {
+        "count": 15,
+        "value": "color(black)"
+      },
+      {
+        "count": 15,
+        "value": "#be8b6b"
+      },
+      {
+        "count": 14,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 13,
+        "value": "rgba(75,24,0,.2)"
+      },
+      {
+        "count": 10,
+        "value": "#fcdbcc"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#210"
+      },
+      {
+        "count": 7,
+        "value": "#e4dad5"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:38:09.462Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "300/158"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1384,
+        "value": "max-width:769px"
+      },
+      {
+        "count": 623,
+        "value": "max-width:820.98px"
+      },
+      {
+        "count": 610,
+        "value": "min-width:821px"
+      },
+      {
+        "count": 588,
+        "value": "min-width:1080px"
+      },
+      {
+        "count": 138,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 97,
+        "value": "max-width:1066.6666666667px"
+      },
+      {
+        "count": 97,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 44,
+        "value": "max-width:888.8888888889px"
+      },
+      {
+        "count": 40,
+        "value": "max-width:1142.8571428571px"
+      },
+      {
+        "count": 32,
+        "value": "max-width:666.6666666667px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:533.3333333333px"
+      },
+      {
+        "count": 28,
+        "value": "max-width:1230.7692307692px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 355,
+    "grid_rules": 83,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px",
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in recruit-renew-10.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in recruit-renew-10.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in recruit-renew-10.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 215,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 34,
+    "video": 11
+  },
+  "motion": {
+    "animations": 120,
+    "durations": [
+      {
+        "count": 153,
+        "value": ".25s"
+      },
+      {
+        "count": 111,
+        "value": ".3s"
+      },
+      {
+        "count": 97,
+        "value": ".7s"
+      },
+      {
+        "count": 55,
+        "value": ".2s"
+      },
+      {
+        "count": 17,
+        "value": ".6s"
+      },
+      {
+        "count": 16,
+        "value": ".5s"
+      },
+      {
+        "count": 15,
+        "value": ".4s"
+      },
+      {
+        "count": 14,
+        "value": ".45s"
+      },
+      {
+        "count": 13,
+        "value": "1s"
+      },
+      {
+        "count": 12,
+        "value": "1.3s"
+      }
+    ],
+    "easing_tokens": {
+      "--easeOutQuint": "cubic-bezier(0.22, 1, 0.36, 1)"
+    },
+    "easings": [
+      {
+        "count": 122,
+        "value": "ease"
+      },
+      {
+        "count": 90,
+        "value": "cubic-bezier(0.08, 0.82, 0.17, 1)"
+      },
+      {
+        "count": 70,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "count": 21,
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "count": 13,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(0.22, 0.61, 0.36, 1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0.23, 1.17, 0.57, 1.12)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.41, 0.71, 0.505, 0.92)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.365, 0.305, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 24,
+      "css_has_selector": 4,
+      "filter": 3,
+      "gradient_text": 306,
+      "mask": 12,
+      "transform_3d": 6,
+      "will_change": 31
+    },
+    "keyframes": [
+      "line-anim",
+      "line-anim-reverse",
+      "line-anim-white",
+      "line-anim-reverse-white",
+      "download-button-scale",
+      "download-button-scale-out",
+      "fade-slide-in",
+      "fadeIn-label-anim",
+      "fadeOut-label-anim",
+      "article-line-anim",
+      "article-line-anim-reverse",
+      "contact-label-default",
+      "contact-label-hover",
+      "contact-label-hover-out",
+      "contact-label-default-out",
+      "arrow-bg",
+      "arrow-before",
+      "arrow-yoyo",
+      "arrow-yoyo-reverse",
+      "showMenu",
+      "marquee-footer",
+      "marquee-contact",
+      "rotate_contact_text",
+      "marquee",
+      "button-scale-out",
+      "rotate",
+      "play-button-scale",
+      "image-set1-pc",
+      "image-set2-pc",
+      "image-set3-pc",
+      "image-set4-pc",
+      "image-set5-pc",
+      "image-set1-5-pc",
+      "image-set2-5-pc",
+      "image-set3-5-pc",
+      "image-set4-5-pc",
+      "recruit-marquee-animation",
+      "recruit-history-sidescroll-animation",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 314,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 846167,
+    "css_files": 3,
+    "inline_css_bytes": 14151,
+    "js_bytes": 334331,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "採用情報 - TYO",
+  "typography": {
+    "families_used": [
+      {
+        "count": 84,
+        "value": "EB Garamond"
+      },
+      {
+        "count": 61,
+        "value": "DM Sans"
+      },
+      {
+        "count": 42,
+        "value": "Noto Sans JP"
+      },
+      {
+        "count": 22,
+        "value": "Bricolage Grotesque"
+      },
+      {
+        "count": 15,
+        "value": "YakuHanJP"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 12
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bricolage Grotesque",
+        "files": [
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvZviyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvUXiyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRviyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvSniyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvfzlyM0.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Sans",
+        "files": [
+          "rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf",
+          "rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "EB Garamond",
+        "files": [
+          "SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7e8QI96.ttf",
+          "SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7eOQI96.ttf",
+          "SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7diR496.ttf",
+          "SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7dbR496.ttf",
+          "SlGFmQSNjdsmc35JDF1K5GRwUjcdlttVFm-rI7c8R496.ttf",
+          "SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RUAw.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFCMj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFPYk75s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "YakuHanJP",
+        "files": [
+          "YakuHanJP-Thin.woff2",
+          "YakuHanJP-ExtraLight.woff2",
+          "YakuHanJP-Light.woff2",
+          "YakuHanJP-Regular.woff2",
+          "YakuHanJP-Medium.woff2",
+          "YakuHanJP-SemiBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 695,
+        "value": "10px"
+      },
+      {
+        "count": 121,
+        "value": "sp-px(20px)"
+      },
+      {
+        "count": 103,
+        "value": "1rem"
+      },
+      {
+        "count": 100,
+        "value": "0.9375rem"
+      },
+      {
+        "count": 58,
+        "value": "calc(14 / 16 * 1.1112rem)"
+      },
+      {
+        "count": 44,
+        "value": "1.125rem"
+      },
+      {
+        "count": 44,
+        "value": "0.875rem"
+      },
+      {
+        "count": 33,
+        "value": "calc(12 / 32 * 2.2224rem)"
+      },
+      {
+        "count": 32,
+        "value": "1.5rem"
+      },
+      {
+        "count": 32,
+        "value": "calc(13 / 32 * 2.2224rem)"
+      },
+      {
+        "count": 29,
+        "value": "1.875rem"
+      },
+      {
+        "count": 28,
+        "value": "0.8125rem"
+      },
+      {
+        "count": 28,
+        "value": "calc(14 / 32 * 2.2224rem)"
+      },
+      {
+        "count": 25,
+        "value": "1.25rem"
+      },
+      {
+        "count": 25,
+        "value": "2.5rem"
+      },
+      {
+        "count": 25,
+        "value": "calc(12 / 16 * 1.1112rem)"
+      },
+      {
+        "count": 24,
+        "value": "calc(11 / 16 * 1.1112rem)"
+      },
+      {
+        "count": 23,
+        "value": "1.0625rem"
+      },
+      {
+        "count": 23,
+        "value": "0.6875rem"
+      },
+      {
+        "count": 22,
+        "value": "0.75rem"
+      },
+      {
+        "count": 19,
+        "value": "calc(11 / 32 * 2.2224rem)"
+      },
+      {
+        "count": 18,
+        "value": "1.5625rem"
+      },
+      {
+        "count": 14,
+        "value": "calc(50 / 32 * 2.2224rem)"
+      },
+      {
+        "count": 12,
+        "value": "calc(100 / 16 * 1.1112rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 98,
+        "value": "bold"
+      },
+      {
+        "count": 67,
+        "value": "500"
+      },
+      {
+        "count": 54,
+        "value": "600"
+      },
+      {
+        "count": 41,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 31,
+        "value": ".05em"
+      },
+      {
+        "count": 26,
+        "value": "-0.01em"
+      },
+      {
+        "count": 26,
+        "value": "-0.02em"
+      },
+      {
+        "count": 16,
+        "value": "0em"
+      },
+      {
+        "count": 12,
+        "value": ".01em"
+      },
+      {
+        "count": 9,
+        "value": ".02em"
+      },
+      {
+        "count": 7,
+        "value": ".04em"
+      },
+      {
+        "count": 6,
+        "value": "0"
+      },
+      {
+        "count": 5,
+        "value": ".03em"
+      },
+      {
+        "count": 4,
+        "value": "-0.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 86,
+        "value": "1.6"
+      },
+      {
+        "count": 63,
+        "value": "1"
+      },
+      {
+        "count": 56,
+        "value": "2"
+      },
+      {
+        "count": 37,
+        "value": "inherit"
+      },
+      {
+        "count": 29,
+        "value": "2.5"
+      },
+      {
+        "count": 28,
+        "value": "1.5"
+      },
+      {
+        "count": 15,
+        "value": "1.4"
+      },
+      {
+        "count": 13,
+        "value": ".8"
+      },
+      {
+        "count": 10,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": "1.66"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 4,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": [
+      {
+        "count": 4,
+        "value": "\"opsz\" 14,\"wdth\" 100"
+      }
+    ]
+  },
+  "url": "https://tyo.co.jp/recruit/"
+}

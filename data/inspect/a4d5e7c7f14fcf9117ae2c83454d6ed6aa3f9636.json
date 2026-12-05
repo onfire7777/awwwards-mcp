@@ -1,0 +1,554 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-brand": "#ff7028",
+      "--color-grey-1": "#a7a7a7",
+      "--color-grey-2": "#646464",
+      "--color-grey-3": "#333",
+      "--color-white": "#f9f9f9"
+    },
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#fff"
+      },
+      {
+        "count": 15,
+        "value": "#f16001"
+      },
+      {
+        "count": 13,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#d9c3ab"
+      },
+      {
+        "count": 11,
+        "value": "#c10801"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#f19a5d"
+      },
+      {
+        "count": 5,
+        "value": "#0d0d0d"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#ff7028"
+      },
+      {
+        "count": 4,
+        "value": "#2a0200"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#f4f4f4"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T20:18:23.525Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "3 / 4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 210,
+    "grid_rules": 10,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.d1f366092ea27f7d.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 131,
+    "lottie_or_rive": true,
+    "svg_inline": 1,
+    "video": 3
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 3,
+        "value": "0.5s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.86, 0, .07, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "css_has_selector": 1,
+      "custom_cursor": 1,
+      "filter": 1,
+      "text_stroke": 2,
+      "transform_3d": 2
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 9,
+    "view_transitions": false
+  },
+  "notes": [
+    "Awwwards lists http://www.daodesign.vn (plain http); inspected https://www.daodesign.vn instead.",
+    "Library detection is likely incomplete: 1061 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 151334,
+    "css_files": 1,
+    "inline_css_bytes": 3810,
+    "js_bytes": 1086430,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/gh/studio-freight/lenis@0.2.28/bundled/lenis.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrambleTextPlugin.min.js"
+    ]
+  },
+  "title": "Dao.Design -  Studio chuyên thực hiện các dự án kỹ thuật số chất lượng cao.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 48,
+        "value": "Chillax"
+      },
+      {
+        "count": 8,
+        "value": "Mj Satoshi"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 10,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Mj Satoshi",
+        "files": [
+          "697acf9ee5a126b654c82e34_MJ%20Satoshi-Medium.ttf",
+          "697acf9f9589cae206dad60d_MJ%20Satoshi-Black.ttf",
+          "697acf9ffadc7e62b8742bc9_MJ%20Satoshi-Light.ttf",
+          "697acf9f10fb88d9b617f29b_MJ%20Satoshi-Regular.ttf",
+          "697acf9f0bf757c0ff14dd7c_MJ%20Satoshi-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "900",
+          "300",
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Chillax",
+        "files": [
+          "697ad1146c1cbeea4214c89f_1FTVVIPChillax-Bold.ttf",
+          "697ad1144f2471d1666ec57a_1FTVVIPChillax-Light.ttf",
+          "697ad114fdabfa8823f151bd_1FTVVIPChillax-ExtraLight.ttf",
+          "697ad114451fe359e47d6439_1FTVVIPChillax-SemiBold.ttf",
+          "697ad114d1d2893e786905d4_1FTVVIPChillax-Medium.ttf",
+          "697ad114cca5f173b241a9f8_1FTVVIPChillax-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "300",
+          "200",
+          "600",
+          "500",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": "24px"
+      },
+      {
+        "count": 15,
+        "value": "1rem (--body)"
+      },
+      {
+        "count": 12,
+        "value": "20px"
+      },
+      {
+        "count": 11,
+        "value": "14px"
+      },
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "3rem (--h3)"
+      },
+      {
+        "count": 8,
+        "value": "2rem (--h4)"
+      },
+      {
+        "count": 8,
+        "value": "1.5rem (--h5)"
+      },
+      {
+        "count": 7,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "32px"
+      },
+      {
+        "count": 5,
+        "value": "3.5rem (--h2)"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "10px"
+      },
+      {
+        "count": 4,
+        "value": "4.5rem (--h1)"
+      },
+      {
+        "count": 3,
+        "value": "9.1vw"
+      },
+      {
+        "count": 3,
+        "value": "6rem (--display-2)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1rem, 2vw, 1.5rem)"
+      },
+      {
+        "count": 3,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": ".75rem (--tag--badge)"
+      },
+      {
+        "count": 3,
+        "value": "4vw"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 40,
+        "value": "500"
+      },
+      {
+        "count": 30,
+        "value": "600"
+      },
+      {
+        "count": 17,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "300"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "1.2"
+      },
+      {
+        "count": 21,
+        "value": "1.1"
+      },
+      {
+        "count": 19,
+        "value": "132%"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 8,
+        "value": "1.3"
+      },
+      {
+        "count": 4,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 28,
+    "variable_font_axes": []
+  },
+  "url": "https://www.daodesign.vn/"
+}

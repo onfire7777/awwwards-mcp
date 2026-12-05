@@ -1,0 +1,531 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--light-purple": "#f6f5fa",
+      "--main-text-color": "#26114f",
+      "--urbi-purple": "#4a15e8",
+      "--urbi-yellow": "#ffba00"
+    },
+    "top_colors": [
+      {
+        "count": 40,
+        "value": "#fff"
+      },
+      {
+        "count": 20,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 12,
+        "value": "#4a15e8"
+      },
+      {
+        "count": 12,
+        "value": "#241a454d"
+      },
+      {
+        "count": 11,
+        "value": "#26114f"
+      },
+      {
+        "count": 8,
+        "value": "#f6f5fa"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#26114f99"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#5e33de"
+      },
+      {
+        "count": 4,
+        "value": "#ece8fb"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff26"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:56:14.381Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 371,
+    "grid_rules": 35,
+    "spacing_tokens": {
+      "--large-padding": "4.38em",
+      "--mobile-padding": "1.5em",
+      "--standard-padding": "1.88em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.e0c428ff9737f919.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 3,
+    "canvas": 0,
+    "css_background_images": 31,
+    "images": 128,
+    "lottie_or_rive": true,
+    "svg_inline": 45,
+    "video": 3
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,.01,.165,.99)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "gradient_text": 16,
+      "text_stroke": 3,
+      "transform_3d": 49
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 20,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "13 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 13
+  },
+  "sources": {
+    "css_bytes": 209304,
+    "css_files": 1,
+    "inline_css_bytes": 5367,
+    "js_bytes": 962475,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Urbi – Geo-platform for Measured Decisions",
+  "typography": {
+    "families_used": [
+      {
+        "count": 49,
+        "value": "Suisse Intl"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Suisse Intl",
+        "files": [
+          "665d9c255766447e9585ffce_SuisseIntl-SemiBold.otf",
+          "665d9c2552915b5ede5ba83e_SuisseIntl-Medium.otf",
+          "665d9c25be947fc8b630dc9f_SuisseIntl-Light.otf",
+          "66675492e5d017b7a66cf7a2_SuisseIntl-Book.otf",
+          "665d9c251c9e39352854e649_SuisseIntl-Bold.otf",
+          "665d9c252e789557f1156966_SuisseIntl-Regular.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600",
+          "500",
+          "300",
+          "700",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 37,
+        "value": "1em"
+      },
+      {
+        "count": 10,
+        "value": "2em"
+      },
+      {
+        "count": 10,
+        "value": ".9em"
+      },
+      {
+        "count": 10,
+        "value": "1.1em"
+      },
+      {
+        "count": 9,
+        "value": "2.5em"
+      },
+      {
+        "count": 8,
+        "value": "1.13em"
+      },
+      {
+        "count": 8,
+        "value": "1.3em"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1.2em"
+      },
+      {
+        "count": 5,
+        "value": "1.06em"
+      },
+      {
+        "count": 5,
+        "value": "1.88em"
+      },
+      {
+        "count": 5,
+        "value": ".8em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "3em"
+      },
+      {
+        "count": 4,
+        "value": ".75em"
+      },
+      {
+        "count": 4,
+        "value": "1.56em"
+      },
+      {
+        "count": 4,
+        "value": "1.5em"
+      },
+      {
+        "count": 4,
+        "value": "2.1em"
+      },
+      {
+        "count": 4,
+        "value": "1.7em"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": ".94em"
+      },
+      {
+        "count": 3,
+        "value": "1.25em"
+      },
+      {
+        "count": 3,
+        "value": "3.1em"
+      },
+      {
+        "count": 3,
+        "value": "1.8em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 31,
+        "value": "500"
+      },
+      {
+        "count": 24,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "140%"
+      },
+      {
+        "count": 12,
+        "value": "120%"
+      },
+      {
+        "count": 9,
+        "value": "130%"
+      },
+      {
+        "count": 8,
+        "value": "100%"
+      },
+      {
+        "count": 7,
+        "value": "110%"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "150%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1.5em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://urbi.ae/"
+}

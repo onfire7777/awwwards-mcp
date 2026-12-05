@@ -1,0 +1,567 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_primitives---brand--beige": "#f5f2e8",
+      "--_primitives---brand--wine": "#6e2a2a",
+      "--_primitives---colors--neutral": "#666",
+      "--_primitives---colors--neutral-dark": "#444",
+      "--_primitives---colors--neutral-darker": "#222",
+      "--_primitives---colors--neutral-darkest": "#222523",
+      "--_primitives---colors--neutral-light": "#aaa",
+      "--_primitives---colors--neutral-lighter": "#ccc",
+      "--_primitives---colors--neutral-lightest": "#f9f9f7",
+      "--_primitives---colors--white": "#fff",
+      "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+      "--_primitives---opacity--neutral-darkest-15": "#00000026",
+      "--_primitives---opacity--neutral-darkest-20": "#0003",
+      "--_primitives---opacity--neutral-darkest-30": "#0000004d",
+      "--_primitives---opacity--neutral-darkest-40": "#0006",
+      "--_primitives---opacity--neutral-darkest-5": "#0000000d",
+      "--_primitives---opacity--neutral-darkest-50": "#00000080",
+      "--_primitives---opacity--neutral-darkest-60": "#0009",
+      "--_primitives---opacity--white-10": "#ffffff1a",
+      "--_primitives---opacity--white-15": "#ffffff26",
+      "--_primitives---opacity--white-20": "#fff3",
+      "--_primitives---opacity--white-30": "#ffffff4d",
+      "--_primitives---opacity--white-40": "#fff6",
+      "--_primitives---opacity--white-5": "#ffffff0d",
+      "--_primitives---opacity--white-50": "#ffffff80",
+      "--_primitives---opacity--white-60": "#fff9",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 14,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#0bf"
+      },
+      {
+        "count": 9,
+        "value": "#ccc"
+      },
+      {
+        "count": 8,
+        "value": "#0006"
+      },
+      {
+        "count": 7,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#0000001a"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#6e2a2a"
+      },
+      {
+        "count": 3,
+        "value": "#999"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T20:41:52.484Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 162,
+    "grid_rules": 26,
+    "spacing_tokens": {
+      "--_ui-styles---radius--large": "0px",
+      "--_ui-styles---radius--medium": "0px",
+      "--_ui-styles---radius--small": "0px",
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 9,
+    "images": 55,
+    "lottie_or_rive": false,
+    "svg_inline": 12,
+    "video": 1
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "800ms"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "filter": 3,
+      "mask": 2,
+      "transform_3d": 89
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 29,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "9 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 9
+  },
+  "sources": {
+    "css_bytes": 147627,
+    "css_files": 3,
+    "inline_css_bytes": 12351,
+    "js_bytes": 584127,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Arrodz | Agence communication hôtels & restaurants",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Passionone"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Passionone",
+        "files": [
+          "69807535e298e064457d5e4e_PassionOne-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.125rem"
+      },
+      {
+        "count": 10,
+        "value": ".875rem"
+      },
+      {
+        "count": 9,
+        "value": "1.25rem"
+      },
+      {
+        "count": 7,
+        "value": "1rem"
+      },
+      {
+        "count": 7,
+        "value": "3.5rem"
+      },
+      {
+        "count": 7,
+        "value": "2.5rem"
+      },
+      {
+        "count": 7,
+        "value": "2rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 5,
+        "value": ".9375rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "10rem"
+      },
+      {
+        "count": 3,
+        "value": "6rem"
+      },
+      {
+        "count": 3,
+        "value": "2.75rem"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "2.25rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": "12rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 27,
+        "value": "400"
+      },
+      {
+        "count": 20,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 19,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 19,
+    "variable_font_axes": []
+  },
+  "url": "https://www.arrodz.com/"
+}

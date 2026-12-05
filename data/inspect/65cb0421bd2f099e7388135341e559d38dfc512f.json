@@ -1,0 +1,609 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent-red-dark": "#7d1316",
+      "--color-accent-red-light": "#c75d5f",
+      "--color-background": "#0e0d0d",
+      "--color-gray-dark": "#2f2f2f",
+      "--color-gray-light": "#919191"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#0e0d0d"
+      },
+      {
+        "count": 4,
+        "value": "#919191"
+      },
+      {
+        "count": 4,
+        "value": "#2f2f2f"
+      },
+      {
+        "count": 4,
+        "value": "#c75d5f"
+      },
+      {
+        "count": 4,
+        "value": "#7d1316"
+      },
+      {
+        "count": 4,
+        "value": "#0003"
+      },
+      {
+        "count": 4,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#fff3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:54:22.665Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1.6235"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 87,
+    "grid_rules": 15,
+    "spacing_tokens": {
+      "--font-size-body": "1em",
+      "--font-size-button": "1em",
+      "--font-size-caps": ".875em",
+      "--font-size-details": "1em",
+      "--font-size-display": "10.5em",
+      "--font-size-h1": "7.5em",
+      "--font-size-h2": "3.5em",
+      "--font-size-h3": "3em",
+      "--font-size-h4": "1.875em",
+      "--font-size-h5": "1.5em",
+      "--font-size-large-mono": ".875em",
+      "--font-size-small-mono": ".625em",
+      "--grid-columns": "12",
+      "--grid-gutter": "1.25em",
+      "--grid-margin": "1.25em",
+      "--letter-spacing-0": "0em",
+      "--letter-spacing-loose-02": ".02em",
+      "--letter-spacing-loose-05": ".05em"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 35,
+    "lottie_or_rive": false,
+    "svg_inline": 66,
+    "video": 1
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "1ms"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 2,
+        "value": "0.01ms"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "0.15s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "0.45s"
+      },
+      {
+        "count": 1,
+        "value": "0.35s"
+      }
+    ],
+    "easing_tokens": {
+      "--button-ease-click": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "--button-ease-focus": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "--ease-opacity": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "--ease-out-gentle": "cubic-bezier(0.17, 1, 0.35, 0.96)",
+      "--ease-smooth": "cubic-bezier(0.32, 0.72, 0, 1)"
+    },
+    "easings": [
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.17, 1, 0.35, 0.96)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "clip_path": 1,
+      "filter": 6,
+      "gradient_text": 2,
+      "will_change": 14
+    },
+    "keyframes": [
+      "spin",
+      "accordion-fade-in"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 11,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 265 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 17,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "17 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 88073,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 271676,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/InertiaPlugin.min.js"
+    ]
+  },
+  "title": "day one® Run",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Font Sans"
+      },
+      {
+        "count": 1,
+        "value": "Font Mono"
+      },
+      {
+        "count": 1,
+        "value": "arial fallback"
+      },
+      {
+        "count": 1,
+        "value": "menlo fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Sans",
+        "files": [
+          "6a01f769fb0d9bd28698775b_font-sans.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Mono",
+        "files": [
+          "6a01f769fb0d9bd28698775c_font-mono.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "arial fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "menlo fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "1em (--font-size-button)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "10.5em (--font-size-display)"
+      },
+      {
+        "count": 1,
+        "value": "4.25em (--font-size-h2)"
+      },
+      {
+        "count": 1,
+        "value": "3em (--font-size-h3)"
+      },
+      {
+        "count": 1,
+        "value": "1.875em (--font-size-h4)"
+      },
+      {
+        "count": 1,
+        "value": "1.5em (--font-size-h5)"
+      },
+      {
+        "count": 1,
+        "value": "1em (--font-size-body)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "400 (--font-weight-regular)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.02em (--letter-spacing-tight-02)"
+      },
+      {
+        "count": 2,
+        "value": "-.04em (--letter-spacing-tight-04)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.01em (--letter-spacing-tight-01)"
+      },
+      {
+        "count": 1,
+        "value": "0em (--letter-spacing-0)"
+      },
+      {
+        "count": 1,
+        "value": ".05em (--letter-spacing-loose-05)"
+      },
+      {
+        "count": 1,
+        "value": "-0.05em"
+      },
+      {
+        "count": 1,
+        "value": "0.2em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": ".9 (--line-height-90)"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "1.2 (--line-height-120)"
+      },
+      {
+        "count": 4,
+        "value": "1 (--line-height-100)"
+      },
+      {
+        "count": 4,
+        "value": "1.05 (--line-height-105)"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": [
+      {
+        "count": 8,
+        "value": "\"wght\" 500"
+      },
+      {
+        "count": 3,
+        "value": "\"wght\" 600"
+      }
+    ]
+  },
+  "url": "https://day1-run.webflow.io/"
+}

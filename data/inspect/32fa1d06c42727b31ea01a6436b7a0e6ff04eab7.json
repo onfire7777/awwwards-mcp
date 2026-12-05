@@ -1,0 +1,582 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--f-arrow-bg": "rgba(54,54,54,.65)",
+      "--f-arrow-color": "#ddd",
+      "--f-arrow-hover-color": "#fff",
+      "--f-button-bg": "rgba(255,255,255,.85)",
+      "--f-button-color": "#333",
+      "--f-button-hover-color": "#000",
+      "--f-button-outline-color": "rgba(0,0,0,.85)",
+      "--f-caption-color": "#333",
+      "--f-close-button-color": "#fff",
+      "--f-close-button-hover-color": "#fff",
+      "--f-error-bg": "#fff",
+      "--f-error-color": "#555",
+      "--f-html-bg": "#fff",
+      "--f-html-color": "#222",
+      "--f-progressbar-color": "rgba(111,111,116)",
+      "--f-scrollbar-thumb-bg": "#ddd",
+      "--f-scrollbar-track-bg": "#444",
+      "--f-spinner-color-1": "rgba(0,0,0,.2)",
+      "--f-spinner-color-2": "rgba(0,0,0,.8)",
+      "--f-toolbar-color": "#ddd",
+      "--f-video-bg": "#fff",
+      "--fancybox-backdrop-bg": "rgba(255,255,255,.97)",
+      "--fancybox-color": "#222"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#ddd"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#0003"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 2,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "#444"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 2,
+        "value": "#555"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,255,.85)"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 1,
+        "value": "#fff4f4"
+      },
+      {
+        "count": 1,
+        "value": "#374151"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:12:11.786Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--f-video-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "850/106"
+      },
+      {
+        "count": 1,
+        "value": "16/10"
+      },
+      {
+        "count": 1,
+        "value": "initial"
+      },
+      {
+        "count": 1,
+        "value": "1920/540"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 52,
+        "value": "min-width:71.875em"
+      },
+      {
+        "count": 19,
+        "value": "min-width:90em"
+      },
+      {
+        "count": 10,
+        "value": "min-width:61.25em"
+      },
+      {
+        "count": 8,
+        "value": "min-width:100em"
+      },
+      {
+        "count": 7,
+        "value": "min-width:46em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:30em"
+      },
+      {
+        "count": 3,
+        "value": "min-width:120em"
+      },
+      {
+        "count": 2,
+        "value": "max-width:71.8125em"
+      }
+    ],
+    "container_queries": 3,
+    "flex_rules": 76,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--f-arrow-border-radius": "50%",
+      "--f-button-border-radius": "0",
+      "--f-caption-margin": "0",
+      "--f-caption-padding": "16px 8px",
+      "--f-carousel-gap": "17px",
+      "--f-carousel-slide-padding": "0",
+      "--f-close-border-radius": "4px",
+      "--f-counter-gap": "4px",
+      "--f-counter-margin": "0",
+      "--f-counter-padding": "0px 10px",
+      "--f-spinner-border-radius": "50%",
+      "--f-thumb-border-radius": "4px",
+      "--f-thumb-extra-gap": "16px",
+      "--f-thumbs-gap": "8px",
+      "--f-thumbs-margin": "0px",
+      "--f-thumbs-padding-x": "0",
+      "--f-thumbs-padding-y": "0",
+      "--f-thumbs-viewport-padding-x": "0px",
+      "--f-thumbs-viewport-padding-y": "0px",
+      "--f-toolbar-font-size": "16px",
+      "--f-toolbar-gap": "0",
+      "--f-toolbar-margin": "0",
+      "--f-toolbar-padding": "8px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c-banner-small-default.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 43,
+    "lottie_or_rive": false,
+    "svg_inline": 22,
+    "video": 0
+  },
+  "motion": {
+    "animations": 25,
+    "durations": [
+      {
+        "count": 41,
+        "value": ".3s"
+      },
+      {
+        "count": 19,
+        "value": ".25s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "50ms"
+      },
+      {
+        "count": 1,
+        "value": ".1ms"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 23,
+        "value": "ease"
+      },
+      {
+        "count": 16,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 10,
+        "value": "ease-out"
+      },
+      {
+        "count": 9,
+        "value": "ease-in"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 11,
+      "css_has_selector": 40,
+      "filter": 4,
+      "transform_3d": 9,
+      "will_change": 2
+    },
+    "keyframes": [
+      "f-spinner",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrevX",
+      "f-slideInNextX",
+      "f-slideOutNextX",
+      "f-slideOutPrevX",
+      "f-slideInPrevY",
+      "f-slideInNextY",
+      "f-slideOutNextY",
+      "f-slideOutPrevY",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-progressbar",
+      "swiper-preloader-spin",
+      "wiggle",
+      "banner-preloader-arrow-bounce",
+      "bottom-arrow-bounce"
+    ],
+    "reduced_motion_rules": 11,
+    "transitions": 46,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 97 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 121042,
+    "css_files": 5,
+    "inline_css_bytes": 67,
+    "js_bytes": 99354,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Kortrijk Xpo | Fairs, conferences, meetings and events",
+  "typography": {
+    "families_used": [
+      {
+        "count": 16,
+        "value": "Urbanist"
+      },
+      {
+        "count": 6,
+        "value": "jak icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 10,
+      "viewport_units": 10
+    },
+    "font_faces": [
+      {
+        "family": "Urbanist",
+        "files": [
+          "urbanist-latin-400-italic.woff2",
+          "urbanist-latin-400-italic.woff",
+          "urbanist-latin-ext-400-italic.woff2",
+          "urbanist-latin-ext-400-italic.woff",
+          "urbanist-latin-500-italic.woff2",
+          "urbanist-latin-500-italic.woff"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "jak icons",
+        "files": [
+          "icomoon.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Bunny Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.125rem,1.0946601942rem + .1294498382vw,1.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "16px (--f-toolbar-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--jak-font-size-base)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem,2.2718446602rem + 3.1067961165vw,6rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.875rem,1.6322815534rem + 1.0355987055vw,2.875rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem,.9466019417rem + 1.2944983819vw,2.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.125rem,1.0036407767rem + .5177993528vw,1.625rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem,1.1893203883rem + .2588996764vw,1.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "2.125rem"
+      },
+      {
+        "count": 1,
+        "value": ".8em"
+      },
+      {
+        "count": 1,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,.9696601942rem + .1294498382vw,1.125rem)"
+      },
+      {
+        "count": 1,
+        "value": ".35em"
+      },
+      {
+        "count": 1,
+        "value": "1.625rem"
+      },
+      {
+        "count": 1,
+        "value": ".34em"
+      },
+      {
+        "count": 1,
+        "value": ".6em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "600 (--jak-font-weight-semibold)"
+      },
+      {
+        "count": 3,
+        "value": "700 (--jak-font-weight-bold)"
+      },
+      {
+        "count": 3,
+        "value": "500 (--jak-font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--f-toolbar-font-weight)"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.375 (--f-caption-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "40px (--f-toolbar-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "40px (--f-counter-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.5 (--jak-font-size-base-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://kortrijkxpo.com/en"
+}

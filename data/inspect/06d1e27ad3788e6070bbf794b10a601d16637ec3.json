@@ -1,0 +1,330 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent": "#17236f",
+      "--color-background": "#fff",
+      "--color-link": "#000",
+      "--color-link-hover": "#000",
+      "--color-text": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 43,
+        "value": "#000"
+      },
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 14,
+        "value": "#17236f"
+      },
+      {
+        "count": 7,
+        "value": "#eaeaea"
+      },
+      {
+        "count": 2,
+        "value": "#ecebec"
+      },
+      {
+        "count": 1,
+        "value": "#f2f2f24d"
+      },
+      {
+        "count": 1,
+        "value": "#cdcdcd"
+      },
+      {
+        "count": 1,
+        "value": "#4a4a4a"
+      },
+      {
+        "count": 1,
+        "value": "#d4d4d2"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:32:08.865Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "3/2"
+      },
+      {
+        "count": 3,
+        "value": "1.2/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 47,
+        "value": "max-width:1000px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 31,
+    "grid_rules": 12,
+    "spacing_tokens": {
+      "--cols": "4"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in GSDXEbIY.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in GSDXEbIY.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in GSDXEbIY.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in B5hqeZ41.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in DCZgqKrZ.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in DCZgqKrZ.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in B5hqeZ41.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-038bdddd\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 6,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".17s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-enter": "cubic-bezier(.22,1,.36,1)",
+      "--ease-exit": "cubic-bezier(.12,0,.39,0)"
+    },
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.12,0,.39,0)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "will_change": 3
+    },
+    "keyframes": [
+      "hero-fade-in-f5dff9cf"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 8,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 707 KB of JavaScript read, 8 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 38318,
+    "css_files": 4,
+    "inline_css_bytes": 75156,
+    "js_bytes": 723857,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Twofold Therapy",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "GT-America-Standard-Medium"
+      },
+      {
+        "count": 14,
+        "value": "GT-Super-Text-Book"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 23,
+      "viewport_units": 23
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GT-America-Standard-Medium",
+        "files": [
+          "GT-America-Standard-Medium.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "GT-Super-Text-Book",
+        "files": [
+          "GT-Super-Text-Book.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "100%"
+      },
+      {
+        "count": 14,
+        "value": "clamp(.809rem,.7621rem + .2345vw,1.0113rem) (--step-1)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(1.309rem,1.2331rem + .3794vw,1.6362rem) (--step-2)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.1179rem,1.9951rem + .6139vw,2.6474rem) (--step-3)"
+      }
+    ],
+    "font_weights": [],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.01em"
+      },
+      {
+        "count": 8,
+        "value": "-.02em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 11,
+        "value": "120%"
+      },
+      {
+        "count": 8,
+        "value": "110%"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://twofoldny.com/"
+}

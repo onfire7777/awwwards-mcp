@@ -1,0 +1,621 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accent": "#c1121f",
+      "--accent-dark": "#780000",
+      "--accentColor": "#669bbc",
+      "--bg": "#f8e9cc",
+      "--black": "#0b1f2a",
+      "--fillColor": "#c1121f",
+      "--menuColor": "#0b1f2a",
+      "--menuFontColor": "#0b1f2a",
+      "--primary": "#0b1f2a",
+      "--secondary": "#669bbc",
+      "--white": "#f8e9cc"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#0b1f2a"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.039)"
+      },
+      {
+        "count": 2,
+        "value": "#f8e9cc"
+      },
+      {
+        "count": 2,
+        "value": "#669bbc"
+      },
+      {
+        "count": 2,
+        "value": "#c1121f"
+      },
+      {
+        "count": 2,
+        "value": "rgba(40,40,43,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#780000"
+      },
+      {
+        "count": 1,
+        "value": "oklch(.86 .17 95)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.078)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.102)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(40,76%,89%,.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(40,40,43,.3)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:41:42.609Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "1920/900"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 79,
+        "value": "max-width:812px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:812px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 30,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "16",
+      "--layout-columns-gap": "1.3888888889vw",
+      "--layout-margin": "3.3333333333vw",
+      "--typeset-size": "15px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-f0b99804804a80bd.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-f0b99804804a80bd.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-f0b99804804a80bd.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-f0b99804804a80bd.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"@react-three/fiber\" in _app-f0b99804804a80bd.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-f0b99804804a80bd.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-06b7b33409802422.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 5,
+    "css_background_images": 1,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 15,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": ".45s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".65s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "cubic-bezier(.4,0,.1,1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.2,1,.3,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.25,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "steps(2)"
+      }
+    ],
+    "effects": {
+      "css_nesting_or_layers": 4,
+      "mask": 2,
+      "text_stroke": 1,
+      "transform_3d": 12,
+      "will_change": 4
+    },
+    "keyframes": [
+      "fadeIn",
+      "fadeOut"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 3034 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 66101,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 3106688,
+    "js_files": 10,
+    "skipped": [
+      "https://connorlove.com/_next/static/chunks/354-05314fa445d68b59.js",
+      "https://connorlove.com/_next/static/chunks/pages/index-02e50a257d1559e2.js",
+      "https://connorlove.com/_next/static/n4QfhMsCS1JXP0Vx6EMUy/_buildManifest.js",
+      "https://connorlove.com/_next/static/n4QfhMsCS1JXP0Vx6EMUy/_ssgManifest.js"
+    ]
+  },
+  "title": "Connor Love | Freelance Web Developer in Columbus, OH",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Love Sans"
+      },
+      {
+        "count": 9,
+        "value": "__Noto_Sans_06a98c"
+      },
+      {
+        "count": 6,
+        "value": "__Nunito_Sans_5c797e"
+      },
+      {
+        "count": 6,
+        "value": "__Raleway_d39f85"
+      },
+      {
+        "count": 1,
+        "value": "__Noto_Sans_Fallback_06a98c"
+      },
+      {
+        "count": 1,
+        "value": "__Raleway_Fallback_d39f85"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 33
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Love Sans",
+        "files": [
+          "LoveSans-Light.woff",
+          "LoveSans-LightItalic.woff",
+          "LoveSans-Regular.woff",
+          "LoveSans-RegularItalic.woff",
+          "LoveSans-Medium.woff",
+          "LoveSans-MediumItalic.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "__Nunito_Sans_5c797e",
+        "files": [
+          "aa1b27f9e325731f.woff2",
+          "c126d80dc21dff90.woff2",
+          "e850464f9dfbb75b.woff2",
+          "357067f10075d686.woff2",
+          "68180864d7f93f02.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200 1000"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "__Noto_Sans_06a98c",
+        "files": [
+          "82ef96de0e8f4d8c-s.woff2",
+          "a6ecd16fa044d500-s.woff2",
+          "bd82c78e5b7b3fe9-s.woff2",
+          "c32c8052c071fc42-s.woff2",
+          "6f22fce21a7c433c-s.woff2",
+          "1d8a05b60287ae6c-s.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "__Noto_Sans_Fallback_06a98c",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__Raleway_d39f85",
+        "files": [
+          "200388358b398524-s.woff2",
+          "6e67fad4fa881005-s.woff2",
+          "10dadb2e82d03733-s.woff2",
+          "95d1875af7c44e92-s.woff2",
+          "630c17af355fa44e-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "__Raleway_Fallback_d39f85",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": ".875em"
+      },
+      {
+        "count": 2,
+        "value": "3.8vw"
+      },
+      {
+        "count": 2,
+        "value": "2.3vw"
+      },
+      {
+        "count": 2,
+        "value": "5.9vw"
+      },
+      {
+        "count": 2,
+        "value": "1.9vw"
+      },
+      {
+        "count": 2,
+        "value": "3.7vw"
+      },
+      {
+        "count": 2,
+        "value": "1.15vw"
+      },
+      {
+        "count": 2,
+        "value": "3.1vw"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": ".85em"
+      },
+      {
+        "count": 1,
+        "value": "6.7vw"
+      },
+      {
+        "count": 1,
+        "value": "9.4vw"
+      },
+      {
+        "count": 1,
+        "value": "4.7vw"
+      },
+      {
+        "count": 1,
+        "value": "7.6vw"
+      },
+      {
+        "count": 1,
+        "value": "7vw"
+      },
+      {
+        "count": 1,
+        "value": "1.5vw"
+      },
+      {
+        "count": 1,
+        "value": "3.4vw"
+      },
+      {
+        "count": 1,
+        "value": ".95vw"
+      },
+      {
+        "count": 1,
+        "value": "2.9vw"
+      },
+      {
+        "count": 1,
+        "value": ".85vw"
+      },
+      {
+        "count": 1,
+        "value": "2.8vw"
+      },
+      {
+        "count": 1,
+        "value": ".75vw"
+      },
+      {
+        "count": 1,
+        "value": "2.7vw"
+      },
+      {
+        "count": 1,
+        "value": "calc(1em * 1.125)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "100 900"
+      },
+      {
+        "count": 12,
+        "value": "500"
+      },
+      {
+        "count": 12,
+        "value": "600"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "200 1000"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".08em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "140%"
+      },
+      {
+        "count": 6,
+        "value": "130%"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": ".4"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "1.75 (--typeset-leading)"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://connorlove.com/"
+}

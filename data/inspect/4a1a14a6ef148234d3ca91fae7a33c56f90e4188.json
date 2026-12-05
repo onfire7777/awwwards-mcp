@@ -1,0 +1,384 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "hue"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--green": "#00a650",
+      "--red": "#ef1923",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#ef0003"
+      },
+      {
+        "count": 1,
+        "value": "#ef1923"
+      },
+      {
+        "count": 1,
+        "value": "#00a650"
+      },
+      {
+        "count": 1,
+        "value": "#00000040"
+      },
+      {
+        "count": 1,
+        "value": "#ff00000f"
+      },
+      {
+        "count": 1,
+        "value": "#00ff0005"
+      },
+      {
+        "count": 1,
+        "value": "#0000ff0f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:27:45.530Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 21,
+        "value": "max-width:440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 9,
+    "grid_rules": 2,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in B8LJoUAe.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in B8LJoUAe.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 43MhPlkg.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in B8LJoUAe.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in B8LJoUAe.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in B8LJoUAe.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-9748a4c9\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease"
+      },
+      {
+        "count": 7,
+        "value": "ease-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.38,.005,.215,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease-in"
+      }
+    ],
+    "effects": {
+      "filter": 2
+    },
+    "keyframes": [
+      "wobbley"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 26,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 877 KB of JavaScript read, 33 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 4226,
+    "css_files": 1,
+    "inline_css_bytes": 11623,
+    "js_bytes": 898449,
+    "js_files": 10,
+    "skipped": [
+      "https://chrismacarifilms.com/_nuxt/rguC49Rx.js",
+      "https://chrismacarifilms.com/_nuxt/BdmSeYdY.js",
+      "https://chrismacarifilms.com/_nuxt/956Vw6he.js",
+      "https://chrismacarifilms.com/_nuxt/uCmhvQh3.js",
+      "https://chrismacarifilms.com/_nuxt/BUuZjhqo.js",
+      "https://chrismacarifilms.com/_nuxt/Chx3igEn.js",
+      "https://chrismacarifilms.com/_nuxt/UtbS8P_R.js"
+    ]
+  },
+  "title": "Chris Macari — Filmmaker & Director | Films, Commercials & Music Videos",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "N27"
+      },
+      {
+        "count": 4,
+        "value": "Druk Wide"
+      },
+      {
+        "count": 1,
+        "value": "Procerus"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 8,
+      "viewport_units": 14
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Druk Wide",
+        "files": [
+          "DrukWide-Heavy.HmpTz9c6.woff2",
+          "DrukWide-Heavy.BYnMukfM.woff",
+          "DrukWide-Bold.DDeeh3we.woff2",
+          "DrukWide-Bold.C427Oj80.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "N27",
+        "files": [
+          "N27-Medium.DW94vJr7.woff2",
+          "N27-Medium.DakdIUD9.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Procerus",
+        "files": [
+          "ProcerusSemiBold.CE43QuSH.woff2",
+          "ProcerusSemiBold.DKISz6ee.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "1rem"
+      },
+      {
+        "count": 8,
+        "value": "clamp(10px,.764vw,16px)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "8.46vw"
+      },
+      {
+        "count": 2,
+        "value": "8.32vw"
+      },
+      {
+        "count": 2,
+        "value": ".75vw"
+      },
+      {
+        "count": 2,
+        "value": ".6875rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.1px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 11,
+    "variable_font_axes": []
+  },
+  "url": "https://chrismacarifilms.com/"
+}

@@ -1,0 +1,842 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--chrome-red": "#e82626",
+      "--coffee": "#ae7f26",
+      "--fern": "#1d5947",
+      "--grass": "#54b85b",
+      "--mud": "#775514",
+      "--oke-attributeBar-backgroundColor": "#2a3132",
+      "--oke-attributeBar-borderColor": "#9a9db1",
+      "--oke-attributeBar-shadingColor": "#9a9db1",
+      "--oke-border-color": "#b6b6b6",
+      "--oke-button-backgroundColor": "#262626",
+      "--oke-button-backgroundColorActive": "#262626",
+      "--oke-button-backgroundColorHover": "#212121",
+      "--oke-button-borderColor": "#dbdde4",
+      "--oke-button-borderColorActive": "#262626",
+      "--oke-button-borderColorHover": "#dbdde4",
+      "--oke-button-textColor": "#fff",
+      "--oke-button-textColorActive": "#fff",
+      "--oke-button-textColorHover": "#454545",
+      "--oke-filter-backgroundColor": "#fff",
+      "--oke-filter-backgroundColorActive": "#878787",
+      "--oke-filter-borderColor": "#dbdde4",
+      "--oke-filter-borderColorActive": "#878787",
+      "--oke-filter-searchHighlightColor": "#a8a8a8",
+      "--oke-filter-textColor": "#0b0b0b",
+      "--oke-filter-textColorActive": "#fff",
+      "--oke-highlightColor": "#262626",
+      "--oke-mediaGrid-chevronColor": "#676986",
+      "--oke-shadingColor": "#f7f7f8",
+      "--oke-stars-backgroundColor": "#f5f5f5",
+      "--oke-stars-foregroundColor": "#ffea3b",
+      "--oke-text-primaryColor": "#0b0b0b",
+      "--oke-text-secondaryColor": "#878787",
+      "--puddle": "#1f3e47",
+      "--reflector": "#ffea3b",
+      "--sky": "#6dc3cc",
+      "--slideshow-background": "#464646",
+      "--slideshow-slide-background": "#464646",
+      "--soot": "#464646",
+      "--white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 74,
+        "value": "rgb(var(--text-color)"
+      },
+      {
+        "count": 25,
+        "value": "rgb(var(--background)"
+      },
+      {
+        "count": 23,
+        "value": "rgb(var(--text-primary)"
+      },
+      {
+        "count": 18,
+        "value": "#fff"
+      },
+      {
+        "count": 16,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "rgb(var(--background-primary)"
+      },
+      {
+        "count": 8,
+        "value": "rgb(var(--dialog-background)"
+      },
+      {
+        "count": 6,
+        "value": "rgb(var(--border-color)"
+      },
+      {
+        "count": 6,
+        "value": "rgb(var(--slideshow-controls-color)"
+      },
+      {
+        "count": 4,
+        "value": "#262626"
+      },
+      {
+        "count": 4,
+        "value": "rgb(var(--accent)"
+      },
+      {
+        "count": 3,
+        "value": "rgb(var(--button-background)"
+      },
+      {
+        "count": 3,
+        "value": "#272d45"
+      },
+      {
+        "count": 3,
+        "value": "#dbdde4"
+      },
+      {
+        "count": 3,
+        "value": "#878787"
+      },
+      {
+        "count": 3,
+        "value": "#464646"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:46:08.884Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio, var(--default-aspect-ratio))"
+      },
+      {
+        "count": 1,
+        "value": "4 / 3"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 129,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 42,
+        "value": "min-width:1150px"
+      },
+      {
+        "count": 39,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 32,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:999px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1401px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1560px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 112,
+    "grid_rules": 196,
+    "spacing_tokens": {
+      "--spacing-0-5": "0.125rem",
+      "--spacing-1": "0.25rem",
+      "--spacing-1-5": "0.375rem",
+      "--spacing-10": "2.5rem",
+      "--spacing-11": "2.75rem",
+      "--spacing-12": "3rem",
+      "--spacing-14": "3.5rem",
+      "--spacing-16": "4rem",
+      "--spacing-18": "4.5rem",
+      "--spacing-2": "0.5rem",
+      "--spacing-2-5": "0.625rem",
+      "--spacing-20": "5rem",
+      "--spacing-24": "6rem",
+      "--spacing-28": "7rem",
+      "--spacing-3": "0.75rem",
+      "--spacing-3-5": "0.875rem",
+      "--spacing-32": "8rem",
+      "--spacing-36": "9rem",
+      "--spacing-4": "1rem",
+      "--spacing-4-5": "1.125rem",
+      "--spacing-5": "1.25rem",
+      "--spacing-5-5": "1.375rem",
+      "--spacing-6": "1.5rem",
+      "--spacing-6-5": "1.625rem",
+      "--spacing-7": "1.75rem",
+      "--spacing-7-5": "1.875rem",
+      "--spacing-8": "2rem",
+      "--spacing-8-5": "2.125rem",
+      "--spacing-9": "2.25rem",
+      "--spacing-9-5": "2.375rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 25,
+    "images": 60,
+    "lottie_or_rive": false,
+    "svg_inline": 129,
+    "video": 1
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 79,
+        "value": ".2s"
+      },
+      {
+        "count": 17,
+        "value": ".1s"
+      },
+      {
+        "count": 14,
+        "value": ".15s"
+      },
+      {
+        "count": 6,
+        "value": ".25s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 3,
+        "value": "1.4s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 88,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.34,1.56,.64,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 3,
+      "css_has_selector": 65,
+      "custom_cursor": 1,
+      "filter": 9,
+      "gradient_text": 4,
+      "mask": 6,
+      "text_stroke": 2,
+      "will_change": 16
+    },
+    "keyframes": [
+      "oke-spin",
+      "oke-fade-in",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "pulse",
+      "translateFull",
+      "ping",
+      "expertvoice-skeletal-pulse"
+    ],
+    "reduced_motion_rules": 8,
+    "transitions": 89,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 432 KB of JavaScript read, 29 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "12 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "8 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 8
+  },
+  "sources": {
+    "css_bytes": 255779,
+    "css_files": 6,
+    "inline_css_bytes": 59449,
+    "js_bytes": 442568,
+    "js_files": 10,
+    "skipped": [
+      "https://static.klaviyo.com/onsite/js/SCV5Ym/klaviyo.js?company_id=SCV5Ym",
+      "https://cdn.shopify.com/extensions/01a22c4c-df24-7169-aab6-fde4ffbc52a6/sc-easy-404-ai-redirects-20/assets/esc-redirect-app-live-feature.js",
+      "https://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js",
+      "https://cdn.userway.org/widget.js?account=60RmJ08Yw5&platfAppInstalledSiteId=3283987&shop=chromeindustries.com",
+      "https://cdn.shopify.com/extensions/01a241aa-5e88-7de8-bc3f-acbfc59d7ef8/gdpr-backpack-990/assets/consentmo_cookie_consent.js",
+      "https://cdn.shopify.com/extensions/01a23b1c-dc52-76e1-b7d2-b91252f15452/regios-automatic-discounts-1690/assets/regios_discounts_embed.js",
+      "https://cdn.shopify.com/extensions/01a23ff5-5b43-7436-8b3d-8e5e31536b57/frontend-283/assets/globo.preorder.min.js",
+      "https://cdn.shopify.com/extensions/01a23c3c-cd8d-7038-9e88-5a05b1a77295/simple-bundle-2-151/assets/simple-bundles-v2.min.js",
+      "https://chromeindustries.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://chromeindustries.com/cdn/shop/t/134/assets/navigation-accordion.js?v=96068409947228989941760985915"
+    ]
+  },
+  "title": "Chrome Industries | Messenger Bags, Backpacks, & Tech Gear",
+  "typography": {
+    "families_used": [
+      {
+        "count": 8,
+        "value": "Source Sans 3"
+      },
+      {
+        "count": 7,
+        "value": "Moderat Regular"
+      },
+      {
+        "count": 6,
+        "value": "ZoomPro WideMed"
+      },
+      {
+        "count": 5,
+        "value": "oke-widget-icons"
+      },
+      {
+        "count": 5,
+        "value": "Moderat Bold"
+      },
+      {
+        "count": 4,
+        "value": "Archivo"
+      },
+      {
+        "count": 4,
+        "value": "Consolas"
+      },
+      {
+        "count": 4,
+        "value": "ZoomPro NorMed"
+      },
+      {
+        "count": 4,
+        "value": "ZoomPro NarMed"
+      },
+      {
+        "count": 3,
+        "value": "Public Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "fallback",
+        "family": "Archivo Narrow",
+        "files": [
+          "archivonarrow_n7.c049bee49aa92b4cfee86dd4e79c9194b8519e2b.woff2",
+          "archivonarrow_n7.89eabe3e1f3044c02b965aa5ad3e57c9e898709d.woff",
+          "archivonarrow_i7.394cd4c9437ad9084e13f72957e92bfbe366a689.woff2",
+          "archivonarrow_i7.f7e98758eef2e613f5c757b5780e7f43b6bcf700.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "fallback",
+        "family": "Archivo",
+        "files": [
+          "archivo_n4.dc8d917cc69af0a65ae04d01fd8eeab28a3573c9.woff2",
+          "archivo_n4.bd6b9c34fdb81d7646836be8065ce3c80a2cc984.woff",
+          "archivo_i4.37d8c4e02dc4f8e8b559f47082eb24a5c48c2908.woff2",
+          "archivo_i4.839d35d75c605237591e73815270f86ab696602c.woff",
+          "archivo_n7.651b020b3543640c100112be6f1c1b8e816c7f13.woff2",
+          "archivo_n7.7e9106d320e6594976a7dcb57957f3e712e83c96.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "oke-widget-icons",
+        "files": [
+          "oke-widget-icons.ttf",
+          "oke-widget-icons.woff",
+          "oke-widget-icons.bc0d6b0a.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Consolas",
+        "files": [
+          "CONSOLA.woff",
+          "CONSOLA.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Public Sans,sans-serif",
+        "files": [
+          "8bd82c78f50c9512fb2a.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Moderat Bold",
+        "files": [
+          "1dbba3e3c46fc2cfb508.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Moderat Regular",
+        "files": [
+          "fff718c3240f6dc5a917.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro BrutMed",
+        "files": [
+          "8b383099e025f9b1e4ef.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro NarReg",
+        "files": [
+          "0edb3aab1180b502b7cf.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro NarMed",
+        "files": [
+          "76cf1ffa6a53c93911c6.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro NorMed",
+        "files": [
+          "54b60c44f70d42674efd.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro NorReg",
+        "files": [
+          "590baf32e1a1a73fe482.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro WideMed",
+        "files": [
+          "595995755c177be22c0e.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro CompLight",
+        "files": [
+          "0b0beeba0b1b96d7c6d35ccf911cfbb7.woff",
+          "0b0beeba0b1b96d7c6d35ccf911cfbb7.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ZoomPro CompMed",
+        "files": [
+          "bb97ab1efa6f8419441df2da7d8a4e13.woff",
+          "bb97ab1efa6f8419441df2da7d8a4e13.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Source Sans 3",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 9,
+        "value": "0.75rem (--text-sm)"
+      },
+      {
+        "count": 8,
+        "value": "1em"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "0.6875rem (--text-xs)"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "0.875rem (--text-base)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem (--text-h3)"
+      },
+      {
+        "count": 3,
+        "value": "18.5px"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem (--text-h5)"
+      },
+      {
+        "count": 3,
+        "value": "1.375rem (--text-h4)"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "3rem (--scrolling-text-font-size)"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "3rem (--text-h0)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "700 (--oke-button-fontWeight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": ".04em"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": ".125em"
+      },
+      {
+        "count": 3,
+        "value": ".075em"
+      },
+      {
+        "count": 3,
+        "value": ".02em"
+      },
+      {
+        "count": 2,
+        "value": "0.0em (--text-letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".06em"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0.0em"
+      },
+      {
+        "count": 1,
+        "value": "0.0em (--heading-letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 23,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.6"
+      },
+      {
+        "count": 6,
+        "value": "1.7"
+      },
+      {
+        "count": 5,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "21px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://chromeindustries.com/"
+}

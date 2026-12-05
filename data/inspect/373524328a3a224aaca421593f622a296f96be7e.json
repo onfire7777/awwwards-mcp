@@ -1,0 +1,631 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--BLACK-COLOR": "#000",
+      "--DEFAULT-BG-COLOR": "#4b556c",
+      "--DEFAULT-BORDER-COLOR": "#9ebadc",
+      "--FREEGIFT-SCROLLBAR-THUMB-BG-COLOR": "#00000052",
+      "--WHITE-COLOR": "#fff",
+      "--color-black": "#141414",
+      "--color-dark-gray": "#898989",
+      "--color-error": "#f0c4b4",
+      "--color-glass": "#f0f0f033",
+      "--color-light-black": "#292929",
+      "--color-light-gray": "#cacaca",
+      "--color-overlay": "#14141480",
+      "--color-size-guide-l": "#e0e0e0",
+      "--color-size-guide-m": "#c4c4c4",
+      "--color-size-guide-s": "#a8a8a8",
+      "--color-white": "#f0f0f0",
+      "--footer-shadow-color": "#f0f0f080",
+      "--footer-shadow-glow-color": "#f0f0f01a",
+      "--lxs-rating-icon-color": "#807055",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "#fff"
+      },
+      {
+        "count": 13,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#0000001a"
+      },
+      {
+        "count": 9,
+        "value": "#0000000d"
+      },
+      {
+        "count": 8,
+        "value": "#9ebadc"
+      },
+      {
+        "count": 7,
+        "value": "#dedede"
+      },
+      {
+        "count": 7,
+        "value": "#0003"
+      },
+      {
+        "count": 5,
+        "value": "#0000000f"
+      },
+      {
+        "count": 5,
+        "value": "#b9b9b9"
+      },
+      {
+        "count": 4,
+        "value": "#3c3c3c"
+      },
+      {
+        "count": 3,
+        "value": "#4b556c"
+      },
+      {
+        "count": 3,
+        "value": "#2c2a41"
+      },
+      {
+        "count": 3,
+        "value": "#cdcdcd"
+      },
+      {
+        "count": 3,
+        "value": "#00000040"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff40"
+      },
+      {
+        "count": 3,
+        "value": "#00000005"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:14:07.494Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "4 / 5"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "103 / 120"
+      },
+      {
+        "count": 2,
+        "value": "1440 / 760"
+      },
+      {
+        "count": 2,
+        "value": "2732 / 4096"
+      },
+      {
+        "count": 1,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "340 / 348"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 31,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:144rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:96rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:47.99rem"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 136,
+    "grid_rules": 71,
+    "spacing_tokens": {
+      "--collection-floor": "calc(var(--svh) * 100)",
+      "--cols-desktop": "6",
+      "--cols-mobile": "2",
+      "--cs-col-w": "19.875rem",
+      "--cs-eyebrow-gap": ".9375rem",
+      "--cs-form-gap": "3.25rem",
+      "--font-size-coming-soon-heading": "clamp(2.125rem, 11.6vw, 2.8125rem)",
+      "--root-font-size": "calc(100vw / 144)",
+      "--spacing-l": "1.5rem",
+      "--spacing-m": "1rem",
+      "--spacing-s": ".75rem",
+      "--spacing-spacer": "8rem",
+      "--spacing-xl": "2rem",
+      "--spacing-xs": ".5rem",
+      "--spacing-xxl": "4rem",
+      "--spacing-xxs": ".25rem",
+      "--spacing-xxxs": ".125rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in theme.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in theme.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in theme.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in theme.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-taxi\" in page HTML",
+      "name": "Taxi.js"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 73,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 2
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 18,
+        "value": ".3s"
+      },
+      {
+        "count": 15,
+        "value": ".2s"
+      },
+      {
+        "count": 12,
+        "value": ".25s"
+      },
+      {
+        "count": 9,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": "1.5s"
+      },
+      {
+        "count": 2,
+        "value": ".01ms"
+      },
+      {
+        "count": 2,
+        "value": "1.4s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {
+      "--btn-ease": "cubic-bezier(.65, 0, .35, 1)",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+      "--seg-ease": "cubic-bezier(.65, 0, .35, 1)"
+    },
+    "easings": [
+      {
+        "count": 37,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.65, 0, .35, 1)"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.65,0,.35,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 6,
+      "css_has_selector": 61,
+      "css_nesting_or_layers": 5,
+      "filter": 8,
+      "mask": 6,
+      "will_change": 12
+    },
+    "keyframes": [
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "gfgBXGY-spin",
+      "gfgBXGY-successPop",
+      "gfgBXGY-checkDraw",
+      "gfgBXGY-btnExit",
+      "gfgBXGY-btnEnter",
+      "gfg-shake",
+      "rotation"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 50,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 815 KB of JavaScript read, 18 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 30,
+    "scroll_snap": 5,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "5 scroll-snap containers",
+      "30 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 131648,
+    "css_files": 4,
+    "inline_css_bytes": 1919,
+    "js_bytes": 834710,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.shopify.com/storefront/standard-actions.js"
+    ]
+  },
+  "title": "Curated Blanket Collections – CO’CŌŌN",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Maison Neue"
+      },
+      {
+        "count": 1,
+        "value": "Marcellus"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Marcellus",
+        "files": [
+          "Marcellus-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Maison Neue",
+        "files": [
+          "MaisonNeue-Book.woff2",
+          "MaisonNeue-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "12px"
+      },
+      {
+        "count": 13,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "16px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": "13px"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100% (--root-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.5rem,1.5rem + 5vw,5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2rem,1.25rem + 3.75vw,4rem)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.125rem, 11.6vw, 2.8125rem) (--font-size-coming-soon-heading)"
+      },
+      {
+        "count": 1,
+        "value": "15.2px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 14,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "bolder"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "700 (--font-weight-bold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": ".02em"
+      },
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 18,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": ".95"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": ".94"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 7,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.cocoonblanket.com/"
+}

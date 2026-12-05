@@ -1,0 +1,564 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg": "#eef2ff",
+      "--cyan": "#0055bb",
+      "--green": "#007744",
+      "--node-bg": "rgba(240,245,255,0.97)",
+      "--pc-accent": "#ff2a3c",
+      "--pc-bg": "rgba(255,42,60,0.1)",
+      "--pc-glow": "rgba(255,42,60,0.6)",
+      "--pink": "#cc0055",
+      "--purple": "#7700bb",
+      "--tb-bg": "rgba(235,240,255,0.88)",
+      "--tb-border": "rgba(0,85,187,0.25)",
+      "--yellow": "#886600"
+    },
+    "top_colors": [
+      {
+        "count": 13,
+        "value": "#00f5ff"
+      },
+      {
+        "count": 9,
+        "value": "#00ff88"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,245,255,0.35)"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,245,255,0.25)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0, 245, 255, 0.4)"
+      },
+      {
+        "count": 6,
+        "value": "#ff006e"
+      },
+      {
+        "count": 6,
+        "value": "#eaffff"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,245,255,0.08)"
+      },
+      {
+        "count": 5,
+        "value": "#ffee00"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,245,255,0.2)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,245,255,0.3)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,245,255,0.1)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,245,255,0.4)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,245,255,0.06)"
+      },
+      {
+        "count": 4,
+        "value": "#00c8ff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:12:55.530Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:400px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:340px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:821px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:820px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 34,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--bgs-default-award-stack-gap": "6px",
+      "--bgs-orpetron-top-gap": "75px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in bgs-quality.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 4,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 15,
+    "video": 2
+  },
+  "motion": {
+    "animations": 29,
+    "durations": [
+      {
+        "count": 34,
+        "value": ".2s"
+      },
+      {
+        "count": 9,
+        "value": ".25s"
+      },
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": ".18s"
+      },
+      {
+        "count": 7,
+        "value": ".15s"
+      },
+      {
+        "count": 6,
+        "value": "0.1s"
+      },
+      {
+        "count": 5,
+        "value": ".35s"
+      },
+      {
+        "count": 5,
+        "value": ".28s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "280ms"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-back": "cubic-bezier(.34, 1.56, .64, 1)",
+      "--ease-in-expo": "cubic-bezier(.7, 0, .84, 0)",
+      "--ease-inout-expo": "cubic-bezier(.87, 0, .13, 1)",
+      "--ease-out-expo": "cubic-bezier(.16, 1, .3, 1)"
+    },
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.16, 1, .3, 1)"
+      },
+      {
+        "count": 10,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "steps(2)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.8,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(1, end)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.6, 0, 0.3, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 15,
+      "clip_path": 1,
+      "css_has_selector": 5,
+      "custom_cursor": 27,
+      "filter": 19,
+      "gradient_text": 2,
+      "mask": 2,
+      "transform_3d": 3,
+      "will_change": 9
+    },
+    "keyframes": [
+      "holo-flicker",
+      "holo-scanmove",
+      "pro-rainbow-flow",
+      "pro-glow-pulse",
+      "bgs-chrome-failsafe",
+      "intro-ignite",
+      "pro-fire",
+      "splash-cta-sweep",
+      "tl-pulse",
+      "pc-scan-sweep",
+      "pc-shake-light",
+      "pc-shake-heavy",
+      "pc-alarm",
+      "pc-glitch-h",
+      "pc-glitch-v",
+      "pc-launch-flash"
+    ],
+    "reduced_motion_rules": 7,
+    "transitions": 45,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 85168,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 542094,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Bilal Gürkan Şanlı | Portfolio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 26,
+        "value": "Share Tech Mono"
+      },
+      {
+        "count": 11,
+        "value": "Orbitron"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 7,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Orbitron",
+        "files": [
+          "yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy6xpg.ttf",
+          "yMJMMIlzdpvBhQQL_SC3X9yhF25-T1ny_Cmxpg.ttf",
+          "yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Share Tech Mono",
+        "files": [
+          "J7aHnp1uDWRBEqV98dVQztYldFc7pA.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 17,
+        "value": "11px"
+      },
+      {
+        "count": 13,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "10px"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "9px"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(10px, 1.5vw, 12px)"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(22px, 3vw, 36px)"
+      },
+      {
+        "count": 1,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(28px, 5vw, 56px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 1.2vw, 13px)"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "11.5px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(9px, 2.65vw, 11px)"
+      },
+      {
+        "count": 1,
+        "value": "12.5px"
+      },
+      {
+        "count": 1,
+        "value": "10.5px"
+      },
+      {
+        "count": 1,
+        "value": "26px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(13px, 2.2vw, 18px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 16,
+        "value": "2px"
+      },
+      {
+        "count": 7,
+        "value": "1px"
+      },
+      {
+        "count": 7,
+        "value": "1.5px"
+      },
+      {
+        "count": 4,
+        "value": "3px"
+      },
+      {
+        "count": 4,
+        "value": "4px"
+      },
+      {
+        "count": 2,
+        "value": "0.5px"
+      },
+      {
+        "count": 2,
+        "value": "5px"
+      },
+      {
+        "count": 2,
+        "value": "6px"
+      },
+      {
+        "count": 2,
+        "value": "1.2px"
+      },
+      {
+        "count": 2,
+        "value": "0.1em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.9"
+      },
+      {
+        "count": 1,
+        "value": "1.85"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.52"
+      },
+      {
+        "count": 1,
+        "value": "1.38"
+      },
+      {
+        "count": 1,
+        "value": "1.7"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.bilalgurkansanli.com/"
+}

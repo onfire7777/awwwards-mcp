@@ -1,0 +1,435 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#020202"
+      },
+      {
+        "count": 3,
+        "value": "#c9cdd6"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#ececec"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0deg,0%,100%,.64)"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f78da7"
+      },
+      {
+        "count": 1,
+        "value": "#cf2e2e"
+      },
+      {
+        "count": 1,
+        "value": "#ff6900"
+      },
+      {
+        "count": 1,
+        "value": "#fcb900"
+      },
+      {
+        "count": 1,
+        "value": "#7bdcb5"
+      },
+      {
+        "count": 1,
+        "value": "#00d084"
+      },
+      {
+        "count": 1,
+        "value": "#8ed1fc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:14:15.634Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 114,
+        "value": "max-width:1100px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:740px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:740px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1100px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 6,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 27,
+    "lottie_or_rive": false,
+    "svg_inline": 26,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 11,
+        "value": "cubic-bezier(.33, 0, .18, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 2,
+      "filter": 1,
+      "transform_3d": 11,
+      "will_change": 1
+    },
+    "keyframes": [
+      "skeleton"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 10,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 49561,
+    "css_files": 1,
+    "inline_css_bytes": 10400,
+    "js_bytes": 245555,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "Ario Law Firm - Legal Company",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "ario-sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ario-sans",
+        "files": [
+          "Helvetica-Bold.woff",
+          "Helvetica-Regular.woff",
+          "Helvetica-Light.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "100px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "62px"
+      },
+      {
+        "count": 3,
+        "value": "140px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "120px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "1.25vw"
+      },
+      {
+        "count": 1,
+        "value": "16.6667em"
+      },
+      {
+        "count": 1,
+        "value": "300px"
+      },
+      {
+        "count": 1,
+        "value": "14.4444em"
+      },
+      {
+        "count": 1,
+        "value": "144px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "-.05em"
+      },
+      {
+        "count": 4,
+        "value": "-.04em"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1.44"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://ario.law/en/"
+}

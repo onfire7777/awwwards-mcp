@@ -1,0 +1,670 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_backdrop-color": "rgba(0, 0, 0, 0.5)",
+      "--_color---bright-cherry": "#e6123b",
+      "--_color---cherry": "#b21e3b",
+      "--_color---cherry-black": "#31000a",
+      "--_color---clarke": "#f05682",
+      "--_color---dark-blue": "#293762",
+      "--_color---light-blue": "#dee3f7",
+      "--_color---light-blue-dark": "#d1d9f8",
+      "--_color---linen": "#f0ede8",
+      "--_color---mauve": "#b487ce",
+      "--_color---periwinkle": "#8aa1ff",
+      "--_color---teal": "#5ac5c9",
+      "--_color---uniform": "#383d4e",
+      "--_color---uniform-light": "#475070",
+      "--_color---white": "#fbfaf8",
+      "--_theme---states--error-bg": "#fef3f2",
+      "--_theme---states--error-text": "#b42318",
+      "--_theme---states--success-bg": "#ecfdf3",
+      "--_theme---states--success-text": "#027a48"
+    },
+    "top_colors": [
+      {
+        "count": 21,
+        "value": "#ecfdf3"
+      },
+      {
+        "count": 21,
+        "value": "#027a48"
+      },
+      {
+        "count": 21,
+        "value": "#fef3f2"
+      },
+      {
+        "count": 21,
+        "value": "#b42318"
+      },
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 15,
+        "value": "rgba(0, 0, 0, 1)"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 0.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:12:55.320Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 4,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "var(--ratio)"
+      },
+      {
+        "count": 2,
+        "value": "45/42"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "1/2.34"
+      },
+      {
+        "count": 1,
+        "value": "var(--ratio,1/1)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1120px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:125rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 111,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--_grid---column-count": "12",
+      "--_grid---column-total-gap": "calc( var(--_grid---column-gap) * (var(--_grid---column-count) - 1) )",
+      "--_grid---column-width": "calc((min(var(--container--large), (100vw - (var(--page-padding) * 2))) - (var(--_grid---column-count) - 1) * var(--_grid---column-gap)) / var(--_grid---column-count))",
+      "--_helper---custom-size": "0px",
+      "--_helper---inherit-size": "0px",
+      "--_space---0": "0rem",
+      "--_space---0-125": ".125rem",
+      "--_space---0-25": ".25rem",
+      "--_space---0-5": "clamp(0.49rem, calc(0.49rem + (0.01 * ((100vw - 320px) / 100))), 0.5rem)",
+      "--_space---0-75": "clamp(0.7209rem, calc(0.7209rem + (0.0291 * ((100vw - 320px) / 100))), 0.75rem)",
+      "--_space---1": "clamp(0.9426rem, calc(0.9426rem + (0.0574 * ((100vw - 320px) / 100))), 1rem)",
+      "--_space---1-25": "clamp(1.1554rem, calc(1.1554rem + (0.0946 * ((100vw - 320px) / 100))), 1.25rem)",
+      "--_space---1-5": "clamp(1.3594rem, calc(1.3594rem + (0.1406 * ((100vw - 320px) / 100))), 1.5rem)",
+      "--_space---1-75": "clamp(1.5548rem, calc(1.5548rem + (0.1952 * ((100vw - 320px) / 100))), 1.75rem)",
+      "--_space---10": "clamp(5rem, calc(5rem + (5 * ((100vw - 320px) / 100))), 10rem)",
+      "--_space---2": "clamp(1.7419rem, calc(1.7419rem + (0.2581 * ((100vw - 320px) / 100))), 2rem)",
+      "--_space---2-5": "clamp(2.0918rem, calc(2.0918rem + (0.4082 * ((100vw - 320px) / 100))), 2.5rem)",
+      "--_space---3": "clamp(2.4108rem, calc(2.4108rem + (0.5892 * ((100vw - 320px) / 100))), 3rem)",
+      "--_space---3-5": "clamp(2.7008rem, calc(2.7008rem + (0.7992 * ((100vw - 320px) / 100))), 3.5rem)",
+      "--_space---4": "clamp(2.9637rem, calc(2.9637rem + (1.0363 * ((100vw - 320px) / 100))), 4rem)",
+      "--_space---5": "clamp(3.4164rem, calc(3.4164rem + (1.5836 * ((100vw - 320px) / 100))), 5rem)",
+      "--_space---6": "clamp(3.7869rem, calc(3.7869rem + (2.2131 * ((100vw - 320px) / 100))), 6rem)",
+      "--_space---7": "clamp(4.0963rem, calc(4.0963rem + (2.9037 * ((100vw - 320px) / 100))), 7rem)",
+      "--_space---8": "clamp(4.3709rem, calc(4.3709rem + (3.6291 * ((100vw - 320px) / 100))), 8rem)",
+      "--_space---9": "clamp(4.6475rem, calc(4.6475rem + (4.3525 * ((100vw - 320px) / 100))), 9rem)",
+      "--_text-style---letter-spacing": "0px",
+      "--gutter-calc": "calc( (100vw - var(--container--large) - (var(--page-padding) * 2)) / 2 )",
+      "--page-padding": "3.5vw",
+      "--radius": "clamp(6rem, 25cqw, 17.5rem)",
+      "--radius--max": "20rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 27,
+    "lottie_or_rive": false,
+    "svg_inline": 13,
+    "video": 0
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 19,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 6,
+        "value": "0.4s"
+      },
+      {
+        "count": 5,
+        "value": "200ms"
+      },
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 3,
+        "value": "0.8s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.491,.153,.094,.884)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.785, .135, .15, .86)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.696,.257,0,1.012)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 17,
+      "clip_path": 1,
+      "css_has_selector": 26,
+      "css_nesting_or_layers": 1,
+      "filter": 1,
+      "mask": 255,
+      "transform_3d": 7
+    },
+    "keyframes": [
+      "show-hide",
+      "parallaxMove",
+      "movePreloader",
+      "scaleLogo",
+      "korowaPreloaderFailOpen",
+      "text-gradient-color-fill",
+      "cloud-scroll_center-image-scale-in",
+      "cloud-scroll_side-image-parallax",
+      "cloud-scroll_show-overlay",
+      "spin"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 43,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 137 KB of JavaScript read, 37 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "37 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 16,
+    "parallax_attributes": 9,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "CSS scroll-driven animations (16 animation-timeline / view-timeline uses)",
+      "7 position: sticky rules (pinned sections or headers)",
+      "9 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 211901,
+    "css_files": 2,
+    "inline_css_bytes": 43051,
+    "js_bytes": 140628,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-OF4NI3Y7.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-N2ZCN6XY.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-L4B2V5MO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-CB6LZ537.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-XRTLPMPO.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-ZI7TAH2K.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-GGDEANQW.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/chunk-K46K3RI5.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-PNWKI3M6.js",
+      "https://cdn.jsdelivr.net/npm/@finsweet/attributes@2/dist/src-ZM4YP3DK.js"
+    ]
+  },
+  "title": "Korowa Anglican Girls' School Melbourne",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "DM Sans"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Pangaia"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 9,
+      "viewport_units": 8
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Pangaia",
+        "files": [
+          "689bceac5c887651bf289432_PPPangaia-LightItalic.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DM Sans",
+        "files": [
+          "689c17691febf79eb48376ae_DMSans-VariableFont_opsz%2Cwght.woff2",
+          "689c21287ced7c3c645cefbb_DMSans-Italic-VariableFont_opsz%2Cwght.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100 1000"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "calc( ((var(--t0-min) / 16) * 1rem) + (var(--t0-max) - var(--t0-min)) * var(--type-bp) )"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "calc( ((calc(var(--type-min-font) / var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--type-max-font) / var(--type-max-ratio)) - calc(var(--type-min-font) / var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) )"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "calc( ((calc(var(--type-min-font) * var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--type-max-font) * var(--type-max-ratio)) - calc(var(--type-min-font) * var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) )"
+      },
+      {
+        "count": 4,
+        "value": "clamp(calc( ((calc(var(--t6-min) * var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--t6-max) * var(--type-max-ratio)) - calc(var(--t6-min) * var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) ),min(25cqh,17.5vw),17.5rem)"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "calc( ((calc(var(--t1-min) * var(--type-min-ratio)) / 16) * 1rem) + (calc(var(--t1-max) * var(--type-max-ratio)) - calc(var(--t1-min) * var(--type-min-ratio))) * calc( (var(--type-screen) - var(--screen-min) / 16 * 1rem) / (var(--screen-max) - var(--screen-min)) ) )"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 1,
+        "value": "1.15em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 1rem, 18px)"
+      },
+      {
+        "count": 1,
+        "value": "0.9em"
+      },
+      {
+        "count": 1,
+        "value": "1.1em"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "0.7em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "400 (--_text-style---weight)"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "100 1000"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "0px (--_text-style---letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1.5 (--_text-style---line-height)"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.korowa.vic.edu.au/"
+}

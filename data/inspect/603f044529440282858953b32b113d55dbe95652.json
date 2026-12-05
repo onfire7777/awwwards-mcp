@@ -1,0 +1,415 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#ff000015"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#000000b3"
+      }
+    ]
+  },
+  "generator": "Astro v6.3.3",
+  "inspected_at": "2026-12-05T18:06:47.622Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "4/5"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:639px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:96rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 3,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--font-size": "clamp(1px, 100px, 10 * 100vw / var(--size))",
+      "--padding-container": "2rem",
+      "--size": "1440",
+      "--spacing": ".25rem",
+      "--spacing-10": "1rem",
+      "--spacing-100": "10rem",
+      "--spacing-16": "1.6rem",
+      "--spacing-grid": "2rem",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in layout.astro_astro_type_script_index_0_lang.CD_etKIS.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-taxi\" in page HTML",
+      "name": "Taxi.js"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in page HTML",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 40,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      }
+    ],
+    "easing_tokens": {
+      "--bounce": "cubic-bezier(.17, .67, .3, 1.33)",
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--expo-ease-in": "cubic-bezier(.95, .05, .795, .035)",
+      "--expo-ease-in-out": "cubic-bezier(1, 0, 0, 1)",
+      "--expo-ease-out": "cubic-bezier(.19, 1, .22, 1)",
+      "--power-1-ease-in": "cubic-bezier(.55, .085, .68, .53)",
+      "--power-1-ease-in-out": "cubic-bezier(.455, .03, .515, .955)",
+      "--power-1-ease-out": "cubic-bezier(.25, .46, .45, .94)",
+      "--power-2-ease-in": "cubic-bezier(.55, .055, .675, .19)",
+      "--power-2-ease-in-out": "cubic-bezier(.645, .045, .355, 1)",
+      "--power-2-ease-out": "cubic-bezier(.215, .61, .355, 1)",
+      "--power-3-ease-in": "cubic-bezier(.895, .03, .685, .22)",
+      "--power-3-ease-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--power-3-ease-out": "cubic-bezier(.165, .84, .44, 1)",
+      "--power-4-ease-in": "cubic-bezier(.755, .05, .855, .06)",
+      "--power-4-ease-in-out": "cubic-bezier(.86, 0, .07, 1)",
+      "--power-4-ease-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--sine-ease-in": "cubic-bezier(.47, 0, .745, .715)",
+      "--sine-ease-out": "cubic-bezier(.39, .575, .565, 1)",
+      "--slow-ease-out": "cubic-bezier(.04, 1.15, .4, .99)"
+    },
+    "easings": [
+      {
+        "count": 2,
+        "value": "cubic-bezier(.645, .045, .355, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 12,
+      "css_nesting_or_layers": 5,
+      "will_change": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 4,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 23513,
+    "js_bytes": 901790,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "Bulbs by Simon Dupety",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Special Gothic"
+      },
+      {
+        "count": 1,
+        "value": "Big Caslon FB"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Special Gothic",
+        "files": [
+          "1q2SY5WcG0Fg_v0fHc8BvIZ2537qdm1JEt9N3w2mJykkHloQbL1fjQ.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400 700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Big Caslon FB",
+        "files": [
+          "BigCaslonFB-Roman.Cg2iJTgW.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "1.4rem (--text-14)"
+      },
+      {
+        "count": 3,
+        "value": "1.2rem (--text-12)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1.1rem (--text-11)"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1px, 10px, 10 * 100vw / 375) (--font-size)"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem (--text-base)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "400 (--font-weight-normal)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "400 700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      },
+      {
+        "count": 1,
+        "value": "initial"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 3,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://bulbs.simondupety.com/"
+}

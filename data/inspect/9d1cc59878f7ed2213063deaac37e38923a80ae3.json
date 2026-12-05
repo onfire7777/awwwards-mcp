@@ -1,0 +1,352 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-black-hover": "#0000004c",
+      "--color-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#fffc"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#0000004c"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffe8"
+      },
+      {
+        "count": 1,
+        "value": "#fffffffc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:45:26.042Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "var(--video-aspect-ratio)"
+      },
+      {
+        "count": 1,
+        "value": "4/5"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 83,
+        "value": "max-width:1048px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:740px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1049px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 57,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--border-radius": "8rem",
+      "--border-radius-xl": "120rem",
+      "--border-size": "1rem",
+      "--gap-l": "20rem",
+      "--gap-m": "16rem",
+      "--gap-s": "12rem",
+      "--gap-xl": "24rem",
+      "--gap-xs": "8rem",
+      "--gap-xxl": "32rem",
+      "--gap-xxs": "4rem",
+      "--gap-xxxl": "36rem",
+      "--gap-xxxs": "2rem",
+      "--grid-column": "calc((var(--vw) - 5*var(--grid-gutter) - 2*var(--grid-margin))/6)",
+      "--grid-gutter": "10rem",
+      "--grid-margin": "16rem",
+      "--icon-size": "32rem",
+      "--inter-blocs-margin": "120rem",
+      "--inter-blocs-margin-sm": "60rem",
+      "--padding": "10rem",
+      "--small-icon-size": "12rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 49be7487d34dc49d.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 49be7487d34dc49d.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in 49be7487d34dc49d.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 49be7487d34dc49d.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in 91028350b9febd61.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in 53370bf57f27daf3.js",
+      "name": "Framer"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {
+      "--header-transition-timing": "cubic-bezier(.455,.03,.515,.955)"
+    },
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.49,0,.53,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "css_has_selector": 5,
+      "will_change": 3
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1485 KB of JavaScript read, 6 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "6 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 80277,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1520798,
+    "js_files": 10,
+    "skipped": [
+      "https://cactusdigitale.com/_next/static/chunks/3593d034c322cae0.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi",
+      "https://cactusdigitale.com/_next/static/chunks/dadc0a78f3aa93a5.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi",
+      "https://cactusdigitale.com/_next/static/chunks/d86d726dc8c4384a.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi",
+      "https://cactusdigitale.com/_next/static/chunks/turbopack-548c8cf8e51509fd.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi",
+      "https://cactusdigitale.com/_next/static/twoZzaiVwGkcy35ujQUf8/_ssgManifest.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi",
+      "https://cactusdigitale.com/_next/static/twoZzaiVwGkcy35ujQUf8/_buildManifest.js?dpl=dpl_CDRF61figYzrQUrbUyoLeCyPuNNi"
+    ]
+  },
+  "title": "CACTUS DIGITALE",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "abcDiatypeMedium"
+      },
+      {
+        "count": 3,
+        "value": "abcDiatypeBold"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "abcDiatypeMedium",
+        "files": [
+          "ABCDiatype_Medium.p.6b53bbb0.woff2",
+          "ABCDiatype_Medium.p.b949d9e6.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "abcDiatypeBold",
+        "files": [
+          "ABCDiatype_Bold.p.cf089d6f.woff2",
+          "ABCDiatype_Bold.p.22353e8a.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 66,
+        "value": "12rem"
+      },
+      {
+        "count": 33,
+        "value": "11rem"
+      },
+      {
+        "count": 33,
+        "value": "10rem"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1px (--rem)"
+      },
+      {
+        "count": 1,
+        "value": "15rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 36,
+        "value": "700"
+      },
+      {
+        "count": 35,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 33,
+        "value": "110%"
+      },
+      {
+        "count": 33,
+        "value": "126%"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 33,
+    "variable_font_axes": []
+  },
+  "url": "https://cactusdigitale.com/"
+}

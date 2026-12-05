@@ -1,0 +1,610 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent": "#7ce6ff",
+      "--color-accent-muted": "#96cdde",
+      "--color-base": "#07090d",
+      "--color-base-deep": "#03060b",
+      "--color-contrast": "#f8fdff",
+      "--color-contrast-2": "#e0ebf2",
+      "--color-contrast-3": "#b7c6cf",
+      "--color-contrast-4": "#84949e",
+      "--color-control-background-hover": "rgb(12 18 27 / .9)",
+      "--color-market-long": "#7ee2f4",
+      "--color-market-short": "#4179de",
+      "--color-status-error": "#e26870",
+      "--color-status-negative": "#e87684",
+      "--color-status-positive": "#7ed6a3",
+      "--color-surface": "#0c121b",
+      "--color-visual-accent": "#2eafff",
+      "--color-visual-accent-soft": "#bdf7ff",
+      "--color-visual-accent-strong": "#1c83d8"
+    },
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "rgb(var(--rgb-market-long)"
+      },
+      {
+        "count": 17,
+        "value": "rgb(var(--rgb-market-short)"
+      },
+      {
+        "count": 14,
+        "value": "rgb(var(--rgb-accent-soft)"
+      },
+      {
+        "count": 10,
+        "value": "rgb(var(--rgb-accent-muted)"
+      },
+      {
+        "count": 7,
+        "value": "rgb(var(--rgb-contrast-2)"
+      },
+      {
+        "count": 6,
+        "value": "rgb(var(--rgb-base)"
+      },
+      {
+        "count": 5,
+        "value": "rgb(var(--rgb-accent)"
+      },
+      {
+        "count": 3,
+        "value": "rgb(var(--rgb-base-deep)"
+      },
+      {
+        "count": 3,
+        "value": "rgb(var(--rgb-contrast-3)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(var(--rgb-status-error)"
+      },
+      {
+        "count": 2,
+        "value": "#000000d1"
+      },
+      {
+        "count": 2,
+        "value": "#000000fa"
+      },
+      {
+        "count": 2,
+        "value": "#000000db"
+      },
+      {
+        "count": 1,
+        "value": "#07090d"
+      },
+      {
+        "count": 1,
+        "value": "#03060b"
+      },
+      {
+        "count": 1,
+        "value": "#0c121b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:00:55.626Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "var(--section-shot-ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 5,
+        "value": "min-width:75rem"
+      },
+      {
+        "count": 5,
+        "value": "min-width:120rem"
+      },
+      {
+        "count": 5,
+        "value": "min-width:160rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:42rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:821px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:959px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:30rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 20,
+    "grid_rules": 52,
+    "spacing_tokens": {
+      "--container-padding-x": "clamp(var(--site-edge-min), 4vw, 4.5rem)",
+      "--font-size-body-lg": "1.125rem",
+      "--font-size-body-md": "1rem",
+      "--font-size-body-sm": ".9375rem",
+      "--font-size-caption": ".75rem",
+      "--font-size-display-lg": "clamp(3.5rem, 6vw, 5.5rem)",
+      "--font-size-display-xl": "clamp(4.5rem, 8vw, 7.5rem)",
+      "--font-size-h1": "clamp(2.5rem, 4vw, 4rem)",
+      "--font-size-h2": "clamp(1.875rem, 3vw, 2.75rem)",
+      "--font-size-h3": "clamp(1.375rem, 2vw, 1.875rem)",
+      "--radius-md": ".5rem",
+      "--radius-pill": "999px",
+      "--radius-sm": ".375rem",
+      "--section-cta-space-end": "clamp(7.5rem, 15svh, 11.25rem)",
+      "--section-hero-space-start": "clamp(8rem, 13svh, 9.5rem)",
+      "--section-shot-content-gap": "1rem",
+      "--section-shot-shell-gap": ".75rem",
+      "--section-space-y": "clamp(5rem, 10svh, 7.5rem)",
+      "--site-grid-origin-x": "50%",
+      "--site-grid-origin-y": "50%",
+      "--site-grid-size": "6rem",
+      "--site-hover-light-size": "clamp(23.5rem, 30.5vw, 35.5rem)",
+      "--space-xs": ".5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in SiteFooter.astro_astro_type_script_index_0_lang.Bw-NYu8z.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index.astro_astro_type_script_index_0_lang.D_Y2ybq3.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in Hero.astro_astro_type_script_index_0_lang.e5SnAtu3.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 3,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 19,
+    "durations": [
+      {
+        "count": 18,
+        "value": ".22s"
+      },
+      {
+        "count": 13,
+        "value": ".24s"
+      },
+      {
+        "count": 4,
+        "value": ".34s"
+      },
+      {
+        "count": 4,
+        "value": ".14s"
+      },
+      {
+        "count": 3,
+        "value": ".26s"
+      },
+      {
+        "count": 3,
+        "value": ".55s"
+      },
+      {
+        "count": 3,
+        "value": ".38s"
+      },
+      {
+        "count": 3,
+        "value": "1.65s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".12s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-decelerate": "cubic-bezier(.16, 1, .3, 1)",
+      "--ease-standard": "cubic-bezier(.22, .61, .36, 1)"
+    },
+    "easings": [
+      {
+        "count": 29,
+        "value": "cubic-bezier(.22, .61, .36, 1)"
+      },
+      {
+        "count": 28,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16, 1, .3, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 5,
+      "css_has_selector": 7,
+      "mask": 13,
+      "transform_3d": 13
+    },
+    "keyframes": [
+      "buttonHoverSweep",
+      "headerMenuItemIn",
+      "headerMenuNavigationPulse",
+      "timeReplayLiveStatusPulse",
+      "control-point-pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 32,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 35 KB of JavaScript read, 24 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "25 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 136185,
+    "css_files": 2,
+    "inline_css_bytes": 292,
+    "js_bytes": 35406,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://cryptowl.io/_astro/homepagePerfInstrumentation.CSKWvor2.js",
+      "https://cryptowl.io/_astro/heroChartMount.B_Mv3Ky0.js",
+      "https://cryptowl.io/_astro/heroInteraction.BPMssUaf.js",
+      "https://cryptowl.io/_astro/heroIntro.BN4xsHWH.js",
+      "https://cryptowl.io/_astro/ScrollTrigger.BrDuEirF.js",
+      "https://cryptowl.io/_astro/scrollRefreshInstrumentation.C27c_76G.js",
+      "https://cryptowl.io/_astro/heroShiftDebugInstrumentation.CcBa0GI7.js",
+      "https://cryptowl.io/_astro/interaction-runtime.KesXEArx.js",
+      "https://cryptowl.io/_astro/scroll-runtime.CWa3NmuQ.js"
+    ]
+  },
+  "title": "CryptOwl - Crypto Strategy Through Time",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Gilroy"
+      },
+      {
+        "count": 2,
+        "value": "Biotif"
+      },
+      {
+        "count": 1,
+        "value": "IBM Plex Mono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 48,
+      "viewport_units": 42
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Gilroy",
+        "files": [
+          "gilroy-300.woff2",
+          "gilroy-900.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Biotif",
+        "files": [
+          "biotif-400.woff2",
+          "biotif-700.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "IBM Plex Mono",
+        "files": [
+          "ibm-plex-mono-400.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": ".9375rem"
+      },
+      {
+        "count": 4,
+        "value": ".625rem"
+      },
+      {
+        "count": 3,
+        "value": ".875rem"
+      },
+      {
+        "count": 2,
+        "value": ".6875rem"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": "1.375rem"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--body-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(4.5rem, 8vw, 7.5rem) (--hero-title-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.5rem, 6vw, 5.5rem) (--font-size-display-lg)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.5rem, 4vw, 4rem) (--font-size-h1)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.875rem, 3vw, 2.75rem) (--font-size-h2)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.375rem, 2vw, 1.875rem) (--font-size-h3)"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem (--font-size-body-lg)"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--font-size-body-md)"
+      },
+      {
+        "count": 1,
+        "value": ".9375rem (--font-size-body-sm)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem (--font-size-caption)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem (--eyebrow-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.75rem,calc(2rem + 2.7vw),5.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.375rem,calc(2.875rem + 3vw),8rem)"
+      },
+      {
+        "count": 1,
+        "value": "1.0625rem"
+      },
+      {
+        "count": 1,
+        "value": ".9375rem (--button-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.625rem,.625rem + .12vw,.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.5rem,10.4vw,5rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "400 (--font-weight-mono-regular)"
+      },
+      {
+        "count": 6,
+        "value": "700 (--font-weight-body-bold)"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "900 (--font-weight-display-strong)"
+      },
+      {
+        "count": 3,
+        "value": "300 (--font-weight-display-light)"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 20,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "0 (--tracking-body)"
+      },
+      {
+        "count": 1,
+        "value": "-.02em (--tracking-heading)"
+      },
+      {
+        "count": 1,
+        "value": "-.045em (--hero-title-tracking)"
+      },
+      {
+        "count": 1,
+        "value": "-.03em (--tracking-display-lg)"
+      },
+      {
+        "count": 1,
+        "value": "0 (--eyebrow-tracking)"
+      },
+      {
+        "count": 1,
+        "value": "-.14em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "1.04 (--line-height-heading)"
+      },
+      {
+        "count": 2,
+        "value": "1.62 (--line-height-body)"
+      },
+      {
+        "count": 2,
+        "value": "1.4 (--line-height-caption)"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": ".92"
+      },
+      {
+        "count": 2,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "1.22"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://cryptowl.io/"
+}

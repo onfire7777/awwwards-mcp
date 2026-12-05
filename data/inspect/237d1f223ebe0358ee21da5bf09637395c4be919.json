@@ -1,0 +1,448 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--border-color": "#1e1d20",
+      "--error-color": "#cf3434"
+    },
+    "top_colors": [
+      {
+        "count": 34,
+        "value": "#1e1d20"
+      },
+      {
+        "count": 22,
+        "value": "#e9e7e2"
+      },
+      {
+        "count": 16,
+        "value": "#858680"
+      },
+      {
+        "count": 11,
+        "value": "#b6b3ab"
+      },
+      {
+        "count": 5,
+        "value": "#1e1d2066"
+      },
+      {
+        "count": 4,
+        "value": "#77848c"
+      },
+      {
+        "count": 4,
+        "value": "#f5f3f0"
+      },
+      {
+        "count": 3,
+        "value": "#1e1d204d"
+      },
+      {
+        "count": 2,
+        "value": "#1e1d2099"
+      },
+      {
+        "count": 2,
+        "value": "#1e1d2033"
+      },
+      {
+        "count": 2,
+        "value": "#751c2a"
+      },
+      {
+        "count": 2,
+        "value": "#1e1d2080"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#8c4e39"
+      },
+      {
+        "count": 1,
+        "value": "#cf3434"
+      },
+      {
+        "count": 1,
+        "value": "#e9e7e2cc"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:28:42.848Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 94,
+    "grid_rules": 64,
+    "spacing_tokens": {
+      "--col-numb": "32",
+      "--col-numb-vert": "18",
+      "--grid-val": "calc(100 / var(--col-numb))",
+      "--grid-val-vertical": "calc(100 / var(--col-numb-vert))",
+      "--size": "max(18%, 40px)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in CFEsT0xM.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in CFEsT0xM.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in CFEsT0xM.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in CFEsT0xM.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-355eccc6\" in page HTML",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 44,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": "5000s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 20,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "custom_cursor": 1,
+      "gradient_text": 2,
+      "will_change": 5
+    },
+    "keyframes": [
+      "autofill"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 21,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 879 KB of JavaScript read, 8 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 185027,
+    "css_files": 2,
+    "inline_css_bytes": 84620,
+    "js_bytes": 900111,
+    "js_files": 10,
+    "skipped": [
+      "https://marasrl.it/_nuxt/Co1KLImY.js",
+      "https://marasrl.it/_nuxt/CHSux-9m.js",
+      "https://marasrl.it/_nuxt/KDVYEquA.js",
+      "https://marasrl.it/_nuxt/BhHZS7pr.js",
+      "https://marasrl.it/_nuxt/CWrhNpxw.js",
+      "https://marasrl.it/_nuxt/C9Goqix-.js",
+      "https://marasrl.it/_nuxt/BMv4MjLf.js",
+      "https://marasrl.it/_nuxt/Bhtj5bkc.js"
+    ]
+  },
+  "title": "Mara, design furniture for office, contract, and home. 100% made in Italy.",
+  "typography": {
+    "families_used": [
+      {
+        "count": 302,
+        "value": "Neue Haas Grotesk Display Pro"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 312,
+      "viewport_units": 312
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Neue Haas Grotesk Display Pro",
+        "files": [
+          "NeueHaasDisplay-Mediu.woff2",
+          "NeueHaasDisplay-Mediu.woff",
+          "NeueHaasDisplay-Mediu.svg",
+          "NeueHaasDisplay-Roman.woff2",
+          "NeueHaasDisplay-Roman.woff",
+          "NeueHaasDisplay-Roman.svg"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400",
+          "700",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 57,
+        "value": "max(12px,4.61538vw)"
+      },
+      {
+        "count": 57,
+        "value": "max(12px,.9375vw)"
+      },
+      {
+        "count": 28,
+        "value": "max(12px,3.58974vw)"
+      },
+      {
+        "count": 28,
+        "value": "max(12px,1.04167vw)"
+      },
+      {
+        "count": 27,
+        "value": "max(12px,5.12821vw)"
+      },
+      {
+        "count": 27,
+        "value": "max(12px,1.5625vw)"
+      },
+      {
+        "count": 13,
+        "value": "max(12px,3.07692vw)"
+      },
+      {
+        "count": 13,
+        "value": "max(12px,.625vw)"
+      },
+      {
+        "count": 13,
+        "value": "max(12px,6.15385vw)"
+      },
+      {
+        "count": 10,
+        "value": "max(12px,1.25vw)"
+      },
+      {
+        "count": 8,
+        "value": "max(12px,12.8205vw)"
+      },
+      {
+        "count": 5,
+        "value": "max(12px,10.2564vw)"
+      },
+      {
+        "count": 5,
+        "value": "max(12px,8.33333vw)"
+      },
+      {
+        "count": 5,
+        "value": "max(12px,2.60417vw)"
+      },
+      {
+        "count": 3,
+        "value": "max(12px,6.25vw)"
+      },
+      {
+        "count": 3,
+        "value": "max(12px,2.08333vw)"
+      },
+      {
+        "count": 2,
+        "value": "max(12px,3.84615vw)"
+      },
+      {
+        "count": 2,
+        "value": "max(12px,.78125vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(12px,7.69231vw)"
+      },
+      {
+        "count": 1,
+        "value": "max(12px,3.64583vw)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": ".9em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 112,
+        "value": "500"
+      },
+      {
+        "count": 86,
+        "value": "400"
+      },
+      {
+        "count": 75,
+        "value": "700"
+      },
+      {
+        "count": 75,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 287,
+        "value": "1"
+      },
+      {
+        "count": 10,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": ".875"
+      },
+      {
+        "count": 5,
+        "value": ".90625"
+      },
+      {
+        "count": 5,
+        "value": ".9"
+      },
+      {
+        "count": 4,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "1.125"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.08571"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 34,
+    "variable_font_axes": []
+  },
+  "url": "https://marasrl.it/en/"
+}

@@ -1,0 +1,683 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "exclusion"
+      },
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swatch--brand": "#2729fa",
+      "--swatch--brand-secondary": "#010111",
+      "--swatch--dark": "#0c0d0d",
+      "--swatch--dark-faded": "#2a2b2b",
+      "--swatch--light-faded": "#edf9fa",
+      "--swatch--transparent": "#fff0",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--theme--border": "#2A2B2B"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#0000000d"
+      },
+      {
+        "count": 2,
+        "value": "#2a2b2b"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T19:47:29.044Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "3/1.5"
+      },
+      {
+        "count": 1,
+        "value": "1/1.2"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "2.39"
+      },
+      {
+        "count": 1,
+        "value": "7.1/4.2"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 120,
+    "grid_rules": 16,
+    "spacing_tokens": {
+      "--column-margin--1": "calc(var(--column-width) * 1)",
+      "--column-margin--10": "calc(var(--column-width) * 10)",
+      "--column-margin--11": "calc(var(--column-width) * 11)",
+      "--column-margin--12": "calc(var(--column-width) * 12)",
+      "--column-margin--2": "calc(var(--column-width) * 2)",
+      "--column-margin--3": "calc(var(--column-width) * 3)",
+      "--column-margin--4": "calc(var(--column-width) * 4)",
+      "--column-margin--5": "calc(var(--column-width) * 5)",
+      "--column-margin--6": "calc(var(--column-width) * 6)",
+      "--column-margin--7": "calc(var(--column-width) * 7)",
+      "--column-margin--8": "calc(var(--column-width) * 8)",
+      "--column-margin--9": "calc(var(--column-width) * 9)",
+      "--column-width": "calc((var(--site--grid-width) - var(--site--gutter-total)) / var(--site--column-count) + var(--site--gutter))",
+      "--column-width--1": "calc(var(--column-width) * 1 - var(--site--gutter))",
+      "--column-width--10": "calc(var(--column-width) * 10 - var(--site--gutter))",
+      "--column-width--11": "calc(var(--column-width) * 11 - var(--site--gutter))",
+      "--column-width--12": "calc(var(--column-width) * 12 - var(--site--gutter))",
+      "--column-width--2": "calc(var(--column-width) * 2 - var(--site--gutter))",
+      "--column-width--3": "calc(var(--column-width) * 3 - var(--site--gutter))",
+      "--column-width--4": "calc(var(--column-width) * 4 - var(--site--gutter))",
+      "--column-width--5": "calc(var(--column-width) * 5 - var(--site--gutter))",
+      "--column-width--6": "calc(var(--column-width) * 6 - var(--site--gutter))",
+      "--column-width--7": "calc(var(--column-width) * 7 - var(--site--gutter))",
+      "--column-width--8": "calc(var(--column-width) * 8 - var(--site--gutter))",
+      "--column-width--9": "calc(var(--column-width) * 9 - var(--site--gutter))",
+      "--gap": "0",
+      "--site--column-count": "12",
+      "--site--grid-width": "min(var(--site--width-inner), var(--container--full))",
+      "--site--gutter-total": "calc(var(--site--gutter) * (var(--site--column-count) - 1))"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"Flip.getState(\" in page HTML",
+      "name": "GSAP Flip"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_FragColor\" in page HTML",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 10,
+    "images": 27,
+    "lottie_or_rive": false,
+    "svg_inline": 15,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--cubic-default": "cubic-bezier(0.65, 0.05, 0, 1)"
+    },
+    "easings": [
+      {
+        "count": 4,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 2,
+      "css_has_selector": 6,
+      "filter": 4,
+      "mask": 2,
+      "transform_3d": 13,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 27,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 242 KB of JavaScript read, 45 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 144288,
+    "css_files": 3,
+    "inline_css_bytes": 26374,
+    "js_bytes": 247542,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/gh/indrampd/dist/swiper/swiper-gl.min.css (Not found: /gh/indrampd/dist/swiper/swiper-gl.min.css. Check the slug; awwwards_)",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/DrawSVGPlugin.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/TextPlugin.min.js",
+      "https://cdn.prod.website-files.com/gsap/3.15.0/Draggable.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+    ]
+  },
+  "title": "Home | Alkares",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Formadjrbanner Testing"
+      },
+      {
+        "count": 3,
+        "value": "Forma DJR Text"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Forma DJR Text",
+        "files": [
+          "6a26419f296845dae16352ce_FormaDJRText-Bold-Testing.woff2",
+          "6a26409cae0e889951f1ab10_Forma%20DJR%20Text.woff2",
+          "6a26419f4a96a48cb1e2733f_FormaDJRText-Medium-Testing.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Formadjrbanner Testing",
+        "files": [
+          "673574e640140078960b60ac_FormaDJRBanner-BoldItalic-Testing.ttf",
+          "673574e62728f5babcdf8ff1_FormaDJRBanner-Italic-Testing.ttf",
+          "673574e70024dbbd77d097c6_FormaDJRBanner-Bold-Testing.ttf",
+          "673574e7e56cc94c389d127c_FormaDJRBanner-Medium-Testing.ttf",
+          "673574e72728f5babcdf9043_FormaDJRBanner-MediumItalic-Testing.ttf",
+          "673574e717df6f4b97f5e2f6_FormaDJRBanner-Regular-Testing.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.09rem (--text-main--font-size)"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.37rem (--text-medium--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "3.84rem (--h2--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "1.96rem (--h4--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "0.875rem (--text-small--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "calc(7.53rem*1.5)"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "5.38rem (--h1--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "2.74rem (--h3--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem (--h5--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1rem (--h6--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.71rem (--text-large--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "calc(7.53rem*1.25)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "var(--font--primary-medium)"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "var(--font-weight--400)"
+      },
+      {
+        "count": 7,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "var(--letter-spacing--0-03em)"
+      },
+      {
+        "count": 3,
+        "value": ".05em (--text-main--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".05em (--text-medium--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h4--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h5--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".05em (--h6--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".05em (--text-large--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--letter-spacing--0em)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "var(--line-height--1em)"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.5em (--text-medium--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.5em (--text-main--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 12,
+    "variable_font_axes": []
+  },
+  "url": "https://alkares.com/"
+}

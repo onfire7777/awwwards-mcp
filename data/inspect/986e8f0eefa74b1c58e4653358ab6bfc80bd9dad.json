@@ -1,0 +1,874 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 5,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--action-blue": "#0a7dbf",
+      "--black": "#000",
+      "--black-60": "rgba(0,0,0,.6)",
+      "--blue": "#009dff",
+      "--gray-1": "#ececed",
+      "--gray-2": "#b5bac2",
+      "--gray-3": "#303336",
+      "--gray-300": "#b5b5b5",
+      "--gray-4": "#202124",
+      "--green": "#9efd62",
+      "--orange": "#ff6a00",
+      "--outline-color": "#4fa9f7",
+      "--pink": "#ff47b6",
+      "--rdp-accent-background-color": "#f0f0ff",
+      "--rdp-range_end-color": "#fff",
+      "--rdp-range_start-color": "#fff",
+      "--white": "#fff",
+      "--yellow": "#ffff4b"
+    },
+    "top_colors": [
+      {
+        "count": 29,
+        "value": "#000"
+      },
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.75)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.9)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255,0,255,.5)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.12)"
+      },
+      {
+        "count": 2,
+        "value": "#474849"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.95)"
+      },
+      {
+        "count": 2,
+        "value": "#ff0"
+      },
+      {
+        "count": 2,
+        "value": "#303336"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,0,0,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,255,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,0,.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:38:15.101Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 42,
+        "value": "1"
+      },
+      {
+        "count": 10,
+        "value": "16/9"
+      },
+      {
+        "count": 9,
+        "value": "1/1"
+      },
+      {
+        "count": 8,
+        "value": "322/429"
+      },
+      {
+        "count": 6,
+        "value": "auto"
+      },
+      {
+        "count": 4,
+        "value": "3/2"
+      },
+      {
+        "count": 3,
+        "value": "4/3"
+      },
+      {
+        "count": 3,
+        "value": "unset"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 480,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 428,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 36,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 19,
+        "value": "max-width:1000px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:1025px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:319px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 538,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--border-radius": "1.5",
+      "--chatButtonBorderRadius": "8px",
+      "--chatButtonBorderRadiusMobile": "8px",
+      "--chatButtonFontSize": "10px",
+      "--chatButtonFontSizeMobile": "10px",
+      "--chatButtonPadding": "6px 8px",
+      "--chatButtonPaddingMobile": "6px 8px",
+      "--container-padding": "5rem",
+      "--dx-space-0": "0",
+      "--dx-space-16": "2rem",
+      "--dx-space-4": "0.5rem",
+      "--dx-space-8": "1rem",
+      "--modal-border-radius": "2",
+      "--outline-padding": "3px",
+      "--outline-size": "2px",
+      "--rdp-day_button-border-radius": "100%",
+      "--rdp-dropdown-gap": "0.5rem",
+      "--rdp-months-gap": "2rem",
+      "--rdp-week_number-border-radius": "100%",
+      "--rdp-weekday-padding": "0.5rem 0rem",
+      "--size": "1440"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-0cfe0a3f5b77b9ea.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-e50727edcc3f8dd1.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 43,
+    "lottie_or_rive": false,
+    "svg_inline": 58,
+    "video": 4
+  },
+  "motion": {
+    "animations": 33,
+    "durations": [
+      {
+        "count": 97,
+        "value": ".2s"
+      },
+      {
+        "count": 86,
+        "value": ".3s"
+      },
+      {
+        "count": 81,
+        "value": ".24s"
+      },
+      {
+        "count": 65,
+        "value": ".15s"
+      },
+      {
+        "count": 12,
+        "value": ".25s"
+      },
+      {
+        "count": 12,
+        "value": "0.3s"
+      },
+      {
+        "count": 9,
+        "value": ".4s"
+      },
+      {
+        "count": 9,
+        "value": "75ms"
+      },
+      {
+        "count": 7,
+        "value": ".05s"
+      },
+      {
+        "count": 5,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {
+      "--rdp-animation_timing": "cubic-bezier(0.4,0,0.2,1)"
+    },
+    "easings": [
+      {
+        "count": 223,
+        "value": "cubic-bezier(.5,1,.89,1)"
+      },
+      {
+        "count": 64,
+        "value": "ease"
+      },
+      {
+        "count": 33,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 31,
+        "value": "cubic-bezier(0,0,.09,1)"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.45,0,.55,1)"
+      },
+      {
+        "count": 14,
+        "value": "linear"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(0.4,0,0.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 14,
+      "css_has_selector": 39,
+      "custom_cursor": 1,
+      "filter": 17,
+      "transform_3d": 21,
+      "will_change": 23
+    },
+    "keyframes": [
+      "MaterialLoader_rotation__ObDMK",
+      "MaterialLoader_turn__4tc5K",
+      "VideoPlaylistDesktop_video-playlist-vid__r7wLn",
+      "ConsentGate_consent-gate-static__PgCqm",
+      "InducteeInfluence_reveal-fade__5duy_",
+      "InducteeInfluence_reveal-line__tFHUE",
+      "InducteesByClass_rotate-scroll__CRmMB",
+      "InducteesByClass_rotate-scroll-invert__nST2r",
+      "CantUnhearIt_scroll-wheel__UmCz3",
+      "CantUnhearItBackground_rotate__YTRp4",
+      "CantUnhearItTrack_rotate__RPd_v",
+      "rdp-slide_in_left",
+      "rdp-slide_in_right",
+      "rdp-slide_out_left",
+      "rdp-slide_out_right",
+      "rdp-fade_in",
+      "rdp-fade_out",
+      "GameMeter_scaleIn__m3bAx",
+      "GameMeter_flipIn__Tzygf",
+      "splide-loading",
+      "DigitalExhibitHeroIntro_dx-scroll-hint__0gPN0",
+      "DigitalExhibitPageEnder_dx-marquee__sYYm6"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 268,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 643869,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1930126,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Rock & Roll Hall of Fame",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Sohne"
+      },
+      {
+        "count": 5,
+        "value": "__raleway_679227"
+      },
+      {
+        "count": 5,
+        "value": "__playfairDisplay_059009"
+      },
+      {
+        "count": 5,
+        "value": "__oswald_d48e11"
+      },
+      {
+        "count": 5,
+        "value": "__heptaSlab_cd2e06"
+      },
+      {
+        "count": 4,
+        "value": "__syne_f2b9ea"
+      },
+      {
+        "count": 4,
+        "value": "__Sohne_4e0f9b"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "__barlow_7297f5"
+      },
+      {
+        "count": 2,
+        "value": "__fraunces_2987e3"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 9,
+      "viewport_units": 9
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "__barlow_7297f5",
+        "files": [
+          "b9baa9745ad72e9a-s.woff2",
+          "03cb9b26540927f0-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "500",
+          "600"
+        ]
+      },
+      {
+        "family": "__barlow_Fallback_7297f5",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__fraunces_2987e3",
+        "files": [
+          "d368c645be7cc611-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "__fraunces_Fallback_2987e3",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__raleway_679227",
+        "files": [
+          "5a63fca0554e2af7-s.woff2",
+          "533e956dcf04c523-s.woff2",
+          "399fe7a00b199ff6-s.woff2",
+          "a405a30da6285746-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "family": "__raleway_Fallback_679227",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__syne_f2b9ea",
+        "files": [
+          "9ea86c370f010134-s.woff2",
+          "386f371896609c08-s.woff2",
+          "c3efe5c9ca85ca0e-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "__syne_Fallback_f2b9ea",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__playfairDisplay_059009",
+        "files": [
+          "0a002f5319e6b358-s.woff2",
+          "3db8134653b57583-s.woff2",
+          "2d39ca87528a10fe-s.woff2",
+          "a4129c4f34f1b5c0-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "__playfairDisplay_Fallback_059009",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__oswald_d48e11",
+        "files": [
+          "92ebb4d8a0e206c8-s.woff2",
+          "c0085ea68429c35d-s.woff2",
+          "2721c83bedfbfacc-s.woff2",
+          "6003289b1a0723d3-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "__oswald_Fallback_d48e11",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__heptaSlab_cd2e06",
+        "files": [
+          "b6fbc92a3ea3323b-s.woff2",
+          "ada82c12dbd9dd07-s.woff2",
+          "9db359266130194c-s.woff2",
+          "457e4598b276e39a-s.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "family": "__heptaSlab_Fallback_cd2e06",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__GenerationSansPro_7609b2",
+        "files": [
+          "ac83593b3e109052-s.p.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "__GenerationSansPro_Fallback_7609b2",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__Sohne_4e0f9b",
+        "files": [
+          "2741d6fadcce0167-s.p.woff2",
+          "0eb53f9a517c16a3-s.p.woff2",
+          "788a492bf85f91d0-s.p.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "family": "__Sohne_Fallback_4e0f9b",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 92,
+        "value": "2rem"
+      },
+      {
+        "count": 52,
+        "value": "1.5rem"
+      },
+      {
+        "count": 33,
+        "value": "3rem"
+      },
+      {
+        "count": 26,
+        "value": "4rem"
+      },
+      {
+        "count": 26,
+        "value": "2.25rem"
+      },
+      {
+        "count": 21,
+        "value": "6rem"
+      },
+      {
+        "count": 18,
+        "value": "8rem"
+      },
+      {
+        "count": 10,
+        "value": "3.5rem"
+      },
+      {
+        "count": 10,
+        "value": "2.5rem"
+      },
+      {
+        "count": 10,
+        "value": "1.25rem"
+      },
+      {
+        "count": 9,
+        "value": "4.5rem"
+      },
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 6,
+        "value": "2.75rem"
+      },
+      {
+        "count": 6,
+        "value": "12rem"
+      },
+      {
+        "count": 4,
+        "value": "16rem"
+      },
+      {
+        "count": 4,
+        "value": "16.5rem"
+      },
+      {
+        "count": 4,
+        "value": "22rem"
+      },
+      {
+        "count": 4,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "7rem"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "18.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": "9.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.35rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 217,
+        "value": "500"
+      },
+      {
+        "count": 36,
+        "value": "600"
+      },
+      {
+        "count": 28,
+        "value": "700"
+      },
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 52,
+        "value": "0"
+      },
+      {
+        "count": 19,
+        "value": "-.03em"
+      },
+      {
+        "count": 16,
+        "value": "-.01em"
+      },
+      {
+        "count": 13,
+        "value": "-.18rem"
+      },
+      {
+        "count": 12,
+        "value": ".02em"
+      },
+      {
+        "count": 12,
+        "value": "-.02em"
+      },
+      {
+        "count": 10,
+        "value": "-.105rem"
+      },
+      {
+        "count": 9,
+        "value": ".12rem"
+      },
+      {
+        "count": 8,
+        "value": "-.135rem"
+      },
+      {
+        "count": 8,
+        "value": "-.0675rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 117,
+        "value": "1"
+      },
+      {
+        "count": 44,
+        "value": "1.4"
+      },
+      {
+        "count": 35,
+        "value": ".82"
+      },
+      {
+        "count": 24,
+        "value": "1.0625"
+      },
+      {
+        "count": 14,
+        "value": "1.0833"
+      },
+      {
+        "count": 14,
+        "value": "1.1111"
+      },
+      {
+        "count": 12,
+        "value": "1.5"
+      },
+      {
+        "count": 12,
+        "value": "1.125"
+      },
+      {
+        "count": 10,
+        "value": "1.2"
+      },
+      {
+        "count": 9,
+        "value": ".98"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 93,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "\"SOFT\" 0,\"WONK\" 1"
+      }
+    ]
+  },
+  "url": "https://rockhall.com/"
+}

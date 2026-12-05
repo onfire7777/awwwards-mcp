@@ -1,0 +1,909 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "var(--overlay-mix-blend-mode)"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-color": "#ffffff",
+      "--bg-color-active": "#ffffff",
+      "--bg-color-disabled": "#F9FAFB",
+      "--bg-color-error": "#ffffff",
+      "--border-color": "#D0D5DD",
+      "--border-color-active": "#dc5930",
+      "--border-color-disabled": "#D0D5DD",
+      "--border-color-error": "#F04438",
+      "--check-label-color": "#1D2939",
+      "--description-color": "#667085",
+      "--error-bg": "#FEE4E2",
+      "--error-border": "#F5B8AA",
+      "--error-text": "#F04438",
+      "--fieldset-color": "#000000",
+      "--form-desc-color": "#98A2B3",
+      "--label-color": "#344054",
+      "--progress-active-bg-color": "#dc5930",
+      "--progress-bg-color": "#EAECF0",
+      "--progress-color": "#1D2939",
+      "--repeat-icon-color": "#ffffff",
+      "--required-color": "#F04438",
+      "--section-border-color": "#EAECF0",
+      "--section-color": "#344054",
+      "--submit-active-bg-color": "#dc5930",
+      "--submit-active-border-color": "#dc5930",
+      "--submit-active-color": "#ffffff",
+      "--submit-bg-color": "rgba(220, 89, 48, 1)",
+      "--submit-border-color": "#dc5930",
+      "--submit-hover-bg-color": "#dc5930",
+      "--submit-hover-border-color": "#dc5930",
+      "--submit-hover-color": "#ffffff",
+      "--submit-shadow-color": "#eeeeee",
+      "--submit-text-color": "#ffffff",
+      "--success-bg-color": "#DFF0D8",
+      "--success-border-color": "#D6E9C6",
+      "--success-text-color": "#468847",
+      "--text-color": "#1D2939",
+      "--text-color-disabled": "#667085",
+      "--text-color-error": "#444444",
+      "--title-color": "#444444"
+    },
+    "top_colors": [
+      {
+        "count": 214,
+        "value": "#fff"
+      },
+      {
+        "count": 86,
+        "value": "#000"
+      },
+      {
+        "count": 42,
+        "value": "#dc5930"
+      },
+      {
+        "count": 24,
+        "value": "rgba(159,159,159,.5)"
+      },
+      {
+        "count": 16,
+        "value": "#212529"
+      },
+      {
+        "count": 13,
+        "value": "#ffffff"
+      },
+      {
+        "count": 13,
+        "value": "#0c0b0b"
+      },
+      {
+        "count": 12,
+        "value": "#6c757d"
+      },
+      {
+        "count": 9,
+        "value": "#0d6efd"
+      },
+      {
+        "count": 9,
+        "value": "#e9ecef"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 7,
+        "value": "#eaecf0"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0, 0, 0, 1)"
+      },
+      {
+        "count": 7,
+        "value": "#999"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 7,
+        "value": "rgba(192,192,192,.5)"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-05T19:16:20.599Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "var(--video-aspect-ratio)"
+      },
+      {
+        "count": 2,
+        "value": "2560/1770"
+      },
+      {
+        "count": 1,
+        "value": "1000/343"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "1152/755"
+      },
+      {
+        "count": 1,
+        "value": "390/844"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 82,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 56,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 51,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 47,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 46,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 44,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 36,
+        "value": "max-width:1399px"
+      },
+      {
+        "count": 31,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 31,
+        "value": "max-width:1599px"
+      },
+      {
+        "count": 21,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 21,
+        "value": "max-width:1799px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 306,
+    "grid_rules": 36,
+    "spacing_tokens": {
+      "--base-font-size": "15px",
+      "--border-radius": "8px",
+      "--check-font-size": "14px",
+      "--description-font-size": "12px",
+      "--description-margin": "0px",
+      "--error-font-size": "14px",
+      "--field-font-size": "14px",
+      "--field-margin": "20px",
+      "--fieldset-padding": "0px 0px 15px 0px",
+      "--font-size": "15px",
+      "--form-desc-margin-bottom": "25px",
+      "--form-desc-margin-top": "10px",
+      "--form-desc-padding": "0px",
+      "--form-desc-size": "14px",
+      "--label-padding": "0px 0px 5px 0px",
+      "--progress-border-size": "1px",
+      "--progress-size": "30px",
+      "--section-font-size": "18px",
+      "--slider-circle-size": "24px",
+      "--slider-font-size": "14px",
+      "--slider-track-size": "8px",
+      "--submit-border-radius": "8px",
+      "--submit-font-size": "14px",
+      "--submit-margin": "10px",
+      "--submit-padding": "8px 16px",
+      "--success-font-size": "14px",
+      "--title-margin-bottom": "60px",
+      "--title-margin-top": "10px",
+      "--title-size": "40px",
+      "--toggle-font-size": "15px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in n2.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in page HTML",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"class=\"wa-offcanvas-area offcanvas_box_a\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"pixi.min.js\" in page HTML",
+      "name": "PixiJS"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 170,
+    "lottie_or_rive": false,
+    "svg_inline": 20,
+    "video": 1
+  },
+  "motion": {
+    "animations": 60,
+    "durations": [
+      {
+        "count": 110,
+        "value": ".3s"
+      },
+      {
+        "count": 77,
+        "value": ".4s"
+      },
+      {
+        "count": 43,
+        "value": ".5s"
+      },
+      {
+        "count": 20,
+        "value": ".15s"
+      },
+      {
+        "count": 14,
+        "value": ".2s"
+      },
+      {
+        "count": 12,
+        "value": ".6s"
+      },
+      {
+        "count": 12,
+        "value": ".35s"
+      },
+      {
+        "count": 12,
+        "value": "1s"
+      },
+      {
+        "count": 10,
+        "value": ".8s"
+      },
+      {
+        "count": 9,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {
+      "--as-cube-1": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "--ease": "cubic-bezier(.34,1.56,.64,1)"
+    },
+    "easings": [
+      {
+        "count": 70,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 58,
+        "value": "ease"
+      },
+      {
+        "count": 30,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      },
+      {
+        "count": 23,
+        "value": "cubic-bezier(.44,0,.56,1)"
+      },
+      {
+        "count": 16,
+        "value": "linear"
+      },
+      {
+        "count": 16,
+        "value": "ease-out"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 9,
+        "value": "ease-in"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.34,1.56,.64,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.2,.7,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.5, 0, 0, 1.25)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.33,.07,1.03)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 3,
+      "clip_path": 13,
+      "css_has_selector": 16,
+      "filter": 10,
+      "gradient_text": 5,
+      "mask": 12,
+      "transform_3d": 138,
+      "will_change": 31
+    },
+    "keyframes": [
+      "spin",
+      "ss-valueIn",
+      "ss-valueOut",
+      "passing-through",
+      "wcf-wave",
+      "wcf-char",
+      "flash",
+      "swing",
+      "fadeIn",
+      "fadeInDown",
+      "fadeInLeft",
+      "fadeInRight",
+      "fadeInUp",
+      "fadeOut",
+      "flip",
+      "slideInLeft",
+      "swiper-preloader-spin",
+      "asBtn3kf",
+      "fadeInUp2",
+      "fadeInRight2",
+      "eicon-spin",
+      "menu-animation",
+      "progress-bar-stripes",
+      "close",
+      "galleryopen",
+      "ekit-btt-fadein",
+      "ekit-btt-fadeOut",
+      "a",
+      "fa-spin",
+      "showcase-fade-in",
+      "heroCanvasFadeIn",
+      "fadeDown",
+      "fadeLeft",
+      "fadeRight",
+      "fadeUp",
+      "hgdcsPing",
+      "hgdwf-spin",
+      "hgdwf-beam",
+      "hgdwf-wave",
+      "n2-ss-loader-spin"
+    ],
+    "reduced_motion_rules": 14,
+    "transitions": 294,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 522 KB of JavaScript read, 17 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "17 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 607662,
+    "js_bytes": 534711,
+    "js_files": 10,
+    "skipped": [
+      "https://hgd-media.de/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+      "https://hgd-media.de/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "https://hgd-media.de/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widgets/core.js?ver=1796313066",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit-lite/widgets/init/assets/js/widgets/back-to-top.js?ver=1796313066",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit-lite/widgets/init/assets/js/animate-circle.js?ver=1796313066",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit/assets/libs/gsap/js/gsap.js?ver=1796313066",
+      "https://hgd-media.de/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.4.2",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit/widgets/init/assets/js/widgets/core.js?ver=1796313066",
+      "https://hgd-media.de/wp-content/cache/min/1/wp-content/plugins/elementskit/widgets/init/assets/js/widgets/flip-box.js?ver=1796313066"
+    ]
+  },
+  "title": "Digitalagentur Hamburg für Kunden & Bewerber | HGD Media",
+  "typography": {
+    "families_used": [
+      {
+        "count": 37,
+        "value": "Inter"
+      },
+      {
+        "count": 5,
+        "value": "Font Awesome 5 Pro"
+      },
+      {
+        "count": 3,
+        "value": "Font Awesome 5 Brands"
+      },
+      {
+        "count": 3,
+        "value": "FontAwesome"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Brands"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 free"
+      },
+      {
+        "count": 2,
+        "value": "eicons"
+      },
+      {
+        "count": 2,
+        "value": "elementskit"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf",
+          "fa-brands-400.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Font Awesome 5 Free",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "inter-normal-latin-400.woff2",
+          "inter-italic-latin.woff2",
+          "inter-normal-latin.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "100",
+          "200",
+          "300",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "elementskit",
+        "files": [
+          "elementskit.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "flaticon_avista",
+        "files": [
+          "flaticon_avista.woff2",
+          "flaticon_avista.woff",
+          "flaticon_avista.eot",
+          "flaticon_avista.ttf",
+          "flaticon_avista.svg"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Font Awesome 5 Pro",
+        "files": [
+          "fa-regular-400.eot",
+          "fa-solid-900.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter Ersatz",
+        "files": [
+          "inter-normal-latin.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 53,
+        "value": "1em (--e-global-typography-text-font-size)"
+      },
+      {
+        "count": 48,
+        "value": "3.25em (--e-global-typography-5a9ab0a-font-size)"
+      },
+      {
+        "count": 48,
+        "value": "1.3em (--e-global-typography-9a0cdae-font-size)"
+      },
+      {
+        "count": 25,
+        "value": "16px"
+      },
+      {
+        "count": 21,
+        "value": "3.5em (--e-global-typography-primary-font-size)"
+      },
+      {
+        "count": 20,
+        "value": "15px"
+      },
+      {
+        "count": 15,
+        "value": "14px"
+      },
+      {
+        "count": 15,
+        "value": "inherit"
+      },
+      {
+        "count": 12,
+        "value": "18px"
+      },
+      {
+        "count": 11,
+        "value": "12px"
+      },
+      {
+        "count": 11,
+        "value": "24px"
+      },
+      {
+        "count": 11,
+        "value": "20px"
+      },
+      {
+        "count": 9,
+        "value": "1.5em (--e-global-typography-f68b14f-font-size)"
+      },
+      {
+        "count": 8,
+        "value": "14px (--field-font-size)"
+      },
+      {
+        "count": 8,
+        "value": "38px"
+      },
+      {
+        "count": 7,
+        "value": "40px"
+      },
+      {
+        "count": 7,
+        "value": "1.3em"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "32px"
+      },
+      {
+        "count": 6,
+        "value": "100px"
+      },
+      {
+        "count": 6,
+        "value": "80px"
+      },
+      {
+        "count": 6,
+        "value": "60px"
+      },
+      {
+        "count": 6,
+        "value": "30px"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 45,
+        "value": "400"
+      },
+      {
+        "count": 32,
+        "value": "500"
+      },
+      {
+        "count": 28,
+        "value": "500 (--e-global-typography-accent-font-weight)"
+      },
+      {
+        "count": 26,
+        "value": "700"
+      },
+      {
+        "count": 26,
+        "value": "600"
+      },
+      {
+        "count": 16,
+        "value": "500 (--e-global-typography-5a9ab0a-font-weight)"
+      },
+      {
+        "count": 16,
+        "value": "400 (--e-global-typography-9a0cdae-font-weight)"
+      },
+      {
+        "count": 15,
+        "value": "400 (--e-global-typography-text-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 3,
+        "value": "-.04em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.05em"
+      },
+      {
+        "count": 2,
+        "value": ".5px"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": "-.06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 48,
+        "value": "1em (--e-global-typography-5a9ab0a-line-height)"
+      },
+      {
+        "count": 33,
+        "value": "1"
+      },
+      {
+        "count": 21,
+        "value": "1em (--e-global-typography-primary-line-height)"
+      },
+      {
+        "count": 16,
+        "value": "inherit"
+      },
+      {
+        "count": 10,
+        "value": "1.3"
+      },
+      {
+        "count": 8,
+        "value": "0"
+      },
+      {
+        "count": 8,
+        "value": "1.3em"
+      },
+      {
+        "count": 6,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"tnum\""
+      },
+      {
+        "count": 1,
+        "value": "\"liga\" off,\"clig\" off"
+      }
+    ],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://hgd-media.de/"
+}

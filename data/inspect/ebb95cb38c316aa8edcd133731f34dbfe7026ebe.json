@@ -1,0 +1,524 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 6,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--_colors---accent-secondary--accent-secondary-default": "#583939",
+      "--_colors---brand-accent-primary--brand-accent-default": "#99988f",
+      "--_colors---state--accepting": "#bee6af",
+      "--_colors---state--declined": "#faea7f",
+      "--_colors---state--error": "#eb2c2f",
+      "--_colors---state--success": "#24690a"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#ff0"
+      },
+      {
+        "count": 1,
+        "value": "#aaadb0"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-05T20:01:43.095Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:0px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 126,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--_layout---column--col-2": "calc((100% - var(--layout-core-sizes--spacing-default))/2)",
+      "--_layout---column--col-3": "calc((100% - (2*var(--layout-core-sizes--spacing-default)))/3)",
+      "--_layout---layout-calculations--nav-size": "3rem",
+      "--_layout---raw-sizes--size-025": ".25rem",
+      "--_layout---raw-sizes--size-05": ".5rem",
+      "--_layout---raw-sizes--size-075": ".75rem",
+      "--_layout---raw-sizes--size-2": "2rem",
+      "--_layout---raw-sizes--size-200": "20rem",
+      "--_layout---raw-sizes--size-5": "5rem",
+      "--_layout---raw-sizes--size-8": "8rem",
+      "--_layout---spacing--no-space": "0rem",
+      "--_layout---spacing--space-2xsmall": "clamp(.125rem,.1rem + .125vw,.25rem)",
+      "--_layout---spacing--space-large": "clamp(1rem,.9rem + .5vw,1.5rem)",
+      "--_layout---spacing--space-medium": "clamp(.75rem,.7rem + .25vw,1rem)",
+      "--_layout---spacing--space-small": "clamp(.5rem,.45rem + .25vw,.75rem)",
+      "--_layout---spacing--space-xlarge": "clamp(1.25rem,1.1rem + .75vw,2rem)",
+      "--_layout---spacing--space-xsmall": "clamp(.25rem,.2rem + .25vw,.5rem)",
+      "--_text-styles---heading-size--2xlarge": "clamp(2.375rem,2rem + 1.875vw,4.25rem)",
+      "--_text-styles---heading-size--2xsmall": "clamp(.8125rem,.7875rem + .125vw,.9375rem)",
+      "--_text-styles---heading-size--large": "clamp(1.5rem,1.375rem + .625vw,2.125rem)",
+      "--_text-styles---heading-size--medium": "clamp(1.5rem,1.45rem + .25vw,1.75rem)",
+      "--_text-styles---heading-size--small": "clamp(1.125rem,1.075rem + .25vw,1.375rem)",
+      "--_text-styles---heading-size--xlarge": "clamp(1.875rem,1.65rem + 1.125vw,3rem)",
+      "--_text-styles---heading-size--xsmall": "clamp(1rem,.975rem + .125vw,1.125rem)",
+      "--_text-styles---paragraph-size--2xsmall": "clamp(.8125rem,.8rem + .0625vw,.875rem)",
+      "--_text-styles---paragraph-size--large": "clamp(1.125rem,1.1rem + .125vw,1.25rem)",
+      "--_text-styles---paragraph-size--medium": "clamp(1rem,.975rem + .125vw,1.125rem)",
+      "--_text-styles---paragraph-size--small": "clamp(.9375rem,.9125rem + .125vw,1rem)",
+      "--_text-styles---paragraph-size--xlarge": "clamp(1.2rem,1.12rem + .4vw,1.6rem)",
+      "--_text-styles---paragraph-size--xsmall": "clamp(.875rem,.8625rem + .0625vw,.9375rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 71,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 1,
+      "transform_3d": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 187065,
+    "css_files": 3,
+    "inline_css_bytes": 48953,
+    "js_bytes": 129494,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Halston - Webflow HTML website template",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "General Sans"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 65,
+      "viewport_units": 91
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "General Sans",
+        "files": [
+          "6a060cd7503d72ff714e62c8_GeneralSans-Variable.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "clamp(.8125rem,.8rem + .0625vw,.875rem) (--_text-styles---paragraph-size--2xsmall)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(.875rem,.8625rem + .0625vw,.9375rem) (--_text-styles---paragraph-size--xsmall)"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "8vw"
+      },
+      {
+        "count": 6,
+        "value": "clamp(.9375rem,.9125rem + .125vw,1rem) (--_text-styles---paragraph-size--small)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.5rem,1.375rem + .625vw,2.125rem) (--_text-styles---heading-size--large)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.875rem,1.65rem + 1.125vw,3rem) (--_text-styles---heading-size--xlarge)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.5rem,1.45rem + .25vw,1.75rem) (--_text-styles---heading-size--medium)"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "9vw"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1rem,.975rem + .125vw,1.125rem) (--_text-styles---paragraph-size--medium)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1rem,.975rem + .125vw,1.125rem) (--_typography---paragraph--paragraph-font-size)"
+      },
+      {
+        "count": 3,
+        "value": ".75rem (--_layout---raw-sizes--size-075)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.125rem,1.075rem + .25vw,1.375rem) (--_text-styles---heading-size--small)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1rem,.975rem + .125vw,1.125rem) (--_text-styles---heading-size--xsmall)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.125rem,1.1rem + .125vw,1.25rem) (--_text-styles---paragraph-size--large)"
+      },
+      {
+        "count": 3,
+        "value": "4vw"
+      },
+      {
+        "count": 3,
+        "value": "10vw"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(2.375rem,2rem + 1.875vw,4.25rem) (--_text-styles---heading-size--2xlarge)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.8125rem,.7875rem + .125vw,.9375rem) (--_text-styles---heading-size--2xsmall)"
+      },
+      {
+        "count": 2,
+        "value": "5vw"
+      },
+      {
+        "count": 2,
+        "value": "2vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 27,
+        "value": "500 (--_text-styles---weight--medium)"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "400 (--_text-styles---weight--normal)"
+      },
+      {
+        "count": 4,
+        "value": "600 (--_text-styles---weight--semi-bold)"
+      },
+      {
+        "count": 3,
+        "value": "500 (--_typography---paragraph--paragraph-font-weight)"
+      },
+      {
+        "count": 2,
+        "value": "200 (--_text-styles---weight--extra-light)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.025rem"
+      },
+      {
+        "count": 2,
+        "value": ".05rem"
+      },
+      {
+        "count": 2,
+        "value": "-.5vw"
+      },
+      {
+        "count": 2,
+        "value": "1vw"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".5vw"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "100% (--_text-styles---line-height--100)"
+      },
+      {
+        "count": 8,
+        "value": "130% (--_text-styles---line-height--130)"
+      },
+      {
+        "count": 5,
+        "value": "150% (--_text-styles---line-height--150)"
+      },
+      {
+        "count": 5,
+        "value": "120% (--_text-styles---line-height--120)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "120% (--_typography---label--label-line-height)"
+      },
+      {
+        "count": 3,
+        "value": "80% (--_text-styles---line-height--80)"
+      },
+      {
+        "count": 3,
+        "value": "110% (--_text-styles---line-height--110)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 29,
+    "variable_font_axes": []
+  },
+  "url": "https://halston-architecture-template.webflow.io/"
+}

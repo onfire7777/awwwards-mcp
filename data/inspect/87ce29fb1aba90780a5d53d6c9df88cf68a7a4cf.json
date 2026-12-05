@@ -1,0 +1,386 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-accent-grass": "#ff3e39",
+      "--color-accent-mud": "#9d868f",
+      "--color-accent-sky": "#a35bc7",
+      "--color-accent-sun": "#fea800",
+      "--color-alt-bg": "#4a0e27",
+      "--color-dark": "#0b0e0f",
+      "--color-light": "#ffffff",
+      "--color-main-bg": "#3b0d20"
+    },
+    "top_colors": [
+      {
+        "count": 1,
+        "value": "#ff3e39"
+      },
+      {
+        "count": 1,
+        "value": "#9d868f"
+      },
+      {
+        "count": 1,
+        "value": "#a35bc7"
+      },
+      {
+        "count": 1,
+        "value": "#fea800"
+      },
+      {
+        "count": 1,
+        "value": "#4a0e27"
+      },
+      {
+        "count": 1,
+        "value": "#0b0e0f"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#3b0d20"
+      },
+      {
+        "count": 1,
+        "value": "rgba(157, 134, 143, 0.4)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:56:46.845Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 40,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 8,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"matter.min.js\" in script URLs",
+      "name": "Matter.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 47,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 8
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 5,
+        "value": "0.15s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 4,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "filter": 2
+    },
+    "keyframes": [
+      "letter-jump"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 17657,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 235722,
+    "js_files": 8,
+    "skipped": [
+      "https://irinamoi.com/styles/links.css",
+      "https://irinamoi.com/styles/curtain.css",
+      "https://irinamoi.com/styles/introduction.css",
+      "https://irinamoi.com/styles/about.css",
+      "https://irinamoi.com/styles/work.css",
+      "https://irinamoi.com/styles/transition.css",
+      "https://irinamoi.com/styles/playground.css"
+    ]
+  },
+  "title": "Hello | Irina Moi",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "RomieMediumItalic"
+      },
+      {
+        "count": 3,
+        "value": "FoundersGroteskRegular"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 32
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "FoundersGroteskRegular",
+        "files": [
+          "founders-grotesk-regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "RomieMediumItalic",
+        "files": [
+          "Romie-MediumItalic.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "calc(24 * 100vw / 375)"
+      },
+      {
+        "count": 5,
+        "value": "calc(14 * 100vw / 375)"
+      },
+      {
+        "count": 4,
+        "value": "calc(18 * 100vw / 375)"
+      },
+      {
+        "count": 3,
+        "value": "calc(20 * 100vw / 375)"
+      },
+      {
+        "count": 2,
+        "value": "calc(46 * 100vw / 375)"
+      },
+      {
+        "count": 2,
+        "value": "calc(16 * 100vw / 375)"
+      },
+      {
+        "count": 2,
+        "value": "calc(30 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(64 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(140 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(116 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(34 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(76 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(26 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(32 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(13 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(18 * 100vw / 1680)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "normal"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "calc(2 * 100vw / 375)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.2 * 100vw / 375)"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.8 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1 * 100vw / 375)"
+      },
+      {
+        "count": 1,
+        "value": "calc(0.5 * 100vw / 375)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": "1.1667"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "0.7"
+      },
+      {
+        "count": 1,
+        "value": "0.87"
+      },
+      {
+        "count": 1,
+        "value": "0.77"
+      },
+      {
+        "count": 1,
+        "value": "0.88"
+      },
+      {
+        "count": 1,
+        "value": "0.84"
+      },
+      {
+        "count": 1,
+        "value": "1.08"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://irinamoi.com/"
+}

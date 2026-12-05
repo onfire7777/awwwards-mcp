@@ -1,0 +1,524 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 27,
+        "value": "#f7f3ea"
+      },
+      {
+        "count": 16,
+        "value": "#0009"
+      },
+      {
+        "count": 7,
+        "value": "#f7f3ead9"
+      },
+      {
+        "count": 7,
+        "value": "#f7f3ea0f"
+      },
+      {
+        "count": 6,
+        "value": "#242323"
+      },
+      {
+        "count": 5,
+        "value": "#f7f3ea80"
+      },
+      {
+        "count": 4,
+        "value": "#15130f"
+      },
+      {
+        "count": 3,
+        "value": "#8fb3d1"
+      },
+      {
+        "count": 3,
+        "value": "#f7f3eae6"
+      },
+      {
+        "count": 3,
+        "value": "#00000073"
+      },
+      {
+        "count": 3,
+        "value": "#000000e6"
+      },
+      {
+        "count": 3,
+        "value": "#f7f3eab3"
+      },
+      {
+        "count": 2,
+        "value": "#f7f3ea26"
+      },
+      {
+        "count": 2,
+        "value": "#f7f3eabf"
+      },
+      {
+        "count": 2,
+        "value": "#f7f3ea66"
+      },
+      {
+        "count": 2,
+        "value": "#ff4d4d"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T19:31:30.036Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/10"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 25,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--about-corner-size": "clamp(200px, 17vw, 340px)",
+      "--enter-gate-size": "clamp(160px, 42vw, 240px)",
+      "--switching-icon-size": "clamp(130px, 20.5vw, 350px)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in index-g3HySbo4.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index-g3HySbo4.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in index-g3HySbo4.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index-g3HySbo4.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 14,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 15,
+        "value": ".2s"
+      },
+      {
+        "count": 9,
+        "value": "1s"
+      },
+      {
+        "count": 8,
+        "value": ".6s"
+      },
+      {
+        "count": 6,
+        "value": ".35s"
+      },
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".25s"
+      },
+      {
+        "count": 3,
+        "value": "1.4s"
+      },
+      {
+        "count": 3,
+        "value": ".42s"
+      },
+      {
+        "count": 2,
+        "value": "1.8s"
+      }
+    ],
+    "easing_tokens": {
+      "--about-reveal-easing": "cubic-bezier(.4, 0, .2, 1)",
+      "--project-switch-easing": "cubic-bezier(.22, .61, .36, 1)"
+    },
+    "easings": [
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.22, .61, .36, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2,.7,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "filter": 3,
+      "will_change": 1
+    },
+    "keyframes": [
+      "loading-dot-blink",
+      "enter-gate-breathe",
+      "interaction-counter-glow",
+      "project-detail-info-in",
+      "project-detail-media-in",
+      "project-detail-thumb-in",
+      "caret-blink",
+      "gallery-hint-line"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 33,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 34204,
+    "css_files": 1,
+    "inline_css_bytes": 832,
+    "js_bytes": 748142,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "PORTFOLIO ZXC",
+  "typography": {
+    "families_used": [
+      {
+        "count": 18,
+        "value": "Courier New"
+      },
+      {
+        "count": 9,
+        "value": "Montserrat"
+      },
+      {
+        "count": 4,
+        "value": "TT Commons Pro"
+      },
+      {
+        "count": 2,
+        "value": "Edwardian Script ITC"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 10,
+      "viewport_units": 10
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Montserrat",
+        "files": [
+          "Montserrat-Regular.ttf",
+          "Montserrat-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 500",
+          "600 900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "TT Commons Pro",
+        "files": [
+          "TT-Commons-Pro-Bold-GFXTRA.COM-iF66f11118bc78d.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Edwardian Script ITC",
+        "files": [
+          "edwardianscriptitc.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": ".8rem"
+      },
+      {
+        "count": 3,
+        "value": ".68rem"
+      },
+      {
+        "count": 3,
+        "value": ".85rem"
+      },
+      {
+        "count": 2,
+        "value": ".7rem"
+      },
+      {
+        "count": 2,
+        "value": ".72rem"
+      },
+      {
+        "count": 2,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": ".78rem"
+      },
+      {
+        "count": 1,
+        "value": ".95rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.9rem,1.3vw,1.1rem)"
+      },
+      {
+        "count": 1,
+        "value": "2.1rem"
+      },
+      {
+        "count": 1,
+        "value": ".6rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,1.6vw,1.3rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.66rem,1vw,.78rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.6rem,6vw,2.1rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.2rem,5vw,3.6rem)"
+      },
+      {
+        "count": 1,
+        "value": ".58rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.8rem,3vw,2.4rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.8rem,4.4vw,4.4rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem,5.2vw,4.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.62rem,.75vw,.72rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.4rem,3vw,2.1rem)"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem"
+      },
+      {
+        "count": 1,
+        "value": ".65rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "100 500"
+      },
+      {
+        "count": 1,
+        "value": "600 900"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": ".05em"
+      },
+      {
+        "count": 5,
+        "value": ".06em"
+      },
+      {
+        "count": 4,
+        "value": ".03em"
+      },
+      {
+        "count": 3,
+        "value": ".08em"
+      },
+      {
+        "count": 2,
+        "value": ".04em"
+      },
+      {
+        "count": 1,
+        "value": ".12em"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".14em"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": ".95"
+      },
+      {
+        "count": 2,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.05"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 11,
+    "variable_font_axes": []
+  },
+  "url": "https://portfolio-zxc.com/"
+}

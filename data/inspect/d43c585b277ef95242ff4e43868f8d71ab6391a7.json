@@ -1,0 +1,686 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-card-default": "#1a1a1a",
+      "--color-custom-gray": "#6b6b6b",
+      "--color-gray-400": "oklch(70.7% .022 261.325)",
+      "--color-gray-600": "oklch(44.6% .03 256.802)",
+      "--color-neutral-300": "oklch(87% 0 0)",
+      "--color-neutral-400": "oklch(70.8% 0 0)",
+      "--color-neutral-50": "oklch(98.5% 0 0)",
+      "--color-neutral-800": "oklch(26.9% 0 0)",
+      "--color-neutral-900": "oklch(20.5% 0 0)",
+      "--color-orange": "#e44f19",
+      "--color-red-400": "oklch(70.4% .191 22.216)",
+      "--color-white": "#fff",
+      "--mobile-page-surround": "#e44f19",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--tw-gradient-from": "#17171780",
+      "--tw-gradient-to": "#00000059",
+      "--tw-gradient-via": "#0003",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 8,
+        "value": "#00000080"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 4,
+        "value": "#e44f19"
+      },
+      {
+        "count": 4,
+        "value": "#0009"
+      },
+      {
+        "count": 4,
+        "value": "#9069f3"
+      },
+      {
+        "count": 3,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 3,
+        "value": "#ff4900"
+      },
+      {
+        "count": 3,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 2,
+        "value": "#1c1c1c"
+      },
+      {
+        "count": 2,
+        "value": "#636363"
+      },
+      {
+        "count": 2,
+        "value": "#d1d0ce"
+      },
+      {
+        "count": 2,
+        "value": "#dadada"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:43:39.859Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "282/243"
+      },
+      {
+        "count": 1,
+        "value": "288/370"
+      },
+      {
+        "count": 1,
+        "value": "444/285"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:96rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 8,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--mobile-page-radius": "1.4rem",
+      "--spacing": ".25rem",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-6bdd12d0202b3fcc.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-6bdd12d0202b3fcc.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-6bdd12d0202b3fcc.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-d550959f38424051.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 16,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "20s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+      "--ease-out": "cubic-bezier(0,0,.2,1)"
+    },
+    "easings": [
+      {
+        "count": 12,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 10,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "clip_path": 1,
+      "css_nesting_or_layers": 5,
+      "filter": 6,
+      "transform_3d": 2,
+      "will_change": 4
+    },
+    "keyframes": [
+      "marquee",
+      "initParticleLabel",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 21,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 2165 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 4,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "4 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 77824,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 2216734,
+    "js_files": 10,
+    "skipped": [
+      "https://www.kunuminst.org/_next/static/chunks/pages/index-4067d98c567eb93b.js?dpl=dpl_9A4NF5ogx2MYeb13EHe5n6kpVno2",
+      "https://www.kunuminst.org/_next/static/4awTaY2oWW0BuP1ff-_bJ/_buildManifest.js?dpl=dpl_9A4NF5ogx2MYeb13EHe5n6kpVno2",
+      "https://www.kunuminst.org/_next/static/4awTaY2oWW0BuP1ff-_bJ/_ssgManifest.js?dpl=dpl_9A4NF5ogx2MYeb13EHe5n6kpVno2"
+    ]
+  },
+  "title": "Kunumi Institute",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "ABCMonumentGrotesk"
+      },
+      {
+        "count": 3,
+        "value": "ABCMonumentGroteskMono"
+      },
+      {
+        "count": 2,
+        "value": "OpenDyslexic"
+      },
+      {
+        "count": 1,
+        "value": "Instrument Sans"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "ABCMonumentGrotesk Fallback"
+      },
+      {
+        "count": 1,
+        "value": "ABCMonumentGroteskMono Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABCMonumentGrotesk",
+        "files": [
+          "ABCMonumentGrotesk-Regular-Trial.woff2",
+          "ABCMonumentGrotesk-Medium.woff2",
+          "ABCMonumentGrotesk-Medium.woff",
+          "d3234439a99d30f9-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "ABCMonumentGroteskMono",
+        "files": [
+          "ABCMonumentGroteskMono-Regular-Trial.woff",
+          "48631925a0e8bcc3-s.p.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "OpenDyslexic",
+        "files": [
+          "OpenDyslexic-Regular.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "ABCMonumentGrotesk Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "ABCMonumentGroteskMono Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1.4rem"
+      },
+      {
+        "count": 3,
+        "value": "1.1rem"
+      },
+      {
+        "count": 3,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.7rem"
+      },
+      {
+        "count": 2,
+        "value": "1.9rem"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": ".78125vw"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "2.25rem (--text-4xl)"
+      },
+      {
+        "count": 1,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 1,
+        "value": ".8rem"
+      },
+      {
+        "count": 1,
+        "value": ".9rem"
+      },
+      {
+        "count": 1,
+        "value": ".94rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3rem"
+      },
+      {
+        "count": 1,
+        "value": "1.15rem"
+      },
+      {
+        "count": 1,
+        "value": "1.24rem"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem"
+      },
+      {
+        "count": 1,
+        "value": "1.3333rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "600 (--font-weight-semibold)"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0em (--tracking-normal)"
+      },
+      {
+        "count": 1,
+        "value": "-.01rem"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "-.02rem"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": "-.025em (--tracking-tight)"
+      },
+      {
+        "count": 1,
+        "value": "-.04em"
+      },
+      {
+        "count": 1,
+        "value": ".06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,calc(2.5/2.25))"
+      },
+      {
+        "count": 1,
+        "value": "var(--tw-leading,calc(1.75/1.125))"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.05"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 1,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.kunuminst.org/"
+}

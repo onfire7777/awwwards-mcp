@@ -1,0 +1,600 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "plus-darker"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#0d0c0f",
+      "--black-15": "#0d0c0f26",
+      "--gray": "#1f1f1f",
+      "--gray-v2": "#202020",
+      "--light-gray": "#7d7b7f",
+      "--violet": "#660fed",
+      "--white": "#eceaef",
+      "--white-15": "#eceaef26",
+      "--yellow": "#ffd000"
+    },
+    "top_colors": [
+      {
+        "count": 27,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "rgb(9, 9, 10)"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "rgb(18, 18, 18)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(236, 234, 239, 0.05)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(236, 234, 239, 0.10)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#fff6"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#0000000d"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 1.00)"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:40:21.607Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "5 / 4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:767px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 73,
+    "grid_rules": 12,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in page HTML",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 4,
+    "images": 78,
+    "lottie_or_rive": false,
+    "svg_inline": 35,
+    "video": 29
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": "400ms"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": "600ms"
+      },
+      {
+        "count": 4,
+        "value": "300ms"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": "800ms"
+      },
+      {
+        "count": 2,
+        "value": "200ms"
+      },
+      {
+        "count": 2,
+        "value": "0.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 14,
+        "value": "cubic-bezier(.77, 0, .175, 1)"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)"
+      },
+      {
+        "count": 7,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.86, 0, .07, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.68, -.55, .265, 1.55)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 18,
+      "css_has_selector": 3,
+      "filter": 12,
+      "gradient_text": 4,
+      "transform_3d": 4,
+      "will_change": 10
+    },
+    "keyframes": [
+      "buttonShimmer",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 34,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 106508,
+    "css_files": 1,
+    "inline_css_bytes": 14812,
+    "js_bytes": 1601703,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "RoiHeads | Performance Marketing for iGaming",
+  "typography": {
+    "families_used": [
+      {
+        "count": 24,
+        "value": "Alfredino"
+      },
+      {
+        "count": 3,
+        "value": "Dincondensed"
+      },
+      {
+        "count": 3,
+        "value": "Manrope"
+      },
+      {
+        "count": 3,
+        "value": "Caveat"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Manrope",
+        "files": [
+          "6994acdd76f040a38f964b85_Manrope-Bold.woff2",
+          "6994acddfdd8cab68685f0d9_Manrope-SemiBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Caveat",
+        "files": [
+          "6994acdd7a295e1380db8d11_Caveat-Regular.woff2",
+          "6994acddf42c68bbdf97ceba_Caveat-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Alfredino",
+        "files": [
+          "6994f468d5d9d23e721874b8_AlfredinoSemirounded-Semirounded.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Dincondensed",
+        "files": [
+          "69e64b5906e80c6240966909_DINCondensed-DemiBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "2rem"
+      },
+      {
+        "count": 6,
+        "value": ".875rem"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "11.25rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": ".75rem"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "6.25rem"
+      },
+      {
+        "count": 2,
+        "value": ".625rem"
+      },
+      {
+        "count": 2,
+        "value": "3.75rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(100vw / 100)"
+      },
+      {
+        "count": 1,
+        "value": "calc(100vw / 20)"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 21,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 19,
+        "value": "-.08em"
+      },
+      {
+        "count": 2,
+        "value": "-0.04em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "85%"
+      },
+      {
+        "count": 12,
+        "value": "140%"
+      },
+      {
+        "count": 5,
+        "value": "120%"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 32,
+    "variable_font_axes": []
+  },
+  "url": "https://roiheads.com/"
+}

@@ -1,0 +1,812 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--base-color": "#ebebeb",
+      "--charcol-color": "#1E2020",
+      "--highlight-color": "#f5f5f5",
+      "--homepage-slideshow-subheading-color": "#fcfaf6",
+      "--on-sale-badge-background": "#a85439",
+      "--on-sale-badge-text": "#ffffff",
+      "--primary-white-color": "#fff",
+      "--rich-text-color": "#4a4d4e",
+      "--skeleton-background": "#f1f1f1",
+      "--slideshow-background": "#f2f2f2",
+      "--slideshow-slide-background": "#f2f2f2"
+    },
+    "top_colors": [
+      {
+        "count": 141,
+        "value": "#1e2020"
+      },
+      {
+        "count": 89,
+        "value": "#fff"
+      },
+      {
+        "count": 76,
+        "value": "rgb(var(--text-color)"
+      },
+      {
+        "count": 49,
+        "value": "#aaabab"
+      },
+      {
+        "count": 36,
+        "value": "#eaeaea"
+      },
+      {
+        "count": 33,
+        "value": "#6a6a6d"
+      },
+      {
+        "count": 32,
+        "value": "rgb(var(--background)"
+      },
+      {
+        "count": 31,
+        "value": "#000"
+      },
+      {
+        "count": 23,
+        "value": "rgb(var(--text-primary)"
+      },
+      {
+        "count": 23,
+        "value": "#4a4d4e"
+      },
+      {
+        "count": 17,
+        "value": "#ffffff"
+      },
+      {
+        "count": 17,
+        "value": "rgb(var(--background-primary)"
+      },
+      {
+        "count": 16,
+        "value": "#2b2e2f"
+      },
+      {
+        "count": 14,
+        "value": "#a85439"
+      },
+      {
+        "count": 12,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 12,
+        "value": "rgb(var(--button-background)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:51:25.928Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-ratio,var(--default-aspect-ratio))"
+      },
+      {
+        "count": 1,
+        "value": "3/4"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "405/540"
+      },
+      {
+        "count": 1,
+        "value": "405/88"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 173,
+        "value": "min-width:700px"
+      },
+      {
+        "count": 64,
+        "value": "min-width:1150px"
+      },
+      {
+        "count": 51,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 49,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 38,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 34,
+        "value": "min-width:1000px"
+      },
+      {
+        "count": 30,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 22,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 19,
+        "value": "max-width:699px"
+      },
+      {
+        "count": 16,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 16,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1800px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 444,
+    "grid_rules": 241,
+    "spacing_tokens": {
+      "--spacing-0-5": "0.125rem",
+      "--spacing-1": "0.25rem",
+      "--spacing-1-3": "0.313rem",
+      "--spacing-1-5": "0.375rem",
+      "--spacing-10": "2.5rem",
+      "--spacing-11": "2.75rem",
+      "--spacing-11-5": "2.813rem",
+      "--spacing-12": "3rem",
+      "--spacing-14": "3.5rem",
+      "--spacing-14-5": "3.75rem",
+      "--spacing-16": "4rem",
+      "--spacing-2": "0.5rem",
+      "--spacing-2-5": "0.625rem",
+      "--spacing-3": "0.75rem",
+      "--spacing-3-5": "0.875rem",
+      "--spacing-3-7": "0.938rem",
+      "--spacing-4": "1rem",
+      "--spacing-4-5": "1.125rem",
+      "--spacing-5": "1.25rem",
+      "--spacing-5-5": "1.375rem",
+      "--spacing-6": "1.5rem",
+      "--spacing-6-4": "1.6rem",
+      "--spacing-6-5": "1.625rem",
+      "--spacing-7": "1.75rem",
+      "--spacing-7-5": "1.875rem",
+      "--spacing-8": "2rem",
+      "--spacing-8-5": "2.125rem",
+      "--spacing-8-7": "2.188rem",
+      "--spacing-9": "2.25rem",
+      "--spacing-9-5": "2.375rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in main.min.js",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in main.min.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 40,
+    "images": 70,
+    "lottie_or_rive": false,
+    "svg_inline": 74,
+    "video": 2
+  },
+  "motion": {
+    "animations": 19,
+    "durations": [
+      {
+        "count": 119,
+        "value": ".2s"
+      },
+      {
+        "count": 38,
+        "value": ".3s"
+      },
+      {
+        "count": 15,
+        "value": ".25s"
+      },
+      {
+        "count": 15,
+        "value": ".5s"
+      },
+      {
+        "count": 12,
+        "value": ".15s"
+      },
+      {
+        "count": 11,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": "0.2s"
+      },
+      {
+        "count": 3,
+        "value": "0.15s"
+      },
+      {
+        "count": 3,
+        "value": "1.5s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 111,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 50,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "ease-out"
+      },
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.34, 1.56, .64, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22, 1, .36, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4, 0, .22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.32,.72,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.5,0,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 28,
+      "clip_path": 6,
+      "css_has_selector": 29,
+      "custom_cursor": 1,
+      "filter": 13,
+      "gradient_text": 2,
+      "mask": 2,
+      "text_stroke": 2,
+      "will_change": 17
+    },
+    "keyframes": [
+      "vslyAntiFlickerFadeIn",
+      "seamlessTickerScroll",
+      "react-loading-skeleton",
+      "slideDownFadeIn",
+      "cio-spinner",
+      "button-loader-pulse",
+      "pulse",
+      "translateFull",
+      "ping",
+      "tickerScroll",
+      "skeleton-loading",
+      "fadeIn",
+      "yotpo-stars-shimmer"
+    ],
+    "reduced_motion_rules": 8,
+    "transitions": 167,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1029 KB of JavaScript read, 34 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "24 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "13 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 13
+  },
+  "sources": {
+    "css_bytes": 424326,
+    "css_files": 8,
+    "inline_css_bytes": 214972,
+    "js_bytes": 1053620,
+    "js_files": 10,
+    "skipped": [
+      "https://fahertybrand.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+      "https://cdn.shopify.com/extensions/01a2424a-e64b-7857-ac5f-114a55031d65/loop-returns-541/assets/onstore-block.css",
+      "https://cdn.shopify.com/extensions/01a24088-3b9e-7977-98b9-7ddce46f95eb/swym-relay-930/assets/wishlistcollections.css",
+      "https://cdn.shopify.com/extensions/01a240eb-bde0-73d7-a241-656b5132df11/tolstoy-2108/assets/tolstoy-builder.css",
+      "https://fahertybrand.com/cdn/shop/t/1515/assets/component-nav-item-animation.css?v=73214653542396922261796154904",
+      "https://fahertybrand.com/cdn/shop/t/1515/assets/country-flags.css?v=20096791881535301791796155108",
+      "https://ripplrewards.nyc3.digitaloceanspaces.com/static/css/rediem-dash.css?v=ce980fdbd3bc906c44c855eea03416b85848a803",
+      "https://cdn.shopify.com/extensions/01a242e8-01fb-7166-b577-38fcb140beb3/rediem-530/assets/rediem-referral.css",
+      "https://rapid-cdn.yottaa.com/rapid/lib/T8KwMVpm9ecpQw.js (Could not reach rapid-cdn.yottaa.com: fetch failed)",
+      "https://fahertybrand.com/cdn/shopifycloud/storefront/assets/storefront/remote_product_tracking-91d95044.js"
+    ]
+  },
+  "title": "Faherty Brand - Official Site",
+  "typography": {
+    "families_used": [
+      {
+        "count": 158,
+        "value": "Sohne Light"
+      },
+      {
+        "count": 24,
+        "value": "Sohne semibold"
+      },
+      {
+        "count": 22,
+        "value": "Sohne Extra Light"
+      },
+      {
+        "count": 12,
+        "value": "Sohne"
+      },
+      {
+        "count": 6,
+        "value": "Söhne"
+      },
+      {
+        "count": 6,
+        "value": "ITC Cheltenham"
+      },
+      {
+        "count": 5,
+        "value": "Inter"
+      },
+      {
+        "count": 4,
+        "value": "Barlow"
+      },
+      {
+        "count": 4,
+        "value": "Cheltenham Light"
+      },
+      {
+        "count": 2,
+        "value": "Fraunces"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Fraunces",
+        "files": [
+          "fraunces_n3.eb6167b8e91a4d1bd5856f011cf4040a1c7f82c4.woff2",
+          "fraunces_n3.358d9e4f36c5950dc30ac8bff0428c25af172c96.woff",
+          "fraunces_i3.e0ff4c3bb7007ab3e6b73bd1c290ad876c3118c5.woff2",
+          "fraunces_i3.6dd9ea4d0b88a3e338e2ba46f08764f8e8e64236.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Barlow",
+        "files": [
+          "barlow_n5.a193a1990790eba0cc5cca569d23799830e90f07.woff2",
+          "barlow_n5.ae31c82169b1dc0715609b8cc6a610b917808358.woff",
+          "barlow_i5.714d58286997b65cd479af615cfa9bb0a117a573.woff2",
+          "barlow_i5.0120f77e6447d3b5df4bbec8ad8c2d029d87fb21.woff",
+          "barlow_n7.691d1d11f150e857dcbc1c10ef03d825bc378d81.woff2",
+          "barlow_n7.4fdbb1cb7da0e2c2f88492243ffa2b4f91924840.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohne",
+        "files": [
+          "Sohne-Regular.woff2",
+          "Sohne-Regular.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Sohne semibold",
+        "files": [
+          "Sohne-Kraftig.woff2",
+          "Sohne-Kraftig.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Sohne Light",
+        "files": [
+          "Sohne-Light.woff2",
+          "Sohne-Light.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohne Extra Light",
+        "files": [
+          "Sohne-Extralight.woff2",
+          "Sohne-Extralight.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cheltenham Light",
+        "files": [
+          "CheltenhamStdLight.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ITC Cheltenham Std",
+        "files": [
+          "ITCCheltenham.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ITC Cheltenham",
+        "files": [
+          "ITCCheltenham.woff"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "${encodeURIComponent(s",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 101,
+        "value": "14px"
+      },
+      {
+        "count": 100,
+        "value": "12px"
+      },
+      {
+        "count": 46,
+        "value": "10px"
+      },
+      {
+        "count": 41,
+        "value": "16px"
+      },
+      {
+        "count": 12,
+        "value": "8px"
+      },
+      {
+        "count": 12,
+        "value": "18px"
+      },
+      {
+        "count": 10,
+        "value": "0.75rem (--text-sm)"
+      },
+      {
+        "count": 9,
+        "value": "1.5rem"
+      },
+      {
+        "count": 9,
+        "value": "0.75rem"
+      },
+      {
+        "count": 8,
+        "value": "0.875rem"
+      },
+      {
+        "count": 8,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "28px"
+      },
+      {
+        "count": 7,
+        "value": "0.6875rem (--text-xs)"
+      },
+      {
+        "count": 7,
+        "value": "0.875rem (--text-base)"
+      },
+      {
+        "count": 6,
+        "value": "11px"
+      },
+      {
+        "count": 6,
+        "value": "21px"
+      },
+      {
+        "count": 5,
+        "value": "32px"
+      },
+      {
+        "count": 5,
+        "value": "42px"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "0.625rem (--text-xxs)"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem (--text-h3)"
+      },
+      {
+        "count": 3,
+        "value": ".875rem"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem (--text-h5)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 176,
+        "value": "400"
+      },
+      {
+        "count": 50,
+        "value": "300"
+      },
+      {
+        "count": 17,
+        "value": "700"
+      },
+      {
+        "count": 15,
+        "value": "500"
+      },
+      {
+        "count": 7,
+        "value": "300 (--heading-font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 44,
+        "value": "1.2px"
+      },
+      {
+        "count": 41,
+        "value": "2px"
+      },
+      {
+        "count": 38,
+        "value": "1.4px"
+      },
+      {
+        "count": 12,
+        "value": "1px"
+      },
+      {
+        "count": 8,
+        "value": ".5px"
+      },
+      {
+        "count": 7,
+        "value": "-0.02em (--heading-letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0.025rem"
+      },
+      {
+        "count": 3,
+        "value": ".14px"
+      },
+      {
+        "count": 2,
+        "value": "0.125rem"
+      },
+      {
+        "count": 2,
+        "value": "1.8px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 104,
+        "value": "100%"
+      },
+      {
+        "count": 59,
+        "value": "120%"
+      },
+      {
+        "count": 43,
+        "value": "140%"
+      },
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 14,
+        "value": "1.4"
+      },
+      {
+        "count": 9,
+        "value": "95%"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 6,
+        "value": "1.7"
+      },
+      {
+        "count": 6,
+        "value": "1.6"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 7,
+        "value": "\"liga\" off,\"clig\" off"
+      },
+      {
+        "count": 2,
+        "value": "'liga' off,'clig' off"
+      }
+    ],
+    "uppercase_rules": 113,
+    "variable_font_axes": []
+  },
+  "url": "https://fahertybrand.com/"
+}

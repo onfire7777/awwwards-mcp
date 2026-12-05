@@ -1,0 +1,817 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "var(--overlay-mix, normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--page-mix, normal)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "var(--page-layout-mix, normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--colorfilter-mix, lighten)"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background-1": "#141414",
+      "--background-2-blur": "rgba(32, 32, 32, .6)",
+      "--background-3": "#111111",
+      "--background-blur-rgba": "rgba(3, 3, 3, .6)",
+      "--background-color": "rgba(255, 255, 255, 0)",
+      "--background-force-dark": "#111111",
+      "--baseColor-accent": "#FF0000",
+      "--buffer-background-color": "rgba(255, 255, 255, 0.075)",
+      "--button-background-color": "rgba(168, 168, 168, 0.6)",
+      "--button-icon-color": "rgba(0, 0, 0, 0.9)",
+      "--color-default-hex": "#c4c4c4",
+      "--color-interface-element-checked": "#ffffff",
+      "--icon-color": "rgba(255, 255, 255, 0.85)",
+      "--progress-background-color": "rgba(255, 255, 255, 0.12)",
+      "--scroll-shadow-context-menu": "rgba(0, 0, 0, .025)",
+      "--swatch-1": "rgba(255, 255, 255, 0.85)",
+      "--swatch-2": "rgba(255, 255, 255, 0.75)",
+      "--swatch-3": "rgba(255, 255, 255, 0.6)",
+      "--swatch-4": "rgba(255, 255, 255, 0.4)",
+      "--swatch-5": "rgba(255, 255, 255, 0.25)",
+      "--text-color": "rgba(255, 255, 255, 0.85)",
+      "--ui-border-bars-solid": "#e0e0e0",
+      "--ui-checkers-bg": "#FFFFFF",
+      "--ui-details-background": "#444444",
+      "--ui-fileName-background": "#F1F1F1",
+      "--ui-files-background": "#F2F2F2",
+      "--ui-hint-background": "#B7C9FF",
+      "--ui-list-block-active": "#f9f9f9",
+      "--ui-load-spinner-large-background-color": "rgba(120,115,115,.75)",
+      "--ui-message-background": "#FFE600",
+      "--ui-noFiles-fill": "#CECECE",
+      "--ui-svg-shade": "#242424"
+    },
+    "top_colors": [
+      {
+        "count": 48,
+        "value": "rgba(var(--basecolor-default-reverse-rgb)"
+      },
+      {
+        "count": 16,
+        "value": "rgba(255, 255, 255, 0.85)"
+      },
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#ffffff"
+      },
+      {
+        "count": 11,
+        "value": "rgba(255, 255, 255, 0.4)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,var(--processing-dark-opacity)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255,255,255,var(--processing-opacity)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(255,255,255,var(--processing-dark-opacity)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--basecolor-accent-reverse-rgb)"
+      },
+      {
+        "count": 3,
+        "value": "#ff0000"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 0.75)"
+      },
+      {
+        "count": 3,
+        "value": "#111111"
+      },
+      {
+        "count": 3,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#f2f2f2"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.01)"
+      }
+    ]
+  },
+  "generator": "Cargo (https://cargo.site)",
+  "inspected_at": "2026-12-05T19:57:38.342Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 44,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--baseColor-accent-reverse-rgb": "255, 255, 255",
+      "--baseColor-accent-rgb": "255, 0, 0",
+      "--borderRadius-small": "5px",
+      "--button-background-radius": "50%",
+      "--button-size": "30px",
+      "--element-gap": "1px",
+      "--fontSize-default": "14.5px",
+      "--fontSize-header": "17px",
+      "--fontSize-large": "22px",
+      "--fontSize-secondary": "13.5px",
+      "--fontSize-small": "12px",
+      "--gutter-expand": "0",
+      "--icon-size": "32%",
+      "--link-spacing": "calc(var(--spacing-1) * 5 / 6)",
+      "--mobile-padding-offset": "0.37",
+      "--noise-density-size": "256px",
+      "--spacing-1": "15px",
+      "--spacing-half": "calc(var(--spacing-1) * .5)",
+      "--text-padding": "0 1.2em 0 1.0em",
+      "--ui-width-colorpicker": "244px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 11,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 19,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".28s"
+      },
+      {
+        "count": 5,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": "222ms"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 1,
+        "value": "100ms"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "333ms"
+      },
+      {
+        "count": 1,
+        "value": "120ms"
+      }
+    ],
+    "easing_tokens": {
+      "--enter": "cubic-bezier(var(--x1), var(--y1), var(--x2), var(--y2))",
+      "--exit": "cubic-bezier(var(--x1-r), var(--y1-r), var(--x2-r), var(--y2-r))"
+    },
+    "easings": [
+      {
+        "count": 19,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.26, .27, .38, .925)"
+      },
+      {
+        "count": 5,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "steps(2, end)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 17,
+      "clip_path": 8,
+      "css_has_selector": 10,
+      "filter": 22,
+      "mask": 2,
+      "text_stroke": 1,
+      "transform_3d": 81,
+      "will_change": 14
+    },
+    "keyframes": [
+      "page-transition-out",
+      "page-transition-in",
+      "page-transition-overlay-exit",
+      "scrollAnimationFadeIn-1",
+      "scrollAnimationFadeIn-2",
+      "scrollAnimationFadeIn-3",
+      "scrollAnimationFadeOut-1",
+      "scrollAnimationFadeOut-2",
+      "scrollAnimationFadeOut-3",
+      "scrollAnimationFadeInOut-1",
+      "scrollAnimationFadeInOut-2",
+      "scrollAnimationFadeInOut-3",
+      "scrollAnimationFlyIn-1",
+      "scrollAnimationFlyIn-2",
+      "scrollAnimationFlyIn-3",
+      "scrollAnimationFlyInFadeIn-1",
+      "scrollAnimationFlyInFadeIn-2",
+      "scrollAnimationFlyInFadeIn-3",
+      "scrollAnimationFlyOut-1",
+      "scrollAnimationFlyOut-2",
+      "scrollAnimationFlyOut-3",
+      "scrollAnimationFlyInOut-1",
+      "scrollAnimationFlyInOut-2",
+      "scrollAnimationFlyInOut-3",
+      "scrollAnimationBlurIn-1",
+      "scrollAnimationBlurIn-2",
+      "scrollAnimationBlurIn-3",
+      "scrollAnimationScaleInOut-1",
+      "scrollAnimationScaleInOut-2",
+      "scrollAnimationScaleInOut-3",
+      "scrollAnimationScaleIn-1",
+      "scrollAnimationScaleIn-2",
+      "scrollAnimationScaleIn-3",
+      "scrollAnimationScaleOut-1",
+      "scrollAnimationScaleOut-2",
+      "scrollAnimationScaleOut-3",
+      "scrollAnimationHelix-1",
+      "scrollAnimationHelix-2",
+      "scrollAnimationHelix-3",
+      "scrollAnimationConveyor-1"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": true
+  },
+  "notes": [
+    "No script bundle could be read, so library detection rests on URLs and HTML only."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "2 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 56102,
+    "css_files": 1,
+    "inline_css_bytes": 76951,
+    "js_bytes": 0,
+    "js_files": 0,
+    "skipped": []
+  },
+  "title": "Tong's Website",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "Diatype Variable"
+      },
+      {
+        "count": 10,
+        "value": "Monument Grotesk Variable"
+      },
+      {
+        "count": 9,
+        "value": "ROM Variable"
+      },
+      {
+        "count": 8,
+        "value": "Favorit Variable"
+      },
+      {
+        "count": 8,
+        "value": "Monument Grotesk Semi-Mono Variable"
+      },
+      {
+        "count": 8,
+        "value": "Monument Grotesk Mono Variable"
+      },
+      {
+        "count": 8,
+        "value": "Arizona Flare Variable"
+      },
+      {
+        "count": 7,
+        "value": "Diatype Semi-Mono Variable"
+      },
+      {
+        "count": 7,
+        "value": "Arizona Mix Variable"
+      },
+      {
+        "count": 6,
+        "value": "Diatype Mono Variable"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "Favorit Variable",
+        "files": [
+          "CargoFavoritVariable.woff2",
+          "CargoFavoritItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Monument Grotesk Variable",
+        "files": [
+          "CargoMonumentGroteskPlusVariable.woff2",
+          "CargoMonumentGroteskItalicPlusVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 1000"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Monument Grotesk Semi-Mono Variable",
+        "files": [
+          "CargoMonumentGroteskPlusVariable.woff2",
+          "CargoMonumentGroteskItalicPlusVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Monument Grotesk Mono Variable",
+        "files": [
+          "CargoMonumentGroteskPlusVariable.woff2",
+          "CargoMonumentGroteskItalicPlusVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Diatype Variable",
+        "files": [
+          "Cargo-DiatypePlusVariable.woff2",
+          "Cargo-DiatypePlusVariable-Italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 1000"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Diatype Semi-Mono Variable",
+        "files": [
+          "Cargo-DiatypePlusVariable.woff2",
+          "Cargo-DiatypePlusVariable-Italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Diatype Mono Variable",
+        "files": [
+          "Cargo-DiatypePlusVariable.woff2",
+          "Cargo-DiatypePlusVariable-Italic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Arizona Sans Variable",
+        "files": [
+          "CargoArizonaPlusVariable.woff2",
+          "CargoArizonaPlusItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Arizona Flare Variable",
+        "files": [
+          "CargoArizonaPlusVariable.woff2",
+          "CargoArizonaPlusItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Arizona Mix Variable",
+        "files": [
+          "CargoArizonaPlusVariable.woff2",
+          "CargoArizonaPlusItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Arizona Text Variable",
+        "files": [
+          "CargoArizonaPlusVariable.woff2",
+          "CargoArizonaPlusItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Arizona Serif Variable",
+        "files": [
+          "CargoArizonaPlusVariable.woff2",
+          "CargoArizonaPlusItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "ROM Variable",
+        "files": [
+          "CargoROMVariable.woff2",
+          "CargoROMItalicVariable.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "14.5px (--fontSize-default)"
+      },
+      {
+        "count": 5,
+        "value": "17px"
+      },
+      {
+        "count": 4,
+        "value": "1.1rem"
+      },
+      {
+        "count": 3,
+        "value": "1.2rem"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.05rem"
+      },
+      {
+        "count": 3,
+        "value": "12px (--fontSize-small)"
+      },
+      {
+        "count": 3,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "var(--base-size)"
+      },
+      {
+        "count": 1,
+        "value": "calc(var(--base-size)*1)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14.5px,1*14.5px,2.4rem)"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      },
+      {
+        "count": 1,
+        "value": "0.8rem"
+      },
+      {
+        "count": 1,
+        "value": "1.00rem"
+      },
+      {
+        "count": 1,
+        "value": "3.50rem"
+      },
+      {
+        "count": 1,
+        "value": "20.7rem"
+      },
+      {
+        "count": 1,
+        "value": "17px (--fontSize-header)"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 42,
+        "value": "200 700"
+      },
+      {
+        "count": 18,
+        "value": "200 1000"
+      },
+      {
+        "count": 16,
+        "value": "200 900"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "300 900"
+      },
+      {
+        "count": 6,
+        "value": "300 700"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "0em"
+      },
+      {
+        "count": 2,
+        "value": "initial"
+      },
+      {
+        "count": 1,
+        "value": "-0.012em"
+      },
+      {
+        "count": 1,
+        "value": "-0.071em"
+      },
+      {
+        "count": 1,
+        "value": "-0.092em"
+      },
+      {
+        "count": 1,
+        "value": "-0.041em"
+      },
+      {
+        "count": 1,
+        "value": "var(--account-manager-letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "initial"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "1.65 (--lineHeight-default)"
+      },
+      {
+        "count": 1,
+        "value": "1.35"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": [
+      {
+        "count": 4,
+        "value": "'slnt' 0, 'MONO' 0"
+      },
+      {
+        "count": 3,
+        "value": "'slnt' 0"
+      },
+      {
+        "count": 2,
+        "value": "'slnt' 0, 'SRFF' 0.25"
+      },
+      {
+        "count": 1,
+        "value": "'slnt' 0, 'MONO' 0.5"
+      },
+      {
+        "count": 1,
+        "value": "'slnt' 0, 'SRFF' 0.5"
+      }
+    ]
+  },
+  "url": "https://zitongzhao.info/"
+}

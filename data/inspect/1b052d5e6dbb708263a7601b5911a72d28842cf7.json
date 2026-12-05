@@ -1,0 +1,615 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000000",
+      "--color-inflect-blue": "#000dff",
+      "--color-inflect-cyan": "#0bbbef",
+      "--color-inflect-deep-blue": "#1226aa",
+      "--color-inflect-grey": "#e6efee",
+      "--color-inflect-mid-blue": "#0068ff",
+      "--color-inflect-navy": "#220f47",
+      "--color-inflect-orange": "#ff7900",
+      "--color-inflect-purple": "#9c15bc",
+      "--color-inflect-teal": "#00e29c",
+      "--color-inflect-yellow": "#EDFF00",
+      "--color-light-grey": "#eeeeee",
+      "--color-light-mid-grey": "#cccccc",
+      "--color-white": "#ffffff",
+      "--color-work-section-bg": "#2b2b2b",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#ddd"
+      },
+      {
+        "count": 4,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#777"
+      },
+      {
+        "count": 4,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 4,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 4,
+        "value": "#e8e8e8"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c880"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 2,
+        "value": "#ccc"
+      },
+      {
+        "count": 2,
+        "value": "#e8e8e899"
+      },
+      {
+        "count": 2,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      }
+    ]
+  },
+  "generator": "Astro v6.3.6",
+  "inspected_at": "2026-12-05T17:54:46.835Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "5 / 3"
+      },
+      {
+        "count": 1,
+        "value": "25 / 17"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "max-width:48rem"
+      },
+      {
+        "count": 2,
+        "value": "max-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "max-width:56rem"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:30rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 67,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--font-size-body": "min( var(--font-size-body-ultra-max), calc( clamp(.8125rem, .7875rem + .175vw, var(--font-size-body-base-max)) + (var(--font-size-body-ultra-max) - var(--font-size-body-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-body-base-max": ".875rem",
+      "--font-size-body-sm": "min( var(--font-size-body-sm-ultra-max), calc( clamp(.75rem, .72rem + .15vw, var(--font-size-body-sm-base-max)) + (var(--font-size-body-sm-ultra-max) - var(--font-size-body-sm-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-body-sm-base-max": ".8125rem",
+      "--font-size-body-sm-ultra-max": "calc(var(--font-size-body-sm-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-body-ultra-max": "calc(var(--font-size-body-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-body-xsm": "min( var(--font-size-body-xsm-ultra-max), calc( clamp(.625rem, .6rem + .12vw, var(--font-size-body-xsm-base-max)) + (var(--font-size-body-xsm-ultra-max) - var(--font-size-body-xsm-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-body-xsm-base-max": ".6875rem",
+      "--font-size-body-xsm-ultra-max": "calc(var(--font-size-body-xsm-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-card-title": "min( var(--font-size-card-title-ultra-max), calc( clamp(1.125rem, 1rem + .5vw, var(--font-size-card-title-base-max)) + (var(--font-size-card-title-ultra-max) - var(--font-size-card-title-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-card-title-base-max": "1.2rem",
+      "--font-size-card-title-ultra-max": "calc(var(--font-size-card-title-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-footer-heading-base-max": "2rem",
+      "--font-size-h1": "min( var(--font-size-h1-ultra-max), calc( clamp(2.25rem, 1.5rem + 3vw, var(--font-size-h1-base-max)) + (var(--font-size-h1-ultra-max) - var(--font-size-h1-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-h1-base-max": "2.9rem",
+      "--font-size-h1-large": "calc(var(--font-size-h1) * 3)",
+      "--font-size-h1-ultra-max": "calc(var(--font-size-h1-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-h2": "min( var(--font-size-h2-ultra-max), calc( clamp(2rem, 1.35rem + 2.75vw, var(--font-size-h2-base-max)) + (var(--font-size-h2-ultra-max) - var(--font-size-h2-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-h2-base-max": "2.2rem",
+      "--font-size-h2-ultra-max": "calc(var(--font-size-h2-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-h3": "min( var(--font-size-h3-ultra-max), calc( clamp(1.5rem, 1.2rem + 1.25vw, var(--font-size-h3-base-max)) + (var(--font-size-h3-ultra-max) - var(--font-size-h3-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-h3-base-max": "1.6rem",
+      "--font-size-h3-ultra-max": "calc(var(--font-size-h3-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-h4": "min( var(--font-size-h4-ultra-max), calc( clamp(1.125rem, 1.05rem + .4vw, var(--font-size-h4-base-max)) + (var(--font-size-h4-ultra-max) - var(--font-size-h4-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-h4-base-max": "1.2rem",
+      "--font-size-h4-ultra-max": "calc(var(--font-size-h4-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-h5": "min( var(--font-size-h5-ultra-max), calc( clamp(1.0625rem, 1rem + .3vw, var(--font-size-h5-base-max)) + (var(--font-size-h5-ultra-max) - var(--font-size-h5-base-max)) * var(--fluid-ultra-progress) ) )",
+      "--font-size-h5-base-max": "1.25rem",
+      "--font-size-h5-ultra-max": "calc(var(--font-size-h5-base-max) * var(--fluid-scale-ratio))",
+      "--font-size-intro": "calc(var(--font-size-body) * 1.25)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in SiteLayout.astro_astro_type_script_index_0_lang.ggdh0A1-.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in registry.DUTgSrD_.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in registry.DUTgSrD_.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.min.js\" in SiteLayout.astro_astro_type_script_index_0_lang.ggdh0A1-.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in registry.DUTgSrD_.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in router.Bfvgbw9c.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 1,
+    "images": 66,
+    "lottie_or_rive": false,
+    "svg_inline": 11,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".05s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 7,
+        "value": "ease-out"
+      },
+      {
+        "count": 6,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.5,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(8)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 2,
+      "css_has_selector": 6,
+      "filter": 2,
+      "gradient_text": 2,
+      "mask": 1,
+      "transform_3d": 6,
+      "will_change": 9
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "loader",
+      "fa-spin",
+      "astroFadeInOut",
+      "astroFadeIn",
+      "astroFadeOut",
+      "astroSlideFromRight",
+      "astroSlideFromLeft",
+      "astroSlideToRight",
+      "astroSlideToLeft"
+    ],
+    "reduced_motion_rules": 13,
+    "transitions": 33,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 380 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 200198,
+    "css_files": 2,
+    "inline_css_bytes": 23909,
+    "js_bytes": 389218,
+    "js_files": 10,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://inflect.co.uk/_astro/index.DcLXd38g.js",
+      "https://inflect.co.uk/_astro/talk-to-us-cta.BhUsVQoB.js"
+    ]
+  },
+  "title": "Strategy, Communications & Public Affairs Consultancy | Inflect",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Host Grotesk"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "FontAwesome"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 44,
+      "viewport_units": 44
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Host Grotesk",
+        "files": [
+          "co3SmWBnlCJ3U42vbbfdwMjZoULo4bgYM-BIrC-NJlWj_g.ttf",
+          "co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuefOzhY.ttf",
+          "co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuTnJzhY.ttf",
+          "co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuQDJzhY.ttf",
+          "co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuWfJzhY.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700",
+          "800"
+        ]
+      },
+      {
+        "family": "FontAwesome",
+        "files": [
+          "fontawesome-webfont.G5YE5S7X.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "min( calc(var(--font-size-body-base-max) * var(--fluid-scale-ratio)), calc( clamp(.8125rem, .7875rem + .175vw, .875rem) + (calc(var(--font-size-body-base-max) * var(--fluid-scale-ratio)) - .875rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 7,
+        "value": "calc(min( var(--font-size-body-ultra-max), calc( clamp(.8125rem, .7875rem + .175vw, var(--font-size-body-base-max)) + (var(--font-size-body-ultra-max) - var(--font-size-body-base-max)) * var(--fluid-ultra-progress) ) ) * 1.25)"
+      },
+      {
+        "count": 6,
+        "value": "min( calc(var(--font-size-body-sm-base-max) * var(--fluid-scale-ratio)), calc( clamp(.75rem, .72rem + .15vw, .8125rem) + (calc(var(--font-size-body-sm-base-max) * var(--fluid-scale-ratio)) - .8125rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 3,
+        "value": "min( calc(var(--font-size-h4-base-max) * var(--fluid-scale-ratio)), calc( clamp(1.125rem, 1.05rem + .4vw, 1.2rem) + (calc(var(--font-size-h4-base-max) * var(--fluid-scale-ratio)) - 1.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 3,
+        "value": "min( calc(var(--font-size-body-xsm-base-max) * var(--fluid-scale-ratio)), calc( clamp(.625rem, .6rem + .12vw, .6875rem) + (calc(var(--font-size-body-xsm-base-max) * var(--fluid-scale-ratio)) - .6875rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "min( calc(var(--font-size-h2-base-max) * var(--fluid-scale-ratio)), calc( clamp(2rem, 1.35rem + 2.75vw, 2.2rem) + (calc(var(--font-size-h2-base-max) * var(--fluid-scale-ratio)) - 2.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": ".73125rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "min( calc(var(--font-size-menu-footer-base-max) * var(--fluid-scale-ratio)), calc( clamp(1rem, 2vw, 1.2rem) + (calc(var(--font-size-menu-footer-base-max) * var(--fluid-scale-ratio)) - 1.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "min( calc(var(--font-size-testimonial-base-max) * var(--fluid-scale-ratio)), calc( clamp(1.25rem, 1rem + 1vw, 1.2rem) + (calc(var(--font-size-testimonial-base-max) * var(--fluid-scale-ratio)) - 1.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "calc(min( calc(var(--font-size-h2-base-max) * var(--fluid-scale-ratio)), calc( clamp(2rem, 1.35rem + 2.75vw, 2.2rem) + (calc(var(--font-size-h2-base-max) * var(--fluid-scale-ratio)) - 2.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) ) * 1.2)"
+      },
+      {
+        "count": 1,
+        "value": "min( calc(var(--font-size-card-title-base-max) * var(--fluid-scale-ratio)), calc( clamp(1.125rem, 1rem + .5vw, 1.2rem) + (calc(var(--font-size-card-title-base-max) * var(--fluid-scale-ratio)) - 1.2rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "min( calc(var(--font-size-h1-base-max) * var(--fluid-scale-ratio)), calc( clamp(2.25rem, 1.5rem + 3vw, 2.9rem) + (calc(var(--font-size-h1-base-max) * var(--fluid-scale-ratio)) - 2.9rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "calc(min( var(--font-size-h1-ultra-max), calc( clamp(2.25rem, 1.5rem + 3vw, var(--font-size-h1-base-max)) + (var(--font-size-h1-ultra-max) - var(--font-size-h1-base-max)) * var(--fluid-ultra-progress) ) ) * 3)"
+      },
+      {
+        "count": 1,
+        "value": "min( calc(var(--font-size-h3-base-max) * var(--fluid-scale-ratio)), calc( clamp(1.5rem, 1.2rem + 1.25vw, 1.6rem) + (calc(var(--font-size-h3-base-max) * var(--fluid-scale-ratio)) - 1.6rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "min( calc(var(--font-size-h5-base-max) * var(--fluid-scale-ratio)), calc( clamp(1.0625rem, 1rem + .3vw, 1.25rem) + (calc(var(--font-size-h5-base-max) * var(--fluid-scale-ratio)) - 1.25rem) * calc( max(0px, 100vw - var(--layout-ref-width)) / (var(--layout-max-viewport) - var(--layout-ref-width)) ) ) )"
+      },
+      {
+        "count": 1,
+        "value": "52px"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.33333333em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "700"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.03em"
+      },
+      {
+        "count": 4,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.3 (--line-height-intro)"
+      },
+      {
+        "count": 3,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "1.3 (--line-height-body-sm)"
+      },
+      {
+        "count": 2,
+        "value": "1.3 (--line-height-body)"
+      },
+      {
+        "count": 1,
+        "value": "1.35"
+      },
+      {
+        "count": 1,
+        "value": ".95"
+      },
+      {
+        "count": 1,
+        "value": "1.3 (--line-height-body-xsm)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://inflect.co.uk/"
+}

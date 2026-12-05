@@ -1,0 +1,528 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 25,
+        "value": "#f0f0f0"
+      },
+      {
+        "count": 19,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#ff1e00"
+      },
+      {
+        "count": 4,
+        "value": "rgba(255, 255, 255, 0.15)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 0.08)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 0.45)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 0.2)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.5)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.9)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.6)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.35)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.4)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.04)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:14:13.249Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 38,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in index.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in core-renderer.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 0,
+    "images": 12,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 6,
+        "value": "0.4s"
+      },
+      {
+        "count": 5,
+        "value": "0.3s"
+      },
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 2,
+        "value": "0.01ms"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": "0.35s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 11,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.87, 0, 0.13, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 6,
+      "custom_cursor": 2,
+      "filter": 4,
+      "transform_3d": 3,
+      "will_change": 19
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 1,
+    "transitions": 17,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 4,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "CSS scroll-driven animations (4 animation-timeline / view-timeline uses)",
+      "4 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 33078,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 369721,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Luke Baffait, Creative Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 22,
+        "value": "Breton"
+      },
+      {
+        "count": 10,
+        "value": "other"
+      },
+      {
+        "count": 9,
+        "value": "Inter"
+      },
+      {
+        "count": 4,
+        "value": "Zirena"
+      },
+      {
+        "count": 1,
+        "value": "Courier New"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 31,
+      "viewport_units": 34
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+          "UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Breton",
+        "files": [
+          "Breton.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "other",
+        "files": [
+          "Machine.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Zirena",
+        "files": [
+          "Zirena.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "800"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "clamp(2.2rem, 9vw, 9rem)"
+      },
+      {
+        "count": 3,
+        "value": "17vw"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.8rem, 3.6vw, 3.4rem)"
+      },
+      {
+        "count": 2,
+        "value": "0.75rem"
+      },
+      {
+        "count": 2,
+        "value": "0.7rem"
+      },
+      {
+        "count": 2,
+        "value": "clamp(0.8rem, 1vw, 0.95rem)"
+      },
+      {
+        "count": 1,
+        "value": "0.85rem"
+      },
+      {
+        "count": 1,
+        "value": "1.1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.2rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.1rem, 2.2vw, 2rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.9rem, 1.8vw, 1.7rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2rem, 4vw, 4rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.6rem, 3.5vw, 3.2rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem, 5vw, 5rem)"
+      },
+      {
+        "count": 1,
+        "value": "0.8rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.85rem, 1.1vw, 1.05rem)"
+      },
+      {
+        "count": 1,
+        "value": "0.72rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, 1.5vw, 1.2rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.8rem, 3vw, 2.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(8rem, 14vw, 12rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2rem, 2.8vw, 2.6rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, 1.3vw, 1.2rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(5rem, 13vw, 12rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.95rem, 1.5vw, 1.35rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "-0.02em"
+      },
+      {
+        "count": 5,
+        "value": "-0.01em"
+      },
+      {
+        "count": 3,
+        "value": "0.08em"
+      },
+      {
+        "count": 2,
+        "value": "-0.08em"
+      },
+      {
+        "count": 2,
+        "value": "-0.005em"
+      },
+      {
+        "count": 2,
+        "value": "0.1em"
+      },
+      {
+        "count": 2,
+        "value": "0.02em"
+      },
+      {
+        "count": 2,
+        "value": "-0.06em"
+      },
+      {
+        "count": 1,
+        "value": "0.01em"
+      },
+      {
+        "count": 1,
+        "value": "0em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "0.8"
+      },
+      {
+        "count": 2,
+        "value": "1.45"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.7"
+      },
+      {
+        "count": 1,
+        "value": "1.6"
+      },
+      {
+        "count": 1,
+        "value": "1.8"
+      },
+      {
+        "count": 1,
+        "value": "2.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://www.lukebaffait.fr/"
+}

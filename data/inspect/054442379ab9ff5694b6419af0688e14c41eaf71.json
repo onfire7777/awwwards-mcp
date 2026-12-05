@@ -1,0 +1,314 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--pl-accent": "rgb(255, 100, 50)",
+      "--pl-bg": "#0e0e0e",
+      "--pl-cream": "#fefff8",
+      "--pl-muted": "rgba(254, 233, 206, .28)",
+      "--pl-rule": "rgba(254, 233, 206, .18)"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#fefff8"
+      },
+      {
+        "count": 1,
+        "value": "#0e0e0e"
+      },
+      {
+        "count": 1,
+        "value": "rgb(255, 100, 50)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(254, 233, 206, .28)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(254, 233, 206, .18)"
+      },
+      {
+        "count": 1,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#1c1d20"
+      },
+      {
+        "count": 1,
+        "value": "#fee9ce33"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T20:46:02.087Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 9,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in vendor-gsap-soFV617O.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index-By7g0jfa.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in vendor-gsap-soFV617O.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in index-By7g0jfa.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision highp float\" in index-By7g0jfa.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in index-By7g0jfa.js",
+      "name": "Splitting.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [],
+    "easing_tokens": {},
+    "easings": [],
+    "effects": {
+      "will_change": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 0,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 5157,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 638418,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Douglus Nguyen — Creative Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Neue Montreal"
+      },
+      {
+        "count": 4,
+        "value": "FKScreamer"
+      },
+      {
+        "count": 1,
+        "value": "DM Sans"
+      },
+      {
+        "count": 1,
+        "value": "BebasNeue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Neue Montreal",
+        "files": [
+          "NeueMontreal-Light.woff2",
+          "NeueMontreal-Regular.woff2",
+          "NeueMontreal-Medium.woff2",
+          "NeueMontreal-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "FKScreamer",
+        "files": [
+          "FKScreamerTrial-Black.woff2",
+          "FKScreamerTrial-Bold.woff2",
+          "FKScreamerTrial-Medium.woff2",
+          "FKScreamerTrial-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900",
+          "700",
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "BebasNeue",
+        "files": [
+          "BebasNeue-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Audiowide",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "DM Sans",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "clamp(2rem,9vw,8rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(5rem,18vw,16rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem,9vw,8rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.6rem,1vw,.8rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": ".26em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": ".9"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://douglus.site/"
+}
