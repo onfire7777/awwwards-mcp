@@ -1,0 +1,683 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-atmosphere": "#739adb",
+      "--color-black": "#000",
+      "--color-cloud": "#dfe7e8",
+      "--color-gray-1": "#eeede7",
+      "--color-gray-3": "#b1b1a0",
+      "--color-gray-4": "#6c6c61",
+      "--color-white": "#fff",
+      "--tw-gradient-from": "#0000",
+      "--tw-gradient-to": "#0000",
+      "--tw-gradient-via": "#0000",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff9"
+      },
+      {
+        "count": 2,
+        "value": "#0000004d"
+      },
+      {
+        "count": 1,
+        "value": "#eeede7"
+      },
+      {
+        "count": 1,
+        "value": "#b1b1a0"
+      },
+      {
+        "count": 1,
+        "value": "#6c6c61"
+      },
+      {
+        "count": 1,
+        "value": "#739adb"
+      },
+      {
+        "count": 1,
+        "value": "#dfe7e8"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff4d"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff0d"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff26"
+      },
+      {
+        "count": 1,
+        "value": "#739adb1a"
+      },
+      {
+        "count": 1,
+        "value": "#0003"
+      },
+      {
+        "count": 1,
+        "value": "#0006"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:06:46.639Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "3/4"
+      },
+      {
+        "count": 2,
+        "value": "4/5"
+      },
+      {
+        "count": 2,
+        "value": "1440/622"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "49/62"
+      },
+      {
+        "count": 1,
+        "value": "373/468"
+      },
+      {
+        "count": 1,
+        "value": "373/484"
+      },
+      {
+        "count": 1,
+        "value": "3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 4,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:96rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:120rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1536px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 9,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--grid-col-width": "calc((var(--grid-inner-width) - (var(--grid-unit) - 1) * var(--grid-gap)) / var(--grid-unit))",
+      "--grid-gap": "calc(var(--spacing) * 10)",
+      "--grid-inner-width": "calc(min(100vw, var(--grid-max-width)) - 2 * var(--grid-margin))",
+      "--grid-margin": "calc(var(--spacing) * 10)",
+      "--grid-max-width": "100vw",
+      "--grid-unit": "12",
+      "--radius-sm": ".25rem",
+      "--spacing": ".0625rem",
+      "--spacing-col-span-3": "calc(3 * var(--grid-col-width) + 2 * var(--grid-gap))",
+      "--spacing-col-span-4": "calc(4 * var(--grid-col-width) + 3 * var(--grid-gap))",
+      "--spacing-col-span-8": "calc(8 * var(--grid-col-width) + 7 * var(--grid-gap))",
+      "--spacing-page-offset": "calc(var(--spacing) * 220)",
+      "--spacing-page-section": "calc(var(--spacing) * 320)",
+      "--spacing-section-inner": "calc(var(--spacing) * 140)",
+      "--spacing-story-offset": "calc(var(--spacing) * 220)",
+      "--spacing-story-section": "calc(var(--spacing) * 140)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-leading:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in 3yla5o6-o2phf.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in page HTML",
+      "name": "Shopify"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 68,
+    "images": 67,
+    "lottie_or_rive": false,
+    "svg_inline": 5,
+    "video": 0
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-default": "cubic-bezier(.9, 0, .1, 1)",
+      "--ease-default-out": "cubic-bezier(.05, .5, .1, 1)",
+      "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+      "--ease-in-out-base": "cubic-bezier(.25, .1, .25, 1)",
+      "--ease-out-snappy": "cubic-bezier(.19, 1, .22, 1)"
+    },
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.9, 0, .1, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.05, .5, .1, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.25, .1, .25, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 2,
+      "css_has_selector": 4,
+      "css_nesting_or_layers": 6,
+      "filter": 2,
+      "mask": 4,
+      "will_change": 1
+    },
+    "keyframes": [
+      "page-fade-out",
+      "page-fade-in",
+      "gallery-slide-exit"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 11,
+    "view_transitions": true
+  },
+  "notes": [
+    "Library detection is likely incomplete: 586 KB of JavaScript read, 7 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 5,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "CSS scroll-driven animations (5 animation-timeline / view-timeline uses)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 78491,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 600464,
+    "js_files": 10,
+    "skipped": [
+      "https://atmos.earth/_next/static/immutable/chunks/3-lg4h4sx_em3.js",
+      "https://atmos.earth/_next/static/immutable/chunks/04enx-urfd2mz.js",
+      "https://atmos.earth/_next/static/immutable/chunks/2u1gb2cfwck3e.js",
+      "https://atmos.earth/_next/static/immutable/chunks/1eldy9264qhyi.js",
+      "https://atmos.earth/_next/static/immutable/chunks/3uhoqojyqj4n4.js",
+      "https://atmos.earth/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "https://atmos.earth/_next/static/immutable/chunks/1xuxyjf6t0mfz.js"
+    ]
+  },
+  "title": "Atmos",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "ABCMonumentGrotesk"
+      },
+      {
+        "count": 3,
+        "value": "ABCMonumentGroteskMono"
+      },
+      {
+        "count": 3,
+        "value": "JannonText"
+      },
+      {
+        "count": 2,
+        "value": "SircaDisplay"
+      },
+      {
+        "count": 1,
+        "value": "ABCMonumentGrotesk Fallback"
+      },
+      {
+        "count": 1,
+        "value": "ABCMonumentGroteskMono Fallback"
+      },
+      {
+        "count": 1,
+        "value": "JannonText Fallback"
+      },
+      {
+        "count": 1,
+        "value": "SircaDisplay Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABCMonumentGrotesk",
+        "files": [
+          "ABCMonumentGrotesk_Regular-s.p.38d_gy7j1xh1p.woff2",
+          "ABCMonumentGrotesk_RegularItalic-s.p.1zqncxrrjsejd.woff2",
+          "ABCMonumentGrotesk_Medium-s.p.1doiwdvqt958e.woff2",
+          "ABCMonumentGrotesk_Bold-s.p.2or6n9qvx5og-.woff2",
+          "ABCMonumentGrotesk_BoldItalic-s.p.1jssen0it70hd.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "family": "ABCMonumentGrotesk Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ABCMonumentGroteskMono",
+        "files": [
+          "ABCMonumentGroteskMono_Regular-s.p.1g6q0fg2qv18h.woff2",
+          "ABCMonumentGroteskMono_RegularItalic-s.p.3405v43lyc8dd.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "ABCMonumentGroteskMono Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "JannonText",
+        "files": [
+          "JannonText_Medium-s.0y8k58yspy6ov.woff2",
+          "JannonText_MediumItalic-s.16jqs3qf_v7-8.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "JannonText Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "SircaDisplay",
+        "files": [
+          "SircaDisplay_Regular-s.p.3z0wl4tnvfafa.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "SircaDisplay Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "1.125rem (--text-body-l)"
+      },
+      {
+        "count": 3,
+        "value": "2rem (--text-story-highlight)"
+      },
+      {
+        "count": 2,
+        "value": ".5625rem (--text-caption-small)"
+      },
+      {
+        "count": 2,
+        "value": ".6875rem (--text-caption)"
+      },
+      {
+        "count": 2,
+        "value": ".8125rem (--text-support-sans)"
+      },
+      {
+        "count": 2,
+        "value": "2.1875rem (--text-h4)"
+      },
+      {
+        "count": 2,
+        "value": ".875rem (--text-body-s)"
+      },
+      {
+        "count": 2,
+        "value": ".8125rem (--text-link)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": ".8125rem (--text-byline)"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem (--text-podcast-episode-title)"
+      },
+      {
+        "count": 1,
+        "value": "4.5rem (--text-podcast-show-title)"
+      },
+      {
+        "count": 1,
+        "value": "2rem (--text-search-query)"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--text-body-m)"
+      },
+      {
+        "count": 1,
+        "value": "2rem (--text-contributors-featured-name)"
+      },
+      {
+        "count": 1,
+        "value": "3rem (--text-h1)"
+      },
+      {
+        "count": 1,
+        "value": "2.25rem (--text-h2)"
+      },
+      {
+        "count": 1,
+        "value": "1.875rem (--text-h3)"
+      },
+      {
+        "count": 1,
+        "value": "1.875rem (--text-heading-list)"
+      },
+      {
+        "count": 1,
+        "value": "2.25rem (--text-link-l)"
+      },
+      {
+        "count": 1,
+        "value": ".8125rem (--text-prose)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-1%"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "-3%"
+      },
+      {
+        "count": 1,
+        "value": "-2%"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "120%"
+      },
+      {
+        "count": 5,
+        "value": "90%"
+      },
+      {
+        "count": 3,
+        "value": "105%"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "115%"
+      },
+      {
+        "count": 1,
+        "value": "95%"
+      },
+      {
+        "count": 1,
+        "value": "85%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 9,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://atmos.earth/"
+}

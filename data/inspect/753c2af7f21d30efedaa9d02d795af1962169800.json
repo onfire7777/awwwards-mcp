@@ -1,0 +1,656 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--blue": "#0db5f4",
+      "--blue-shade": "#0074b6",
+      "--blue-tint": "#92ebff",
+      "--green": "#85e40b",
+      "--green-shade": "#8aad26",
+      "--green-tint": "#bcff87",
+      "--orange": "#ff690e",
+      "--orange-shade": "#f05a00",
+      "--orange-tint": "#ffaf75",
+      "--pink": "#ff3ea5",
+      "--pink-shade": "#b9006a",
+      "--pink-tint": "#ffcff2",
+      "--purple": "#696aad",
+      "--purple-shade": "#0d187d",
+      "--purple-tint": "#bbbaeb",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--white": "#fff",
+      "--white-opaque": "rgba(255, 255, 255, 0.8)",
+      "--yellow": "#fff300",
+      "--yellow-alt": "#FAE85C",
+      "--yellow-shade": "#f4db00",
+      "--yellow-tint": "#fff891"
+    },
+    "top_colors": [
+      {
+        "count": 48,
+        "value": "#5a5bbd"
+      },
+      {
+        "count": 25,
+        "value": "#0d187d"
+      },
+      {
+        "count": 24,
+        "value": "#ffffff"
+      },
+      {
+        "count": 20,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#fff891"
+      },
+      {
+        "count": 13,
+        "value": "#696aad"
+      },
+      {
+        "count": 7,
+        "value": "#bcff87"
+      },
+      {
+        "count": 4,
+        "value": "#ff3ea5"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#00000080"
+      },
+      {
+        "count": 3,
+        "value": "#0db5f4"
+      },
+      {
+        "count": 3,
+        "value": "#ffcff2"
+      },
+      {
+        "count": 3,
+        "value": "rgba(13, 24, 125, 0.23)"
+      },
+      {
+        "count": 2,
+        "value": "#bbbaeb"
+      },
+      {
+        "count": 2,
+        "value": "#fff891bf"
+      },
+      {
+        "count": 2,
+        "value": "#fff89166"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:08:59.107Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 9,
+        "value": "1 / 1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 19,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 14,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 55,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--body-l-margin-bottom": "clamp(12px, 3.92vw, 52px)",
+      "--display-margin-bottom": "clamp(10px, 2.35vw, 66px)",
+      "--font-size-body": "clamp(13px, 2.88vw, 27px)",
+      "--font-size-body-l": "clamp(16px, 3.74vw, 36px)",
+      "--font-size-body-m": "clamp(14px, 3.44vw, 33px)",
+      "--font-size-display": "clamp(36px, 10.69vw, 111px)",
+      "--font-size-h1": "clamp(36px, 9.68vw, 93px)",
+      "--font-size-h2": "clamp(24px, 7.56vw, 63px)",
+      "--font-size-h3": "clamp(20px, 4.69vw, 51px)",
+      "--font-size-h4": "clamp(19px, 4.21vw, 45px)",
+      "--font-size-h5": "clamp(16px, 3.44vw, 33px)",
+      "--font-size-ux": "clamp(12px, 2.70vw, 20px)",
+      "--font-size-ux-l": "clamp(16px, 3.08vw, 24px)",
+      "--font-size-ux-m": "clamp(14px, 2.8vw, 22px)",
+      "--grid-columns": "12",
+      "--grid-item-collection": "4",
+      "--grid-item-full": "1 / -1",
+      "--grid-item-half": "calc(var(--grid-columns) / 2)",
+      "--grid-item-middle": "3 / 11",
+      "--h1-margin-bottom": "clamp(16px, 5.48vw, 62px)",
+      "--h2-margin-bottom": "clamp(14px, 4.69vw, 58px)",
+      "--h3-margin-bottom": "clamp(12px, 3.93vw, 54px)",
+      "--h4-margin-bottom": "clamp(10px, 3.15vw, 46px)",
+      "--h5-margin-bottom": "clamp(8px, 2.35vw, 42px)",
+      "--image-border-radius": "25px",
+      "--lg-image-border-radius": "31px",
+      "--sm-image-border-radius": "16px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 7,
+    "images": 109,
+    "lottie_or_rive": false,
+    "svg_inline": 13,
+    "video": 0
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 15,
+        "value": "500ms"
+      },
+      {
+        "count": 13,
+        "value": "200ms"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": "0.1s"
+      },
+      {
+        "count": 6,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "600000s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "1.4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 28,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 12,
+        "value": "ease"
+      },
+      {
+        "count": 7,
+        "value": "ease-out"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "css_has_selector": 49,
+      "filter": 1,
+      "gradient_text": 1,
+      "mask": 6,
+      "transform_3d": 9,
+      "will_change": 5
+    },
+    "keyframes": [
+      "redraw",
+      "fallItem",
+      "fadeOut",
+      "fadeIn",
+      "fadeSlideIn",
+      "fadeSlideOut",
+      "imageAnimation",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "swiper-preloader-spin",
+      "pulse"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 57,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 312 KB of JavaScript read, 14 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "18 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 55598,
+    "css_files": 8,
+    "inline_css_bytes": 74317,
+    "js_bytes": 319475,
+    "js_files": 10,
+    "skipped": [
+      "https://www.dirtydogbeautyclub.com/cdn/shop/t/102/assets/product-card.css?v=83490676490979688481718732218",
+      "https://www.dirtydogbeautyclub.com/cdn/shop/t/102/assets/product-grid.css?v=23493436527135958741718384347",
+      "https://www.dirtydogbeautyclub.com/cdn/shop/t/102/assets/two-up.css?v=59943021651460192891718384347",
+      "https://www.dirtydogbeautyclub.com/cdn/shop/t/102/assets/social.css?v=176967962390771335161718384347",
+      "https://www.dirtydogbeautyclub.com/cdn/shop/t/102/assets/footer.css?v=134049203843161549681753545555",
+      "https://www.dirtydogbeautyclub.com/checkouts/internal/preloads.js?locale=en-US",
+      "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "https://www.dirtydogbeautyclub.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "https://www.dirtydogbeautyclub.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js"
+    ]
+  },
+  "title": "Dirty Dog Beauty Club | Clean Products For Dirty Dogs",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Palanquin Dark"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "ABC Diatype Rounded Mono Bold"
+      },
+      {
+        "count": 1,
+        "value": "ABC Diatype Rounded Mono Medium"
+      },
+      {
+        "count": 1,
+        "value": "Gustavo Bold"
+      },
+      {
+        "count": 1,
+        "value": "HAL Matex"
+      },
+      {
+        "count": 1,
+        "value": "HAL Matex Book"
+      },
+      {
+        "count": 1,
+        "value": "Oliver"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 28,
+      "viewport_units": 28
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABC Diatype Rounded Mono Bold",
+        "files": [
+          "ABCDiatypeRoundedMono-Bold.woff2",
+          "ABCDiatypeRoundedMono-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "ABC Diatype Rounded Mono Medium",
+        "files": [
+          "ABCDiatypeRoundedMono-Medium.woff2",
+          "ABCDiatypeRoundedMono-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Gustavo Bold",
+        "files": [
+          "Gustavo-Bold.woff2",
+          "Gustavo-Bold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "HAL Matex",
+        "files": [
+          "HALMatex-Regular.woff2",
+          "HALMatex-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "HAL Matex Book",
+        "files": [
+          "HALMatex-Book.woff2",
+          "HALMatex-Book.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Oliver",
+        "files": [
+          "Oliver-Regular.woff2",
+          "Oliver-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Palanquin Dark",
+        "files": [
+          "xn75YHgl1nqmANMB-26xC7yuF_6O.ttf",
+          "xn76YHgl1nqmANMB-26xC7yuF8Z6ZW41.ttf",
+          "xn76YHgl1nqmANMB-26xC7yuF8ZWYm41.ttf",
+          "xn76YHgl1nqmANMB-26xC7yuF8YyY241.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "clamp(36px, 10.69vw, 111px) (--font-size-display)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(12px, 2.70vw, 20px) (--font-size-ux)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(13px, 2.88vw, 27px) (--font-size-body)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "clamp(24px, 7.56vw, 63px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(13px, 2.88vw, 27px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(19px, 4.21vw, 45px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(8.5px, 1.85vw, 25px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px, 1.3vw, 28px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(36px, 9.68vw, 93px) (--font-size-h1)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(24px, 7.56vw, 63px) (--font-size-h2)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(20px, 4.69vw, 51px) (--font-size-h3)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(19px, 4.21vw, 45px) (--font-size-h4)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 3.44vw, 33px) (--font-size-h5)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 3.08vw, 24px) (--font-size-ux-l)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px, 2.8vw, 22px) (--font-size-ux-m)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 3.74vw, 36px) (--font-size-body-l)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px, 3.44vw, 33px) (--font-size-body-m)"
+      },
+      {
+        "count": 1,
+        "value": "0.75rem"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px, 3.74vw, 36px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": ".01em"
+      },
+      {
+        "count": 4,
+        "value": "0.02em"
+      },
+      {
+        "count": 4,
+        "value": "0.01em"
+      },
+      {
+        "count": 1,
+        "value": "0.08em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1.23"
+      },
+      {
+        "count": 7,
+        "value": "2em"
+      },
+      {
+        "count": 4,
+        "value": "1.02"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.dirtydogbeautyclub.com/"
+}

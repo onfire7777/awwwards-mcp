@@ -1,0 +1,424 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--green": "#c5ff4a",
+      "--green-transparent": "rgba(197,255,74,0)",
+      "--grey": "#3d3d3d",
+      "--grey-transparent": "rgba(61,61,61,0)",
+      "--theme-contrast": "#c5ff4a",
+      "--theme-contrast-transparent": "rgba(197,255,74,0)",
+      "--theme-dot": "#3d3d3d",
+      "--theme-dot-transparent": "rgba(61,61,61,0)",
+      "--theme-invert-layout": "#000",
+      "--theme-invert-layout-transparent": "rgba(197,255,74,0)",
+      "--theme-layout": "#000",
+      "--theme-layout-transparent": "rgba(197,255,74,0)",
+      "--theme-primary": "#000",
+      "--theme-secondary": "#fff",
+      "--theme-secondary-transparent": "hsla(0,0%,100%,0)",
+      "--white": "#fff",
+      "--white-transparent": "hsla(0,0%,100%,0)"
+    },
+    "top_colors": [
+      {
+        "count": 9,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#c5ff4a"
+      },
+      {
+        "count": 6,
+        "value": "#666"
+      },
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#3d3d3d"
+      },
+      {
+        "count": 3,
+        "value": "rgba(61,61,61,.32)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(61,61,61,.64)"
+      },
+      {
+        "count": 1,
+        "value": "#86ad32"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:09:38.913Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "17/13"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 96,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 48,
+        "value": "max-width:799px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 84,
+    "grid_rules": 54,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "38",
+      "--layout-columns-gap": "0vw",
+      "--layout-margin": "2.5vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-3cf5801d19f34c5e.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-3cf5801d19f34c5e.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-3cf5801d19f34c5e.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in 765-4234e600ee644b78.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@rive-app\" in 765-4234e600ee644b78.js",
+      "name": "Rive"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@theatre/\" in _app-3cf5801d19f34c5e.js",
+      "name": "Theatre.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-fda0a023b274c574.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 0,
+    "images": 30,
+    "lottie_or_rive": true,
+    "svg_inline": 40,
+    "video": 0
+  },
+  "motion": {
+    "animations": 16,
+    "durations": [
+      {
+        "count": 35,
+        "value": ".3s"
+      },
+      {
+        "count": 20,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": "50s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "1.15s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)"
+    },
+    "easings": [
+      {
+        "count": 16,
+        "value": "ease"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(0.25,0.46,0.45,0.94)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.87,0,.13,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,0,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.165,0.84,0.44,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 38,
+      "transform_3d": 6,
+      "will_change": 2
+    },
+    "keyframes": [
+      "accordion_slideDown__B9iu4",
+      "marquee_marquee__r_wfI",
+      "approach_slideDown__plGOa",
+      "approach_slideUp__ny4u0",
+      "use-cases_slideDown__fpwQm",
+      "use-cases_slideUp__uGbBD",
+      "accordion_slideUp__JgFM8",
+      "marquee_marquee-inverted__EepDa",
+      "how-it-works_spin__8itSF",
+      "stats_button-spin__Cm7cp"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 45,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 89608,
+    "css_files": 2,
+    "inline_css_bytes": 79043,
+    "js_bytes": 978085,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "zkPass - Private Data Protocol",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "KH Interference"
+      },
+      {
+        "count": 1,
+        "value": "PP FraktionMono"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 40
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "KH Interference",
+        "files": [
+          "KHInterference-Light.woff2",
+          "KHInterference-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP FraktionMono",
+        "files": [
+          "PPFraktionMono-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "6.4vw"
+      },
+      {
+        "count": 8,
+        "value": "3.2vw"
+      },
+      {
+        "count": 6,
+        "value": "8.5333333333vw"
+      },
+      {
+        "count": 6,
+        "value": ".8333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "11.7333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "6.3888888889vw"
+      },
+      {
+        "count": 2,
+        "value": "2.2222222222vw"
+      },
+      {
+        "count": 2,
+        "value": "1.5277777778vw"
+      },
+      {
+        "count": 2,
+        "value": "2.4vw"
+      },
+      {
+        "count": 2,
+        "value": ".6944444444vw"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1.0833"
+      },
+      {
+        "count": 4,
+        "value": ".917"
+      },
+      {
+        "count": 2,
+        "value": ".91"
+      },
+      {
+        "count": 2,
+        "value": ".902"
+      },
+      {
+        "count": 2,
+        "value": ".90625"
+      },
+      {
+        "count": 2,
+        "value": ".6"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 12,
+    "variable_font_axes": []
+  },
+  "url": "https://zkpass.studiofreight.dev/"
+}

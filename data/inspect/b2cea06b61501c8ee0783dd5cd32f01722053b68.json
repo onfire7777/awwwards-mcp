@@ -1,0 +1,688 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--accent": "#ff5800",
+      "--accent-foreground": "#fff",
+      "--azzurro": "#5b9ac3",
+      "--azzurro-light": "#8eacc2",
+      "--background": "#f7f7f5",
+      "--blue": "#00263e",
+      "--border": "#d4d4d0",
+      "--card": "#fff",
+      "--card-foreground": "#00263e",
+      "--color-black": "#000",
+      "--color-gray-300": "oklch(87.2% .01 258.338)",
+      "--color-green-500": "oklch(72.3% .219 149.579)",
+      "--color-green-600": "oklch(62.7% .194 149.214)",
+      "--color-red-600": "oklch(57.7% .245 27.325)",
+      "--color-white": "#fff",
+      "--color-yellow-400": "oklch(85.2% .199 91.936)",
+      "--destructive": "#dc2626",
+      "--destructive-foreground": "#fff",
+      "--foreground": "#00263e",
+      "--input": "#d4d4d0",
+      "--muted": "#e8e8e4",
+      "--muted-foreground": "#5a6a75",
+      "--orange": "#ff5800",
+      "--plyr-color-main": "#5b9ac3",
+      "--plyr-range-fill-background": "#5b9ac3",
+      "--plyr-video-control-background-hover": "#5b9ac3cc",
+      "--plyr-video-control-color": "#fff",
+      "--plyr-video-control-color-hover": "#fff",
+      "--popover": "#fff",
+      "--popover-foreground": "#00263e",
+      "--primary": "#00263e",
+      "--primary-foreground": "#fff",
+      "--ring": "#00263e",
+      "--secondary": "#e8e8e4",
+      "--secondary-foreground": "#00263e",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--tw-ring-color": "#ffffff80",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#00263e"
+      },
+      {
+        "count": 8,
+        "value": "#0000001a"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#00000080"
+      },
+      {
+        "count": 4,
+        "value": "#5b9ac3"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#fff3"
+      },
+      {
+        "count": 2,
+        "value": "#f7f7f5"
+      },
+      {
+        "count": 2,
+        "value": "#f5f5f5"
+      },
+      {
+        "count": 2,
+        "value": "#fff6"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 2,
+        "value": "#fff9"
+      },
+      {
+        "count": 2,
+        "value": "#007aff"
+      },
+      {
+        "count": 2,
+        "value": "#e8e8e4"
+      },
+      {
+        "count": 2,
+        "value": "#ff5800"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:15:40.443Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "4/3"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-video)"
+      },
+      {
+        "count": 1,
+        "value": "3/5"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "16/8"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 9,
+        "value": "min-width:900px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:40rem"
+      },
+      {
+        "count": 3,
+        "value": "min-width:80rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:96rem"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 12,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--radius": ".5rem",
+      "--radius-2xl": "1rem",
+      "--radius-3xl": "1.5rem",
+      "--radius-xs": ".125rem",
+      "--spacing": ".25rem",
+      "--spacing-0": "0px",
+      "--spacing-1": "10px",
+      "--spacing-10": "100px",
+      "--spacing-12": "120px",
+      "--spacing-15": "150px",
+      "--spacing-16": "160px",
+      "--spacing-2": "20px",
+      "--spacing-20": "200px",
+      "--spacing-3": "30px",
+      "--spacing-4": "40px",
+      "--spacing-5": "50px",
+      "--spacing-6": "60px",
+      "--spacing-7": "70px",
+      "--spacing-8": "80px",
+      "--spacing-9": "90px",
+      "--spacing-px": "1px",
+      "--swiper-navigation-size": "44px",
+      "--tw-space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 584bde89-e279ad68a1d17155.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 584bde89-e279ad68a1d17155.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 8460-1c82a43d5c80167e.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 2079-84200401eeceef40.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 6821f731-a651fe1f6b80d789.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in 6713-cfeeccf50d6f73c6.js",
+      "name": "Framer"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 18,
+    "images": 19,
+    "lottie_or_rive": false,
+    "svg_inline": 30,
+    "video": 1
+  },
+  "motion": {
+    "animations": 19,
+    "durations": [
+      {
+        "count": 19,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 2,
+        "value": ".55s"
+      },
+      {
+        "count": 2,
+        "value": ".01ms"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 2,
+        "value": "25s"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--ease-expo": "cubic-bezier(.16,1,.3,1)",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+      "--ease-out": "cubic-bezier(0,0,.2,1)"
+    },
+    "easings": [
+      {
+        "count": 9,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      },
+      {
+        "count": 7,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 1,
+      "css_has_selector": 3,
+      "css_nesting_or_layers": 5,
+      "filter": 2,
+      "transform_3d": 7,
+      "will_change": 1
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "spin-slow",
+      "accordion-down",
+      "accordion-up",
+      "fade-up",
+      "pulse-dot",
+      "pulse-dot-azzurro",
+      "bubble-drift",
+      "marquee",
+      "marquee2",
+      "enter",
+      "exit",
+      "spin",
+      "pulse"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 26,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 867 KB of JavaScript read, 15 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "15 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 6,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "6 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 107949,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 887554,
+    "js_files": 10,
+    "skipped": [
+      "https://www.normann.it/_next/static/chunks/365-f0d58549a931cd7d.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/9167-04daff20fe82a093.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/2192-c4a9483663e94df5.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/1802-581d9b7984fb379f.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/1382-a6b5c452b21f888d.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/2132-ac956064acbd00e7.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/7135-b102fe9aeb7d07b7.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/338-5966bc1e0394ad90.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/app/%5Blang%5D/(main)/page-d145ad6d73fb5e69.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL",
+      "https://www.normann.it/_next/static/chunks/2274-a4665faa703ee580.js?dpl=dpl_M6nWNVUoG2JUHyCGsPN2zgmoJimL"
+    ]
+  },
+  "title": "Homepage | Normann: blast chiller specialist",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "fontSans"
+      },
+      {
+        "count": 1,
+        "value": "fontSans Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "fontSans",
+        "files": [
+          "e80815147192704f-s.p.woff",
+          "4b934ae6d867a025-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "fontSans Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "45px (--text-lg)"
+      },
+      {
+        "count": 6,
+        "value": "70px (--text-xl)"
+      },
+      {
+        "count": 6,
+        "value": "30px (--text-md)"
+      },
+      {
+        "count": 6,
+        "value": "18px (--text-base)"
+      },
+      {
+        "count": 6,
+        "value": "16px (--text-sm)"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "14px (--text-xs)"
+      },
+      {
+        "count": 3,
+        "value": "45px"
+      },
+      {
+        "count": 3,
+        "value": "100px"
+      },
+      {
+        "count": 2,
+        "value": "100px (--text-2xl)"
+      },
+      {
+        "count": 2,
+        "value": "1.875rem (--text-3xl)"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "50px"
+      },
+      {
+        "count": 2,
+        "value": "60px"
+      },
+      {
+        "count": 2,
+        "value": "24px (--text-mds)"
+      },
+      {
+        "count": 2,
+        "value": "65px"
+      },
+      {
+        "count": 2,
+        "value": "80px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 1,
+        "value": "300 (--font-weight-light)"
+      },
+      {
+        "count": 1,
+        "value": "400 (--font-weight-normal)"
+      },
+      {
+        "count": 1,
+        "value": "600 (--font-weight-semibold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "-.025em (--tracking-tight)"
+      },
+      {
+        "count": 1,
+        "value": ".025em (--tracking-wide)"
+      },
+      {
+        "count": 1,
+        "value": ".05em (--tracking-wider)"
+      },
+      {
+        "count": 1,
+        "value": ".1em (--tracking-widest)"
+      },
+      {
+        "count": 1,
+        "value": ".03em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 24,
+        "value": "initial"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.1 (--text-lg--line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.2 (--text-md--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1 (--text-xl--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "1.5 (--text-base--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "var(--tw-leading,calc(2.25/1.875))"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 3,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.normann.it/en"
+}

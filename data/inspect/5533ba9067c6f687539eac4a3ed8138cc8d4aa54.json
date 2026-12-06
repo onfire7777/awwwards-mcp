@@ -1,0 +1,756 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 7,
+        "value": "difference"
+      },
+      {
+        "count": 3,
+        "value": "saturation"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": true,
+    "color_tokens": {
+      "--gradient-background": "rgb(40, 40, 40)",
+      "--ph-announcement-bar-bg": "#000",
+      "--ph-announcement-bar-color": "#fff",
+      "--ph-border-color": "#D4D4D4",
+      "--ph-inactive-tab-color": "#81847A",
+      "--ph-menu-cart-bg": "#1D1D1D",
+      "--ph-menu-cart-text": "#fff",
+      "--ph-menu-color": "#1D1D1D",
+      "--ph-primary-text": "#1D1D1D",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 93,
+        "value": "#000"
+      },
+      {
+        "count": 79,
+        "value": "#fff"
+      },
+      {
+        "count": 67,
+        "value": "rgb(var(--color-foreground)"
+      },
+      {
+        "count": 45,
+        "value": "rgba(var(--color-foreground)"
+      },
+      {
+        "count": 35,
+        "value": "rgb(var(--color-foreground-secondary)"
+      },
+      {
+        "count": 32,
+        "value": "rgb(var(--color-background)"
+      },
+      {
+        "count": 21,
+        "value": "rgb(var(--color-border)"
+      },
+      {
+        "count": 14,
+        "value": "#000000"
+      },
+      {
+        "count": 12,
+        "value": "rgb(var(--color-foreground-title)"
+      },
+      {
+        "count": 11,
+        "value": "#ffffff"
+      },
+      {
+        "count": 11,
+        "value": "#1d1d1d"
+      },
+      {
+        "count": 11,
+        "value": "rgb(var(--color-button)"
+      },
+      {
+        "count": 10,
+        "value": "#81847a"
+      },
+      {
+        "count": 10,
+        "value": "rgba(var(--color-button)"
+      },
+      {
+        "count": 9,
+        "value": "rgb(var(--color-background-input)"
+      },
+      {
+        "count": 8,
+        "value": "rgb(var(--color-border-input)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:12:17.832Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "4 / 5"
+      },
+      {
+        "count": 2,
+        "value": "1 / 1"
+      },
+      {
+        "count": 2,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "595 / 52.09"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 64,
+        "value": "min-width:750px"
+      },
+      {
+        "count": 42,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:959px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 16,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:990px"
+      },
+      {
+        "count": 14,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:989px"
+      },
+      {
+        "count": 6,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1360px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:749px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 287,
+    "grid_rules": 17,
+    "spacing_tokens": {
+      "--color-background": "255,255,255",
+      "--color-background-input": "255, 255, 255",
+      "--color-background-secondary": "244,244,244",
+      "--color-background-secondaryu": "244,244,244",
+      "--color-border": "225, 225, 225",
+      "--color-border-input": "204, 204, 204",
+      "--color-border-input-hover": "128, 128, 128",
+      "--color-button": "0, 0, 0",
+      "--color-button-hover": "40, 40, 40",
+      "--color-button-secondary": "235, 235, 235",
+      "--color-button-secondary-hover": "238, 238, 238",
+      "--color-button-secondary-text": "0, 0, 0",
+      "--color-button-secondary-text-hover": "0, 0, 0",
+      "--color-button-tertiary": "0, 0, 0",
+      "--color-button-tertiary-hover": "0, 0, 0",
+      "--color-button-tertiary-text": "0, 0, 0",
+      "--color-button-tertiary-text-hover": "255, 255, 255",
+      "--color-button-text": "249, 249, 249",
+      "--color-button-text-hover": "249, 249, 249",
+      "--color-foreground": "0, 0, 0",
+      "--color-foreground-secondary": "77, 77, 77",
+      "--color-foreground-title": "0, 0, 0",
+      "--color-overlay": "0, 0, 0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in motion.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"motion.dev\" in motion.js",
+      "name": "Motion / Framer Motion"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-ring-color:\" in page HTML",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 8,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 53,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 9
+  },
+  "motion": {
+    "animations": 23,
+    "durations": [
+      {
+        "count": 114,
+        "value": ".3s"
+      },
+      {
+        "count": 14,
+        "value": "600ms"
+      },
+      {
+        "count": 14,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": ".45s"
+      },
+      {
+        "count": 7,
+        "value": "0.2s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": "400ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 44,
+        "value": "ease"
+      },
+      {
+        "count": 13,
+        "value": "cubic-bezier(0.785, 0.135, 0.15, 0.86)"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.25,.1,.25,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "clip_path": 3,
+      "css_has_selector": 90,
+      "filter": 14,
+      "mask": 4,
+      "text_stroke": 2,
+      "transform_3d": 17,
+      "will_change": 3
+    },
+    "keyframes": [
+      "marquee",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "swiper-preloader-spin",
+      "translate",
+      "fade",
+      "link-hover",
+      "progress",
+      "loading",
+      "animateSearchOpen",
+      "animateMenuOpen",
+      "animateLocalOpen",
+      "popupOpenFade",
+      "popupExitFade",
+      "popupOpenSlide",
+      "popupExitSlide",
+      "popupOpenZoom",
+      "popupExitZoom",
+      "popupOpenSlideFade",
+      "popupExitSlideFade"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 164,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 273 KB of JavaScript read, 33 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "17 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 8,
+    "signals": [
+      "2 position: sticky rules (pinned sections or headers)",
+      "8 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 213174,
+    "css_files": 8,
+    "inline_css_bytes": 232776,
+    "js_bytes": 279170,
+    "js_files": 10,
+    "skipped": [
+      "https://www.phoriajewellery.com/cdn/shop/t/65/assets/section-slideshow.css?v=12254297683367075451796154534",
+      "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "https://www.phoriajewellery.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+      "https://www.phoriajewellery.com/cdn/shop/t/65/assets/jquery-3.6.0.js?v=184217876181003224711796154534",
+      "https://www.phoriajewellery.com/cdn/shop/t/65/assets/swiper-bundle.min.js?v=78431384336979601251796154534",
+      "https://www.phoriajewellery.com/cdn/shop/t/65/assets/product-card.js?v=177787655361850681331796154534",
+      "https://www.phoriajewellery.com/cdn/shop/t/65/assets/popup.js?v=34982901724697812921796154534",
+      "https://static.klaviyo.com/onsite/js/UwJ632/klaviyo.js?company_id=UwJ632",
+      "https://cdn.shopify.com/extensions/01a21df1-bd66-7d84-ac3f-7ed0f15fa22e/giftnote-app-183/assets/giftnote.js",
+      "https://www.phoriajewellery.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js"
+    ]
+  },
+  "title": "PHORIA",
+  "typography": {
+    "families_used": [
+      {
+        "count": 69,
+        "value": "PhoriaBold"
+      },
+      {
+        "count": 68,
+        "value": "PhoriaRegular"
+      },
+      {
+        "count": 17,
+        "value": "Figtree"
+      },
+      {
+        "count": 2,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "PhoriaTight"
+      },
+      {
+        "count": 1,
+        "value": "Phoriabold"
+      },
+      {
+        "count": 1,
+        "value": "PayPal Open"
+      },
+      {
+        "count": 1,
+        "value": "object-fit: contain"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Figtree",
+        "files": [
+          "figtree_n5.3b6b7df38aa5986536945796e1f947445832047c.woff2",
+          "figtree_n5.f26bf6dcae278b0ed902605f6605fa3338e81dab.woff",
+          "figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2",
+          "figtree_n4.c0575d1db21fc3821f17fd6617d3dee552312137.woff",
+          "figtree_n6.9d1ea52bb49a0a86cfd1b0383d00f83d3fcc14de.woff2",
+          "figtree_n6.f0fcdea525a0e47b2ae4ab645832a8e8a96d31d3.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500",
+          "400",
+          "600",
+          "300",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PhoriaRegular",
+        "files": [
+          "phoria_regular-webfont.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PhoriaBold",
+        "files": [
+          "phoria_bold-webfont.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PhoriaTight",
+        "files": [
+          "PHORIA_TIGHT_30.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Inter",
+        "files": [
+          "inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2",
+          "inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 80,
+        "value": "10px"
+      },
+      {
+        "count": 28,
+        "value": "8px"
+      },
+      {
+        "count": 20,
+        "value": "12px"
+      },
+      {
+        "count": 18,
+        "value": "1.4rem"
+      },
+      {
+        "count": 17,
+        "value": "1.5rem"
+      },
+      {
+        "count": 15,
+        "value": "9px"
+      },
+      {
+        "count": 13,
+        "value": "1.3rem"
+      },
+      {
+        "count": 13,
+        "value": "1.2rem"
+      },
+      {
+        "count": 12,
+        "value": "1.6rem"
+      },
+      {
+        "count": 9,
+        "value": "11px"
+      },
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "calc(1.45 * .9rem)"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "7px"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "9.5px"
+      },
+      {
+        "count": 5,
+        "value": "calc(1.34 * .9rem)"
+      },
+      {
+        "count": 4,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "1.045em"
+      },
+      {
+        "count": 4,
+        "value": "1em"
+      },
+      {
+        "count": 4,
+        "value": "calc(1.2 * 1rem)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "calc(1.4 * 1rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 54,
+        "value": "400"
+      },
+      {
+        "count": 22,
+        "value": "500"
+      },
+      {
+        "count": 12,
+        "value": "400 (--font-body-weight)"
+      },
+      {
+        "count": 8,
+        "value": "600"
+      },
+      {
+        "count": 8,
+        "value": "600 (--font-button-weight)"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "500 (--font-header-menu-weight)"
+      },
+      {
+        "count": 4,
+        "value": "500 (--font-heading-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 42,
+        "value": "0"
+      },
+      {
+        "count": 12,
+        "value": "calc(-0.2em * .1)"
+      },
+      {
+        "count": 10,
+        "value": "normal"
+      },
+      {
+        "count": 10,
+        "value": "-0.9px"
+      },
+      {
+        "count": 5,
+        "value": ".16em"
+      },
+      {
+        "count": 5,
+        "value": "calc(0em * .1)"
+      },
+      {
+        "count": 3,
+        "value": ".3em"
+      },
+      {
+        "count": 3,
+        "value": "0.3px"
+      },
+      {
+        "count": 2,
+        "value": "0.15px"
+      },
+      {
+        "count": 2,
+        "value": "0.1px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 26,
+        "value": "1"
+      },
+      {
+        "count": 18,
+        "value": "1.5 (--font-body-line-height)"
+      },
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 13,
+        "value": "2.3"
+      },
+      {
+        "count": 13,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "22px"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 105,
+    "variable_font_axes": []
+  },
+  "url": "https://www.phoriajewellery.com/"
+}

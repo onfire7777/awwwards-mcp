@@ -1,0 +1,550 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "lighten"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--body-bg": "#f1efec",
+      "--dark-slate-grey": "#373737",
+      "--dim-grey": "#6d6d6d",
+      "--flt-blue": "#b6ced2",
+      "--focus-bg": "#d3fd00",
+      "--hover-grey": "#bfbfbf",
+      "--neon-yellow": "#d3fd00",
+      "--new-show-bg": "#d4d2d3",
+      "--show-bg": "#d6cfc2",
+      "--show-bg-test": "#fee1f0"
+    },
+    "top_colors": [
+      {
+        "count": 22,
+        "value": "#fff"
+      },
+      {
+        "count": 8,
+        "value": "#3898ec"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#373737"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#b6ced2"
+      },
+      {
+        "count": 3,
+        "value": "#e0d5ca"
+      },
+      {
+        "count": 3,
+        "value": "#d0b7d4"
+      },
+      {
+        "count": 3,
+        "value": "#ee8981"
+      },
+      {
+        "count": 3,
+        "value": "#e67474"
+      },
+      {
+        "count": 3,
+        "value": "#de626c"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:57:23.668Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16 / 9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 121,
+    "grid_rules": 18,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in script URLs",
+      "name": "Lottie"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"matter.min.js\" in script URLs",
+      "name": "Matter.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 5,
+    "images": 42,
+    "lottie_or_rive": true,
+    "svg_inline": 15,
+    "video": 2
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "6s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "cubic-bezier(1,0,.25,.995)"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.645, .045, .355, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "transform_3d": 1,
+      "will_change": 1
+    },
+    "keyframes": [
+      "scroll-arrow-bounce",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 19,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 814 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 124789,
+    "css_files": 1,
+    "inline_css_bytes": 4285,
+    "js_bytes": 833492,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/gh/matbrewer/kidwonder@1.9.0/main.min.js"
+    ]
+  },
+  "title": "Kidwonder® - Where little voices are heard and small hands move mountains",
+  "typography": {
+    "families_used": [
+      {
+        "count": 42,
+        "value": "The Future"
+      },
+      {
+        "count": 6,
+        "value": "Untitled Sans"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 18
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Untitled Sans",
+        "files": [
+          "64b36df6e025c96ef12b99cd_untitled-sans-regular.woff2",
+          "64b36df772992b5f5c530009_untitled-sans-medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "The Future",
+        "files": [
+          "64b36df66b5e7b8106735122_the-future-black.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 22,
+        "value": "15px"
+      },
+      {
+        "count": 15,
+        "value": "14px"
+      },
+      {
+        "count": 14,
+        "value": "24px"
+      },
+      {
+        "count": 12,
+        "value": "16px"
+      },
+      {
+        "count": 12,
+        "value": "30px"
+      },
+      {
+        "count": 11,
+        "value": "18px"
+      },
+      {
+        "count": 10,
+        "value": "36px"
+      },
+      {
+        "count": 9,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "48px"
+      },
+      {
+        "count": 8,
+        "value": "72px"
+      },
+      {
+        "count": 7,
+        "value": "60px"
+      },
+      {
+        "count": 5,
+        "value": "96px"
+      },
+      {
+        "count": 4,
+        "value": "40px"
+      },
+      {
+        "count": 4,
+        "value": "9vw"
+      },
+      {
+        "count": 4,
+        "value": "12vw"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 2,
+        "value": "20vw"
+      },
+      {
+        "count": 2,
+        "value": "84px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(18px, 1.1vw, 24px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 40,
+        "value": "900"
+      },
+      {
+        "count": 23,
+        "value": "500"
+      },
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 15,
+        "value": "-.032em"
+      },
+      {
+        "count": 8,
+        "value": "-.016em"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "-.064em"
+      },
+      {
+        "count": 2,
+        "value": "-.048em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "2px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 28,
+        "value": ".9"
+      },
+      {
+        "count": 21,
+        "value": "1.2"
+      },
+      {
+        "count": 15,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "19px"
+      },
+      {
+        "count": 4,
+        "value": "22px"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 55,
+    "variable_font_axes": []
+  },
+  "url": "https://kidwonder.com/"
+}

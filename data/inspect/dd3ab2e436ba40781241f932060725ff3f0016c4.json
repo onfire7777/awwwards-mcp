@@ -1,0 +1,516 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bs-body-bg": "#fff",
+      "--bs-body-color": "#000",
+      "--swiper-pagination-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "#fff"
+      },
+      {
+        "count": 31,
+        "value": "#000"
+      },
+      {
+        "count": 20,
+        "value": "#1b5691"
+      },
+      {
+        "count": 10,
+        "value": "#7eb0cc"
+      },
+      {
+        "count": 6,
+        "value": "#939598"
+      },
+      {
+        "count": 5,
+        "value": "#999"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#ddd"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,125,250,.6)"
+      },
+      {
+        "count": 2,
+        "value": "#e8e8e8"
+      },
+      {
+        "count": 2,
+        "value": "#ededed"
+      },
+      {
+        "count": 2,
+        "value": "#ccc"
+      },
+      {
+        "count": 2,
+        "value": "#00bcd4"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "#008fa1"
+      },
+      {
+        "count": 2,
+        "value": "#f9f9f9"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:56:56.662Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 42,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 27,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 20,
+        "value": "max-width:1139.98px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:1140px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:580px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 59,
+    "grid_rules": 18,
+    "spacing_tokens": {
+      "--bs-gutter-x": "0",
+      "--bs-gutter-y": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.css\" in script URLs",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 15,
+    "images": 88,
+    "lottie_or_rive": false,
+    "svg_inline": 22,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 23,
+        "value": ".2s"
+      },
+      {
+        "count": 23,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 34,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 9,
+        "value": "cubic-bezier(.365,.305,0,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.5,0,0,1.25)"
+      }
+    ],
+    "effects": {
+      "clip_path": 6,
+      "filter": 2,
+      "transform_3d": 2,
+      "will_change": 5
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 41,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 2,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 137214,
+    "css_files": 8,
+    "inline_css_bytes": 65,
+    "js_bytes": 136307,
+    "js_files": 2,
+    "skipped": [
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockTwoColumnPortraitImage.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockOurPortfolio.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockImageAndContentCarousel.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockRelatedInsights.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockCTA.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/blockLifestyleEditorial.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/componentFooter.css",
+      "https://www.laing.com/_resources/themes/laing/dist/version1793102616/cookies.css"
+    ]
+  },
+  "title": "John Laing - A Leading International Infrastructure Investor",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "DINOT"
+      },
+      {
+        "count": 2,
+        "value": "din-2014"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 11
+    },
+    "font_faces": [
+      {
+        "display": "auto",
+        "family": "din-2014",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "DINOT",
+        "files": [
+          "db56cdf4989b9c49f57c.eot",
+          "07c3a5bed558f6c2f12e.eot",
+          "9085af6d258961395383.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "70"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".7rem"
+      },
+      {
+        "count": 6,
+        "value": ".8rem"
+      },
+      {
+        "count": 5,
+        "value": "2.8rem"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "2.3rem"
+      },
+      {
+        "count": 3,
+        "value": "1.2rem"
+      },
+      {
+        "count": 3,
+        "value": "3.4rem"
+      },
+      {
+        "count": 2,
+        "value": "1.9rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": ".9rem"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "calc(2.3rem + .12136vw - .70388px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.9rem + .09709vw - .56311px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.5rem + .09709vw - .56311px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.2rem + .07282vw - .42233px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem + .04854vw - .28155px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(.8rem + .04854vw - .28155px)"
+      },
+      {
+        "count": 1,
+        "value": "calc(3.4rem + 1.92961vw - 11.19175px)"
+      },
+      {
+        "count": 1,
+        "value": "11.35rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(2.8rem + 1.3835vw - 8.02427px)"
+      },
+      {
+        "count": 1,
+        "value": "8.5rem"
+      },
+      {
+        "count": 1,
+        "value": "calc(2.8rem + .14563vw - .84466px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "70"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": ".8px"
+      },
+      {
+        "count": 1,
+        "value": "-.8rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "34px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": ".8"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.6"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://www.laing.com/"
+}

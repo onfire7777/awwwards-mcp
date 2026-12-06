@@ -1,0 +1,853 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "lighten"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--icons-hover-color": "#fff",
+      "--qode-border-color": "#F5513C",
+      "--qode-header-dark-color": "#000",
+      "--qode-header-dark-hover-color": "#ee2852",
+      "--qode-header-light-color": "#E1E8D1",
+      "--qode-header-light-hover-color": "#ee2852",
+      "--qode-image-border-color": "#C91616",
+      "--qode-main-color": "#000",
+      "--qodef-holder-border-color": "#E3312F",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 278,
+        "value": "#fff"
+      },
+      {
+        "count": 50,
+        "value": "#db8989"
+      },
+      {
+        "count": 23,
+        "value": "#e1e8d1"
+      },
+      {
+        "count": 17,
+        "value": "#fafafa"
+      },
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#e1e1e1"
+      },
+      {
+        "count": 11,
+        "value": "#ccc"
+      },
+      {
+        "count": 8,
+        "value": "#fffbf8"
+      },
+      {
+        "count": 8,
+        "value": "rgba(var(--qode-main-color)"
+      },
+      {
+        "count": 6,
+        "value": "#061a0e"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#04120a"
+      },
+      {
+        "count": 4,
+        "value": "#3ebeb4"
+      },
+      {
+        "count": 4,
+        "value": "#51a69e"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#dc3232"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-06T03:11:20.983Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 263,
+        "value": "max-width:680px"
+      },
+      {
+        "count": 93,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 82,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 54,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 48,
+        "value": "max-width:1366px"
+      },
+      {
+        "count": 32,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 15,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:681px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 12,
+        "value": "min-width:1367px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 8,
+        "value": "max-width:1680px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 283,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--qode-columns": "1",
+      "--qode-columns-col-gap": "30px",
+      "--qode-columns-row-gap": "20px",
+      "--swiper-navigation-size": "44px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in rbtools.min.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"splitting.js\" in script URLs",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 9,
+    "images": 41,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 0
+  },
+  "motion": {
+    "animations": 99,
+    "durations": [
+      {
+        "count": 142,
+        "value": ".2s"
+      },
+      {
+        "count": 61,
+        "value": ".3s"
+      },
+      {
+        "count": 40,
+        "value": ".5s"
+      },
+      {
+        "count": 37,
+        "value": "1s"
+      },
+      {
+        "count": 27,
+        "value": ".6s"
+      },
+      {
+        "count": 21,
+        "value": ".1s"
+      },
+      {
+        "count": 20,
+        "value": ".25s"
+      },
+      {
+        "count": 18,
+        "value": ".35s"
+      },
+      {
+        "count": 16,
+        "value": "1.5s"
+      },
+      {
+        "count": 11,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 184,
+        "value": "ease-out"
+      },
+      {
+        "count": 51,
+        "value": "ease"
+      },
+      {
+        "count": 33,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 29,
+        "value": "linear"
+      },
+      {
+        "count": 16,
+        "value": "cubic-bezier(.59,.9,.52,.97)"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 9,
+        "value": "ease-in"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.61,1,.88,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0,0,.44,.98)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.3,.85,.41,.81)"
+      }
+    ],
+    "effects": {
+      "clip_path": 85,
+      "filter": 1,
+      "text_stroke": 20,
+      "transform_3d": 24,
+      "will_change": 15
+    },
+    "keyframes": [
+      "fa-beat",
+      "fa-bounce",
+      "fa-fade",
+      "fa-beat-fade",
+      "fa-flip",
+      "fa-shake",
+      "fa-spin",
+      "spin",
+      "blink",
+      "swiper-preloader-spin",
+      "qode-rotate",
+      "qode-fade-in",
+      "qode-fade-out",
+      "qodef-btn-simple-animation",
+      "qode-ball-fall",
+      "qode-scaleout",
+      "qode-double-pulse",
+      "qode-cube",
+      "qode-rotating-cubes",
+      "qode-stretch-delay",
+      "qode-bounce-delay",
+      "qode-rotate-circles",
+      "qode-atom-position",
+      "qode-atom-size",
+      "qode-atom-zindex",
+      "qode-atom-shrink",
+      "qode-clock",
+      "qode-clock-1",
+      "qode-clock-2",
+      "qode-clock-3",
+      "qode-clock-4",
+      "qode-mitosis-invert",
+      "qode-mitosis-ball-1",
+      "qode-mitosis-ball-2",
+      "qode-mitosis-ball-3",
+      "qode-mitosis-ball-4",
+      "qode-lines-spin",
+      "qode-fussion-ball-1",
+      "qode-fussion-ball-2",
+      "qode-fussion-ball-3"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 243,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 727 KB of JavaScript read, 22 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "37 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 2,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 scroll-snap containers",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 854227,
+    "css_files": 8,
+    "inline_css_bytes": 12483,
+    "js_bytes": 744459,
+    "js_files": 10,
+    "skipped": [
+      "https://radostan.rs/wp-content/themes/rodest/style.css?ver=7.1.5",
+      "https://radostan.rs/wp-content/plugins/rodest-core/inc/plugins/elementor/assets/css/elementor.min.css?ver=7.1.5",
+      "https://radostan.rs/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.57.0",
+      "https://radostan.rs/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1796331394",
+      "https://radostan.rs/wp-content/uploads/elementor/css/post-6.css?ver=1796331395",
+      "https://radostan.rs/wp-content/plugins/elementor/assets/lib/animations/styles/slideInLeft.min.css?ver=4.4.2",
+      "https://radostan.rs/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+      "https://radostan.rs/wp-content/plugins/rodest-core/assets/plugins/magnific-popup/magnific-popup.css?ver=7.1.5",
+      "https://radostan.rs/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17",
+      "https://radostan.rs/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=7.1.5"
+    ]
+  },
+  "title": "Pirotski Ćilim - Radostan",
+  "typography": {
+    "families_used": [
+      {
+        "count": 81,
+        "value": "Playfair Display"
+      },
+      {
+        "count": 74,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 33,
+        "value": "Helvetica Neue Regular"
+      },
+      {
+        "count": 12,
+        "value": "IvyPresto Display Light"
+      },
+      {
+        "count": 8,
+        "value": "ElegantIcons"
+      },
+      {
+        "count": 7,
+        "value": "Font Awesome 5 Free"
+      },
+      {
+        "count": 4,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 4,
+        "value": "FontAwesome"
+      },
+      {
+        "count": 3,
+        "value": "Font Awesome 5 Brands"
+      },
+      {
+        "count": 3,
+        "value": "IvyPresto Display"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 17
+    },
+    "font_faces": [
+      {
+        "family": "ElegantIcons",
+        "files": [
+          "ElegantIcons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf",
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Free",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900",
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "Helvetica Neue",
+        "files": [
+          "HelveticaNeueMedium.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Helvetica Neue Regular",
+        "files": [
+          "helveticaneue.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "IvyPresto Display",
+        "files": [
+          "IvyPrestoDisplayItalic.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "IvyPresto Display Light",
+        "files": [
+          "IvyPrestoDisplayLightItalic.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "IvyPresto Display Normal Light",
+        "files": [
+          "IvyPrestoDisplay-Light.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Playfair Display",
+        "files": [
+          "nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTXt_A_A.ttf",
+          "nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDZbtY.ttf",
+          "nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKd3vXDZbtY.ttf",
+          "nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebunDZbtY.ttf",
+          "nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiunDZbtY.ttf"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "family": "Playfair Display:300,400,400i,500,600,700",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Roboto",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 75,
+        "value": "15px"
+      },
+      {
+        "count": 32,
+        "value": "17px"
+      },
+      {
+        "count": 28,
+        "value": "22px"
+      },
+      {
+        "count": 25,
+        "value": "24px"
+      },
+      {
+        "count": 25,
+        "value": "26px"
+      },
+      {
+        "count": 22,
+        "value": "14px"
+      },
+      {
+        "count": 20,
+        "value": "12px"
+      },
+      {
+        "count": 16,
+        "value": "36px"
+      },
+      {
+        "count": 11,
+        "value": "inherit"
+      },
+      {
+        "count": 11,
+        "value": "20px"
+      },
+      {
+        "count": 11,
+        "value": "0"
+      },
+      {
+        "count": 11,
+        "value": "40px"
+      },
+      {
+        "count": 11,
+        "value": "30px"
+      },
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "58px"
+      },
+      {
+        "count": 8,
+        "value": "46px"
+      },
+      {
+        "count": 8,
+        "value": "45px"
+      },
+      {
+        "count": 7,
+        "value": "19px"
+      },
+      {
+        "count": 6,
+        "value": "50px"
+      },
+      {
+        "count": 5,
+        "value": "2em"
+      },
+      {
+        "count": 5,
+        "value": "1em"
+      },
+      {
+        "count": 5,
+        "value": "35px"
+      },
+      {
+        "count": 4,
+        "value": "56px"
+      },
+      {
+        "count": 4,
+        "value": "21px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 95,
+        "value": "400"
+      },
+      {
+        "count": 85,
+        "value": "500"
+      },
+      {
+        "count": 16,
+        "value": "inherit"
+      },
+      {
+        "count": 10,
+        "value": "600"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "900"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 64,
+        "value": "0"
+      },
+      {
+        "count": 50,
+        "value": "-.04em"
+      },
+      {
+        "count": 34,
+        "value": "-.01em"
+      },
+      {
+        "count": 18,
+        "value": "-.03em"
+      },
+      {
+        "count": 13,
+        "value": "-.025em"
+      },
+      {
+        "count": 12,
+        "value": "-.02em"
+      },
+      {
+        "count": 8,
+        "value": "inherit"
+      },
+      {
+        "count": 7,
+        "value": "-.015em"
+      },
+      {
+        "count": 3,
+        "value": ".01em"
+      },
+      {
+        "count": 2,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 77,
+        "value": "1"
+      },
+      {
+        "count": 44,
+        "value": "1em"
+      },
+      {
+        "count": 36,
+        "value": "inherit"
+      },
+      {
+        "count": 27,
+        "value": "26px"
+      },
+      {
+        "count": 25,
+        "value": "22px"
+      },
+      {
+        "count": 20,
+        "value": "24px"
+      },
+      {
+        "count": 14,
+        "value": "21px"
+      },
+      {
+        "count": 13,
+        "value": "23px"
+      },
+      {
+        "count": 12,
+        "value": "1.58824em"
+      },
+      {
+        "count": 11,
+        "value": "40px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 29,
+    "variable_font_axes": []
+  },
+  "url": "https://radostan.rs/"
+}

@@ -1,0 +1,534 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#0b0b0b",
+      "--green-yellow": "#cffd5a",
+      "--grey": "#2d2d30",
+      "--white-15": "#ffffff26",
+      "--white-30": "#ffffff4d",
+      "--white-60": "#fff9",
+      "--white-70": "#ffffffb3"
+    },
+    "top_colors": [
+      {
+        "count": 22,
+        "value": "#fff"
+      },
+      {
+        "count": 13,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#fff3"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#0b0b0b"
+      },
+      {
+        "count": 3,
+        "value": "#0b0b0b80"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff80"
+      },
+      {
+        "count": 3,
+        "value": "#6464644d"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:12:45.780Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 127,
+    "grid_rules": 3,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 34,
+    "lottie_or_rive": false,
+    "svg_inline": 30,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 4,
+        "value": "0.3s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 1,
+      "transform_3d": 593
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 9,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1067 KB of JavaScript read, 2 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 112505,
+    "css_files": 1,
+    "inline_css_bytes": 27325,
+    "js_bytes": 1092236,
+    "js_files": 10,
+    "skipped": [
+      "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/Observer.min.js",
+      "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"
+    ]
+  },
+  "title": "Sebastian Lundberg | Personlig træner København",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Ppneuemontreal Medium"
+      },
+      {
+        "count": 9,
+        "value": "Grotzec Poster Condensed"
+      },
+      {
+        "count": 8,
+        "value": "swear-display"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 19
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Grotzec Poster Condensed",
+        "files": [
+          "64904c5ae993a59c0717f6cc_GrotzecPoster-XCondensedBold.woff2",
+          "64904c61c8db0acb43e65d4b_GrotzecPoster-XCondensedBold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Ppneuemontreal Medium",
+        "files": [
+          "64904cace7f55a56313d6424_PPNeueMontreal-Medium.woff2",
+          "64904c9e2be1642c54539c5b_PPNeueMontreal-Medium.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": ".9375rem"
+      },
+      {
+        "count": 9,
+        "value": "2.5rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.125rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "1.75rem"
+      },
+      {
+        "count": 4,
+        "value": ".875rem"
+      },
+      {
+        "count": 4,
+        "value": "1.25rem"
+      },
+      {
+        "count": 4,
+        "value": "2.25rem"
+      },
+      {
+        "count": 4,
+        "value": "4.5rem"
+      },
+      {
+        "count": 3,
+        "value": "9.25vw"
+      },
+      {
+        "count": 3,
+        "value": "1.2em"
+      },
+      {
+        "count": 3,
+        "value": "6rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "6.2rem"
+      },
+      {
+        "count": 3,
+        "value": "5.7rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "15vw"
+      },
+      {
+        "count": 2,
+        "value": "18vw"
+      },
+      {
+        "count": 2,
+        "value": "8vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 24,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".1rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": ".025rem"
+      },
+      {
+        "count": 1,
+        "value": ".075rem"
+      },
+      {
+        "count": 1,
+        "value": "-.1vw"
+      },
+      {
+        "count": 1,
+        "value": ".05rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "120%"
+      },
+      {
+        "count": 6,
+        "value": "84%"
+      },
+      {
+        "count": 5,
+        "value": "88%"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "135%"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": "150%"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "110%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://www.sebastianlundberg.dk/"
+}

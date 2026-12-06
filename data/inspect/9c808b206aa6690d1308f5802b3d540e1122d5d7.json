@@ -1,0 +1,543 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--theme-bg-color": "#d8dce8",
+      "--theme-text-color": "#1e1e1e",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff",
+      "--wp-admin-theme-color": "#007cba",
+      "--wp-admin-theme-color-darker-10": "#006ba1",
+      "--wp-admin-theme-color-darker-20": "#005a87",
+      "--wp-block-synced-color": "#7a00df",
+      "--wp-editor-canvas-background": "#ddd"
+    },
+    "top_colors": [
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#ff2e00"
+      },
+      {
+        "count": 4,
+        "value": "#1e1e1e"
+      },
+      {
+        "count": 3,
+        "value": "#d8dce8"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 2,
+        "value": "#ddd"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      },
+      {
+        "count": 2,
+        "value": "#313131"
+      },
+      {
+        "count": 2,
+        "value": "#00d084"
+      },
+      {
+        "count": 2,
+        "value": "#0693e3"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#00a676"
+      },
+      {
+        "count": 2,
+        "value": "#0a0a0a"
+      },
+      {
+        "count": 1,
+        "value": "#7a00df"
+      },
+      {
+        "count": 1,
+        "value": "#007cba"
+      },
+      {
+        "count": 1,
+        "value": "#006ba1"
+      }
+    ]
+  },
+  "generator": "WordPress 7.1.5",
+  "inspected_at": "2026-12-06T03:10:34.431Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 106,
+        "value": "min-width:40.0625em"
+      },
+      {
+        "count": 102,
+        "value": "max-width:40em"
+      },
+      {
+        "count": 28,
+        "value": "max-width:60em"
+      },
+      {
+        "count": 25,
+        "value": "min-width:60.0625em"
+      },
+      {
+        "count": 17,
+        "value": "min-width:48.0625em"
+      },
+      {
+        "count": 17,
+        "value": "max-width:48em"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 24,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--wp--preset--font-size--huge": "42px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "16px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp-admin-theme-color--rgb": "0,124,186",
+      "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+      "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+      "--wp-block-synced-color--rgb": "122,0,223"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in app.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"Flip.getState(\" in app.js",
+      "name": "GSAP Flip"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in app.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in page HTML",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 10,
+    "lottie_or_rive": false,
+    "svg_inline": 20,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 38,
+        "value": ".3s"
+      },
+      {
+        "count": 27,
+        "value": ".5s"
+      },
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": ".9s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "will_change": 1
+    },
+    "keyframes": [
+      "TickTock"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 44,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "12 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 111392,
+    "css_files": 1,
+    "inline_css_bytes": 14518,
+    "js_bytes": 1416412,
+    "js_files": 2,
+    "skipped": [
+      "https://younique.lt/wp-content/themes/younique-wordpress/DrawSVGPlugin.js (Not found: /wp-content/themes/younique-wordpress/DrawSVGPlugin.js. Check the slu)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/Physics2DPlugin.js (Not found: /wp-content/themes/younique-wordpress/Physics2DPlugin.js. Check the s)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/PhysicsPropsPlugin.js (Not found: /wp-content/themes/younique-wordpress/PhysicsPropsPlugin.js. Check th)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/ScrambleTextPlugin.js (Not found: /wp-content/themes/younique-wordpress/ScrambleTextPlugin.js. Check th)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/CustomBounce.js (Not found: /wp-content/themes/younique-wordpress/CustomBounce.js. Check the slug)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/CustomWiggle.js (Not found: /wp-content/themes/younique-wordpress/CustomWiggle.js. Check the slug)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/GSDevTools.js (Not found: /wp-content/themes/younique-wordpress/GSDevTools.js. Check the slug; )",
+      "https://younique.lt/wp-content/themes/younique-wordpress/InertiaPlugin.js (Not found: /wp-content/themes/younique-wordpress/InertiaPlugin.js. Check the slu)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/MorphSVGPlugin.js (Not found: /wp-content/themes/younique-wordpress/MorphSVGPlugin.js. Check the sl)",
+      "https://younique.lt/wp-content/themes/younique-wordpress/MotionPathHelper.js (Not found: /wp-content/themes/younique-wordpress/MotionPathHelper.js. Check the )"
+    ]
+  },
+  "title": "younique studio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 22,
+        "value": "Switzer"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "Switzer",
+        "files": [
+          "Switzer-Black.woff",
+          "Switzer-Black.woff2",
+          "Switzer-BlackItalic.woff",
+          "Switzer-BlackItalic.woff2",
+          "Switzer-Bold.woff",
+          "Switzer-Bold.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "900",
+          "700",
+          "800",
+          "200",
+          "300",
+          "500",
+          "400",
+          "600",
+          "100"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": ".75rem"
+      },
+      {
+        "count": 7,
+        "value": "1.25rem"
+      },
+      {
+        "count": 4,
+        "value": ".5rem"
+      },
+      {
+        "count": 4,
+        "value": ".625rem"
+      },
+      {
+        "count": 4,
+        "value": ".875rem"
+      },
+      {
+        "count": 3,
+        "value": "2.5rem"
+      },
+      {
+        "count": 3,
+        "value": "4.5rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "1.75rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "2.125rem"
+      },
+      {
+        "count": 1,
+        "value": "2.625em"
+      },
+      {
+        "count": 1,
+        "value": "16px (--wp--preset--font-size--normal)"
+      },
+      {
+        "count": 1,
+        "value": "42px (--wp--preset--font-size--huge)"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "10.25rem"
+      },
+      {
+        "count": 1,
+        "value": "2.75rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "800"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 19,
+        "value": "-0.02em"
+      },
+      {
+        "count": 3,
+        "value": "-0.06em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 21,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "132%"
+      },
+      {
+        "count": 2,
+        "value": "240%"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "200%"
+      },
+      {
+        "count": 1,
+        "value": "152%"
+      },
+      {
+        "count": 1,
+        "value": "300%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://younique.lt/"
+}

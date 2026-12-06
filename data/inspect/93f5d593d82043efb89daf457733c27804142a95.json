@@ -1,0 +1,618 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--button--color-background": "#000",
+      "--button--color-text-hover": "#000",
+      "--global--color-background": "#ffffff",
+      "--global--color-primary": "#000",
+      "--global--color-secondary": "#000",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--blue": "#D1DFE4",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--dark-gray": "#28303D",
+      "--wp--preset--color--gray": "#39414D",
+      "--wp--preset--color--green": "#D1E4DD",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--orange": "#E4DAD1",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--purple": "#D1D1E4",
+      "--wp--preset--color--red": "#E4D1D1",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#FFFFFF",
+      "--wp--preset--color--yellow": "#EEEADD"
+    },
+    "top_colors": [
+      {
+        "count": 58,
+        "value": "#fff"
+      },
+      {
+        "count": 53,
+        "value": "#dc8444"
+      },
+      {
+        "count": 33,
+        "value": "#585857"
+      },
+      {
+        "count": 25,
+        "value": "#707070"
+      },
+      {
+        "count": 17,
+        "value": "#000"
+      },
+      {
+        "count": 16,
+        "value": "#beb4a8"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,0.3)"
+      },
+      {
+        "count": 7,
+        "value": "#eeeadd"
+      },
+      {
+        "count": 7,
+        "value": "#f2ede8"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0,0,0,0.15)"
+      },
+      {
+        "count": 6,
+        "value": "#d9d1ca"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,0.25)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,0.2)"
+      },
+      {
+        "count": 5,
+        "value": "#ffffff"
+      },
+      {
+        "count": 5,
+        "value": "#d1d1e4"
+      },
+      {
+        "count": 5,
+        "value": "#e4d1d1"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:01:02.331Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1.7777777778"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:481px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:482px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1680px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1101px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1681px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1999px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1980px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:3000px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1540px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 364,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--global--spacing-horizontal": "25px",
+      "--global--spacing-unit": "20px",
+      "--global--spacing-vertical": "30px",
+      "--wp--preset--font-size--extra-large": "40px",
+      "--wp--preset--font-size--extra-small": "16px",
+      "--wp--preset--font-size--gigantic": "144px",
+      "--wp--preset--font-size--huge": "96px",
+      "--wp--preset--font-size--large": "24px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--normal": "20px",
+      "--wp--preset--font-size--small": "18px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.module.js\" in page HTML",
+      "name": "Three.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 22,
+    "images": 153,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 26,
+        "value": "0.3s"
+      },
+      {
+        "count": 9,
+        "value": "0.4s"
+      },
+      {
+        "count": 7,
+        "value": "0.1s"
+      },
+      {
+        "count": 7,
+        "value": "0.5s"
+      },
+      {
+        "count": 5,
+        "value": "0.35s"
+      },
+      {
+        "count": 4,
+        "value": "0.2s"
+      },
+      {
+        "count": 3,
+        "value": "0.65s"
+      },
+      {
+        "count": 3,
+        "value": "0.25s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "0.29s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 63,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 2,
+      "filter": 7,
+      "gradient_text": 1,
+      "mask": 16,
+      "transform_3d": 33,
+      "will_change": 33
+    },
+    "keyframes": [
+      "handMoving",
+      "pulse",
+      "float",
+      "twentytwentyone-close-button-transition"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 69,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 282 KB of JavaScript read, 13 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "13 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 22,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "22 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 495294,
+    "css_files": 7,
+    "inline_css_bytes": 15992,
+    "js_bytes": 288598,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/gsap.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/SplitText.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/ScrollTrigger.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/DrawSVGPlugin.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/MotionPathPlugin.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/CustomEase.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/ScrollToPlugin.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/CSSRulePlugin.min.js",
+      "https://intrapan.it/wp-content/themes/intrapan-child/assets/js/InertiaPlugin.min.js"
+    ]
+  },
+  "title": "Intrapan | Semplicemente Buoni",
+  "typography": {
+    "families_used": [
+      {
+        "count": 13,
+        "value": "Akrobat"
+      },
+      {
+        "count": 11,
+        "value": "Switzer"
+      },
+      {
+        "count": 3,
+        "value": "themify"
+      },
+      {
+        "count": 3,
+        "value": "slick"
+      },
+      {
+        "count": 1,
+        "value": "Montserrat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Switzer",
+        "files": [
+          "Switzer-Bold.woff2",
+          "Switzer-Bold.woff",
+          "Switzer-Regular.woff2",
+          "Switzer-Regular.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "bold",
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Akrobat",
+        "files": [
+          "Akrobat-Regular.woff2",
+          "Akrobat-Regular.woff",
+          "Akrobat-Black.woff2",
+          "Akrobat-Black.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "900"
+        ]
+      },
+      {
+        "family": "themify",
+        "files": [
+          "themify.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "slick",
+        "files": [
+          "slick.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 31,
+        "value": "20px"
+      },
+      {
+        "count": 24,
+        "value": "18px"
+      },
+      {
+        "count": 22,
+        "value": "24px"
+      },
+      {
+        "count": 22,
+        "value": "12px"
+      },
+      {
+        "count": 17,
+        "value": "14px"
+      },
+      {
+        "count": 16,
+        "value": "40px"
+      },
+      {
+        "count": 13,
+        "value": "16px"
+      },
+      {
+        "count": 13,
+        "value": "30px"
+      },
+      {
+        "count": 8,
+        "value": "22px"
+      },
+      {
+        "count": 7,
+        "value": "26px"
+      },
+      {
+        "count": 5,
+        "value": "70px"
+      },
+      {
+        "count": 5,
+        "value": "50px"
+      },
+      {
+        "count": 5,
+        "value": "31px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "11px"
+      },
+      {
+        "count": 3,
+        "value": "38px"
+      },
+      {
+        "count": 3,
+        "value": "28px"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "45px"
+      },
+      {
+        "count": 3,
+        "value": "33px"
+      },
+      {
+        "count": 3,
+        "value": "34px"
+      },
+      {
+        "count": 2,
+        "value": "60px"
+      },
+      {
+        "count": 2,
+        "value": "19px"
+      },
+      {
+        "count": 2,
+        "value": "17px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 63,
+        "value": "bold"
+      },
+      {
+        "count": 13,
+        "value": "normal"
+      },
+      {
+        "count": 13,
+        "value": "500"
+      },
+      {
+        "count": 8,
+        "value": "900"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 22,
+        "value": "20px"
+      },
+      {
+        "count": 14,
+        "value": "24px"
+      },
+      {
+        "count": 14,
+        "value": "30px"
+      },
+      {
+        "count": 14,
+        "value": "18px"
+      },
+      {
+        "count": 13,
+        "value": "50px"
+      },
+      {
+        "count": 13,
+        "value": "46px"
+      },
+      {
+        "count": 11,
+        "value": "25px"
+      },
+      {
+        "count": 10,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 9,
+        "value": "40px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 19,
+    "variable_font_axes": []
+  },
+  "url": "https://intrapan.it/"
+}

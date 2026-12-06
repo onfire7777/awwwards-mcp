@@ -1,0 +1,614 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "screen"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--default-link-color-underline": "#121d1f66",
+      "--primary-button-color": "#121d1f",
+      "--section-color-background": "#fdf2e9",
+      "--section-previous-color-background": "#fdf2e9",
+      "--ui-color-backdrop": "#0000004d",
+      "--ui-color-background": "#fff",
+      "--ui-color-background-dark": "#121d1f",
+      "--ui-color-border": "#121d1f80",
+      "--ui-color-border-input": "#121d1f",
+      "--ui-color-error": "#c00",
+      "--ui-color-heading": "#121d1f",
+      "--ui-color-heading-light": "#263436",
+      "--ui-color-input-focus-inverse": "#fff",
+      "--ui-color-placeholder": "#636666",
+      "--ui-color-placeholder-background": "#cadddf",
+      "--ui-color-primary": "#0073ff",
+      "--ui-color-secondary": "#cadddf",
+      "--ui-color-success": "#0c0",
+      "--ui-color-text": "#353e3f",
+      "--ui-color-text-dark": "#121d1f",
+      "--ui-color-text-inverse": "#fff",
+      "--ui-color-text-light": "#585d5e"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#cadddf"
+      },
+      {
+        "count": 11,
+        "value": "#121d1f"
+      },
+      {
+        "count": 9,
+        "value": "#636666"
+      },
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "#cadddf1a"
+      },
+      {
+        "count": 3,
+        "value": "#353e3f"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#e32312"
+      },
+      {
+        "count": 2,
+        "value": "#c00"
+      },
+      {
+        "count": 2,
+        "value": "#cadddf99"
+      },
+      {
+        "count": 2,
+        "value": "#121d1f1a"
+      },
+      {
+        "count": 2,
+        "value": "#121d1f99"
+      },
+      {
+        "count": 2,
+        "value": "#ffc"
+      },
+      {
+        "count": 2,
+        "value": "#cc9"
+      },
+      {
+        "count": 2,
+        "value": "#fdf2e9"
+      },
+      {
+        "count": 2,
+        "value": "#cadddf33"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T03:10:43.460Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 18,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "4/5"
+      },
+      {
+        "count": 5,
+        "value": "16/9"
+      },
+      {
+        "count": 3,
+        "value": "3/4"
+      },
+      {
+        "count": 2,
+        "value": "unset"
+      },
+      {
+        "count": 2,
+        "value": "4/3"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-ratio)"
+      },
+      {
+        "count": 2,
+        "value": "var(--__ratio)"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 99,
+        "value": "min-width:1080px"
+      },
+      {
+        "count": 53,
+        "value": "min-width:720px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:1079.9px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:1320px"
+      },
+      {
+        "count": 11,
+        "value": "max-width:719.9px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1080px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1600px"
+      }
+    ],
+    "container_queries": 112,
+    "flex_rules": 170,
+    "grid_rules": 33,
+    "spacing_tokens": {
+      "--__cols": "1",
+      "--__columns": "24",
+      "--__max-text-size": "calc(var(--__text-length) * 1ch + (var(--ui-input-spacing-inline) * 2) + 16px)",
+      "--ch2-button-font-size": "clamp(.9375rem, min(.119048vw, .238095vh) + .9018rem, 1rem)",
+      "--ch2-gutter": "12px",
+      "--gap": "min(100px, 10vw)",
+      "--grid-count": "4",
+      "--primary-button-icon-size": "clamp(48px, 6vw, 90px)",
+      "--section-dark-padding-start": "clamp(90px, min(15vh, 10vw), 160px)",
+      "--section-padding-end-adjusted": "clamp(59.4px, min(7.5vh, 5vw), 80px)",
+      "--section-padding-start-adjusted": "0px",
+      "--section-secondary-padding-start": "clamp(90px, min(15vh, 10vw), 160px)",
+      "--ui-border-radius-lg": "32px",
+      "--ui-border-radius-md": "16px",
+      "--ui-border-radius-sm": "8px",
+      "--ui-container-gutter": "clamp(20px, 5vi, 50px)",
+      "--ui-font-size-default": "clamp(1.125rem, min(.357143vw, .714286vh) + 1.0179rem, 1.3125rem)",
+      "--ui-font-size-lg": "clamp(1.3125rem, min(.833333vw, 1.66667vh) + 1.0625rem, 1.75rem)",
+      "--ui-font-size-sm": "clamp(.9375rem, min(.119048vw, .238095vh) + .9018rem, 1rem)",
+      "--ui-font-size-xs": "clamp(.9375rem, min(.119048vw, .238095vh) + .9018rem, 1rem)",
+      "--ui-gutter": "min((32/1320) * 100vi, 32px)",
+      "--ui-input-font-size": "16px",
+      "--ui-input-spacing-block": "4px",
+      "--ui-input-spacing-inline": "1em",
+      "--ui-section-spacing": "clamp(90px, min(15vh, 10vw), 160px)",
+      "--ui-viewport-container-gutter": "max(var(--ui-container-gutter), calc((100vi - var(--ui-page-width) - var(--ui-viewport-unit-scrollbar-width)) * .5))"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in 1p27kukihxar_.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in 30rdz-n03sn_y.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 27,
+    "lottie_or_rive": false,
+    "svg_inline": 36,
+    "video": 0
+  },
+  "motion": {
+    "animations": 8,
+    "durations": [
+      {
+        "count": 130,
+        "value": ".6s"
+      },
+      {
+        "count": 97,
+        "value": ".3s"
+      },
+      {
+        "count": 21,
+        "value": ".15s"
+      },
+      {
+        "count": 13,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".75s"
+      },
+      {
+        "count": 4,
+        "value": "1ms"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "50ms"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      }
+    ],
+    "easing_tokens": {
+      "--ui-default-ease": "cubic-bezier(.5, 1, .89, 1)"
+    },
+    "easings": [
+      {
+        "count": 103,
+        "value": "cubic-bezier(.5,1,.89,1)"
+      },
+      {
+        "count": 99,
+        "value": "cubic-bezier(.45,0,.55,1)"
+      },
+      {
+        "count": 14,
+        "value": "ease-in"
+      },
+      {
+        "count": 11,
+        "value": "linear"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.5, 1, .89, 1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.11,0,.5,0)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.32,0,.67,0)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "css_has_selector": 13,
+      "css_nesting_or_layers": 4,
+      "filter": 2,
+      "mask": 2,
+      "transform_3d": 7,
+      "will_change": 5
+    },
+    "keyframes": [
+      "fade-in",
+      "_0_Z7sa_loading",
+      "rNn3EW_scroll",
+      "mjJUEG_fade-in",
+      "HE7A9W_fade-in",
+      "TB845a_timer",
+      "ZsAz9G_scroll"
+    ],
+    "reduced_motion_rules": 113,
+    "transitions": 287,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 545 KB of JavaScript read, 9 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "9 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "7 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 211722,
+    "css_files": 6,
+    "inline_css_bytes": 0,
+    "js_bytes": 558399,
+    "js_files": 10,
+    "skipped": [
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/4181bd8kl_7j7.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/2n3fo-a9eglot.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/2lr8truv_m01g.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/3sabw69j6gsi5.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/1dqchq7yphjdz.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/1sotpbwgv9zcz.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/2fhr7zezqyep_.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "https://www.efla-engineers.com/_next/static/immutable/chunks/0wjsr33y_o969.js"
+    ]
+  },
+  "title": "EFLA Engineers - EFLA Engineers",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "replicaFont"
+      },
+      {
+        "count": 2,
+        "value": "domaineFont"
+      },
+      {
+        "count": 1,
+        "value": "replicaFont Fallback"
+      },
+      {
+        "count": 1,
+        "value": "domaineFont Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 61,
+      "viewport_units": 61
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "replicaFont",
+        "files": [
+          "replica_ll_web_bold-s.p.2i4n3qbnlsnz_.woff2",
+          "replica_ll_web_regular-s.p.0vh0_o564o2xz.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "family": "replicaFont Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "domaineFont",
+        "files": [
+          "domaine_text_regular-s.p.07c15wagsmojj.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "domaineFont Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "clamp(.9375rem,min(.119048vw,.238095vh) + .9018rem,1rem)"
+      },
+      {
+        "count": 8,
+        "value": "clamp(1.3125rem,min(.833333vw,1.66667vh) + 1.0625rem,1.75rem)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.5rem,min(.952381vw,1.90476vh) + 1.2143rem,2rem)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1.875rem,min(2.7381vw,5.47619vh) + 1.0536rem,3.3125rem)"
+      },
+      {
+        "count": 5,
+        "value": "clamp(1.125rem,min(.357143vw,.714286vh) + 1.0179rem,1.3125rem)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.25rem,min(.833333vw,1.66667vh) + 1rem,1.6875rem)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(1.125rem, min(.357143vw, .714286vh) + 1.0179rem, 1.3125rem) (--ui-input-font-size)"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.875rem,min(.119048vw,.238095vh) + .8393rem,.9375rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(.8125rem,min(.357143vw,.714286vh) + .7054rem,1rem)"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.125rem, min(.357143vw, .714286vh) + 1.0179rem, 1.3125rem) (--ch2-button-font-size)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.125rem, min(.357143vw, .714286vh) + 1.0179rem, 1.3125rem) (--ui-font-size-default)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.5rem,min(4.52381vw,9.04762vh) + 2.1429rem,5.875rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.875rem,min(4.04762vw,8.09524vh) + 1.6607rem,5rem)"
+      },
+      {
+        "count": 1,
+        "value": "var(--primary-button-font-size,clamp(1.125rem, min(.357143vw, .714286vh) + 1.0179rem, 1.3125rem))"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2rem,min(5.2381vw,10.4762vh) + .4286rem,4.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,min(.238095vw,.47619vh) + .9286rem,1.125rem)"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "21px"
+      },
+      {
+        "count": 1,
+        "value": ".75em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 40,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "700 (--person-name-font-weight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": ".04em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 12,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": ".95"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      },
+      {
+        "count": 1,
+        "value": "1.3 (--rich-text-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://www.efla-engineers.com/"
+}

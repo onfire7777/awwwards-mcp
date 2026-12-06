@@ -1,0 +1,600 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accent": "#143cff",
+      "--black": "#0c0c0d",
+      "--deep-pink": "#d83d80",
+      "--green": "#4f98a0",
+      "--grey": "#677583",
+      "--light-grey": "#d9d9d9",
+      "--orange": "#ff8149",
+      "--pink": "#ba38c9",
+      "--turquoise": "#92eeda",
+      "--white-smoke": "#f4f4f4"
+    },
+    "top_colors": [
+      {
+        "count": 43,
+        "value": "#fff"
+      },
+      {
+        "count": 18,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#677583"
+      },
+      {
+        "count": 14,
+        "value": "#f4f4f4"
+      },
+      {
+        "count": 13,
+        "value": "#0c0c0d"
+      },
+      {
+        "count": 9,
+        "value": "#143cff"
+      },
+      {
+        "count": 6,
+        "value": "#0000001a"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#07011308"
+      },
+      {
+        "count": 4,
+        "value": "#e7e7ea"
+      },
+      {
+        "count": 4,
+        "value": "#1a1925"
+      },
+      {
+        "count": 4,
+        "value": "#e6e6e8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T15:31:48.391Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 11,
+        "value": "auto"
+      },
+      {
+        "count": 7,
+        "value": "16/10"
+      },
+      {
+        "count": 6,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "5"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1100/320"
+      },
+      {
+        "count": 1,
+        "value": "1365/683"
+      },
+      {
+        "count": 1,
+        "value": "992/716"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 214,
+    "grid_rules": 95,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 51,
+    "lottie_or_rive": false,
+    "svg_inline": 33,
+    "video": 4
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 3,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "filter": 6,
+      "transform_3d": 36
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 21,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "9 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 9
+  },
+  "sources": {
+    "css_bytes": 219687,
+    "css_files": 1,
+    "inline_css_bytes": 7534,
+    "js_bytes": 1079416,
+    "js_files": 9,
+    "skipped": [
+      "https://static.ads-twitter.com/uwt.js (Could not reach static.ads-twitter.com: fetch failed)"
+    ]
+  },
+  "title": "Webflow or AI-Built Startup Websites | Quarter Digital",
+  "typography": {
+    "families_used": [
+      {
+        "count": 25,
+        "value": "Ppneuemontreal Book"
+      },
+      {
+        "count": 6,
+        "value": "Almarena"
+      },
+      {
+        "count": 6,
+        "value": "Ppneuemontreal Medium"
+      },
+      {
+        "count": 3,
+        "value": "Almarena Display"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Almarena Display",
+        "files": [
+          "63d4fdc86aee262b6b2fbdbb_Almarena%20Display%20Light.woff2",
+          "63d4fdd1cd015a0b7c3f94c0_Almarena%20Display%20Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Almarena",
+        "files": [
+          "63d4fdd71faf7256a009ef71_Almarena%20Light.woff2",
+          "63d4fddef7e09bfeee22d9de_Almarena%20Regular.woff2",
+          "63d4fe7754f67c1a8330f89e_font.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Ppneuemontreal Medium",
+        "files": [
+          "6494700882cb73ab64e8778e_PPNeueMontreal-Medium.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Ppneuemontreal Book",
+        "files": [
+          "649470147ffc34a5cae5ab7d_PPNeueMontreal-Book.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": ".875rem"
+      },
+      {
+        "count": 14,
+        "value": "1rem"
+      },
+      {
+        "count": 14,
+        "value": ".8125rem"
+      },
+      {
+        "count": 13,
+        "value": "1.25rem"
+      },
+      {
+        "count": 13,
+        "value": "1.125rem"
+      },
+      {
+        "count": 11,
+        "value": ".9375rem"
+      },
+      {
+        "count": 10,
+        "value": ".75rem"
+      },
+      {
+        "count": 9,
+        "value": "1.5rem"
+      },
+      {
+        "count": 8,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".6875rem"
+      },
+      {
+        "count": 6,
+        "value": "1.375rem"
+      },
+      {
+        "count": 6,
+        "value": "2.25rem"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "1.75rem"
+      },
+      {
+        "count": 5,
+        "value": "2.75rem"
+      },
+      {
+        "count": 4,
+        "value": ".625rem"
+      },
+      {
+        "count": 4,
+        "value": "3.25rem"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "3rem"
+      },
+      {
+        "count": 3,
+        "value": "1.625rem"
+      },
+      {
+        "count": 3,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 32,
+        "value": "400"
+      },
+      {
+        "count": 29,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.01em"
+      },
+      {
+        "count": 2,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.3px"
+      },
+      {
+        "count": 1,
+        "value": "-.005em"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": ".06em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "1"
+      },
+      {
+        "count": 15,
+        "value": "1.4"
+      },
+      {
+        "count": 12,
+        "value": "1.5"
+      },
+      {
+        "count": 9,
+        "value": "1.2"
+      },
+      {
+        "count": 8,
+        "value": "1.3"
+      },
+      {
+        "count": 6,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "1.45"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://quarter.digital/"
+}
