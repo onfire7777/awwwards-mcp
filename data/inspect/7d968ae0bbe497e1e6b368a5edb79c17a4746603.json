@@ -1,0 +1,525 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-blue-100": "#0f318d",
+      "--color-gray-100": "rgba(15,49,141,.2)",
+      "--color-orange-100": "#ff5f27",
+      "--color-white-100": "#fff",
+      "--color-white-200": "#f1f3f8"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#0f318d"
+      },
+      {
+        "count": 3,
+        "value": "#ff5f27"
+      },
+      {
+        "count": 3,
+        "value": "#0ff"
+      },
+      {
+        "count": 2,
+        "value": "#f1f3f8"
+      },
+      {
+        "count": 1,
+        "value": "rgba(15,49,141,.2)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.314)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T17:56:25.586Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 138,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 25,
+        "value": "min-width:993px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:750px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 66,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--add-margin": "100rem",
+      "--margin-1": "16rem",
+      "--margin-2": "24rem",
+      "--margin-3": "36rem",
+      "--margin-4": "57.5rem",
+      "--margin-5": "16rem",
+      "--margin-6": "16rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in 3abce82.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 3abce82.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother.create(\" in 630ee51.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 3abce82.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in page HTML",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-356dd052\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 38,
+    "lottie_or_rive": false,
+    "svg_inline": 58,
+    "video": 1
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 17,
+        "value": ".5s"
+      },
+      {
+        "count": 15,
+        "value": ".4s"
+      },
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {
+      "--back-easing": "cubic-bezier(.12,1.79,.18,.92)",
+      "--origin-ease": "cubic-bezier(.17,.35,.01,1)",
+      "--origin-ease-1": "cubic-bezier(.78,.07,.19,.99)"
+    },
+    "easings": [
+      {
+        "count": 38,
+        "value": "ease"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.12,1.79,.18,.92)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.17,.04,0,1.03)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.17,2,.7,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.03,1.35,.29,.97)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.34,.02,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 15,
+      "will_change": 2
+    },
+    "keyframes": [
+      "move-bar-0bc1ae9a"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 48,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 1917,
+    "css_files": 1,
+    "inline_css_bytes": 98949,
+    "js_bytes": 1643491,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "The RX Company – 株式会社リアレーション | クリエイティブ×専門人材で新しい「つながり」を創造し、世の中にリアルなリレーションをつくる",
+  "typography": {
+    "families_used": [
+      {
+        "count": 66,
+        "value": "Tazugane"
+      },
+      {
+        "count": 57,
+        "value": "Avenir"
+      },
+      {
+        "count": 26,
+        "value": "presicav"
+      },
+      {
+        "count": 14,
+        "value": "Inter"
+      },
+      {
+        "count": 12,
+        "value": "TazuganeGothicStdN-Bold"
+      },
+      {
+        "count": 8,
+        "value": "Playfair Display"
+      },
+      {
+        "count": 3,
+        "value": "TazuganeGothicStdN-Regular"
+      },
+      {
+        "count": 2,
+        "value": "TazuganeGothicStdN-Medium"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Avenir",
+        "files": [
+          "AvenirLTStd-Black.b1abb87.otf",
+          "AvenirLTStd-Book.ecb0c2a.otf",
+          "AvenirLTStd-Roman.b1d7c6e.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "700",
+          "600",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Tazugane",
+        "files": [],
+        "styles": [],
+        "weights": [
+          "600",
+          "500",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Inter",
+        "files": [
+          "Inter-400-cyrillic-ext1.251d36f.woff2",
+          "Inter-400-cyrillic2.de93fdc.woff2",
+          "Inter-400-greek-ext3.318d4ba.woff2",
+          "Inter-400-greek4.8c7f6ae.woff2",
+          "Inter-400-vietnamese5.9df1755.woff2",
+          "Inter-400-latin-ext6.1ad231a.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Playfair Display",
+        "files": [
+          "Playfair_Display-400-cyrillic15.66a1a9a.woff2",
+          "Playfair_Display-400-vietnamese16.ec89661.woff2",
+          "Playfair_Display-400-latin-ext17.319e6b2.woff2",
+          "Playfair_Display-400-latin18.ef05b30.woff2",
+          "Playfair_Display-500-cyrillic19.66a1a9a.woff2",
+          "Playfair_Display-500-vietnamese20.ec89661.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "presicav",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 24,
+        "value": "12rem"
+      },
+      {
+        "count": 14,
+        "value": "10rem"
+      },
+      {
+        "count": 10,
+        "value": "14rem"
+      },
+      {
+        "count": 6,
+        "value": "16rem"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "32rem"
+      },
+      {
+        "count": 3,
+        "value": "24rem"
+      },
+      {
+        "count": 2,
+        "value": "72rem"
+      },
+      {
+        "count": 2,
+        "value": "20rem"
+      },
+      {
+        "count": 2,
+        "value": "82rem"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": ".0694444444vw"
+      },
+      {
+        "count": 1,
+        "value": ".1008064516vw"
+      },
+      {
+        "count": 1,
+        "value": ".2564102564vw"
+      },
+      {
+        "count": 1,
+        "value": "140rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 60,
+        "value": "600"
+      },
+      {
+        "count": 51,
+        "value": "400"
+      },
+      {
+        "count": 37,
+        "value": "500"
+      },
+      {
+        "count": 19,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 14,
+        "value": ".06em"
+      },
+      {
+        "count": 7,
+        "value": ".04em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".12em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "28rem"
+      },
+      {
+        "count": 2,
+        "value": "24rem"
+      },
+      {
+        "count": 2,
+        "value": "15rem"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "14rem"
+      },
+      {
+        "count": 1,
+        "value": "40rem"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\" 1"
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://realation.jp/"
+}

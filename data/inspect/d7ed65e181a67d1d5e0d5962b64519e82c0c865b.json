@@ -1,0 +1,530 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 52,
+        "value": "#fff"
+      },
+      {
+        "count": 21,
+        "value": "#005266"
+      },
+      {
+        "count": 16,
+        "value": "#202020"
+      },
+      {
+        "count": 12,
+        "value": "#2c2ce7"
+      },
+      {
+        "count": 9,
+        "value": "#101010"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "rgba(255,255,255,.2)"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 0.2)"
+      },
+      {
+        "count": 3,
+        "value": "#8f8f8f"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255,255,255,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,255,.3)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,255,.7)"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      }
+    ]
+  },
+  "generator": "WP Rocket 3.24.3",
+  "inspected_at": "2026-12-06T17:50:49.285Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "var(--ratio)"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": ".85"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 3,
+        "value": "min-width:961px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:501px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1599px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1279px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:939px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:679px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:639px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:500px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 37,
+    "grid_rules": 7,
+    "spacing_tokens": {
+      "--grid_column_gap": "16px",
+      "--grid_column_width": "calc((var(--content_width) - var(--grid_column_gap) * ((11))) / 12)",
+      "--header-margin": "0px",
+      "--margin": "max(0px, calc((var(--body_width) - var(--width_max)) * 0.5))",
+      "--padding": "20px",
+      "--padding_max": "210px",
+      "--padding_min": "40px",
+      "--rich_text_margin": "28px",
+      "--spacing": "calc(var(--padding) + var(--margin))",
+      "--tracking_consent_pop_in_padding": "24px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in scripts.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in scripts.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother.create(\" in scripts.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in scripts.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"pixi.js\" in scripts.js",
+      "name": "PixiJS"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision mediump float\" in scripts.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-includes/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 30,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 10
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 68,
+        "value": ".3s"
+      },
+      {
+        "count": 33,
+        "value": ".5s"
+      },
+      {
+        "count": 18,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 107,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 27,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 24,
+      "transform_3d": 2,
+      "will_change": 12
+    },
+    "keyframes": [
+      "transition_link__move_mask",
+      "transition_title__move_mask"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 94,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 91505,
+    "css_files": 2,
+    "inline_css_bytes": 10066,
+    "js_bytes": 756129,
+    "js_files": 4,
+    "skipped": [
+      "https://cdn.brevo.com/js/sdk-loader.js (robots.txt for cdn.brevo.com disallows /js/sdk-loader.js for crawlers, so this s)"
+    ]
+  },
+  "title": "Slightly different digital agency • Les Animals",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PPTelegraf"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 5
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PPTelegraf",
+        "files": [
+          "PPTelegraf-Variable.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "26px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "28px"
+      },
+      {
+        "count": 3,
+        "value": "36px"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "60px"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "150px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(34px,4.375vw,70px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(34px,3.125vw,50px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(26px,3.125vw,50px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(40px,5.625vw,90px)"
+      },
+      {
+        "count": 1,
+        "value": "5.625vw"
+      },
+      {
+        "count": 1,
+        "value": "25px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "36px"
+      },
+      {
+        "count": 4,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(40px,4.375vw,70px)"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "72px"
+      },
+      {
+        "count": 1,
+        "value": "43px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(50px,5vw,80px)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://lesanimals.digital/en/"
+}
