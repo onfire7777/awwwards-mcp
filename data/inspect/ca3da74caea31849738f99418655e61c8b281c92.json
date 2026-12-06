@@ -1,0 +1,574 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "difference"
+      },
+      {
+        "count": 3,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#2f2f2f",
+      "--grey": "#a5a8ac",
+      "--koenvo-dot": "#ffffff",
+      "--ntl-line": "#9cc3b9",
+      "--text": "#525252"
+    },
+    "top_colors": [
+      {
+        "count": 74,
+        "value": "#fff"
+      },
+      {
+        "count": 59,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 12,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 9,
+        "value": "#222"
+      },
+      {
+        "count": 9,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 8,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#00f"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.08)"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#292929"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:16:33.030Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "1779/1740"
+      },
+      {
+        "count": 1,
+        "value": "4/3.4"
+      },
+      {
+        "count": 1,
+        "value": "964/825"
+      },
+      {
+        "count": 1,
+        "value": "1213/758"
+      },
+      {
+        "count": 1,
+        "value": "1516/1592"
+      },
+      {
+        "count": 1,
+        "value": "948/719"
+      },
+      {
+        "count": 1,
+        "value": "891/883"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 80,
+    "grid_rules": 8,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"new LocomotiveScroll(\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.f2efb3c5440a81cf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 132,
+    "lottie_or_rive": true,
+    "svg_inline": 15,
+    "video": 0
+  },
+  "motion": {
+    "animations": 10,
+    "durations": [
+      {
+        "count": 8,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".7s"
+      },
+      {
+        "count": 5,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": ".42s"
+      },
+      {
+        "count": 4,
+        "value": ".15s"
+      },
+      {
+        "count": 3,
+        "value": "0.35s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      }
+    ],
+    "easing_tokens": {
+      "--drop": "linear(0,0.016,0.059,0.121,0.195,0.278,0.363,0.449,0.531,0.609,0.681,0.747,0.805,0.855,0.899,0.935,0.965,0.99,1.008,1.023,1.033,1.04,1.044,1.046,1.046,1.044,1.042,1.039,1.035,1.031,1.027,1.023,1.02,1.016,1.013,1.01,1.008,1.006,1.004,1.002,1)",
+      "--ease": "cubic-bezier(.22,1,.36,1)",
+      "--ease-out": "cubic-bezier(.22,1,.36,1)",
+      "--gentle": "linear(0,0.034,0.124,0.249,0.394,0.544,0.688,0.817,0.928,1.016,1.083,1.128,1.153,1.163,1.159,1.146,1.127,1.103,1.079,1.055,1.034,1.015,1,0.988,0.98,0.976,0.974,0.974,0.976,0.979,0.982,0.986,0.99,0.994,0.997,1,1.002,1.003,1.004,1.004,1)",
+      "--glide": "cubic-bezier(.22,1,.36,1)",
+      "--lift": "linear(0,0.012,0.045,0.095,0.155,0.224,0.298,0.373,0.448,0.522,0.592,0.658,0.719,0.774,0.824,0.868,0.907,0.94,0.968,0.991,1.01,1.024,1.036,1.044,1.05,1.053,1.054,1.054,1.053,1.05,1.047,1.044,1.04,1.036,1.031,1.027,1.024,1.02,1.016,1.013,1)",
+      "--move": "cubic-bezier(.45,0,.2,1)",
+      "--pop": "cubic-bezier(.34,1.56,.64,1)"
+    },
+    "easings": [
+      {
+        "count": 24,
+        "value": "ease"
+      },
+      {
+        "count": 16,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.3, 1, 0.8, 1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.34,1.56,.64,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear(0,0.034,0.124,0.249,0.394,0.544,0.688,0.817,0.928,1.016,1.083,1.128,1.153,1.163,1.159,1.146,1.127,1.103,1.079,1.055,1.034,1.015,1,0.988,0.98,0.976,0.974,0.974,0.976,0.979,0.982,0.986,0.99,0.994,0.997,1,1.002,1.003,1.004,1.004,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear(0,0.016,0.059,0.121,0.195,0.278,0.363,0.449,0.531,0.609,0.681,0.747,0.805,0.855,0.899,0.935,0.965,0.99,1.008,1.023,1.033,1.04,1.044,1.046,1.046,1.044,1.042,1.039,1.035,1.031,1.027,1.023,1.02,1.016,1.013,1.01,1.008,1.006,1.004,1.002,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear(0,0.012,0.045,0.095,0.155,0.224,0.298,0.373,0.448,0.522,0.592,0.658,0.719,0.774,0.824,0.868,0.907,0.94,0.968,0.991,1.01,1.024,1.036,1.044,1.05,1.053,1.054,1.054,1.053,1.05,1.047,1.044,1.04,1.036,1.031,1.027,1.024,1.02,1.016,1.013,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.25,.1,.25,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.3,0,.25,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.34,1.6,.5,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 4,
+      "css_has_selector": 23,
+      "custom_cursor": 6,
+      "filter": 11,
+      "text_stroke": 6,
+      "transform_3d": 7,
+      "will_change": 2
+    },
+    "keyframes": [
+      "wocC-dot",
+      "hb-a-draw",
+      "hb-a-ink",
+      "hb-a-settle",
+      "spin"
+    ],
+    "reduced_motion_rules": 6,
+    "transitions": 48,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 14,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "5 position: sticky rules (pinned sections or headers)",
+      "14 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 120390,
+    "css_files": 2,
+    "inline_css_bytes": 18678,
+    "js_bytes": 701886,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Koenvo - Freelance Product Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "Work Sans"
+      },
+      {
+        "count": 6,
+        "value": "Inter"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "14px"
+      },
+      {
+        "count": 14,
+        "value": "16px"
+      },
+      {
+        "count": 10,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "32px"
+      },
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 7,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "15px"
+      },
+      {
+        "count": 4,
+        "value": "50px"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 3,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 2,
+        "value": "10px"
+      },
+      {
+        "count": 2,
+        "value": "56px"
+      },
+      {
+        "count": 2,
+        "value": "64px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "2.1cqw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 22,
+        "value": "500"
+      },
+      {
+        "count": 21,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".1px"
+      },
+      {
+        "count": 1,
+        "value": ".5px"
+      },
+      {
+        "count": 1,
+        "value": ".2px"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "40px"
+      },
+      {
+        "count": 6,
+        "value": "22px"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 5,
+        "value": "36px"
+      },
+      {
+        "count": 5,
+        "value": "160%"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "24px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "32px"
+      },
+      {
+        "count": 4,
+        "value": "16px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 6,
+    "variable_font_axes": []
+  },
+  "url": "https://www.koenvo.com/"
+}

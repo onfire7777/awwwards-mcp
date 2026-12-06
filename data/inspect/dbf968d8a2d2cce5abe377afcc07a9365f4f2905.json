@@ -1,0 +1,552 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--beige": "#C8BFAD",
+      "--beige-accent": "#CFC7B5",
+      "--beige-dark": "#736D62",
+      "--black": "#000000",
+      "--cream": "#FFF4E2",
+      "--cream-accent": "#f0e5d4",
+      "--error": "#a20106",
+      "--gray": "#262626",
+      "--green": "#808F73",
+      "--green-accent": "#8D9983",
+      "--green-dark": "#37402f",
+      "--notblack": "#0E0E0E",
+      "--notblack-accent": "#121212",
+      "--notwhite": "#FEF1DF",
+      "--red": "#743E34",
+      "--red-accent": "#6B382F",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--white": "#FFFFFF",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 40,
+        "value": "#262626"
+      },
+      {
+        "count": 14,
+        "value": "#0e0e0e"
+      },
+      {
+        "count": 12,
+        "value": "#fff4e2"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 8,
+        "value": "#fef1df"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#a20106"
+      },
+      {
+        "count": 4,
+        "value": "#000000"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#121212"
+      },
+      {
+        "count": 3,
+        "value": "#f0e5d4"
+      },
+      {
+        "count": 3,
+        "value": "#743e34"
+      },
+      {
+        "count": 3,
+        "value": "#6b382f"
+      },
+      {
+        "count": 3,
+        "value": "#c8bfad"
+      },
+      {
+        "count": 3,
+        "value": "#cfc7b5"
+      }
+    ]
+  },
+  "generator": "WPML ver:4.8.5 stt:1,2;",
+  "inspected_at": "2026-12-06T02:40:06.777Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 67,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 10,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:414px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991.98px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:575.98px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:413.98px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1399.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 13,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px",
+      "--swiper-pagination-bullet-horizontal-gap": "6px",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in main.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 15,
+    "lottie_or_rive": true,
+    "svg_inline": 11,
+    "video": 0
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 109,
+        "value": "1.5s"
+      },
+      {
+        "count": 21,
+        "value": ".2s"
+      },
+      {
+        "count": 19,
+        "value": ".6s"
+      },
+      {
+        "count": 12,
+        "value": ".5s"
+      },
+      {
+        "count": 9,
+        "value": ".3s"
+      },
+      {
+        "count": 7,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".8s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 137,
+        "value": "ease"
+      },
+      {
+        "count": 25,
+        "value": "cubic-bezier(.165, .84, .44, 1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "custom_cursor": 1,
+      "filter": 2,
+      "mask": 4,
+      "transform_3d": 138,
+      "will_change": 28
+    },
+    "keyframes": [
+      "fade-in",
+      "transform-in",
+      "swiper-preloader-spin",
+      "scrolling"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 98,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 5,
+    "scroll_snap": 4,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 scroll-snap containers",
+      "5 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 137934,
+    "css_files": 4,
+    "inline_css_bytes": 11575,
+    "js_bytes": 806931,
+    "js_files": 5,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Home | Casa Obsidiana",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "nitti-grotesk-condensed"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "PP Eiko"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "display": "auto",
+        "family": "nitti-grotesk-condensed",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Eiko",
+        "files": [
+          "PPEiko-Medium.woff",
+          "PPEiko-Medium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 9,
+        "value": "px"
+      },
+      {
+        "count": 3,
+        "value": "35px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "15vw"
+      },
+      {
+        "count": 2,
+        "value": "200px"
+      },
+      {
+        "count": 2,
+        "value": "90px"
+      },
+      {
+        "count": 2,
+        "value": "70px"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "0px"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "4.5vw"
+      },
+      {
+        "count": 1,
+        "value": "150%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 16,
+        "value": ".3em"
+      },
+      {
+        "count": 7,
+        "value": "-.02em"
+      },
+      {
+        "count": 6,
+        "value": ".01em"
+      },
+      {
+        "count": 3,
+        "value": ".13em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "156px"
+      },
+      {
+        "count": 2,
+        "value": "100px"
+      },
+      {
+        "count": 2,
+        "value": "80px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 21,
+    "variable_font_axes": []
+  },
+  "url": "https://casaobsidiana.com/"
+}

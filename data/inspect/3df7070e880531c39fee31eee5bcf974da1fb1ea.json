@@ -1,0 +1,641 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--base-white": "#FFF",
+      "--black": "#1C1C1C",
+      "--blue1": "#A194FF",
+      "--blue2": "#7165FD",
+      "--blue3": "#665DFB",
+      "--brown": "#BBB29F",
+      "--color1-1": "#F5E0FF",
+      "--color1-2": "#E8B9FF",
+      "--color1-3": "#E2A4FF",
+      "--color2-1": "#F7FF74",
+      "--color2-2": "#EAF800",
+      "--color2-3": "#E6E256",
+      "--color3-1": "#D7CFC0",
+      "--color3-2": "#BBB29F",
+      "--color3-3": "#A49A85",
+      "--color4-1": "#9DCEC2",
+      "--color4-2": "#39A58A",
+      "--color4-3": "#0A9371",
+      "--color5-1": "#A194FF",
+      "--color5-2": "#726BF9",
+      "--color5-3": "#655DFB",
+      "--color6-1": "#FF8C76",
+      "--color6-2": "#F96548",
+      "--color6-3": "#F94F2E",
+      "--color7-1": "#CBD8D5",
+      "--color7-2": "#B8C4C1",
+      "--color7-3": "#95A4A1",
+      "--dark-gray": "#C8C7C5",
+      "--green": "#39A58A",
+      "--light-gray": "#E9E9E9",
+      "--light-gray2": "#F2F2F2",
+      "--orange": "#F96548",
+      "--pearl-gray": "#F6F6F6",
+      "--purple": "#6670E6",
+      "--red": "#FB2D23",
+      "--tags": "#8D8D8D",
+      "--white": "#FCFEFE",
+      "--yellow": "#EAF800"
+    },
+    "top_colors": [
+      {
+        "count": 21,
+        "value": "rgba(28,28,28,.1)"
+      },
+      {
+        "count": 9,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#17288b"
+      },
+      {
+        "count": 6,
+        "value": "#1c1c1c"
+      },
+      {
+        "count": 5,
+        "value": "#1c1c1c66"
+      },
+      {
+        "count": 4,
+        "value": "#fcfefe"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#bbb29f"
+      },
+      {
+        "count": 2,
+        "value": "#eaf800"
+      },
+      {
+        "count": 2,
+        "value": "#f96548"
+      },
+      {
+        "count": 2,
+        "value": "#39a58a"
+      },
+      {
+        "count": 2,
+        "value": "#a194ff"
+      },
+      {
+        "count": 2,
+        "value": "#3333"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 2,
+        "value": "#000096"
+      },
+      {
+        "count": 2,
+        "value": "#fcfefeb3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:42:01.259Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "16/9"
+      },
+      {
+        "count": 3,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1174/496"
+      },
+      {
+        "count": 1,
+        "value": "1992/444"
+      },
+      {
+        "count": 1,
+        "value": "674/431"
+      },
+      {
+        "count": 1,
+        "value": "284/200"
+      },
+      {
+        "count": 1,
+        "value": "343/219"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:944px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1324px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1140px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:375px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 99,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--identity-title-margin-bottom": "0px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in main.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in main.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"id=\"swup\"\" in page HTML",
+      "name": "Swup"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in main.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in main.js",
+      "name": "Lottie"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 23,
+    "images": 42,
+    "lottie_or_rive": true,
+    "svg_inline": 18,
+    "video": 1
+  },
+  "motion": {
+    "animations": 40,
+    "durations": [
+      {
+        "count": 53,
+        "value": ".4s"
+      },
+      {
+        "count": 51,
+        "value": ".8s"
+      },
+      {
+        "count": 42,
+        "value": ".5s"
+      },
+      {
+        "count": 42,
+        "value": ".2s"
+      },
+      {
+        "count": 42,
+        "value": ".3s"
+      },
+      {
+        "count": 39,
+        "value": "1s"
+      },
+      {
+        "count": 20,
+        "value": ".6s"
+      },
+      {
+        "count": 20,
+        "value": ".7s"
+      },
+      {
+        "count": 12,
+        "value": "1.5s"
+      },
+      {
+        "count": 11,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {
+      "--header-hide-ease": "cubic-bezier(.165, .84, .44, 1)",
+      "--header-show-ease": "cubic-bezier(.165, .84, .44, 1)"
+    },
+    "easings": [
+      {
+        "count": 81,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 67,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 44,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 23,
+        "value": "linear"
+      },
+      {
+        "count": 21,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 16,
+        "value": "cubic-bezier(.445,.05,.55,.95)"
+      },
+      {
+        "count": 16,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 15,
+        "value": "cubic-bezier(.39,.575,.565,1)"
+      },
+      {
+        "count": 13,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 13,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(0,1,0,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 24,
+      "clip_path": 176,
+      "css_has_selector": 21,
+      "gradient_text": 10,
+      "mask": 4,
+      "text_stroke": 1,
+      "transform_3d": 91,
+      "will_change": 16
+    },
+    "keyframes": [
+      "kf-checkbox-hover",
+      "kf-filter-ui-show-sp",
+      "kf-filter-ui-show-pc",
+      "kf-filter-ui-hide-sp",
+      "kf-filter-ui-hide-pc",
+      "kf-effect-wave-in",
+      "kf-underline",
+      "kf-underline2",
+      "kf-underline3",
+      "kf-underline3-back",
+      "kf-scroll-arrow",
+      "kf-ticker-per-100",
+      "kf-ticker-per-50",
+      "kf-btn-detail-arrow1",
+      "kf-btn-detail-arrow2",
+      "kf-dot-landing",
+      "kf-dot-sliding",
+      "kf-cursor-detail-out",
+      "kf-cursor-detail-in",
+      "kf-nav-weather",
+      "kf-weather-full-txt",
+      "kf-filter-reset-spin",
+      "mask-animation1",
+      "mask-animation2",
+      "animation2",
+      "AnimOverflow",
+      "splide-loading"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 231,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 12,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 288818,
+    "css_files": 1,
+    "inline_css_bytes": 86,
+    "js_bytes": 783645,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "原宿サン・アド - Harajuku SunAd",
+  "typography": {
+    "families_used": [
+      {
+        "count": 106,
+        "value": "aktiv-grotesk"
+      },
+      {
+        "count": 4,
+        "value": "Times New Roman"
+      },
+      {
+        "count": 2,
+        "value": "A+EqpB-游ゴシック体 Pr6N D"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 8,
+      "viewport_units": 181
+    },
+    "font_faces": [],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 71,
+        "value": ".875rem"
+      },
+      {
+        "count": 39,
+        "value": "3.2vw"
+      },
+      {
+        "count": 31,
+        "value": "2.9333333333vw"
+      },
+      {
+        "count": 26,
+        "value": "3.7333333333vw"
+      },
+      {
+        "count": 15,
+        "value": ".75rem"
+      },
+      {
+        "count": 15,
+        "value": "2.6666666667vw"
+      },
+      {
+        "count": 13,
+        "value": "1.5rem"
+      },
+      {
+        "count": 11,
+        "value": "1.125rem"
+      },
+      {
+        "count": 10,
+        "value": "1rem"
+      },
+      {
+        "count": 10,
+        "value": "1.1111111111vw"
+      },
+      {
+        "count": 10,
+        "value": "4.2666666667vw"
+      },
+      {
+        "count": 6,
+        "value": "1.75rem"
+      },
+      {
+        "count": 6,
+        "value": "6.4vw"
+      },
+      {
+        "count": 5,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": ".9722222222vw"
+      },
+      {
+        "count": 5,
+        "value": "12.8vw"
+      },
+      {
+        "count": 5,
+        "value": "4.8vw"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 3,
+        "value": "7rem"
+      },
+      {
+        "count": 3,
+        "value": "1.9444444444vw"
+      },
+      {
+        "count": 2,
+        "value": ".8125rem"
+      },
+      {
+        "count": 2,
+        "value": "5.3333333333vw"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 106,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 54,
+        "value": ".07rem"
+      },
+      {
+        "count": 37,
+        "value": ".035rem"
+      },
+      {
+        "count": 37,
+        "value": ".06rem"
+      },
+      {
+        "count": 24,
+        "value": ".0275rem"
+      },
+      {
+        "count": 16,
+        "value": ".03rem"
+      },
+      {
+        "count": 11,
+        "value": ".09rem"
+      },
+      {
+        "count": 10,
+        "value": ".08rem"
+      },
+      {
+        "count": 9,
+        "value": ".12rem"
+      },
+      {
+        "count": 9,
+        "value": ".05rem"
+      },
+      {
+        "count": 7,
+        "value": ".015rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 144,
+        "value": "190%"
+      },
+      {
+        "count": 58,
+        "value": "120%"
+      },
+      {
+        "count": 21,
+        "value": "1"
+      },
+      {
+        "count": 18,
+        "value": "160%"
+      },
+      {
+        "count": 9,
+        "value": "140%"
+      },
+      {
+        "count": 8,
+        "value": "150%"
+      },
+      {
+        "count": 8,
+        "value": "94%"
+      },
+      {
+        "count": 4,
+        "value": ".74"
+      },
+      {
+        "count": 4,
+        "value": "180%"
+      },
+      {
+        "count": 4,
+        "value": "1.02"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://h-sunad.co.jp/"
+}

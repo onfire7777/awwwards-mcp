@@ -1,0 +1,801 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--anti-flash-white": "#f4f4f6",
+      "--cal-poly-green": "#045c30",
+      "--chitown": "#d6e9ff",
+      "--chocolate-cosmos": "#521111",
+      "--columbia-blue": "#d6e9ff",
+      "--dark-green": "#152009",
+      "--dark-green-ii": "#222e17",
+      "--duke-blue": "#0f09ae",
+      "--federal-blue": "#111452",
+      "--floral-white": "#f9f8f0",
+      "--hunter-green": "#849e81",
+      "--magnolia": "#d1cede",
+      "--nyanza": "#daffdd",
+      "--penn-red": "#9c0808",
+      "--periwinkle": "#a6a2cd"
+    },
+    "top_colors": [
+      {
+        "count": 57,
+        "value": "#fff"
+      },
+      {
+        "count": 33,
+        "value": "#2962ff"
+      },
+      {
+        "count": 17,
+        "value": "#121331"
+      },
+      {
+        "count": 14,
+        "value": "#0000001a"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 11,
+        "value": "#12133140"
+      },
+      {
+        "count": 9,
+        "value": "#3898ec"
+      },
+      {
+        "count": 8,
+        "value": "#ffffffe6"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#045755"
+      },
+      {
+        "count": 4,
+        "value": "#d3cfc4"
+      },
+      {
+        "count": 4,
+        "value": "#073e3e"
+      },
+      {
+        "count": 4,
+        "value": "#1051b9"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:43:27.794Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1.53 / 1"
+      },
+      {
+        "count": 1,
+        "value": "4 / 3"
+      },
+      {
+        "count": 1,
+        "value": "14.15 / 9"
+      },
+      {
+        "count": 1,
+        "value": "6 / 3.85"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 136,
+    "grid_rules": 14,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 4,
+    "canvas": 0,
+    "css_background_images": 15,
+    "images": 30,
+    "lottie_or_rive": false,
+    "svg_inline": 17,
+    "video": 4
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 31,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "filter": 1,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 24,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "8 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 8
+  },
+  "sources": {
+    "css_bytes": 128692,
+    "css_files": 1,
+    "inline_css_bytes": 516,
+    "js_bytes": 705815,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "FloPros: Premier Webflow Design & Development Services",
+  "typography": {
+    "families_used": [
+      {
+        "count": 21,
+        "value": "Visbycf"
+      },
+      {
+        "count": 5,
+        "value": "Sohneschmal Dreiviertelfett"
+      },
+      {
+        "count": 4,
+        "value": "Lulo Clean One"
+      },
+      {
+        "count": 4,
+        "value": "Sohneschmal Fett"
+      },
+      {
+        "count": 4,
+        "value": "Fa 400"
+      },
+      {
+        "count": 3,
+        "value": "Sohneschmal Halbfett"
+      },
+      {
+        "count": 3,
+        "value": "Fa Brands 400"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Montserrat"
+      },
+      {
+        "count": 2,
+        "value": "Fa Solid 900"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Visbycf",
+        "files": [
+          "658ef7369f9d367e31751c1e_VisbyCF-LightOblique.woff2",
+          "658ef7369f9d367e31751c1b_VisbyCF-LightOblique.woff",
+          "658ef7369f9d367e31751c21_VisbyCF-ThinOblique.woff2",
+          "658ef7369f9d367e31751c43_VisbyCF-ThinOblique.woff",
+          "658ef7369f9d367e31751c1c_VisbyCF-DemiBoldOblique.woff2",
+          "658ef7369f9d367e31751c35_VisbyCF-DemiBoldOblique.woff"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "100",
+          "600",
+          "700",
+          "500",
+          "900",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Solid 900",
+        "files": [
+          "65918f8dfe22697e5ad29a78_fa-solid-900.woff2",
+          "65918f8d7a2695610a5fe920_fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Sharp 100",
+        "files": [
+          "65918f8d0f76be8f77e71fb9_fa-sharp-thin-100.woff2",
+          "65918f8de52e2d6bba70e33d_fa-sharp-thin-100.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Brands 400",
+        "files": [
+          "65918f8dab58e12a95dccbe0_fa-brands-400.woff2",
+          "65918f8d39b00ff0bb30e307_fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Sharp 300",
+        "files": [
+          "65918f8d5be946d648bd17d1_fa-sharp-light-300.woff2",
+          "65918f8e0382270a54f09b0b_fa-sharp-light-300.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa 100",
+        "files": [
+          "65918f8d0382270a54f09a7b_fa-thin-100.woff2",
+          "65918f8d1e1bd976daa7fadd_fa-thin-100.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa V 4 Compatibility",
+        "files": [
+          "65918f8d73ab4e0a9629b1e5_fa-v4compatibility.woff2",
+          "65918f8d9b7d35320b6175b5_fa-v4compatibility.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Sharp 400",
+        "files": [
+          "65918f8d7d070f9c63ea6608_fa-sharp-regular-400.woff2",
+          "65918f8e0382270a54f09ab2_fa-sharp-regular-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa 300",
+        "files": [
+          "65918f8d75d5e39ab96b5219_fa-light-300.woff2",
+          "65918f8d0f76be8f77e72018_fa-light-300.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Sharp Solid 900",
+        "files": [
+          "65918f8d7efcce564b998e75_fa-sharp-solid-900.woff2",
+          "65918f8d35540c235799bd8c_fa-sharp-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa 400",
+        "files": [
+          "65918f8d75d5e39ab96b521d_fa-regular-400.woff2",
+          "65918f8d1c9471b30727be94_fa-regular-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Fa Duotone 900",
+        "files": [
+          "65918f8d39b00ff0bb30e34b_fa-duotone-900.woff2",
+          "65918f8d7a2695610a5fea87_fa-duotone-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lulo Clean One - Bold",
+        "files": [
+          "658ef7369f9d367e31751bd8_Yellow%20Design%20Studio%20-%20Lulo%20Clean%20One%20Bold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lulo Clean One",
+        "files": [
+          "658ef7369f9d367e31751bd9_Yellow%20Design%20Studio%20-%20Lulo%20Clean%20One.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohneschmal Leichtkursiv",
+        "files": [
+          "658ef7369f9d367e31751bde_SohneSchmal-LeichtKursiv.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohneschmal Extrafett",
+        "files": [
+          "658ef7369f9d367e31751bdd_SohneSchmal-Extrafett.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohneschmal Halbfett",
+        "files": [
+          "658ef7369f9d367e31751bdf_SohneSchmal-Halbfett.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohneschmal Extrafettkursiv",
+        "files": [
+          "658ef7369f9d367e31751bdc_SohneSchmal-ExtrafettKursiv.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sohneschmal Halbfettkursiv",
+        "files": [
+          "658ef7369f9d367e31751be0_SohneSchmal-HalbfettKursiv.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": "14px"
+      },
+      {
+        "count": 11,
+        "value": "18px"
+      },
+      {
+        "count": 9,
+        "value": "12px"
+      },
+      {
+        "count": 9,
+        "value": "16px"
+      },
+      {
+        "count": 6,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "90%"
+      },
+      {
+        "count": 4,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "1em"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      },
+      {
+        "count": 3,
+        "value": "8svw"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": ".875rem"
+      },
+      {
+        "count": 3,
+        "value": "2.25rem"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "29px"
+      },
+      {
+        "count": 3,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 62,
+        "value": "400"
+      },
+      {
+        "count": 29,
+        "value": "700"
+      },
+      {
+        "count": 26,
+        "value": "500"
+      },
+      {
+        "count": 16,
+        "value": "300"
+      },
+      {
+        "count": 12,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "100"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "2px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": ".1em"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": ".05rem"
+      },
+      {
+        "count": 1,
+        "value": "-.15vw"
+      },
+      {
+        "count": 1,
+        "value": ".03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "100%"
+      },
+      {
+        "count": 6,
+        "value": "1.4em"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "90%"
+      },
+      {
+        "count": 3,
+        "value": "110%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 13,
+    "variable_font_axes": []
+  },
+  "url": "https://www.flopros.com/"
+}

@@ -1,0 +1,626 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg": "#EBEBEB",
+      "--black": "#000",
+      "--do": "#917AFF",
+      "--gray": "#D0D0D0",
+      "--more": "#FF6300",
+      "--neo": "#FFD816",
+      "--tsuru": "#F23D00",
+      "--white": "#fff",
+      "--zocc": "#00E3BB"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#fa348d"
+      },
+      {
+        "count": 6,
+        "value": "#888"
+      },
+      {
+        "count": 5,
+        "value": "#41dac6"
+      },
+      {
+        "count": 5,
+        "value": "#3457f3"
+      },
+      {
+        "count": 4,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#ff6300"
+      },
+      {
+        "count": 3,
+        "value": "rgba(208, 208, 208, .5)"
+      },
+      {
+        "count": 2,
+        "value": "#3333"
+      },
+      {
+        "count": 2,
+        "value": "#333"
+      },
+      {
+        "count": 1,
+        "value": "#ebebeb"
+      },
+      {
+        "count": 1,
+        "value": "#d0d0d0"
+      },
+      {
+        "count": 1,
+        "value": "#00e3bb"
+      },
+      {
+        "count": 1,
+        "value": "#ffd816"
+      },
+      {
+        "count": 1,
+        "value": "#917aff"
+      },
+      {
+        "count": 1,
+        "value": "#f23d00"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:50:33.360Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "1716/2904"
+      },
+      {
+        "count": 1,
+        "value": "817/513"
+      },
+      {
+        "count": 1,
+        "value": "188/306"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:375px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 55,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in main.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in main.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in main.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in main.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"pixi.js\" in main.js",
+      "name": "PixiJS"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_FragColor\" in main.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"id=\"swup\"\" in page HTML",
+      "name": "Swup"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in main.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in page HTML",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 107,
+    "lottie_or_rive": false,
+    "svg_inline": 20,
+    "video": 0
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".3s"
+      },
+      {
+        "count": 15,
+        "value": ".5s"
+      },
+      {
+        "count": 14,
+        "value": "1s"
+      },
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".8s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      },
+      {
+        "count": 4,
+        "value": "1.8s"
+      },
+      {
+        "count": 3,
+        "value": ".25s"
+      },
+      {
+        "count": 3,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 46,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 9,
+        "value": "linear"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.39,.575,.565,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.86,0,.07,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.445,.05,.55,.95)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.47,0,.745,.715)"
+      }
+    ],
+    "effects": {
+      "clip_path": 54,
+      "css_has_selector": 8,
+      "filter": 12,
+      "gradient_text": 5,
+      "text_stroke": 4,
+      "transform_3d": 49,
+      "will_change": 11
+    },
+    "keyframes": [
+      "kf-hover-grad",
+      "kf-hover-underbar",
+      "kf-marquee-motion",
+      "kf-environment-txt-show1",
+      "kf-environment-txt-show2",
+      "kf-loading",
+      "kf-logo-gradient-sp",
+      "kf-logo-gradient-pc",
+      "kf-marquee-urgent",
+      "kf-typo-chara",
+      "kf-entry-rotate"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 82,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 206613,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 876324,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "株式会社ON 採用サイト | ON CO.LTD. RECRUITMENT",
+  "typography": {
+    "families_used": [
+      {
+        "count": 86,
+        "value": "futura-pt-condensed"
+      },
+      {
+        "count": 9,
+        "value": "Noto Sans JP"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 94
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFCMj75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFM8k75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFPYk75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFJEk75s.ttf",
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFLgk75s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "futura-pt-condensed",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700",
+          "800"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "4.6153846154vw"
+      },
+      {
+        "count": 13,
+        "value": "3.3333333333vw"
+      },
+      {
+        "count": 12,
+        "value": "1rem"
+      },
+      {
+        "count": 11,
+        "value": "3.5897435897vw"
+      },
+      {
+        "count": 8,
+        "value": "1.1875rem"
+      },
+      {
+        "count": 8,
+        "value": "1.375rem"
+      },
+      {
+        "count": 7,
+        "value": "5.1282051282vw"
+      },
+      {
+        "count": 6,
+        "value": "2.625rem"
+      },
+      {
+        "count": 6,
+        "value": "10.2564102564vw"
+      },
+      {
+        "count": 5,
+        "value": "4.375rem"
+      },
+      {
+        "count": 5,
+        "value": ".8125rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "2.375rem"
+      },
+      {
+        "count": 5,
+        "value": "17.2222222222vw"
+      },
+      {
+        "count": 5,
+        "value": "6.6666666667vw"
+      },
+      {
+        "count": 5,
+        "value": "16.6666666667vw"
+      },
+      {
+        "count": 3,
+        "value": "1.8125rem"
+      },
+      {
+        "count": 3,
+        "value": "3.0769230769vw"
+      },
+      {
+        "count": 3,
+        "value": "4.358974359vw"
+      },
+      {
+        "count": 2,
+        "value": "2.8205128205vw"
+      },
+      {
+        "count": 2,
+        "value": "7.875rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "27.72938rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 69,
+        "value": "800"
+      },
+      {
+        "count": 31,
+        "value": "700"
+      },
+      {
+        "count": 23,
+        "value": "900"
+      },
+      {
+        "count": 17,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "450"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 12,
+        "value": ".03375rem"
+      },
+      {
+        "count": 11,
+        "value": "-1.24rem"
+      },
+      {
+        "count": 10,
+        "value": ".024375rem"
+      },
+      {
+        "count": 10,
+        "value": "-.35rem"
+      },
+      {
+        "count": 9,
+        "value": "-.775rem"
+      },
+      {
+        "count": 8,
+        "value": "-.4rem"
+      },
+      {
+        "count": 8,
+        "value": "-.25rem"
+      },
+      {
+        "count": 7,
+        "value": ".04375rem"
+      },
+      {
+        "count": 6,
+        "value": "-.02625rem"
+      },
+      {
+        "count": 6,
+        "value": ".0475rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 32,
+        "value": "130%"
+      },
+      {
+        "count": 28,
+        "value": "75%"
+      },
+      {
+        "count": 18,
+        "value": "100%"
+      },
+      {
+        "count": 16,
+        "value": "135%"
+      },
+      {
+        "count": 11,
+        "value": "90%"
+      },
+      {
+        "count": 8,
+        "value": "110%"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 3,
+        "value": "160%"
+      },
+      {
+        "count": 2,
+        "value": "96%"
+      },
+      {
+        "count": 2,
+        "value": "230%"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"palt\""
+      }
+    ],
+    "uppercase_rules": 35,
+    "variable_font_axes": []
+  },
+  "url": "https://recruit.zoccon.me/"
+}

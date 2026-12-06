@@ -1,0 +1,372 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 24,
+        "value": "#fff"
+      },
+      {
+        "count": 21,
+        "value": "#000"
+      },
+      {
+        "count": 10,
+        "value": "#46008c"
+      },
+      {
+        "count": 6,
+        "value": "#eaeaea"
+      },
+      {
+        "count": 6,
+        "value": "#1d252d"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.35)"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 4,
+        "value": "hsla(0,0%,100%,.6)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(16,24,40,.4)"
+      },
+      {
+        "count": 3,
+        "value": "#1d255f"
+      },
+      {
+        "count": 3,
+        "value": "rgba(29,37,45,.2)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 3,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 2,
+        "value": "#ff375e"
+      },
+      {
+        "count": 2,
+        "value": "#8f99a1"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:53:48.033Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "max-width:642px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1180px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:500px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:522px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:400px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:360px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:320px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1900px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:961px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:642px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:641px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 6,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in app.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"splinetool\" in app.js",
+      "name": "Spline"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 2,
+    "css_background_images": 0,
+    "images": 2,
+    "lottie_or_rive": false,
+    "svg_inline": 41,
+    "video": 2
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": "10s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": "7s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "filter": 1,
+      "mask": 4,
+      "will_change": 11
+    },
+    "keyframes": [
+      "rotateSpinner",
+      "rotateSpinnerReverse",
+      "fade",
+      "fade2",
+      "fade3",
+      "fade4"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 27636,
+    "css_files": 1,
+    "inline_css_bytes": 4703,
+    "js_bytes": 1500096,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "iot squared - we unlock the potential of things",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "STC Forward"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "2.77em"
+      },
+      {
+        "count": 2,
+        "value": ".9em"
+      },
+      {
+        "count": 1,
+        "value": ".9375vw"
+      },
+      {
+        "count": 1,
+        "value": "3.8em"
+      },
+      {
+        "count": 1,
+        "value": "2.11em"
+      },
+      {
+        "count": 1,
+        "value": "1.66em"
+      },
+      {
+        "count": 1,
+        "value": "1.11em"
+      },
+      {
+        "count": 1,
+        "value": ".88em"
+      },
+      {
+        "count": 1,
+        "value": ".77em"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": ".7em"
+      },
+      {
+        "count": 1,
+        "value": "1.2vw"
+      },
+      {
+        "count": 1,
+        "value": "2.6vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "130%"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "120%"
+      },
+      {
+        "count": 1,
+        "value": "160%"
+      },
+      {
+        "count": 1,
+        "value": "150%"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://iotsquared.com.sa/"
+}

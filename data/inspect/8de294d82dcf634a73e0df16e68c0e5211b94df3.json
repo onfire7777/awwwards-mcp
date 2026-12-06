@@ -1,0 +1,647 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "soft-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-apple-200": "#dcffd3",
+      "--color-aqua-200": "#e6fbff",
+      "--color-black": "#000",
+      "--color-blue-200": "#d3f2ff",
+      "--color-blue-400": "#3d9fbe",
+      "--color-light": "#fff",
+      "--color-lightgray": "#eef1f0",
+      "--color-melon-400": "#f8964f",
+      "--color-pink-200": "#f4e3ff",
+      "--color-primary": "#37ce8e",
+      "--color-primary-200": "#d3ffe5",
+      "--color-primary-300": "#a4f0d0",
+      "--color-primary-400": "#4de8a6",
+      "--color-primary-700": "#118d70",
+      "--color-secondary": "#4d1d6a",
+      "--color-secondary-200": "#e6ecff",
+      "--color-secondary-275": "#9e36df",
+      "--color-secondary-300": "#702987",
+      "--color-secondary-400": "#40165a",
+      "--color-secondary-700": "#300b51",
+      "--color-yellow-200": "#fff8d3",
+      "--color-yellow-400": "#ffed8e"
+    },
+    "top_colors": [
+      {
+        "count": 17,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#ccc"
+      },
+      {
+        "count": 5,
+        "value": "#8855a7"
+      },
+      {
+        "count": 4,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#d3ffe5"
+      },
+      {
+        "count": 3,
+        "value": "#390d54"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:56:57.216Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 13,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "auto"
+      },
+      {
+        "count": 2,
+        "value": "14.5 / 4"
+      },
+      {
+        "count": 2,
+        "value": "625 / 516"
+      },
+      {
+        "count": 2,
+        "value": "2 / 3"
+      },
+      {
+        "count": 1,
+        "value": "11 / 9"
+      },
+      {
+        "count": 1,
+        "value": "546 / 384"
+      },
+      {
+        "count": 1,
+        "value": "2"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 12,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1300px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1060px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 344,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--border-radius": ".5em",
+      "--border-radius-large": "2em",
+      "--border-radius-medium": "2em",
+      "--border-radius-xl": "3em",
+      "--columns": "1.2",
+      "--container-padding": "calc(var(--gap-small) * 2)",
+      "--container-padding-card": "calc(var(--gap-small) * 2)",
+      "--gap": "2.6em",
+      "--gap-small": ".8em",
+      "--gap-smalll": ".8em",
+      "--grid-gap": "1.5em",
+      "--header-padding-top": "calc(var(--nav-bar-height) + var(--gap))",
+      "--section-padding": "calc(var(--gap) * 1.5)",
+      "--stack-card-gap": "5vw",
+      "--title-size": "calc((100vw - (var(--container-padding) * 2)) * 0.15)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"matter.min.js\" in script URLs",
+      "name": "Matter.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 7,
+    "images": 26,
+    "lottie_or_rive": false,
+    "svg_inline": 79,
+    "video": 0
+  },
+  "motion": {
+    "animations": 14,
+    "durations": [
+      {
+        "count": 48,
+        "value": "0.5s"
+      },
+      {
+        "count": 13,
+        "value": "0.75s"
+      },
+      {
+        "count": 5,
+        "value": "0.1s"
+      },
+      {
+        "count": 4,
+        "value": "6s"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": "0.8s"
+      },
+      {
+        "count": 2,
+        "value": "4s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 45,
+        "value": "cubic-bezier(.3, 1, .3, 1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.5, 1.5, .5, 1)"
+      },
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 7,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 2,
+      "css_has_selector": 18,
+      "transform_3d": 2
+    },
+    "keyframes": [
+      "spin",
+      "rotate360",
+      "cloudBounce",
+      "coinsFalling",
+      "coinsRotate",
+      "rotate8",
+      "bounceBar",
+      "arrowBounce"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 57,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1366 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 256787,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1398400,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/MotionPathPlugin.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js",
+      "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/MorphSVGPlugin.min.js",
+      "https://cdn.jsdelivr.net/npm/flickity@2.3.0/dist/flickity.pkgd.min.js"
+    ]
+  },
+  "title": "Mortgages on your terms - Altgage",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Helvetica Neue LT Pro Bold"
+      },
+      {
+        "count": 14,
+        "value": "larken"
+      },
+      {
+        "count": 4,
+        "value": "Helvetica Neue LT Pro Roman"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Helvetica Neue LT Pro Medium"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 3,
+      "viewport_units": 11
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Neue LT Pro Roman",
+        "files": [
+          "65f955567e24e080b0c413e3_HelveticaNeueLTPro-Roman.woff2",
+          "65f95556c4c55a7a9e11b09d_HelveticaNeueLTPro-Roman.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Neue LT Pro Bold",
+        "files": [
+          "65f955757e24e080b0c42a01_HelveticaNeueLTPro-Bd.woff2",
+          "65f955743098590248af8e81_HelveticaNeueLTPro-Bd.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica Neue LT Pro Medium",
+        "files": [
+          "66fe9cfcfdc898c6dea64ea4_HelveticaNeueLTPro-Md.woff2",
+          "66fe9cfc588b75e13f5a29a9_HelveticaNeueLTPro-Md.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "1em"
+      },
+      {
+        "count": 10,
+        "value": ".8em"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 7,
+        "value": "calc(5rem * .5)"
+      },
+      {
+        "count": 6,
+        "value": "calc(5rem * .25)"
+      },
+      {
+        "count": 6,
+        "value": "1.25em"
+      },
+      {
+        "count": 5,
+        "value": "calc(5rem * .75)"
+      },
+      {
+        "count": 5,
+        "value": ".75em"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "1.75em"
+      },
+      {
+        "count": 4,
+        "value": "1.5em"
+      },
+      {
+        "count": 3,
+        "value": "calc(5rem * 1)"
+      },
+      {
+        "count": 3,
+        "value": "1.125em"
+      },
+      {
+        "count": 3,
+        "value": ".9375em"
+      },
+      {
+        "count": 3,
+        "value": "calc(5rem * .45)"
+      },
+      {
+        "count": 3,
+        "value": "calc(5rem * .33)"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 2,
+        "value": "calc(5rem * .6)"
+      },
+      {
+        "count": 2,
+        "value": "calc(5rem * .4)"
+      },
+      {
+        "count": 2,
+        "value": "calc(5rem * .38)"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 22,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1.1"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.25"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.altgage.com/"
+}

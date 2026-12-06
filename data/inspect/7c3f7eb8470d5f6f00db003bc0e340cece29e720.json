@@ -1,0 +1,376 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 42,
+        "value": "#fff"
+      },
+      {
+        "count": 20,
+        "value": "#010101"
+      },
+      {
+        "count": 11,
+        "value": "#010100"
+      },
+      {
+        "count": 7,
+        "value": "hsla(0,0%,100%,.075)"
+      },
+      {
+        "count": 6,
+        "value": "#fefffe"
+      },
+      {
+        "count": 6,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0,0,0,.075)"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#f3f3f3"
+      },
+      {
+        "count": 3,
+        "value": "#01010050"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.05)"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.025)"
+      },
+      {
+        "count": 2,
+        "value": "#bbb"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#e5fbff80"
+      },
+      {
+        "count": 1,
+        "value": "#ebe5ff80"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:56:16.363Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 112,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in c15bf2b0-c5f2ab0c4ce668d5.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c15bf2b0-c5f2ab0c4ce668d5.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 666-068dd8ed80a2bf34.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 666-068dd8ed80a2bf34.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 666-068dd8ed80a2bf34.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in b536a0f1-3dbd9bc7be8c9381.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__r3f\" in 937-8fc96ec337ab76a2.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in b536a0f1-3dbd9bc7be8c9381.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in fd9d1056-eb01b2bb73bb537e.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in 872-54ce1e467a9961c1.js",
+      "name": "Framer"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 29,
+    "lottie_or_rive": false,
+    "svg_inline": 32,
+    "video": 14
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".25s"
+      },
+      {
+        "count": 6,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 9,
+      "clip_path": 1,
+      "filter": 2,
+      "gradient_text": 2,
+      "will_change": 2
+    },
+    "keyframes": [
+      "gradientAnimation",
+      "fade-out"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 10,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1463 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 29908,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 1498618,
+    "js_files": 10,
+    "skipped": [
+      "https://www.revvideoproductions.com/_next/static/chunks/826-e719e4a9c4700a84.js",
+      "https://www.revvideoproductions.com/_next/static/chunks/app/page-16c09831e0d6d84a.js",
+      "https://www.revvideoproductions.com/_next/static/chunks/app/layout-84ebff089dda2a92.js",
+      "https://www.revvideoproductions.com/_next/static/chunks/polyfills-78c92fac7aa8fdd8.js",
+      "https://www.revvideoproductions.com/_next/static/chunks/webpack-868cb643f54c69d6.js"
+    ]
+  },
+  "title": "REV Productions",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Poppins"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "family": "Poppins",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Montserrat",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "3vw"
+      },
+      {
+        "count": 2,
+        "value": "2.5vw"
+      },
+      {
+        "count": 2,
+        "value": "1vw"
+      },
+      {
+        "count": 2,
+        "value": "5vw"
+      },
+      {
+        "count": 2,
+        "value": "7.5vw"
+      },
+      {
+        "count": 1,
+        "value": "8.5vw"
+      },
+      {
+        "count": 1,
+        "value": "4.5vw"
+      },
+      {
+        "count": 1,
+        "value": "3.75vw"
+      },
+      {
+        "count": 1,
+        "value": "1.25vw"
+      },
+      {
+        "count": 1,
+        "value": ".9vw"
+      },
+      {
+        "count": 1,
+        "value": "9.5vw"
+      },
+      {
+        "count": 1,
+        "value": "4vw"
+      },
+      {
+        "count": 1,
+        "value": "10vw"
+      },
+      {
+        "count": 1,
+        "value": "15vw"
+      },
+      {
+        "count": 1,
+        "value": "3.5vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "125%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.revvideoproductions.com/"
+}

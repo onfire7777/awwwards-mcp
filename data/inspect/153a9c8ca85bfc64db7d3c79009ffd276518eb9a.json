@@ -1,0 +1,565 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "hard-light"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--brand-1": "#016bf3",
+      "--color--brand-2": "#7db1df",
+      "--color--brand-3": "#02234e",
+      "--color--brand-4": "#034694",
+      "--color--brand-5": "#dceffc",
+      "--color--generics": "#48d3d8",
+      "--color--neutral-1": "#f2f5f7",
+      "--color--neutral-2": "#e2e5e9",
+      "--color--neutral-3": "#c1c7d0",
+      "--color--neutral-4": "#6a798d",
+      "--color--neutral-5": "#49586d",
+      "--color--neutral-6": "#182230",
+      "--color--product-cardiology": "#e47452",
+      "--color--product-diabetics": "#f4b755",
+      "--color--product-erectile": "#816aa8",
+      "--color--product-fungal": "#e989a0",
+      "--color--product-muscular": "#4792be",
+      "--color--product-neurology": "#68ba77",
+      "--color--product-onkology": "#9c4084",
+      "--color--transparent": "#fff0"
+    },
+    "top_colors": [
+      {
+        "count": 28,
+        "value": "#fff"
+      },
+      {
+        "count": 9,
+        "value": "#3898ec"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#26587a0f"
+      },
+      {
+        "count": 6,
+        "value": "#9b9b9b"
+      },
+      {
+        "count": 5,
+        "value": "rgba(38, 88, 122, 0.06)"
+      },
+      {
+        "count": 5,
+        "value": "#0000001a"
+      },
+      {
+        "count": 5,
+        "value": "#034694"
+      },
+      {
+        "count": 4,
+        "value": "rgba(13, 38, 72, 0.12)"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 3,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-06T00:50:40.023Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 7,
+        "value": "16/9"
+      },
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "auto"
+      },
+      {
+        "count": 3,
+        "value": "3/2"
+      },
+      {
+        "count": 2,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "144 / 40"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 171,
+    "grid_rules": 47,
+    "spacing_tokens": {
+      "--column-count": "12",
+      "--column-width": "calc((100% - var(--grid-gap-total)) / var(--column-count) + var(--grid-gap--main))",
+      "--grid-gap-total": "calc(var(--grid-gap--main) * (var(--column-count) - 1))",
+      "--padding-horizontal--main": "1rem",
+      "--size--10rem": "7.5rem",
+      "--size--11rem": "8.25rem",
+      "--size--12rem": "9rem",
+      "--size--13rem": "9.75rem",
+      "--size--14rem": "10.5rem",
+      "--size--15rem": "11.25rem",
+      "--size--16rem": "12rem",
+      "--size--2-5rem": "2rem",
+      "--size--2rem": "1.75rem",
+      "--size--3-5rem": "2.73rem",
+      "--size--3rem": "2.25rem",
+      "--size--4-5rem": "3.375rem",
+      "--size--4rem": "3rem",
+      "--size--5-5rem": "4.125rem",
+      "--size--5rem": "3.75rem",
+      "--size--6-5rem": "4.875rem",
+      "--size--6rem": "4.5rem",
+      "--size--7-5rem": "5.625rem",
+      "--size--7rem": "5.25rem",
+      "--size--8-5rem": "6.375rem",
+      "--size--8rem": "6rem",
+      "--size--9-5rem": "7.125rem",
+      "--size--9rem": "6.75rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 7,
+    "images": 16,
+    "lottie_or_rive": false,
+    "svg_inline": 19,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": "300ms"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "0.4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "200ms"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 11,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,1,.36,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "css_has_selector": 1,
+      "mask": 2,
+      "transform_3d": 3
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 18,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "9 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 9
+  },
+  "sources": {
+    "css_bytes": 142030,
+    "css_files": 1,
+    "inline_css_bytes": 19478,
+    "js_bytes": 362347,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Polpharma API - European CDMO and API Manufacturing",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "Bevietnampro"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bevietnampro",
+        "files": [
+          "66d180eb6fd6d6651491cedb_BeVietnamPro-SemiBold.woff2",
+          "66d180eb8a4fb340e6918f92_BeVietnamPro-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600",
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "2rem"
+      },
+      {
+        "count": 10,
+        "value": ".875rem"
+      },
+      {
+        "count": 9,
+        "value": "1.5rem"
+      },
+      {
+        "count": 8,
+        "value": "1.25rem"
+      },
+      {
+        "count": 8,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 4,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "4rem"
+      },
+      {
+        "count": 4,
+        "value": ".75rem"
+      },
+      {
+        "count": 4,
+        "value": "1.2rem"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "2.25rem"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "600"
+      },
+      {
+        "count": 16,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 14,
+        "value": "150%"
+      },
+      {
+        "count": 7,
+        "value": "140%"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 4,
+        "value": "130%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.api.polpharma.com/"
+}

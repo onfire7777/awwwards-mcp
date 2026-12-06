@@ -1,0 +1,490 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--accentColor": "#f9f9f9",
+      "--black": "#28282b",
+      "--fillColor": "#f2ffbd",
+      "--menuColor": "#28282b",
+      "--menuFontColor": "#f0f4f1",
+      "--white": "#f0f4f1"
+    },
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,.039)"
+      },
+      {
+        "count": 3,
+        "value": "#f0f4f1"
+      },
+      {
+        "count": 3,
+        "value": "#28282b"
+      },
+      {
+        "count": 3,
+        "value": "#020002"
+      },
+      {
+        "count": 2,
+        "value": "rgba(40,40,43,.1)"
+      },
+      {
+        "count": 1,
+        "value": "#f9f9f9"
+      },
+      {
+        "count": 1,
+        "value": "#f2ffbd"
+      },
+      {
+        "count": 1,
+        "value": "rgba(240,244,241,.102)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.2)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "rgba(40,40,43,.3)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:37:46.987Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1920/900"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 71,
+        "value": "max-width:812px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:812px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 26,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "16",
+      "--layout-columns-gap": "1.3888888889vw",
+      "--layout-margin": "3.3333333333vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in _app-bd922cd27a6e2292.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-bd922cd27a6e2292.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-bd922cd27a6e2292.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in _app-bd922cd27a6e2292.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"@react-three/fiber\" in _app-bd922cd27a6e2292.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in _app-bd922cd27a6e2292.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in framework-06b7b33409802422.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 4,
+    "css_background_images": 1,
+    "images": 7,
+    "lottie_or_rive": false,
+    "svg_inline": 12,
+    "video": 0
+  },
+  "motion": {
+    "animations": 3,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".6s"
+      },
+      {
+        "count": 7,
+        "value": ".45s"
+      },
+      {
+        "count": 4,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".65s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 14,
+        "value": "cubic-bezier(.4,0,.1,1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.2,1,.3,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-in"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.25,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(2)"
+      }
+    ],
+    "effects": {
+      "mask": 2,
+      "text_stroke": 1,
+      "transform_3d": 12,
+      "will_change": 4
+    },
+    "keyframes": [
+      "fadeIn",
+      "fadeOut"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 21,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 3093 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Locomotive Scroll is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 44147,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 3166894,
+    "js_files": 10,
+    "skipped": [
+      "https://giats.me/_next/static/chunks/pages/index-8a57b52efd3fc85b.js",
+      "https://giats.me/_next/static/Mcif1dQKIHE7aTxpzBdDW/_buildManifest.js",
+      "https://giats.me/_next/static/Mcif1dQKIHE7aTxpzBdDW/_ssgManifest.js"
+    ]
+  },
+  "title": "Giats - Frontend Developer Portfolio",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Neue Haas Grotesk Display Pro"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 33
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Neue Haas Grotesk Display Pro",
+        "files": [
+          "NeueHaasDisplayLight.woff2",
+          "NeueHaasDisplayLightItalic.woff2",
+          "NeueHaasDisplayRoman.woff2",
+          "NeueHaasDisplayRomanItalic.woff2",
+          "NeueHaasDisplayMedium.woff2",
+          "NeueHaasDisplayBold.woff2"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "450",
+          "550",
+          "650",
+          "750"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "3.8vw"
+      },
+      {
+        "count": 2,
+        "value": "2.3vw"
+      },
+      {
+        "count": 2,
+        "value": "5.9vw"
+      },
+      {
+        "count": 2,
+        "value": "1.9vw"
+      },
+      {
+        "count": 2,
+        "value": "3.7vw"
+      },
+      {
+        "count": 2,
+        "value": "1.15vw"
+      },
+      {
+        "count": 2,
+        "value": "3.1vw"
+      },
+      {
+        "count": 1,
+        "value": "6.7vw"
+      },
+      {
+        "count": 1,
+        "value": "9.4vw"
+      },
+      {
+        "count": 1,
+        "value": "4.7vw"
+      },
+      {
+        "count": 1,
+        "value": "7.6vw"
+      },
+      {
+        "count": 1,
+        "value": "7vw"
+      },
+      {
+        "count": 1,
+        "value": "1.5vw"
+      },
+      {
+        "count": 1,
+        "value": "3.4vw"
+      },
+      {
+        "count": 1,
+        "value": ".95vw"
+      },
+      {
+        "count": 1,
+        "value": "2.9vw"
+      },
+      {
+        "count": 1,
+        "value": ".85vw"
+      },
+      {
+        "count": 1,
+        "value": "2.8vw"
+      },
+      {
+        "count": 1,
+        "value": ".75vw"
+      },
+      {
+        "count": 1,
+        "value": "2.7vw"
+      },
+      {
+        "count": 1,
+        "value": "2.5vw"
+      },
+      {
+        "count": 1,
+        "value": "15.2vw"
+      },
+      {
+        "count": 1,
+        "value": "22.2vw"
+      },
+      {
+        "count": 1,
+        "value": "1.2vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "550"
+      },
+      {
+        "count": 3,
+        "value": "450"
+      },
+      {
+        "count": 3,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "650"
+      },
+      {
+        "count": 2,
+        "value": "750"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "140%"
+      },
+      {
+        "count": 6,
+        "value": "130%"
+      },
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": ".4"
+      },
+      {
+        "count": 1,
+        "value": "1.15"
+      },
+      {
+        "count": 1,
+        "value": "4.1vw"
+      },
+      {
+        "count": 1,
+        "value": "12.628vw"
+      },
+      {
+        "count": 1,
+        "value": "17.428vw"
+      },
+      {
+        "count": 1,
+        "value": "46%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://giats.me/"
+}

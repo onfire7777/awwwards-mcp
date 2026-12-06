@@ -1,0 +1,798 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 87,
+        "value": "#ffffff"
+      },
+      {
+        "count": 77,
+        "value": "#fff"
+      },
+      {
+        "count": 42,
+        "value": "#fd663f"
+      },
+      {
+        "count": 34,
+        "value": "#202020"
+      },
+      {
+        "count": 32,
+        "value": "#000"
+      },
+      {
+        "count": 25,
+        "value": "#000000"
+      },
+      {
+        "count": 15,
+        "value": "#b89833"
+      },
+      {
+        "count": 15,
+        "value": "#f2c744"
+      },
+      {
+        "count": 12,
+        "value": "#3a3a3a"
+      },
+      {
+        "count": 10,
+        "value": "#cb9274"
+      },
+      {
+        "count": 6,
+        "value": "#eff2f9"
+      },
+      {
+        "count": 5,
+        "value": "#7c7c7c"
+      },
+      {
+        "count": 5,
+        "value": "#5a5a5a"
+      },
+      {
+        "count": 4,
+        "value": "#7140fe"
+      },
+      {
+        "count": 4,
+        "value": "#9875ff"
+      },
+      {
+        "count": 4,
+        "value": "#f24352"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:16:47.636Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 6,
+        "value": "0.8775029446"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "0.7692307692"
+      },
+      {
+        "count": 2,
+        "value": "0.5"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 667,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 524,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 524,
+        "value": "min-width:320px"
+      },
+      {
+        "count": 457,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 318,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 274,
+        "value": "max-width:1119px"
+      },
+      {
+        "count": 202,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 133,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 131,
+        "value": "min-width:120px"
+      },
+      {
+        "count": 93,
+        "value": "min-width:1120px"
+      },
+      {
+        "count": 92,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 89,
+        "value": "min-width:1301px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 106,
+    "grid_rules": 4,
+    "spacing_tokens": {
+      "--bs-gutter-x": "1.5rem",
+      "--bs-gutter-y": "0",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in TweenMax.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"lottie.min.js\" in script URLs",
+      "name": "Lottie"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"new Howl(\" in lottie.min.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 37,
+    "images": 23,
+    "lottie_or_rive": true,
+    "svg_inline": 24,
+    "video": 1
+  },
+  "motion": {
+    "animations": 109,
+    "durations": [
+      {
+        "count": 22,
+        "value": "1s"
+      },
+      {
+        "count": 19,
+        "value": "0.5s"
+      },
+      {
+        "count": 6,
+        "value": "11s"
+      },
+      {
+        "count": 6,
+        "value": "0.4s"
+      },
+      {
+        "count": 5,
+        "value": "2s"
+      },
+      {
+        "count": 4,
+        "value": "0.3s"
+      },
+      {
+        "count": 4,
+        "value": "500ms"
+      },
+      {
+        "count": 4,
+        "value": "0.8s"
+      },
+      {
+        "count": 4,
+        "value": "0.25s"
+      },
+      {
+        "count": 4,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 26,
+        "value": "ease"
+      },
+      {
+        "count": 16,
+        "value": "ease-in"
+      },
+      {
+        "count": 14,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.175,.885,.32,1)"
+      },
+      {
+        "count": 11,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 9,
+        "value": "ease-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.86, 0, 0.07, 1)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.755,.05,.855,.06)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.4, 0.042, 0.32, 0.925)"
+      }
+    ],
+    "effects": {
+      "filter": 2,
+      "text_stroke": 2,
+      "transform_3d": 545
+    },
+    "keyframes": [
+      "tap",
+      "fa-beat",
+      "fa-bounce",
+      "fa-fade",
+      "fa-beat-fade",
+      "fa-flip",
+      "fa-shake",
+      "fa-spin",
+      "bounce",
+      "flash",
+      "pulse",
+      "rubberBand",
+      "shakeX",
+      "shakeY",
+      "headShake",
+      "swing",
+      "tada",
+      "wobble",
+      "jello",
+      "heartBeat",
+      "backInDown",
+      "backInLeft",
+      "backInRight",
+      "backInUp",
+      "backOutDown",
+      "backOutLeft",
+      "backOutRight",
+      "backOutUp",
+      "bounceIn",
+      "bounceInDown",
+      "bounceInLeft",
+      "bounceInRight",
+      "bounceInUp",
+      "bounceOut",
+      "bounceOutDown",
+      "bounceOutLeft",
+      "bounceOutRight",
+      "bounceOutUp",
+      "fadeIn",
+      "fadeInDown"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 47,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 586299,
+    "css_files": 5,
+    "inline_css_bytes": 39318,
+    "js_bytes": 1294472,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Top Rated UI/UX Design & Development Agency in Houston, TX | Mayabytes",
+  "typography": {
+    "families_used": [
+      {
+        "count": 54,
+        "value": "Roboto"
+      },
+      {
+        "count": 22,
+        "value": "Roboto Condensed"
+      },
+      {
+        "count": 11,
+        "value": "Poppins"
+      },
+      {
+        "count": 8,
+        "value": "TRY Vesterbro"
+      },
+      {
+        "count": 8,
+        "value": "Vesterbro"
+      },
+      {
+        "count": 7,
+        "value": "VesterbroExtraBold"
+      },
+      {
+        "count": 7,
+        "value": "Canela"
+      },
+      {
+        "count": 6,
+        "value": "VesterbroBold"
+      },
+      {
+        "count": 4,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 4,
+        "value": "FontAwesome"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 8
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf",
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Free",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900",
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Roboto",
+        "files": [
+          "Roboto-Bold.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "VesterbroBold",
+        "files": [
+          "Vesterbro-Bold.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "VesterbroExtraBold",
+        "files": [
+          "Vesterbro-Extrabold.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "TRY Vesterbro",
+        "files": [
+          "TRYVesterbro.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "Poppins",
+        "files": [
+          "Poppins-SemiBold.ttf",
+          "Poppins-Regular.ttf",
+          "Poppins-light.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "normal",
+          "400",
+          "300"
+        ]
+      },
+      {
+        "family": "Canela",
+        "files": [
+          "Canela-Thin.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "250"
+        ]
+      },
+      {
+        "family": "Roboto Condensed",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 86,
+        "value": "16px"
+      },
+      {
+        "count": 50,
+        "value": "14px"
+      },
+      {
+        "count": 43,
+        "value": "0.9rem"
+      },
+      {
+        "count": 40,
+        "value": "17px"
+      },
+      {
+        "count": 20,
+        "value": "32px"
+      },
+      {
+        "count": 18,
+        "value": "1.5rem"
+      },
+      {
+        "count": 16,
+        "value": "18px"
+      },
+      {
+        "count": 16,
+        "value": "13px"
+      },
+      {
+        "count": 15,
+        "value": "26px"
+      },
+      {
+        "count": 13,
+        "value": "1.3rem"
+      },
+      {
+        "count": 12,
+        "value": "0.8rem"
+      },
+      {
+        "count": 12,
+        "value": "28px"
+      },
+      {
+        "count": 11,
+        "value": "50px"
+      },
+      {
+        "count": 11,
+        "value": "40px"
+      },
+      {
+        "count": 10,
+        "value": "15px"
+      },
+      {
+        "count": 8,
+        "value": "11px"
+      },
+      {
+        "count": 8,
+        "value": "48px"
+      },
+      {
+        "count": 6,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "30px"
+      },
+      {
+        "count": 6,
+        "value": "1.4rem"
+      },
+      {
+        "count": 5,
+        "value": "42px"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 71,
+        "value": "400"
+      },
+      {
+        "count": 38,
+        "value": "700"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 7,
+        "value": "250"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "bold"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 16,
+        "value": "-0.04em"
+      },
+      {
+        "count": 12,
+        "value": "0.2em"
+      },
+      {
+        "count": 8,
+        "value": "0px"
+      },
+      {
+        "count": 8,
+        "value": "-1px"
+      },
+      {
+        "count": 6,
+        "value": "-2.24px"
+      },
+      {
+        "count": 6,
+        "value": "-1.8px"
+      },
+      {
+        "count": 5,
+        "value": "0.15rem"
+      },
+      {
+        "count": 5,
+        "value": "-0.1px"
+      },
+      {
+        "count": 4,
+        "value": "0.25vw"
+      },
+      {
+        "count": 4,
+        "value": "5px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "17px"
+      },
+      {
+        "count": 13,
+        "value": "22px"
+      },
+      {
+        "count": 12,
+        "value": "43px"
+      },
+      {
+        "count": 12,
+        "value": "42px"
+      },
+      {
+        "count": 12,
+        "value": "30px"
+      },
+      {
+        "count": 12,
+        "value": "33.6px"
+      },
+      {
+        "count": 11,
+        "value": "25px"
+      },
+      {
+        "count": 10,
+        "value": "4.6rem"
+      },
+      {
+        "count": 10,
+        "value": "36px"
+      },
+      {
+        "count": 8,
+        "value": "43.2px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 31,
+    "variable_font_axes": []
+  },
+  "url": "https://mayabytes.com/"
+}

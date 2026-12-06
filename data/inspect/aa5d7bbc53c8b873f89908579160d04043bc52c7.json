@@ -1,0 +1,396 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "plus-lighter"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--tw-ring-color": "rgb(59 130 246 / .5)",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "rgb(0 0 0 / var(--tw-bg-opacity, 1)"
+      },
+      {
+        "count": 4,
+        "value": "rgb(255 255 255 / var(--tw-text-opacity, 1)"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "rgb(59 130 246 / .5)"
+      },
+      {
+        "count": 2,
+        "value": "#9ca3af"
+      },
+      {
+        "count": 1,
+        "value": "#e5e7eb"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "#000000b3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-05T23:56:03.781Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1440/266"
+      },
+      {
+        "count": 1,
+        "value": "1440/532"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 1,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--tw-border-spacing-x": "0",
+      "--tw-border-spacing-y": "0",
+      "--tw-shadow-colored": "0 0 #0000"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in Layout.astro_astro_type_script_index_0_lang.HIG-1wq7.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_0_lang.HIG-1wq7.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"__THREE__\" in Layout.astro_astro_type_script_index_0_lang.HIG-1wq7.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in Layout.astro_astro_type_script_index_0_lang.HIG-1wq7.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"view-transition-name\" in page HTML",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-border-spacing-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 1,
+    "images": 46,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 24,
+    "durations": [
+      {
+        "count": 16,
+        "value": "180ms"
+      },
+      {
+        "count": 3,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".15s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": "6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 16,
+        "value": "cubic-bezier(0.76, 0, 0.24, 1)"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.34,1.56,.64,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "css_nesting_or_layers": 3,
+      "filter": 1
+    },
+    "keyframes": [
+      "astroFadeInOut",
+      "astroFadeIn",
+      "astroFadeOut",
+      "astroSlideFromRight",
+      "astroSlideFromLeft",
+      "astroSlideToRight",
+      "astroSlideToLeft",
+      "rollingText"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 6,
+    "view_transitions": true
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 142042,
+    "css_files": 1,
+    "inline_css_bytes": 5903,
+    "js_bytes": 607282,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "ラーメン2024 | RAMEN2024",
+  "typography": {
+    "families_used": [
+      {
+        "count": 121,
+        "value": "Shippori Antique B1"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 10,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Shippori Antique B1",
+        "files": [
+          "shippori-antique-b1-0-400-normal.Co2snjAD.woff2",
+          "shippori-antique-b1-0-400-normal.DuPWZYXP.woff",
+          "shippori-antique-b1-1-400-normal.FQ-4VuWB.woff2",
+          "shippori-antique-b1-1-400-normal.CWgBly_O.woff",
+          "shippori-antique-b1-3-400-normal.CciyXESY.woff2",
+          "shippori-antique-b1-3-400-normal.DU4lBQ7S.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px,calc(10 / 1440 * 100lvw),14px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(52px,calc(104 / 1440 * 100lvw),208px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(12 / 1440 * 100lvw),24px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(15 / 1440 * 100lvw),30px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(20px,calc(40 / 1440 * 100lvw),80px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(40px,calc(80 / 1440 * 100lvw),160px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(48px,calc(96 / 1440 * 100lvw),192px)"
+      },
+      {
+        "count": 1,
+        "value": ".75rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(14 / 1440 * 100lvw),28px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(12px,calc(24 / 1440 * 100lvw),48px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px,calc(12 / 1440 * 100lvw),24px)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 120,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "0em"
+      },
+      {
+        "count": 1,
+        "value": "-.025em"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://rame2024.vercel.app/"
+}

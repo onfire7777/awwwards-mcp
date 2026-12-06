@@ -1,0 +1,573 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--black-32": "#11100f52",
+      "--color--brown-10": "#34312f1a",
+      "--color--brown-20": "#34312f33",
+      "--color--brown-500": "#34312f",
+      "--color--brown-90": "#34312fe6",
+      "--color--grey-10": "#d7d7d71a",
+      "--color--grey-100": "#f4f4f4",
+      "--color--grey-200": "#eaeaea",
+      "--color--grey-500": "#d7d7d7",
+      "--color--grey-600": "#c4c3c3",
+      "--color--grey-70": "#d7d7d7b3",
+      "--color--grey-700": "#bbb",
+      "--color--grey-800": "#6d6d6d",
+      "--color--orange-30": "#d273024d",
+      "--color--orange-500": "#d27302",
+      "--color--orange-transparent": "#d2730200",
+      "--color--white-transparent": "#fff0"
+    },
+    "top_colors": [
+      {
+        "count": 18,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 3,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#ffdede"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff1a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:03:26.266Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1.25"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1400px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 118,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--border-radius--0-2": ".2rem",
+      "--border-radius--0-5": ".5rem",
+      "--spacing--2-rem": "2rem",
+      "--spacing--desktop-gutters": "1rem",
+      "--spacing--desktop-margins": "3rem",
+      "--spacing--mobile-margins": "1rem",
+      "--spacing--tablet-margins": "1.5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in page HTML",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.js\" in runtime.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"prod.spline.design\" in page HTML",
+      "name": "Spline"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 5,
+    "images": 34,
+    "lottie_or_rive": false,
+    "svg_inline": 14,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".25s"
+      },
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "ease"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 20,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "7 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 131970,
+    "css_files": 1,
+    "inline_css_bytes": 383,
+    "js_bytes": 1155948,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "Bélanger Paradis Avocats  | Montréal + Boucherville",
+  "typography": {
+    "families_used": [
+      {
+        "count": 26,
+        "value": "Sentient"
+      },
+      {
+        "count": 4,
+        "value": "Public Sans"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sentient",
+        "files": [
+          "66ce78708090ffe9b8c1ad51_Sentient-Variable.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Public Sans",
+        "files": [
+          "66ce792c0a3b902a989db7dd_PublicSans-VariableFont_wght.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "1rem"
+      },
+      {
+        "count": 11,
+        "value": "14px"
+      },
+      {
+        "count": 11,
+        "value": ".9rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 8,
+        "value": "1.5rem"
+      },
+      {
+        "count": 8,
+        "value": "1.25rem"
+      },
+      {
+        "count": 7,
+        "value": ".96rem"
+      },
+      {
+        "count": 7,
+        "value": "1.1rem"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 6,
+        "value": "2.5rem"
+      },
+      {
+        "count": 6,
+        "value": "1.4rem"
+      },
+      {
+        "count": 5,
+        "value": "1.2rem"
+      },
+      {
+        "count": 5,
+        "value": ".82rem"
+      },
+      {
+        "count": 5,
+        "value": ".8rem"
+      },
+      {
+        "count": 5,
+        "value": "2.3rem"
+      },
+      {
+        "count": 5,
+        "value": "1.8rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "3rem"
+      },
+      {
+        "count": 4,
+        "value": "1.15rem"
+      },
+      {
+        "count": 4,
+        "value": ".85rem"
+      },
+      {
+        "count": 4,
+        "value": "1.35rem"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "500"
+      },
+      {
+        "count": 6,
+        "value": "200"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "bold"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.02rem"
+      },
+      {
+        "count": 2,
+        "value": ".2rem"
+      },
+      {
+        "count": 2,
+        "value": ".16rem"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".04em"
+      },
+      {
+        "count": 1,
+        "value": "-.005rem"
+      },
+      {
+        "count": 1,
+        "value": "-.012rem"
+      },
+      {
+        "count": 1,
+        "value": "-.1rem"
+      },
+      {
+        "count": 1,
+        "value": ".07rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.1"
+      },
+      {
+        "count": 5,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.22"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": [
+      {
+        "count": 16,
+        "value": "\"wght\" 250"
+      },
+      {
+        "count": 4,
+        "value": "\"wght\" 150"
+      },
+      {
+        "count": 2,
+        "value": "\"wght\" 130"
+      },
+      {
+        "count": 2,
+        "value": "\"wght\" 320"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 160"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 350"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 340"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 140"
+      }
+    ]
+  },
+  "url": "https://www.belanger-paradis.com/"
+}

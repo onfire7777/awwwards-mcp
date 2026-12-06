@@ -1,0 +1,737 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--backdrop-background-color": "rgba(0, 0, 0, 0.75)",
+      "--bg-khaki": "#ebe4d9",
+      "--black": "#000000",
+      "--blue": "#0066cc",
+      "--body-background-color": "#f4f0e9",
+      "--body-color": "#232222",
+      "--border-dark": "#b4b4b4",
+      "--cart-border-color": "#d7d7d7",
+      "--charcoal": "#232222",
+      "--coral": "#fd8e81",
+      "--discount": "#dc5959",
+      "--focus-visible-blue": "#2f78f7",
+      "--gray-border": "#d9dad9",
+      "--gray-text": "#393939",
+      "--jdgm-paginate-color": "#016685",
+      "--jdgm-primary-color": "#016685",
+      "--jdgm-reviewer-name-color": "#016685",
+      "--jdgm-secondary-color": "rgba(1,102,133,0.1)",
+      "--jdgm-snippet-arrows-bg-color": "#fff",
+      "--jdgm-snippet-arrows-color": "#000",
+      "--jdgm-snippet-card-color": "#fff",
+      "--jdgm-snippet-lighter-text-color": "#7B7B7B",
+      "--jdgm-snippet-star-color": "#016685",
+      "--jdgm-snippet-text-color": "#000",
+      "--jdgm-star-color": "#016685",
+      "--jdgm-write-review-bg-color": "#016685",
+      "--kc-banner-bg": "#1a1a1a",
+      "--khaki": "#ebe3d8",
+      "--khaki-dark": "#d2cbb7",
+      "--light": "#f4f0e9",
+      "--light-blue": "#96e2ea",
+      "--light-blue-dot": "#8edee6",
+      "--light-gray": "#d2d2d2",
+      "--mid-gray": "#545454",
+      "--purple": "#734ede",
+      "--red": "#cd1060",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff",
+      "--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 32,
+        "value": "#eee"
+      },
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "#ccc"
+      },
+      {
+        "count": 10,
+        "value": "#016685"
+      },
+      {
+        "count": 9,
+        "value": "#232222"
+      },
+      {
+        "count": 9,
+        "value": "#ffffff"
+      },
+      {
+        "count": 9,
+        "value": "#ddd"
+      },
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#e5e5e5"
+      },
+      {
+        "count": 7,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 6,
+        "value": "#333333"
+      },
+      {
+        "count": 6,
+        "value": "#555"
+      },
+      {
+        "count": 5,
+        "value": "hsla(0,0%,100%,.8)"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,0.6)"
+      },
+      {
+        "count": 4,
+        "value": "#ebe4d9"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:42:45.826Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 339,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 192,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 107,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 89,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 29,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 11,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:749px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:320px"
+      }
+    ],
+    "container_queries": 5,
+    "flex_rules": 171,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--bottom-padding-desktop": "50px",
+      "--bottom-padding-mobile": "0px",
+      "--bottom-padding-tablet": "50px",
+      "--countdown-gap": "35px",
+      "--countdown-gap-mobile": "12px",
+      "--jdgm-border-radius": "10",
+      "--jdgm-snippet-border-radius": "8px",
+      "--join-instagram-gap": "20px",
+      "--join-instagram-gap-mobile": "15px",
+      "--kc-banner-font-size": "15px",
+      "--product-badge-font-size-desktop": "10px",
+      "--product-badge-font-size-mobile": "10px",
+      "--shopify-accelerated-checkout-button-border-radius": "23px",
+      "--swiper-navigation-size": "44px",
+      "--title-font-size-desktop": "18px",
+      "--title-font-size-desktop-large": "18px",
+      "--title-font-size-mobile": "14px",
+      "--title-font-size-tablet": "16px",
+      "--top-padding-desktop": "120px",
+      "--top-padding-mobile": "45px",
+      "--top-padding-tablet": "80px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 370,
+    "lottie_or_rive": false,
+    "svg_inline": 69,
+    "video": 1
+  },
+  "motion": {
+    "animations": 59,
+    "durations": [
+      {
+        "count": 26,
+        "value": ".3s"
+      },
+      {
+        "count": 20,
+        "value": ".25s"
+      },
+      {
+        "count": 18,
+        "value": "1.2s"
+      },
+      {
+        "count": 17,
+        "value": ".4s"
+      },
+      {
+        "count": 8,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": "0.8s"
+      },
+      {
+        "count": 6,
+        "value": ".35s"
+      },
+      {
+        "count": 4,
+        "value": "0.5s"
+      },
+      {
+        "count": 4,
+        "value": "500ms"
+      },
+      {
+        "count": 3,
+        "value": "2.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 21,
+        "value": "ease"
+      },
+      {
+        "count": 16,
+        "value": "linear"
+      },
+      {
+        "count": 15,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.17, 0.67, 0.83, 0.67)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.4, 0, 1, 1)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 46,
+      "filter": 4,
+      "transform_3d": 102
+    },
+    "keyframes": [
+      "swiper-preloader-spin",
+      "subnav",
+      "subnavOpacity",
+      "jdgm-spin",
+      "moveRight15Opacity",
+      "moveUp15Opacity",
+      "progressHorizontal",
+      "progressVertical",
+      "scaleUp05",
+      "marquee",
+      "shopify-rotator",
+      "shopify-dash",
+      "acceleratedCheckoutLoadingSkeleton",
+      "kc-slide-from-bottom",
+      "kc-slide-from-top",
+      "kc-slide-out-bottom",
+      "kc-slide-out-top",
+      "kc-fade-out"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 68,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 452 KB of JavaScript read, 32 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "10 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "4 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 93732,
+    "css_files": 3,
+    "inline_css_bytes": 356707,
+    "js_bytes": 463349,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.shopify.com/extensions/01a24202-7be9-7fdd-b0e2-cab0c4addaf0/keepcart-2-271/assets/vars.generated.js",
+      "https://cdn.shopify.com/extensions/01a24202-7be9-7fdd-b0e2-cab0c4addaf0/keepcart-2-271/assets/keepcart-embed-catalog.min.js",
+      "https://cdn.shopify.com/extensions/01a24202-7be9-7fdd-b0e2-cab0c4addaf0/keepcart-2-271/assets/keepcart-embed-deferred.min.js",
+      "https://cdn.shopify.com/extensions/01a23f68-769d-7d17-806b-33cc5b0f825a/judgeme-891/assets/loader.js",
+      "https://cdn.shopify.com/extensions/019d3c99-c401-7eb3-a8a0-ca11c99f6954/afterpay-on-site-messaging-2/assets/messaging-lib-loader.js",
+      "https://cdn.shopify.com/extensions/01a2328e-bc3c-760d-8959-dd59055304a9/route-353/assets/route-widget.js",
+      "https://cdn.shopify.com/extensions/01a23c8a-8669-7ad3-9470-c5eecf1d3e24/countdown-timer-30-107/assets/countdown_timer_essential_apps.min.js",
+      "https://cdn.rebuyengine.com/onsite/js/rebuy.js?shop=cellumastore.myshopify.com",
+      "https://static.shopmy.us/Affiliates/sms_aff_clicktrack.js?domain=celluma.com&expires=30",
+      "https://cdn.shopify.com/storefront/standard-actions.js"
+    ]
+  },
+  "title": "Professional-Grade LED Light Therapy | Celluma",
+  "typography": {
+    "families_used": [
+      {
+        "count": 12,
+        "value": "JudgemeIcons"
+      },
+      {
+        "count": 6,
+        "value": "Arial"
+      },
+      {
+        "count": 3,
+        "value": "NeueHaasGroteskDisplayRoman"
+      },
+      {
+        "count": 3,
+        "value": "JudgemeStar"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "NeueHaasGroteskDisplayMedium"
+      },
+      {
+        "count": 2,
+        "value": "Nunito Sans"
+      },
+      {
+        "count": 1,
+        "value": "NeueHaasGroteskDisplayBold"
+      },
+      {
+        "count": 1,
+        "value": "NeueHaasGroteskDisplayItalic"
+      },
+      {
+        "count": 1,
+        "value": "NeueHaasGroteskDisplayLight"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueHaasGroteskDisplayBold",
+        "files": [
+          "NeueHaasGroteskDisplayBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueHaasGroteskDisplayItalic",
+        "files": [
+          "NeueHaasGroteskDisplayItalic.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueHaasGroteskDisplayLight",
+        "files": [
+          "NeueHaasGroteskDisplayLight.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueHaasGroteskDisplayMedium",
+        "files": [
+          "NeueHaasGroteskDisplayMedium.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "NeueHaasGroteskDisplayRoman",
+        "files": [
+          "NeueHaasGroteskDisplayRoman.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "JudgemeStar",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "JudgemeIcons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "family": "${encodeURIComponent(s",
+        "files": [
+          "(Google Fonts)"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 65,
+        "value": "14px"
+      },
+      {
+        "count": 46,
+        "value": "16px"
+      },
+      {
+        "count": 41,
+        "value": "12px"
+      },
+      {
+        "count": 17,
+        "value": "20px"
+      },
+      {
+        "count": 17,
+        "value": "18px"
+      },
+      {
+        "count": 14,
+        "value": "10px"
+      },
+      {
+        "count": 12,
+        "value": "24px"
+      },
+      {
+        "count": 9,
+        "value": "32px"
+      },
+      {
+        "count": 9,
+        "value": "17px"
+      },
+      {
+        "count": 8,
+        "value": "15px"
+      },
+      {
+        "count": 7,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "9px"
+      },
+      {
+        "count": 6,
+        "value": "11px"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "90%"
+      },
+      {
+        "count": 4,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "38px"
+      },
+      {
+        "count": 4,
+        "value": "36px"
+      },
+      {
+        "count": 4,
+        "value": "120%"
+      },
+      {
+        "count": 4,
+        "value": "48px"
+      },
+      {
+        "count": 3,
+        "value": "54px"
+      },
+      {
+        "count": 3,
+        "value": "76px"
+      },
+      {
+        "count": 3,
+        "value": "28px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 20,
+        "value": "bold"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 46,
+        "value": ".01rem"
+      },
+      {
+        "count": 20,
+        "value": "1px"
+      },
+      {
+        "count": 8,
+        "value": ".14px"
+      },
+      {
+        "count": 6,
+        "value": ".12px"
+      },
+      {
+        "count": 5,
+        "value": ".16px"
+      },
+      {
+        "count": 4,
+        "value": ".075rem"
+      },
+      {
+        "count": 3,
+        "value": ".5px"
+      },
+      {
+        "count": 3,
+        "value": ".01em"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".18px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 22,
+        "value": "1.3"
+      },
+      {
+        "count": 20,
+        "value": "1"
+      },
+      {
+        "count": 19,
+        "value": "1.5"
+      },
+      {
+        "count": 16,
+        "value": "1.6"
+      },
+      {
+        "count": 12,
+        "value": "inherit"
+      },
+      {
+        "count": 10,
+        "value": "160%"
+      },
+      {
+        "count": 9,
+        "value": "18px"
+      },
+      {
+        "count": 8,
+        "value": "16px"
+      },
+      {
+        "count": 7,
+        "value": "1.4"
+      },
+      {
+        "count": 5,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://www.celluma.com/"
+}

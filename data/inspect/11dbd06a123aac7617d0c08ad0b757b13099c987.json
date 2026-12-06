@@ -1,0 +1,496 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--gradient-from-color": "#451617",
+      "--gradient-to-color": "#451617",
+      "--gradient-via-color": "#121212"
+    },
+    "top_colors": [
+      {
+        "count": 119,
+        "value": "#451617"
+      },
+      {
+        "count": 118,
+        "value": "#fff8f2"
+      },
+      {
+        "count": 115,
+        "value": "#121212"
+      },
+      {
+        "count": 60,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 45,
+        "value": "rgba(0,0,0,.05)"
+      },
+      {
+        "count": 45,
+        "value": "rgba(0,0,0,.06)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(18,18,18,var(--placeholder-opacity)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(255,248,242,var(--placeholder-opacity)"
+      },
+      {
+        "count": 20,
+        "value": "rgba(69,22,23,var(--placeholder-opacity)"
+      },
+      {
+        "count": 18,
+        "value": "rgba(255,248,242,var(--bg-opacity)"
+      },
+      {
+        "count": 18,
+        "value": "rgba(69,22,23,var(--bg-opacity)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(18,18,18,var(--bg-opacity)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(18,18,18,var(--border-opacity)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(255,248,242,var(--border-opacity)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(69,22,23,var(--border-opacity)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(0,0,0,.04)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:16:27.598Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 13,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 9,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 7,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 10,
+    "grid_rules": 11,
+    "spacing_tokens": {
+      "--col-size": "calc((100vw - var(--grid-margin-size, 40px)*2 - var(--gutter-size, 40px)*(var(--number-of-columns) - 1))/var(--number-of-columns, 12))",
+      "--grid-margin-size": "20px",
+      "--gutter-size": "20px",
+      "--number-of-columns": "12",
+      "--space-x-reverse": "0",
+      "--space-y-reverse": "0"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 27,
+    "durations": [
+      {
+        "count": 20,
+        "value": "1s"
+      },
+      {
+        "count": 15,
+        "value": ".5s"
+      },
+      {
+        "count": 7,
+        "value": ".1s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": "2s"
+      },
+      {
+        "count": 5,
+        "value": "75ms"
+      },
+      {
+        "count": 5,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".7s"
+      },
+      {
+        "count": 4,
+        "value": ".75s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 13,
+        "value": "cubic-bezier(.5,.1,0,1)"
+      },
+      {
+        "count": 11,
+        "value": "linear"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(0,0,.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4,0,1,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.22,.61,.36,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.8,0,1,1)"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 1,
+      "gradient_text": 10
+    },
+    "keyframes": [
+      "spin",
+      "ping",
+      "pulse",
+      "bounce",
+      "markee-animation"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 51,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "8 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "5 position: sticky rules (pinned sections or headers)",
+      "scroll-behavior: smooth in CSS"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 750272,
+    "js_bytes": 1239,
+    "js_files": 1,
+    "skipped": [
+      "https://francoisxaviermanceau.com/_nuxt/static/1783005410/state.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/static/1783005410/state.j)",
+      "https://francoisxaviermanceau.com/_nuxt/bed50ee.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/bed50ee.js.)",
+      "https://francoisxaviermanceau.com/_nuxt/6073d56.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/6073d56.js.)",
+      "https://francoisxaviermanceau.com/_nuxt/301bd2a.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/301bd2a.js.)",
+      "https://francoisxaviermanceau.com/_nuxt/8146344.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/8146344.js.)",
+      "https://francoisxaviermanceau.com/_nuxt/bc8112d.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/bc8112d.js.)",
+      "https://francoisxaviermanceau.com/_nuxt/8a51e5b.js (francoisxaviermanceau.com returned HTTP 522 for /_nuxt/8a51e5b.js.)",
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "FX Manceau - Photographer & Art Director",
+  "typography": {
+    "families_used": [
+      {
+        "count": 7,
+        "value": "Columbia Serial"
+      },
+      {
+        "count": 7,
+        "value": "Founders Grotesk Mono"
+      },
+      {
+        "count": 1,
+        "value": "SFMono-Regular"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Columbia Serial",
+        "files": [
+          "columbia-serial-regular.21789ab.woff2",
+          "columbia-serial-regular-italic.d3c72e1.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Founders Grotesk Mono",
+        "files": [
+          "founders-grotesk-mono-regular.d600bc7.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": ".625rem"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 5,
+        "value": ".875rem"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "1.125rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.625rem"
+      },
+      {
+        "count": 5,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "2.75rem"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 5,
+        "value": "3.5rem"
+      },
+      {
+        "count": 5,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": "5rem"
+      },
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 5,
+        "value": "8rem"
+      },
+      {
+        "count": 5,
+        "value": "12rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "100"
+      },
+      {
+        "count": 15,
+        "value": "200"
+      },
+      {
+        "count": 15,
+        "value": "300"
+      },
+      {
+        "count": 15,
+        "value": "400"
+      },
+      {
+        "count": 15,
+        "value": "500"
+      },
+      {
+        "count": 15,
+        "value": "600"
+      },
+      {
+        "count": 15,
+        "value": "700"
+      },
+      {
+        "count": 15,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1.5"
+      },
+      {
+        "count": 5,
+        "value": ".75rem"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem"
+      },
+      {
+        "count": 5,
+        "value": "1.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1.75rem"
+      },
+      {
+        "count": 5,
+        "value": "2rem"
+      },
+      {
+        "count": 5,
+        "value": "2.25rem"
+      },
+      {
+        "count": 5,
+        "value": "2.5rem"
+      },
+      {
+        "count": 5,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 5,
+        "value": "var(--font-variant-numeric-ordinal) var(--font-variant-numeric-slashed-zero) var(--font-variant-numeric-figure) var(--font-variant-numeric-spacing) var(--font-variant-numeric-fraction)"
+      }
+    ],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://francoisxaviermanceau.com/"
+}

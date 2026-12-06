@@ -1,8 +1,8 @@
 # Awwwards index by award
 
-18869 sites indexed · 11723 with details · 8502 inspected · data as of 2026-12-05T23:54:06.017Z
+18869 sites indexed · 14723 with details · 11052 inspected · data as of 2026-12-06T02:54:18.169Z
 
-Totals: [Site of the Year](by-award/site-of-the-year/README.md) 52 · [Site of the Month](by-award/site-of-the-month/README.md) 206 · [Site of the Day](by-award/site-of-the-day/README.md) 6332 · [Developer Award](by-award/developer-award/README.md) 3103 · [Honorable Mention](by-award/honorable-mention/README.md) 9946 · [Nominee](by-award/nominee/README.md) 9949
+Totals: [Site of the Year](by-award/site-of-the-year/README.md) 52 · [Site of the Month](by-award/site-of-the-month/README.md) 206 · [Site of the Day](by-award/site-of-the-day/README.md) 6332 · [Developer Award](by-award/developer-award/README.md) 3103 · [Honorable Mention](by-award/honorable-mention/README.md) 9949 · [Nominee](by-award/nominee/README.md) 9949
 
 A site appears under every award it holds. Year is the award date, else the Awwwards publication date.
 
@@ -10,7 +10,7 @@ A site appears under every award it holds. Year is the award date, else the Awww
 |---|---|---|---|---|---|---|
 | 2026 |  | [10](by-award/site-of-the-month/2026.md) | [338](by-award/site-of-the-day/2026.md) | [317](by-award/developer-award/2026.md) | [2110](by-award/honorable-mention/2026.md) | [3844](by-award/nominee/2026.md) |
 | 2025 | [2](by-award/site-of-the-year/2025.md) | [12](by-award/site-of-the-month/2025.md) | [364](by-award/site-of-the-day/2025.md) | [321](by-award/developer-award/2025.md) | [1991](by-award/honorable-mention/2025.md) | [3316](by-award/nominee/2025.md) |
-| 2024 | [3](by-award/site-of-the-year/2024.md) | [12](by-award/site-of-the-month/2024.md) | [366](by-award/site-of-the-day/2024.md) | [346](by-award/developer-award/2024.md) | [2154](by-award/honorable-mention/2024.md) | [2789](by-award/nominee/2024.md) |
+| 2024 | [3](by-award/site-of-the-year/2024.md) | [12](by-award/site-of-the-month/2024.md) | [366](by-award/site-of-the-day/2024.md) | [346](by-award/developer-award/2024.md) | [2157](by-award/honorable-mention/2024.md) | [2789](by-award/nominee/2024.md) |
 | 2023 | [3](by-award/site-of-the-year/2023.md) | [12](by-award/site-of-the-month/2023.md) | [366](by-award/site-of-the-day/2023.md) | [341](by-award/developer-award/2023.md) | [2728](by-award/honorable-mention/2023.md) |  |
 | 2022 | [3](by-award/site-of-the-year/2022.md) | [12](by-award/site-of-the-month/2022.md) | [365](by-award/site-of-the-day/2022.md) | [332](by-award/developer-award/2022.md) | [963](by-award/honorable-mention/2022.md) |  |
 | 2021 | [5](by-award/site-of-the-year/2021.md) | [12](by-award/site-of-the-month/2021.md) | [365](by-award/site-of-the-day/2021.md) | [314](by-award/developer-award/2021.md) |  |  |

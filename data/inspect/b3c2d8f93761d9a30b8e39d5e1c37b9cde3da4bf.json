@@ -1,0 +1,651 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "var(--overlay-mix-blend-mode)"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--border-color": "#E4E1DE",
+      "--dt-html-background": "rgb(33, 37, 41)",
+      "--e-global-color-2fd4a8f": "#F6F5F4",
+      "--e-global-color-51e6e65": "#8A8A8A",
+      "--e-global-color-accent": "#454545",
+      "--e-global-color-primary": "#000000",
+      "--e-global-color-secondary": "#FFFFFF",
+      "--e-global-color-text": "#E4E1DE",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#000",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 39,
+        "value": "#e4e1de"
+      },
+      {
+        "count": 32,
+        "value": "#fff"
+      },
+      {
+        "count": 21,
+        "value": "#000"
+      },
+      {
+        "count": 18,
+        "value": "rgba(0, 0, 0, 0.1)"
+      },
+      {
+        "count": 17,
+        "value": "rgb(0 0 0 / .5)"
+      },
+      {
+        "count": 16,
+        "value": "rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "count": 15,
+        "value": "rgba(var(--dt-row-selected)"
+      },
+      {
+        "count": 13,
+        "value": "#ffffff"
+      },
+      {
+        "count": 12,
+        "value": "#000000"
+      },
+      {
+        "count": 12,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 9,
+        "value": "rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "count": 9,
+        "value": "#111"
+      },
+      {
+        "count": 9,
+        "value": "rgb(89, 91, 94)"
+      },
+      {
+        "count": 8,
+        "value": "rgba(255, 255, 255, 0.15)"
+      },
+      {
+        "count": 7,
+        "value": "#69727d"
+      },
+      {
+        "count": 7,
+        "value": "rgba(255, 255, 255, 0.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:22:41.415Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 34,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 17,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 10,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:575px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:576px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:460px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 303,
+    "grid_rules": 27,
+    "spacing_tokens": {
+      "--border-radius": "0px 0px 0px 0px",
+      "--column-gap": "1.5rem",
+      "--gap": "1.5rem 1.5rem",
+      "--padding-bottom": "0px",
+      "--padding-left": "0px",
+      "--padding-right": "0px",
+      "--padding-top": "0px",
+      "--row-gap": "1.5rem",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem",
+      "--wp--style--block-gap": "24px",
+      "--wp--style--global--content-size": "800px",
+      "--wp--style--global--wide-size": "1200px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.min.css\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 120,
+    "images": 207,
+    "lottie_or_rive": false,
+    "svg_inline": 38,
+    "video": 0
+  },
+  "motion": {
+    "animations": 21,
+    "durations": [
+      {
+        "count": 30,
+        "value": "0.3s"
+      },
+      {
+        "count": 26,
+        "value": ".3s"
+      },
+      {
+        "count": 24,
+        "value": "0.2s"
+      },
+      {
+        "count": 21,
+        "value": "200ms"
+      },
+      {
+        "count": 11,
+        "value": ".2s"
+      },
+      {
+        "count": 11,
+        "value": ".1s"
+      },
+      {
+        "count": 8,
+        "value": "0.6s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": ".6s"
+      },
+      {
+        "count": 5,
+        "value": "300ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 12,
+        "value": "ease-out"
+      },
+      {
+        "count": 11,
+        "value": "ease"
+      },
+      {
+        "count": 10,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(0.73, 0.19, 0.28, 0.81)"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.58,.3,.005,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.46,.03,.14,.93)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,.33,.07,1.03)"
+      },
+      {
+        "count": 1,
+        "value": "steps(12,end)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 1, 1, 0)"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "css_has_selector": 4,
+      "filter": 10,
+      "transform_3d": 26
+    },
+    "keyframes": [
+      "enter-x",
+      "enter-y",
+      "fade-out",
+      "eicon-spin",
+      "hide-scroll",
+      "swiper-preloader-spin",
+      "datatables-loader-1",
+      "datatables-loader-3",
+      "datatables-loader-2",
+      "dtb-spinner",
+      "reveal",
+      "reveal-logo",
+      "fadeIn",
+      "slideIn",
+      "fadeInRight"
+    ],
+    "reduced_motion_rules": 3,
+    "transitions": 113,
+    "view_transitions": false
+  },
+  "notes": [
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 2,
+    "signals": [
+      "2 scroll-snap containers",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 560667,
+    "css_files": 8,
+    "inline_css_bytes": 68168,
+    "js_bytes": 1013815,
+    "js_files": 3,
+    "skipped": [
+      "https://minuzzo.it/wp-content/uploads/elementor/css/post-1307.css?ver=1784562450",
+      "https://minuzzo.it/wp-content/cache/wpfc-minified/efi03gr0/dcclh.css",
+      "https://minuzzo.it/wp-content/uploads/elementor/css/post-1330.css?ver=1784562451",
+      "https://minuzzo.it/wp-content/uploads/elementor/css/post-1211.css?ver=1784562451",
+      "https://minuzzo.it/wp-content/cache/wpfc-minified/fppxhyec/dcclf.css",
+      "https://minuzzo.it/wp-content/uploads/elementor/css/post-2645.css?ver=1784562451",
+      "https://minuzzo.it/wp-content/cache/wpfc-minified/nncwy91/dccfd.css"
+    ]
+  },
+  "title": "Arredo Bagno, Arredo Cucina, Pavimentazioni e Soluzioni Outdoor a Vicenza | Minuzzo",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Suisse Int"
+      },
+      {
+        "count": 4,
+        "value": "eicons"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 2,
+        "value": "dashicons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 117,
+      "viewport_units": 117
+    },
+    "font_faces": [
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "Suisse Int",
+        "files": [
+          "SuisseIntl-Light-WebM.woff2",
+          "SuisseIntl-LightItalic-WebM.woff2",
+          "SuisseIntl-Thin-WebM.woff2",
+          "SuisseIntl-ThinItalic-WebM.woff2",
+          "SuisseIntl-Regular-WebM.woff2",
+          "SuisseIntl-RegularItalic-WebM.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "100",
+          "400",
+          "700"
+        ]
+      },
+      {
+        "family": "dashicons",
+        "files": [
+          "dashicons.eot"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 31,
+        "value": "clamp(0.875rem, 0.5rem + 0.4167vw, 1.125rem) (--e-global-typography-accent-font-size)"
+      },
+      {
+        "count": 24,
+        "value": "clamp(0.875rem, 0.5rem + 0.4167vw, 1.125rem) (--e-global-typography-aaff6b3-font-size)"
+      },
+      {
+        "count": 15,
+        "value": "clamp(2.5rem, 1.1875rem + 1.4583vw, 3.375rem) (--e-global-typography-8ec378f-font-size)"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.1875rem, 0.5313rem + 0.7292vw, 1.625rem) (--e-global-typography-text-font-size)"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.1875rem, 0.5313rem + 0.7292vw, 1.625rem) (--e-global-typography-cbaa944-font-size)"
+      },
+      {
+        "count": 9,
+        "value": "1em"
+      },
+      {
+        "count": 9,
+        "value": ".9em"
+      },
+      {
+        "count": 9,
+        "value": "clamp(2.5rem, 1.1875rem + 1.4583vw, 3.375rem) (--e-global-typography-secondary-font-size)"
+      },
+      {
+        "count": 7,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "clamp(6.25rem, 0.625rem + 6.25vw, 10rem) (--e-global-typography-primary-font-size)"
+      },
+      {
+        "count": 5,
+        "value": "inherit"
+      },
+      {
+        "count": 5,
+        "value": "15px"
+      },
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 5,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "1.5em"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 3,
+        "value": "16px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(0.875rem, 0.5rem + 0.4167vw, 1.125rem)"
+      },
+      {
+        "count": 3,
+        "value": "0.875rem (--e-global-typography-c4a96ff-font-size)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(0.5625rem, 0.5625rem + 0vw, 0.5625rem) (--e-global-typography-b80f0b8-font-size)"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": ".8em"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "300 (--e-global-typography-accent-font-weight)"
+      },
+      {
+        "count": 10,
+        "value": "700 (--e-global-typography-aaff6b3-font-weight)"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "100 (--e-global-typography-8ec378f-font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--e-global-typography-text-font-weight)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--e-global-typography-cbaa944-font-weight)"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 31,
+        "value": "0.03rem (--e-global-typography-accent-letter-spacing)"
+      },
+      {
+        "count": 24,
+        "value": "0.05rem (--e-global-typography-aaff6b3-letter-spacing)"
+      },
+      {
+        "count": 12,
+        "value": "0px (--e-global-typography-text-letter-spacing)"
+      },
+      {
+        "count": 12,
+        "value": "0px (--e-global-typography-cbaa944-letter-spacing)"
+      },
+      {
+        "count": 9,
+        "value": "0px (--e-global-typography-secondary-letter-spacing)"
+      },
+      {
+        "count": 6,
+        "value": "0 (--e-global-typography-primary-letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0.03rem"
+      },
+      {
+        "count": 3,
+        "value": "0.03rem (--e-global-typography-c4a96ff-letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": "0.05rem (--e-global-typography-b80f0b8-letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 32,
+        "value": "clamp(0.9375rem, 0.6563rem + 0.3125vw, 1.125rem) (--e-global-typography-accent-line-height)"
+      },
+      {
+        "count": 26,
+        "value": "clamp(0.9375rem, 0.6563rem + 0.3125vw, 1.125rem) (--e-global-typography-aaff6b3-line-height)"
+      },
+      {
+        "count": 15,
+        "value": "clamp(2.25rem, 0.9375rem + 1.4583vw, 3.125rem) (--e-global-typography-8ec378f-line-height)"
+      },
+      {
+        "count": 14,
+        "value": "1"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.5rem, 0.75rem + 0.8333vw, 2rem) (--e-global-typography-text-line-height)"
+      },
+      {
+        "count": 12,
+        "value": "clamp(1.5rem, 0.75rem + 0.8333vw, 2rem) (--e-global-typography-cbaa944-line-height)"
+      },
+      {
+        "count": 9,
+        "value": "clamp(2.25rem, 0.9375rem + 1.4583vw, 3.125rem) (--e-global-typography-secondary-line-height)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(4.875rem, 0.4688rem + 4.8958vw, 7.8125rem) (--e-global-typography-primary-line-height)"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 9,
+    "variable_font_axes": []
+  },
+  "url": "https://minuzzo.it/"
+}

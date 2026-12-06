@@ -1,0 +1,430 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 30,
+        "value": "#fff"
+      },
+      {
+        "count": 16,
+        "value": "#22201e"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(60, 57, 57, 0.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(248, 249, 249, 0.6)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(42, 45, 45, 0.6)"
+      },
+      {
+        "count": 2,
+        "value": "#fd9e27"
+      },
+      {
+        "count": 2,
+        "value": "#090908"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.1)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.3)"
+      },
+      {
+        "count": 1,
+        "value": "#18272f"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.2)"
+      },
+      {
+        "count": 1,
+        "value": "hsla(0,0%,100%,.8)"
+      },
+      {
+        "count": 1,
+        "value": "#2f2c29"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:37:58.790Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 14,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:650px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 19,
+    "grid_rules": 1,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in vendors.17ab268a31db05eac87d.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in vendors.17ab268a31db05eac87d.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in vendors.17ab268a31db05eac87d.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in vendors.17ab268a31db05eac87d.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"WebGLRenderer\" in vendors.17ab268a31db05eac87d.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in vendors.17ab268a31db05eac87d.js",
+      "name": "Custom GLSL shaders"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 37,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 6,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": "1.2s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": "6s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "5s"
+      },
+      {
+        "count": 2,
+        "value": "800ms"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19, 1, 0.4, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.1, 0.5, 0.5, 1)"
+      }
+    ],
+    "effects": {
+      "filter": 5,
+      "gradient_text": 6,
+      "text_stroke": 2,
+      "will_change": 1
+    },
+    "keyframes": [
+      "moveAnimation",
+      "rotateGradient",
+      "scrollDown4",
+      "sound",
+      "hide"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 19,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 22429,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 679243,
+    "js_files": 2,
+    "skipped": []
+  },
+  "title": "株式会社TO PLACE|TOPページ",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "Corm"
+      },
+      {
+        "count": 10,
+        "value": "Noto-normal"
+      },
+      {
+        "count": 3,
+        "value": "Aboreto"
+      },
+      {
+        "count": 2,
+        "value": "Sara"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 9,
+      "viewport_units": 11
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Aboreto",
+        "files": [
+          "Aboreto-Regular.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Corm",
+        "files": [
+          "CormorantInfant-Light.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "100"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Noto-normal",
+        "files": [
+          "NotoSerifJP-ExtraLight.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "Sara",
+        "files": [
+          "Sarala-Regular.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "24px"
+      },
+      {
+        "count": 6,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "clamp(2.25rem,.825rem + 7.12vw,9.375rem)"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,-0.675rem + 8.38vw,9.375rem)"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "40px"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5rem,-0.075rem + 7.88vw,9.375rem)"
+      },
+      {
+        "count": 1,
+        "value": "6vw"
+      },
+      {
+        "count": 1,
+        "value": "12vw"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.125rem,-2.5rem + 28.13vw,31.25rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.25rem,-0.675rem + 14.63vw,16.875rem)"
+      },
+      {
+        "count": 1,
+        "value": "12px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "bold"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.8"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3rem,2rem + 5vw,8rem)"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://to-place.co.jp/"
+}

@@ -1,0 +1,728 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 7,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-cloud": "#fafaf8",
+      "--color-eggplant": "#440606",
+      "--color-fuchsia": "#e300ef",
+      "--color-gravel": "#47403a",
+      "--color-lemon": "#ff0",
+      "--color-peach": "#f3c7c0",
+      "--color-pistachio": "#b7ff99",
+      "--color-sage": "#b3bb9d",
+      "--color-sea-buckthorn": "#ff7843",
+      "--color-sky": "#c0daff",
+      "--color-white": "#fff",
+      "--color-yellow": "#fc0",
+      "--gray-100": "#f9f9f9",
+      "--gray-200": "#d9d9d9",
+      "--gray-300": "#828282",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 18,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#c0daff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 9,
+        "value": "#fafaf8"
+      },
+      {
+        "count": 6,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 5,
+        "value": "#b3bb9d"
+      },
+      {
+        "count": 5,
+        "value": "#ff7843"
+      },
+      {
+        "count": 4,
+        "value": "#b7ff99"
+      },
+      {
+        "count": 4,
+        "value": "#fc0"
+      },
+      {
+        "count": 4,
+        "value": "#828282"
+      },
+      {
+        "count": 3,
+        "value": "#382a0e"
+      },
+      {
+        "count": 3,
+        "value": "#bef69f"
+      },
+      {
+        "count": 3,
+        "value": "#e300ef"
+      },
+      {
+        "count": 3,
+        "value": "#ff0"
+      },
+      {
+        "count": 3,
+        "value": "#f3c7c0"
+      },
+      {
+        "count": 3,
+        "value": "#47403a"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:18:15.141Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "var(--ratio)"
+      },
+      {
+        "count": 9,
+        "value": "1.7777777778"
+      },
+      {
+        "count": 7,
+        "value": ".75"
+      },
+      {
+        "count": 6,
+        "value": "2.6315789474"
+      },
+      {
+        "count": 6,
+        "value": "2.2222222222"
+      },
+      {
+        "count": 6,
+        "value": "2"
+      },
+      {
+        "count": 6,
+        "value": "1.6"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 295,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 285,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 93,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 60,
+        "value": "min-width:1800px"
+      },
+      {
+        "count": 55,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 48,
+        "value": "max-width:1199.98px"
+      },
+      {
+        "count": 33,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 13,
+        "value": "max-width:1023.98px"
+      },
+      {
+        "count": 11,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1199px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:481px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 52,
+    "grid_rules": 30,
+    "spacing_tokens": {
+      "--border-radius": "0px",
+      "--col-width": "calc(4.16667vw - var(--scrollbar-width)/24 - var(--container-fluid-margin)*2/24 - 19.16667px)",
+      "--column-delay": "400ms",
+      "--column-width": "min(calc(var(--aside-width)/3 - var(--container-fluid-margin)*2/3 - var(--grid-gap)*2/3),300px)",
+      "--container-fluid-margin": "20px",
+      "--container-fluid-sm-margin": "20px",
+      "--gap": "0px",
+      "--gap-mobile": "0px",
+      "--grid-gap": "40px",
+      "--inner-x-padding": "30px",
+      "--inner-y-padding": "30px",
+      "--input-padding": "0px",
+      "--md-column": "0",
+      "--padding": "20px",
+      "--site-header-spacer-height": "56px",
+      "--size": "15px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"has-scroll-smooth\" in CSS",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"animejs\" in app.465daa69c5ea17662831.bundle.js",
+      "name": "Anime.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"data-splitting\" in page HTML",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 1,
+    "css_background_images": 6,
+    "images": 25,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 3
+  },
+  "motion": {
+    "animations": 31,
+    "durations": [
+      {
+        "count": 140,
+        "value": "150ms"
+      },
+      {
+        "count": 55,
+        "value": "1s"
+      },
+      {
+        "count": 43,
+        "value": ".25s"
+      },
+      {
+        "count": 43,
+        "value": ".45s"
+      },
+      {
+        "count": 28,
+        "value": ".6s"
+      },
+      {
+        "count": 24,
+        "value": "1.2s"
+      },
+      {
+        "count": 23,
+        "value": ".5s"
+      },
+      {
+        "count": 20,
+        "value": ".3s"
+      },
+      {
+        "count": 18,
+        "value": ".1s"
+      },
+      {
+        "count": 17,
+        "value": "1.05s"
+      }
+    ],
+    "easing_tokens": {
+      "--easing": "cubic-bezier(0.19,1,0.22,1)",
+      "--line-easing": "cubic-bezier(0.455,0.03,0.515,0.955)"
+    },
+    "easings": [
+      {
+        "count": 122,
+        "value": "linear"
+      },
+      {
+        "count": 79,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 69,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 37,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 17,
+        "value": "cubic-bezier(.785,.135,.15,.86)"
+      },
+      {
+        "count": 17,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 10,
+        "value": "cubic-bezier(.65,0,0,1)"
+      },
+      {
+        "count": 7,
+        "value": "cubic-bezier(.165,.84,.44,1)"
+      },
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 5,
+        "value": "cubic-bezier(.25,.46,.45,.94)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.215,0.61,0.355,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 124,
+      "css_has_selector": 5,
+      "custom_cursor": 3,
+      "mask": 2,
+      "transform_3d": 85,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin",
+      "btnLinkOver",
+      "AccordionArrowDownEnter",
+      "AccordionArrowDownLeave",
+      "AccordionArrowUpEnter",
+      "AccordionArrowUpLeave",
+      "AccordionContentOpen",
+      "linkRedraw",
+      "svgTracePath",
+      "svgUntracePath",
+      "shuffleFontsFamily",
+      "gdprInputUnchecked",
+      "gdprInputChecked",
+      "burgerScale",
+      "SiteInstagramFeedBackdrop",
+      "SiteInstagramFeedFrame",
+      "SiteInstagramFeedClose",
+      "SiteInstagramFeedThumbnail",
+      "SiteInstagramFeedContent",
+      "SiteInstagramFeedSlider",
+      "SiteMediasViewerBackdrop",
+      "SiteMediasViewerSlider",
+      "SiteMediasViewerClose",
+      "SiteMediasViewerThumbnail",
+      "tickerText",
+      "pulse",
+      "animateClockPart",
+      "MagazineLayoutMedia1",
+      "MagazineLayoutMedia2",
+      "ProjectHeaderMedia1",
+      "ProjectHeaderMedia2",
+      "ProjectMediasViewerGrid__ProgressBar",
+      "typewriterIn"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 285,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 397 KB of JavaScript read, 4 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "4 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 2,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "7 position: sticky rules (pinned sections or headers)",
+      "2 scroll-snap containers",
+      "1 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 412582,
+    "css_files": 2,
+    "inline_css_bytes": 19113,
+    "js_bytes": 406293,
+    "js_files": 10,
+    "skipped": [
+      "https://republik.ca/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf",
+      "https://republik.ca/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0",
+      "https://republik.ca/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=97219a00e44efe96fe680a9fde3911cf",
+      "https://republik.ca/wp-content/plugins/gravity-forms-zero-spam/dist/js/gf-zero-spam.js?ver=1786718873"
+    ]
+  },
+  "title": "Republik | Création de Capital Social",
+  "typography": {
+    "families_used": [
+      {
+        "count": 27,
+        "value": "MessinaMono"
+      },
+      {
+        "count": 17,
+        "value": "MessinaSans"
+      },
+      {
+        "count": 16,
+        "value": "MessinaSerif"
+      },
+      {
+        "count": 2,
+        "value": "Messina Serif"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 24,
+      "viewport_units": 80
+    },
+    "font_faces": [
+      {
+        "family": "MessinaSans",
+        "files": [
+          "font-f0c5d5bc31fadbf633e6.woff",
+          "font-1d008852867dbc169f2f.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": []
+      },
+      {
+        "family": "MessinaSerif",
+        "files": [
+          "font-858d19d9c318164e4bee.woff",
+          "font-08b0911f6e051b21733b.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": []
+      },
+      {
+        "family": "MessinaMono",
+        "files": [
+          "font-11f6d8ca89bee97e75d0.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400,500"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 24,
+        "value": "18px"
+      },
+      {
+        "count": 20,
+        "value": "14px"
+      },
+      {
+        "count": 19,
+        "value": "16px"
+      },
+      {
+        "count": 18,
+        "value": "24px"
+      },
+      {
+        "count": 15,
+        "value": "28px"
+      },
+      {
+        "count": 14,
+        "value": "48px"
+      },
+      {
+        "count": 14,
+        "value": "36px"
+      },
+      {
+        "count": 13,
+        "value": "20px"
+      },
+      {
+        "count": 11,
+        "value": "32px"
+      },
+      {
+        "count": 10,
+        "value": "40px"
+      },
+      {
+        "count": 10,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "22px"
+      },
+      {
+        "count": 8,
+        "value": "60px"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 7,
+        "value": "58px"
+      },
+      {
+        "count": 7,
+        "value": "120px"
+      },
+      {
+        "count": 6,
+        "value": "9px"
+      },
+      {
+        "count": 6,
+        "value": "13px"
+      },
+      {
+        "count": 6,
+        "value": "17px"
+      },
+      {
+        "count": 6,
+        "value": "26px"
+      },
+      {
+        "count": 6,
+        "value": "64px"
+      },
+      {
+        "count": 6,
+        "value": "96px"
+      },
+      {
+        "count": 6,
+        "value": "110px"
+      },
+      {
+        "count": 4,
+        "value": "8.5333333333vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 14,
+        "value": "500"
+      },
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "100"
+      },
+      {
+        "count": 6,
+        "value": "200"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "800"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 19,
+        "value": "-.03em"
+      },
+      {
+        "count": 8,
+        "value": "-0.06em"
+      },
+      {
+        "count": 6,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 15,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1.1"
+      },
+      {
+        "count": 8,
+        "value": "1.25"
+      },
+      {
+        "count": 8,
+        "value": "1.33333333"
+      },
+      {
+        "count": 7,
+        "value": ".85714286"
+      },
+      {
+        "count": 7,
+        "value": "2"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 6,
+        "value": "1.16666667"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 6,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 19,
+    "variable_font_axes": [
+      {
+        "count": 8,
+        "value": "\"wght\" 400"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 300"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 600"
+      },
+      {
+        "count": 4,
+        "value": "\"wght\" 500"
+      },
+      {
+        "count": 4,
+        "value": "\"wght\" 200"
+      },
+      {
+        "count": 4,
+        "value": "\"wght\" 700"
+      },
+      {
+        "count": 3,
+        "value": "\"wght\" 100"
+      },
+      {
+        "count": 3,
+        "value": "\"wght\" 800"
+      }
+    ]
+  },
+  "url": "https://republik.ca/"
+}

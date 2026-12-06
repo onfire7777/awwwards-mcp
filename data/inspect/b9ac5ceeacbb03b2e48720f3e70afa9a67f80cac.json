@@ -1,0 +1,624 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swatch--brand": "#d6bf84",
+      "--swatch--dark": "#0b0a0e",
+      "--swatch--dark-secondary": "#1b1a1e",
+      "--swatch--light": "#f3f1f1",
+      "--swatch--light-secondary": "#e3e1e1",
+      "--swatch--transparent": "#fff0",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 28,
+        "value": "#fff"
+      },
+      {
+        "count": 14,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#333"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#3898ec"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#303030"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:48:40.503Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 20,
+        "value": "1"
+      },
+      {
+        "count": 13,
+        "value": "4/5"
+      },
+      {
+        "count": 11,
+        "value": "3/2"
+      },
+      {
+        "count": 8,
+        "value": "16/9"
+      },
+      {
+        "count": 5,
+        "value": "2"
+      },
+      {
+        "count": 1,
+        "value": "3/1.5"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "2.39"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 80,
+    "grid_rules": 14,
+    "spacing_tokens": {
+      "--column-count": "12",
+      "--column-width": "calc((var(--grid-width) - var(--grid-gap-total)) / var(--column-count) + var(--grid-gap--main))",
+      "--grid-gap-total": "calc(var(--grid-gap--main) * (var(--column-count) - 1))",
+      "--grid-width": "calc(min(var(--max-width--main), 100vw) - (var(--padding-horizontal--main) * 2))",
+      "--padding-horizontal--main": "1rem",
+      "--size--10rem": "7.5rem",
+      "--size--11rem": "8.25rem",
+      "--size--12rem": "9rem",
+      "--size--13rem": "9.75rem",
+      "--size--14rem": "10.5rem",
+      "--size--15rem": "11.25rem",
+      "--size--16rem": "12rem",
+      "--size--2-5rem": "2rem",
+      "--size--2rem": "1.75rem",
+      "--size--3-5rem": "2.73rem",
+      "--size--3rem": "2.52rem",
+      "--size--4-5rem": "3.375rem",
+      "--size--4rem": "3rem",
+      "--size--5-5rem": "4.125rem",
+      "--size--5rem": "3.75rem",
+      "--size--6-5rem": "4.875rem",
+      "--size--6rem": "4.5rem",
+      "--size--7-5rem": "5.625rem",
+      "--size--7rem": "5.25rem",
+      "--size--8-5rem": "6.375rem",
+      "--size--8rem": "6rem",
+      "--size--9-5rem": "7.125rem",
+      "--size--9rem": "6.75rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 0,
+    "css_background_images": 17,
+    "images": 69,
+    "lottie_or_rive": false,
+    "svg_inline": 14,
+    "video": 2
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "css_has_selector": 3,
+      "filter": 7,
+      "mask": 16,
+      "transform_3d": 5
+    },
+    "keyframes": [
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 24,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "6 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 6
+  },
+  "sources": {
+    "css_bytes": 147446,
+    "css_files": 2,
+    "inline_css_bytes": 11024,
+    "js_bytes": 488006,
+    "js_files": 10,
+    "skipped": []
+  },
+  "title": "Curated Luxury Hotels from The Real Housewives | The Real Hotels",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Lausanne"
+      },
+      {
+        "count": 2,
+        "value": "Tartuffo"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 16
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Lausanne",
+        "files": [
+          "66bdbff11e188b5245c6ce47_TWKLausanne-400.woff2",
+          "66bdbfe4205369be64ba5ede_TWKLausanne-300.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Tartuffo",
+        "files": [
+          "66bdbfce81e82ca87a30c297_Tartuffo-Light.woff2",
+          "66bdbfd4186d4f1e46bc84ab_Tartuffo-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "1rem (--text-main--font-size)"
+      },
+      {
+        "count": 5,
+        "value": "2.18rem (--size--2-5rem)"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "22cqw"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem (--h4--font-size)"
+      },
+      {
+        "count": 3,
+        "value": ".75rem (--h5--font-size)"
+      },
+      {
+        "count": 3,
+        "value": ".625rem (--h6--font-size)"
+      },
+      {
+        "count": 3,
+        "value": "17cqw"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "3rem (--h1--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.75rem (--h3--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem (--text-large--font-size)"
+      },
+      {
+        "count": 2,
+        "value": ".75rem (--text-small--font-size)"
+      },
+      {
+        "count": 2,
+        "value": "23cqw"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem (--size--1-25rem)"
+      },
+      {
+        "count": 2,
+        "value": "4.5rem (--size--6rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(0.625rem + 0.41666666666666663vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(0.625rem + 0.41666666666666674vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(0.8126951092611863rem + 0.20811654526534862vw)"
+      },
+      {
+        "count": 1,
+        "value": "calc(0.7494769874476988rem + 0.8368200836820083vw)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "var(--font-weight--300)"
+      },
+      {
+        "count": 6,
+        "value": "var(--font-weight--400)"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "var(--font--secondary-regular)"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "0em (--h4--letter-spacing)"
+      },
+      {
+        "count": 3,
+        "value": ".1em (--h5--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--text-main--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "-.02em (--h1--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": "0em (--h3--letter-spacing)"
+      },
+      {
+        "count": 2,
+        "value": ".04em (--h6--letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "var(--letter-spacing--0-03em)"
+      },
+      {
+        "count": 1,
+        "value": "-.01em (--h2--letter-spacing)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "var(--line-height--1em)"
+      },
+      {
+        "count": 4,
+        "value": "1.4em (--text-large--line-height)"
+      },
+      {
+        "count": 4,
+        "value": ".8em"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "1.3em (--h4--line-height)"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.therealhotels.com/"
+}

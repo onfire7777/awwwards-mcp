@@ -1,0 +1,660 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--cobalt--cobalt-100": "#325fff",
+      "--color--cobalt--cobalt-400": "#2b50d2",
+      "--color--cobalt--cobalt-600": "#2744b5",
+      "--color--cobalt--cobalt-800": "#203999",
+      "--color--dark--dark-100": "#1e232c",
+      "--color--dark--dark-400": "#181b21",
+      "--color--dark--dark-500": "#15181d",
+      "--color--dark--dark-600": "#13161a",
+      "--color--dark--dark-800": "#0d1013",
+      "--color--mustard--mustard-100": "#ffd952",
+      "--color--mustard--mustard-400": "#d8b43a",
+      "--color--neutral--neutral-100": "#f6f6f7",
+      "--color--neutral--neutral-200": "#dbdcdd",
+      "--color--neutral--neutral-400": "#9c9ea2",
+      "--color--neutral--neutral-600": "#54585f",
+      "--color--neutral--neutral-700": "#42464e",
+      "--color--neutral--neutral-800": "#30353d",
+      "--color--neutral--neutral-900": "#272c34",
+      "--color--shade-focus": "#335fffcc",
+      "--color--shade-trans-dark": "#13151a00",
+      "--color--shade-trans-light": "#fff0",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 26,
+        "value": "#fff"
+      },
+      {
+        "count": 24,
+        "value": "#ddd"
+      },
+      {
+        "count": 21,
+        "value": "#3898ec"
+      },
+      {
+        "count": 21,
+        "value": "#fafafa"
+      },
+      {
+        "count": 20,
+        "value": "#999"
+      },
+      {
+        "count": 11,
+        "value": "#e6e6e6"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#f6f6f7"
+      },
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 4,
+        "value": "#272c34"
+      },
+      {
+        "count": 4,
+        "value": "#325fff"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#dbdcdd"
+      },
+      {
+        "count": 3,
+        "value": "#2b50d2"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:13:54.971Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 14,
+        "value": "16/9"
+      },
+      {
+        "count": 7,
+        "value": "2"
+      },
+      {
+        "count": 6,
+        "value": "4/5"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "9/16"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:568px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1919px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1199px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 118,
+    "grid_rules": 27,
+    "spacing_tokens": {
+      "--size--2xl": "1.25rem",
+      "--size--3xl": "1.5rem",
+      "--size--4xl": "2rem",
+      "--size--5xl": "2.5rem",
+      "--size--6xl": "5rem",
+      "--size--lg": ".75rem",
+      "--size--md": ".5rem",
+      "--size--none": "0rem",
+      "--size--sm": ".25rem",
+      "--size--xl": "1rem",
+      "--swiper-navigation-size": "44px",
+      "--text--letter-spacing--2xl": ".002rem",
+      "--text--letter-spacing--3xl": ".003rem",
+      "--text--letter-spacing--lg": "0px",
+      "--text--letter-spacing--xl": ".0025rem",
+      "--v3-typo--body-lg-size": "1.5rem",
+      "--v3-typo--body-md-size": "1.25rem",
+      "--v3-typo--body-size": "1rem",
+      "--v3-typo--caption-size": ".75rem",
+      "--v3-typo--heading-lg-size": "4rem",
+      "--v3-typo--heading-md-size": "3rem",
+      "--v3-typo--heading-sm-size": "2.75rem",
+      "--v3-typo--subheading-lg-size": "2rem",
+      "--v3-typo--subheading-md-size": "2rem",
+      "--v3-typo--subheading-sm-size": "1.75rem",
+      "--v3-typo--super-lg-size": "8.75rem",
+      "--v3-typo--super-sm-size": "4.5rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in CSS",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.css\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 8,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 15,
+    "lottie_or_rive": false,
+    "svg_inline": 18,
+    "video": 8
+  },
+  "motion": {
+    "animations": 10,
+    "durations": [
+      {
+        "count": 27,
+        "value": ".2s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": "320ms"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "0.4s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 7,
+      "filter": 3,
+      "gradient_text": 4,
+      "text_stroke": 6,
+      "transform_3d": 7,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin",
+      "c-work-billboard-inset",
+      "c-work-billboard-inset-wide",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 48,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 5,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "CSS scroll-driven animations (5 animation-timeline / view-timeline uses)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 221663,
+    "css_files": 3,
+    "inline_css_bytes": 7858,
+    "js_bytes": 706059,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Brand Transformation, Creative Production & Tech-driven | Craftsmanship.co",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "CRFTSCO 501VF"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "CRFTSCO 701VF"
+      },
+      {
+        "count": 1,
+        "value": "CRFTSCO Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 2,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "CRFTSCO 501VF",
+        "files": [
+          "65ded9db94d7411f85c91159_CRFTSCO501VF-Regular.woff2",
+          "65ded9dc2c3d359a2510513b_CRFTSCO501VF-Medium.woff2",
+          "65ded9dceabb951dca619eba_CRFTSCO501VF-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "CRFTSCO 701VF",
+        "files": [
+          "6aac15fcc744413f5841920b-CRFTSCO701VF-7.003.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      },
+      {
+        "family": "CRFTSCO Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 27,
+        "value": "1.25rem (--v3-typo--body-md-size)"
+      },
+      {
+        "count": 23,
+        "value": "1.5rem (--v3-typo--body-lg-size)"
+      },
+      {
+        "count": 18,
+        "value": "1rem (--v3-typo--body-size)"
+      },
+      {
+        "count": 14,
+        "value": "2rem (--v3-typo--subheading-lg-size)"
+      },
+      {
+        "count": 11,
+        "value": "1.75rem (--text--subheading)"
+      },
+      {
+        "count": 11,
+        "value": "1.25rem (--text--body-large)"
+      },
+      {
+        "count": 10,
+        "value": "1rem (--text--body)"
+      },
+      {
+        "count": 9,
+        "value": "0"
+      },
+      {
+        "count": 9,
+        "value": "2rem (--v3-typo--subheading-md-size)"
+      },
+      {
+        "count": 8,
+        "value": ".75rem (--v3-typo--caption-size)"
+      },
+      {
+        "count": 8,
+        "value": "1.75rem (--v3-typo--subheading-sm-size)"
+      },
+      {
+        "count": 8,
+        "value": "3rem (--v3-typo--heading-md-size)"
+      },
+      {
+        "count": 7,
+        "value": "2.25rem (--text--heading-small)"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".75rem (--text--caption)"
+      },
+      {
+        "count": 6,
+        "value": "2.75rem (--v3-typo--heading-sm-size)"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 5,
+        "value": "3rem (--text--heading-medium)"
+      },
+      {
+        "count": 4,
+        "value": "4rem (--v3-typo--heading-lg-size)"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "4.75rem (--text--heading-large)"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "4.5rem (--v3-typo--super-sm-size)"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 77,
+        "value": "500"
+      },
+      {
+        "count": 35,
+        "value": "700"
+      },
+      {
+        "count": 23,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "400 (--v3-type--wght-400)"
+      },
+      {
+        "count": 1,
+        "value": "500 (--v3-type--wght-500)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 28,
+        "value": ".0125rem (--v3-typo--body-md-ls)"
+      },
+      {
+        "count": 26,
+        "value": ".015rem (--v3-typo--body-lg-ls)"
+      },
+      {
+        "count": 19,
+        "value": ".01rem (--v3-typo--body-ls)"
+      },
+      {
+        "count": 13,
+        "value": ".002rem (--text--letter-spacing--2xl)"
+      },
+      {
+        "count": 10,
+        "value": "0px (--text--letter-spacing--lg)"
+      },
+      {
+        "count": 10,
+        "value": ".0175rem (--v3-typo--subheading-sm-ls)"
+      },
+      {
+        "count": 9,
+        "value": ".0025rem (--text--letter-spacing--xl)"
+      },
+      {
+        "count": 9,
+        "value": ".0225rem (--v3-typo--subheading-lg-ls)"
+      },
+      {
+        "count": 8,
+        "value": ".0075rem (--v3-typo--caption-ls)"
+      },
+      {
+        "count": 8,
+        "value": "0rem (--v3-typo--heading-md-ls)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 27,
+        "value": "2rem (--v3-typo--body-md-lh)"
+      },
+      {
+        "count": 23,
+        "value": "2.25rem (--v3-typo--body-lg-lh)"
+      },
+      {
+        "count": 20,
+        "value": "20px"
+      },
+      {
+        "count": 18,
+        "value": "1.5rem (--v3-typo--body-lh)"
+      },
+      {
+        "count": 14,
+        "value": "2.75rem (--v3-typo--subheading-lg-lh)"
+      },
+      {
+        "count": 12,
+        "value": "1.5rem"
+      },
+      {
+        "count": 12,
+        "value": "2.5rem"
+      },
+      {
+        "count": 10,
+        "value": "1.75rem"
+      },
+      {
+        "count": 9,
+        "value": "2.75rem (--v3-typo--subheading-sm-lh)"
+      },
+      {
+        "count": 8,
+        "value": "1.25rem (--v3-typo--caption-lh)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "\"liga\""
+      }
+    ],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://craftsmanship.co/"
+}

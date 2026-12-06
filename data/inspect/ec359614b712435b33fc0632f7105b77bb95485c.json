@@ -1,0 +1,583 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 8,
+        "value": "soft-light"
+      },
+      {
+        "count": 4,
+        "value": "overlay"
+      },
+      {
+        "count": 1,
+        "value": "lighten"
+      },
+      {
+        "count": 1,
+        "value": "darken"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--blue-webflow": "#5b36e9",
+      "--color--gray-scale-1-dark": "#0f1015",
+      "--color--gray-scale-10-dark": "#28292f",
+      "--color--gray-scale-11-dark": "#54565e",
+      "--color--gray-scale-11-light": "#f5f7fa",
+      "--color--gray-scale-12-dark": "#1e1f25",
+      "--color--gray-scale-2-dark": "#111318",
+      "--color--gray-scale-6-dark": "#717784",
+      "--color--gray-scale-6-light": "#d8d9e1",
+      "--color--gray-scale-7-light": "#99a0ae",
+      "--color--gray-scale-8-light": "#cacfd8",
+      "--color--gray-scale-9-dark": "#0f1015",
+      "--color--gray-scale-9-light": "#e1e4ea",
+      "--color--green-product": "#098249",
+      "--color--light-blue-webflow": "#c9ccff",
+      "--color--light-green-product": "#94e4af",
+      "--color--light-orange-brand": "#ffbe82",
+      "--color--light-pink-webdesign": "#f8b7f8",
+      "--color--orange-brand": "#e97400",
+      "--color--pink-webdesign": "#9d35a1",
+      "--color--secondary-color": "#2000b1",
+      "--color--tertiary-color": "#17007e",
+      "--color--transparent": "#fff0"
+    },
+    "top_colors": [
+      {
+        "count": 25,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "#eff0f4"
+      },
+      {
+        "count": 8,
+        "value": "#ccc"
+      },
+      {
+        "count": 8,
+        "value": "#e7e8ed"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#ddd"
+      },
+      {
+        "count": 7,
+        "value": "#b9bbc6"
+      },
+      {
+        "count": 6,
+        "value": "#ffffff"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#f8f9fb"
+      },
+      {
+        "count": 5,
+        "value": "#0f1015"
+      },
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 5,
+        "value": "#fcfcfd"
+      },
+      {
+        "count": 5,
+        "value": "#282c33"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-06T00:02:56.259Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 122,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--spacing--0-25rem": ".25rem",
+      "--spacing--0-5rem": ".5rem",
+      "--spacing--0-75rem": ".75rem",
+      "--spacing--1-25rem": "1.25rem",
+      "--spacing--1-5rem": "1.5rem",
+      "--spacing--10rem": "10rem",
+      "--spacing--12rem": "12rem",
+      "--spacing--14rem": "14rem",
+      "--spacing--1rem": "1rem",
+      "--spacing--2-5rem": "2.5rem",
+      "--spacing--2rem": "2rem",
+      "--spacing--3-5rem": "3.5rem",
+      "--spacing--3rem": "3rem",
+      "--spacing--4-5rem": "4.5rem",
+      "--spacing--4rem": "4rem",
+      "--spacing--5rem": "5rem",
+      "--spacing--6rem": "6rem",
+      "--spacing--8rem": "8rem",
+      "--structural--gap-default": "1.5rem",
+      "--structural--gap-div-par-2": ".75rem",
+      "--structural--gap-wrap-button": ".75rem",
+      "--structural--section-mobile-padding": "1rem",
+      "--structural--section-tablet-padding": "2.5rem",
+      "--structural--wrapper-col-min-height": "1.25rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.f2efb3c5440a81cf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 59,
+    "images": 40,
+    "lottie_or_rive": true,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.55,.085,.68,.53)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "clip_path": 1,
+      "custom_cursor": 32,
+      "filter": 10,
+      "transform_3d": 288
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "14 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 14
+  },
+  "sources": {
+    "css_bytes": 179507,
+    "css_files": 1,
+    "inline_css_bytes": 14319,
+    "js_bytes": 1290008,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Agence Webflow, webdesign, product et brand | Mazette.co",
+  "typography": {
+    "families_used": [
+      {
+        "count": 25,
+        "value": "Zenith Display 205 Tf"
+      },
+      {
+        "count": 7,
+        "value": "Uncutsans Variable"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Zenith Display 205 Tf",
+        "files": [
+          "6717b37d2a061bd17866bb99_Ze%CC%81nith%20-%20Display%20Italic-205TF.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Uncutsans Variable",
+        "files": [
+          "6717b363c12cab3ce280f385_UncutSans-Variable.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300 700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "14px"
+      },
+      {
+        "count": 10,
+        "value": "18px"
+      },
+      {
+        "count": 10,
+        "value": "18px (--text--text-xl-webflow)"
+      },
+      {
+        "count": 9,
+        "value": "15px (--text--text-md-webflow)"
+      },
+      {
+        "count": 9,
+        "value": "16px (--text--text-md)"
+      },
+      {
+        "count": 9,
+        "value": "14px (--text--text-md-mobile)"
+      },
+      {
+        "count": 9,
+        "value": "16px (--text--text-xl-mobile)"
+      },
+      {
+        "count": 8,
+        "value": "13px"
+      },
+      {
+        "count": 7,
+        "value": "20px (--text--text-xl)"
+      },
+      {
+        "count": 6,
+        "value": "12px (--text--text-sm-webflow)"
+      },
+      {
+        "count": 6,
+        "value": "14px (--text--text-sm)"
+      },
+      {
+        "count": 5,
+        "value": "24px"
+      },
+      {
+        "count": 5,
+        "value": "20px"
+      },
+      {
+        "count": 5,
+        "value": "var(--dsp--dsp-xs)"
+      },
+      {
+        "count": 5,
+        "value": "28px"
+      },
+      {
+        "count": 5,
+        "value": "12px (--text--text-sm-mobile)"
+      },
+      {
+        "count": 4,
+        "value": "28px (--dsp--dsp-md-webflow)"
+      },
+      {
+        "count": 4,
+        "value": "24px (--dsp--dsp-sm-webflow)"
+      },
+      {
+        "count": 4,
+        "value": "var(--dsp--dsp-sm)"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 3,
+        "value": "10px"
+      },
+      {
+        "count": 3,
+        "value": "17px"
+      },
+      {
+        "count": 3,
+        "value": "20px (--dsp--dsp-xs-webflow)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 32,
+        "value": "400"
+      },
+      {
+        "count": 12,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300 700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-1.1px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 16,
+        "value": "1.1em (--dsp--dsp-line-height)"
+      },
+      {
+        "count": 10,
+        "value": "1"
+      },
+      {
+        "count": 9,
+        "value": "1em"
+      },
+      {
+        "count": 6,
+        "value": "1.6em"
+      },
+      {
+        "count": 4,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "1.4em"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.6em (--text--text-line-height)"
+      },
+      {
+        "count": 3,
+        "value": "1.2em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": [
+      {
+        "count": 11,
+        "value": "\"wght\" 400"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 350"
+      },
+      {
+        "count": 5,
+        "value": "\"wght\" 450"
+      },
+      {
+        "count": 3,
+        "value": "\"wght\" 500"
+      },
+      {
+        "count": 1,
+        "value": "\"wght\" 440"
+      }
+    ]
+  },
+  "url": "https://www.mazette.co/"
+}

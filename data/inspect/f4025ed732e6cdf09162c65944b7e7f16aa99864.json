@@ -1,0 +1,614 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bs-blue": "#b6cae0",
+      "--bs-body-bg": "#f1f1f2",
+      "--bs-body-color": "#2b2c2e",
+      "--bs-border-color": "#dee2e6",
+      "--bs-border-color-translucent": "rgba(0,0,0,.175)",
+      "--bs-code-color": "#d63384",
+      "--bs-cyan": "#0dcaf0",
+      "--bs-danger": "#e17967",
+      "--bs-dark": "#212529",
+      "--bs-gray": "#6c757d",
+      "--bs-gray-100": "#f8f9fa",
+      "--bs-gray-200": "#e9ecef",
+      "--bs-gray-300": "#dee2e6",
+      "--bs-gray-400": "#ced4da",
+      "--bs-gray-500": "#adb5bd",
+      "--bs-gray-600": "#6c757d",
+      "--bs-gray-700": "#495057",
+      "--bs-gray-800": "#343a40",
+      "--bs-gray-900": "#212529",
+      "--bs-gray-dark": "#343a40",
+      "--bs-green": "#198754",
+      "--bs-highlight-bg": "#fcf8e3",
+      "--bs-indigo": "#6610f2",
+      "--bs-info": "#0dcaf0",
+      "--bs-light": "#f8f9fa",
+      "--bs-orange": "#fd7e14",
+      "--bs-pink": "#d63384",
+      "--bs-primary": "#b6cae0",
+      "--bs-purple": "#6f42c1",
+      "--bs-red": "#e17967",
+      "--bs-secondary": "#6c757d",
+      "--bs-success": "#198754",
+      "--bs-table-color": "#2b2c2e",
+      "--bs-teal": "#20c997",
+      "--bs-warning": "#f3ec9e",
+      "--bs-white": "#fff",
+      "--bs-yellow": "#f3ec9e",
+      "--disabled-bg-color": "#e9e8ee",
+      "--disabled-color": "#a9a9b0",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 152,
+        "value": "#fff"
+      },
+      {
+        "count": 70,
+        "value": "#000"
+      },
+      {
+        "count": 54,
+        "value": "#9799a6"
+      },
+      {
+        "count": 35,
+        "value": "#494a52"
+      },
+      {
+        "count": 32,
+        "value": "#b6cae0"
+      },
+      {
+        "count": 32,
+        "value": "#2b2c2e"
+      },
+      {
+        "count": 31,
+        "value": "#e17967"
+      },
+      {
+        "count": 20,
+        "value": "#f3ec9e"
+      },
+      {
+        "count": 19,
+        "value": "#6c757d"
+      },
+      {
+        "count": 16,
+        "value": "#212529"
+      },
+      {
+        "count": 16,
+        "value": "rgba(0,0,0,.125)"
+      },
+      {
+        "count": 15,
+        "value": "#f8f9fa"
+      },
+      {
+        "count": 14,
+        "value": "#e9e8ee"
+      },
+      {
+        "count": 14,
+        "value": "#198754"
+      },
+      {
+        "count": 14,
+        "value": "#0dcaf0"
+      },
+      {
+        "count": 9,
+        "value": "#dee2e6"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:25:16.681Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "16/9"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1366px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:815px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:576px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 156,
+    "grid_rules": 14,
+    "spacing_tokens": {
+      "--border-radius-base": "24px",
+      "--bs-body-color-rgb": "43,44,46",
+      "--bs-body-font-size": "1rem",
+      "--bs-border-radius": "0.25rem",
+      "--bs-border-radius-2xl": "2rem",
+      "--bs-border-radius-lg": "0.3rem",
+      "--bs-border-radius-pill": "50rem",
+      "--bs-border-radius-sm": "0.2rem",
+      "--bs-border-radius-xl": "1rem",
+      "--bs-btn-border-radius": "0.2rem",
+      "--bs-btn-font-size": "0.875rem",
+      "--bs-btn-padding-x": "0.5rem",
+      "--bs-btn-padding-y": "0.25rem",
+      "--bs-pagination-border-radius": "0",
+      "--bs-pagination-font-size": "1rem",
+      "--bs-pagination-padding-x": "1.5rem",
+      "--bs-pagination-padding-y": "0.75rem",
+      "--grid-column-width": "calc((100vw - var(--scrollbar-width, 15px))/48)",
+      "--grid-columns": "48",
+      "--section-border-radius": "34px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in vendor.d758a24d.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in vendor.d758a24d.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in vendor.d758a24d.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 10,
+    "images": 35,
+    "lottie_or_rive": false,
+    "svg_inline": 7,
+    "video": 1
+  },
+  "motion": {
+    "animations": 12,
+    "durations": [
+      {
+        "count": 52,
+        "value": ".25s"
+      },
+      {
+        "count": 33,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".15s"
+      },
+      {
+        "count": 10,
+        "value": ".5s"
+      },
+      {
+        "count": 10,
+        "value": ".7s"
+      },
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "0.3s"
+      },
+      {
+        "count": 4,
+        "value": "2s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 88,
+        "value": "ease"
+      },
+      {
+        "count": 27,
+        "value": "cubic-bezier(.25,.25,0,1)"
+      },
+      {
+        "count": 18,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 9,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 10,
+      "filter": 27,
+      "mask": 2,
+      "transform_3d": 16,
+      "will_change": 26
+    },
+    "keyframes": [
+      "loader",
+      "scaleIn",
+      "scaleOut",
+      "menu-circle-move-odd",
+      "menu-circle-move-even",
+      "form-message-in",
+      "fade-in",
+      "fadeIn",
+      "scroll-down",
+      "progress"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 93,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "12 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 12
+  },
+  "sources": {
+    "css_bytes": 211118,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 786349,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "ArtLife | Biotechnology - Biotech",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "SuisseIntl"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 32,
+      "viewport_units": 34
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "SuisseIntl",
+        "files": [
+          "SuisseIntl-Regular-WebM.woff2",
+          "SuisseIntl-Regular-WebM.woff",
+          "SuisseIntl-Medium-WebM.woff2",
+          "SuisseIntl-Medium-WebM.woff",
+          "SuisseIntl-SemiBold-WebM.woff2",
+          "SuisseIntl-SemiBold-WebM.woff"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 7,
+        "value": "inherit"
+      },
+      {
+        "count": 6,
+        "value": ".875em"
+      },
+      {
+        "count": 6,
+        "value": "10px"
+      },
+      {
+        "count": 5,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "13px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(60px,20px + 3.125vw,80px)"
+      },
+      {
+        "count": 3,
+        "value": "15px"
+      },
+      {
+        "count": 3,
+        "value": "clamp(12px,6px + .46875vw,15px)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(40px,10px + 3.90625vw,60px)"
+      },
+      {
+        "count": 3,
+        "value": "9px"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "clamp(13px,5px + .625vw,17px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(20px,0px + 1.5625vw,30px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(16px,8px + .625vw,20px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(20px,4px + 1.25vw,28px)"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      },
+      {
+        "count": 2,
+        "value": "clamp(28px,19.4093959732px + 2.6845637584vw,40px)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(16px,13.1364653244px + .8948545861vw,20px)"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--bs-body-font-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 17,
+        "value": "600"
+      },
+      {
+        "count": 16,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "400 (--bs-body-font-weight)"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 11,
+        "value": "-.01em"
+      },
+      {
+        "count": 10,
+        "value": "-.03em"
+      },
+      {
+        "count": 9,
+        "value": "-.04em"
+      },
+      {
+        "count": 8,
+        "value": "-.02em"
+      },
+      {
+        "count": 3,
+        "value": "-.05em"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 17,
+        "value": "1.2"
+      },
+      {
+        "count": 17,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "1.25"
+      },
+      {
+        "count": 2,
+        "value": ".9"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "1.17 (--bs-body-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.17 (--bs-btn-line-height)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 23,
+    "variable_font_axes": []
+  },
+  "url": "https://biotech.chipsa.design/"
+}

@@ -1,0 +1,592 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-grey": "#f5f5f5",
+      "--color-light": "#f9f9f9",
+      "--color-primary": "#1c3029",
+      "--color-secondary": "#d9ffc3",
+      "--color-white": "#fff",
+      "--tw-gradient-from": "#0000",
+      "--tw-gradient-to": "#0000",
+      "--tw-gradient-via": "#0000",
+      "--wp--preset--color--black": "#000000",
+      "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+      "--wp--preset--color--light-green-cyan": "#7bdcb5",
+      "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+      "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+      "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+      "--wp--preset--color--pale-pink": "#f78da7",
+      "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+      "--wp--preset--color--vivid-green-cyan": "#00d084",
+      "--wp--preset--color--vivid-purple": "#9b51e0",
+      "--wp--preset--color--vivid-red": "#cf2e2e",
+      "--wp--preset--color--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 5,
+        "value": "#d9ffc31a"
+      },
+      {
+        "count": 3,
+        "value": "#32373c"
+      },
+      {
+        "count": 3,
+        "value": "#dc3232"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff1f"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0,0,0,0.2)"
+      },
+      {
+        "count": 2,
+        "value": "#ff000015"
+      },
+      {
+        "count": 2,
+        "value": "#1c3029cc"
+      },
+      {
+        "count": 2,
+        "value": "#d9ffc333"
+      },
+      {
+        "count": 2,
+        "value": "#d9ffc380"
+      },
+      {
+        "count": 2,
+        "value": "#d9ffc366"
+      },
+      {
+        "count": 2,
+        "value": "#0000000d"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#abb8c3"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f78da7"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:21:51.562Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "4/3"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "21/13"
+      },
+      {
+        "count": 1,
+        "value": "340/430"
+      },
+      {
+        "count": 1,
+        "value": "350/225"
+      },
+      {
+        "count": 1,
+        "value": "5/4"
+      },
+      {
+        "count": 1,
+        "value": "8/5"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 29,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:639px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1025px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 15,
+    "grid_rules": 8,
+    "spacing_tokens": {
+      "--radius-10": "1rem",
+      "--radius-15": "1.5rem",
+      "--radius-20": "2rem",
+      "--radius-25": "2.5rem",
+      "--radius-40": "4rem",
+      "--radius-5": ".5rem",
+      "--radius-8": ".8rem",
+      "--size": "375",
+      "--spacing-0": "0",
+      "--spacing-10": "1rem",
+      "--spacing-100": "10rem",
+      "--spacing-16": "1.6rem",
+      "--spacing-grid": "2rem",
+      "--tw-space-y-reverse": "0",
+      "--wp--preset--font-size--large": "36px",
+      "--wp--preset--font-size--medium": "20px",
+      "--wp--preset--font-size--small": "13px",
+      "--wp--preset--font-size--x-large": "42px",
+      "--wp--preset--spacing--20": "0.44rem",
+      "--wp--preset--spacing--30": "0.67rem",
+      "--wp--preset--spacing--40": "1rem",
+      "--wp--preset--spacing--50": "1.5rem",
+      "--wp--preset--spacing--60": "2.25rem",
+      "--wp--preset--spacing--70": "3.38rem",
+      "--wp--preset--spacing--80": "5.06rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in appJS.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in appJS.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in appJS.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in appJS.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-taxi\" in page HTML",
+      "name": "Taxi.js"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 94,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 1
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": "9999s"
+      },
+      {
+        "count": 1,
+        "value": "1000ms"
+      },
+      {
+        "count": 1,
+        "value": "2000ms"
+      }
+    ],
+    "easing_tokens": {
+      "--bounce": "cubic-bezier(.17, .67, .3, 1.33)",
+      "--expo-ease-in": "cubic-bezier(.95, .05, .795, .035)",
+      "--expo-ease-in-out": "cubic-bezier(1, 0, 0, 1)",
+      "--expo-ease-out": "cubic-bezier(.19, 1, .22, 1)",
+      "--power-1-ease-in": "cubic-bezier(.55, .085, .68, .53)",
+      "--power-1-ease-in-out": "cubic-bezier(.455, .03, .515, .955)",
+      "--power-1-ease-out": "cubic-bezier(.25, .46, .45, .94)",
+      "--power-2-ease-in": "cubic-bezier(.55, .055, .675, .19)",
+      "--power-2-ease-in-out": "cubic-bezier(.645, .045, .355, 1)",
+      "--power-2-ease-out": "cubic-bezier(.215, .61, .355, 1)",
+      "--power-3-ease-in": "cubic-bezier(.895, .03, .685, .22)",
+      "--power-3-ease-in-out": "cubic-bezier(.77, 0, .175, 1)",
+      "--power-3-ease-out": "cubic-bezier(.165, .84, .44, 1)",
+      "--power-4-ease-in": "cubic-bezier(.755, .05, .855, .06)",
+      "--power-4-ease-in-out": "cubic-bezier(.86, 0, .07, 1)",
+      "--power-4-ease-out": "cubic-bezier(.23, 1, .32, 1)",
+      "--sine-ease-in": "cubic-bezier(.47, 0, .745, .715)",
+      "--sine-ease-out": "cubic-bezier(.39, .575, .565, 1)",
+      "--slow-ease-out": "cubic-bezier(.04, 1.15, .4, .99)"
+    },
+    "easings": [
+      {
+        "count": 4,
+        "value": "cubic-bezier(.165, .84, .44, 1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.19, 1, .22, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.215, .61, .355, 1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "clip_path": 2,
+      "css_has_selector": 7,
+      "css_nesting_or_layers": 5,
+      "filter": 1,
+      "will_change": 3
+    },
+    "keyframes": [
+      "spin",
+      "blink"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 15,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 1,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "3 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "2 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 57614,
+    "css_files": 4,
+    "inline_css_bytes": 9408,
+    "js_bytes": 385402,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Transformez vos biodéchets en énergie | Arkeale",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Chillax"
+      },
+      {
+        "count": 4,
+        "value": "Bricolage Grotesque"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "Chillax",
+        "files": [
+          "Chillax-Regular.woff2",
+          "Chillax-Medium.woff2",
+          "Chillax-Semibold.woff2",
+          "Chillax-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Bricolage Grotesque",
+        "files": [
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRviyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvSniyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf",
+          "3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvfzlyM0.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "600",
+          "700"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "1.6rem (--text-base)"
+      },
+      {
+        "count": 5,
+        "value": "1.8rem (--text-18)"
+      },
+      {
+        "count": 4,
+        "value": "1.4rem (--text-14)"
+      },
+      {
+        "count": 3,
+        "value": "2rem (--text-20)"
+      },
+      {
+        "count": 3,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "1.6rem"
+      },
+      {
+        "count": 2,
+        "value": "2.2rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 2,
+        "value": "11.15rem"
+      },
+      {
+        "count": 2,
+        "value": "2.8rem"
+      },
+      {
+        "count": 1,
+        "value": "1.125em"
+      },
+      {
+        "count": 1,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "42px"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "3rem"
+      },
+      {
+        "count": 1,
+        "value": "5.6rem"
+      },
+      {
+        "count": 1,
+        "value": "4.8rem"
+      },
+      {
+        "count": 1,
+        "value": "3.6rem"
+      },
+      {
+        "count": 1,
+        "value": "3.2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "600 (--font-weight-semibold)"
+      },
+      {
+        "count": 4,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 3,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 3,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".02em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "1.1"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "1.3"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.arkeale.fr/"
+}

@@ -1,0 +1,576 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--founder-theme-bg": "#fff",
+      "--ivory-glow-10": "#fbf9ec1a",
+      "--ivory-glow-30": "#fbf9ec4d",
+      "--ivory-glow-96": "#fbf9ecf5",
+      "--linen-2": "#faf0e6",
+      "--midnight-ash-30": "#1c2f314d",
+      "--neutrals--alabaster-mist": "#fcfbf3",
+      "--neutrals--foster-pearl": "#f7f6f3",
+      "--neutrals--ivory-glow": "#fbf9ec",
+      "--neutrals--linen-hazel": "#f0eee0",
+      "--neutrals--midnight-ash": "#1c2f31",
+      "--neutrals--obsidian-tide": "#233b3e",
+      "--neutrals--solids--amber-glow": "#fbc133",
+      "--neutrals--solids--arctic-breeze": "#9cc9e5",
+      "--neutrals--solids--cherry-rush": "#d6233b",
+      "--neutrals--solids--coastal-wave": "#48a6b0",
+      "--neutrals--solids--deep-teal": "#42777d",
+      "--neutrals--solids--frosted-lake": "#b0daf4",
+      "--neutrals--solids--golder-ember": "#eaac29",
+      "--neutrals--solids--honey-burst": "#f9c755",
+      "--neutrals--solids--ocean-surge": "#4097a0",
+      "--neutrals--solids--olive-mist": "#bebe84",
+      "--neutrals--solids--pale-sage": "#ddddb0",
+      "--neutrals--solids--scarlet-tide": "#c91830",
+      "--neutrals--solids--sky-drift": "#85b8d8",
+      "--neutrals--solids--sunlight-sand": "#e1e1b5",
+      "--neutrals--white": "#fefefb"
+    },
+    "top_colors": [
+      {
+        "count": 25,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#000"
+      },
+      {
+        "count": 7,
+        "value": "#333"
+      },
+      {
+        "count": 7,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#fcfbf3"
+      },
+      {
+        "count": 6,
+        "value": "#0000001a"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 6,
+        "value": "#0003"
+      },
+      {
+        "count": 5,
+        "value": "#fafafa"
+      },
+      {
+        "count": 4,
+        "value": "#f0e6da33"
+      },
+      {
+        "count": 4,
+        "value": "#4097a1"
+      },
+      {
+        "count": 4,
+        "value": "#3898ec"
+      },
+      {
+        "count": 4,
+        "value": "#1c312b80"
+      },
+      {
+        "count": 4,
+        "value": "#0009"
+      },
+      {
+        "count": 4,
+        "value": "#1c312b"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-06T02:49:27.494Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 16,
+        "value": "1"
+      },
+      {
+        "count": 3,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      },
+      {
+        "count": 1,
+        "value": "45/32"
+      },
+      {
+        "count": 1,
+        "value": "25.6/36.5"
+      },
+      {
+        "count": 1,
+        "value": "83/40"
+      },
+      {
+        "count": 1,
+        "value": "83/50"
+      },
+      {
+        "count": 1,
+        "value": "34/47"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 158,
+    "grid_rules": 6,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in script URLs",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis.min.js\" in script URLs",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in script URLs",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 9,
+    "images": 550,
+    "lottie_or_rive": true,
+    "svg_inline": 19,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "0.5s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.86,0,.07,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 6
+    },
+    "keyframes": [
+      "shimmer-slide",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 6,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "7 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 7
+  },
+  "sources": {
+    "css_bytes": 100542,
+    "css_files": 2,
+    "inline_css_bytes": 4463,
+    "js_bytes": 942193,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "NEXT100 by Antler - 2025",
+  "typography": {
+    "families_used": [
+      {
+        "count": 29,
+        "value": "Satoshi"
+      },
+      {
+        "count": 9,
+        "value": "Nibpro"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Satoshi",
+        "files": [
+          "67adb03358507ff2b4dafaaf_Satoshi-Regular.woff2",
+          "67adb04c5d72cae5dfc34ea1_Satoshi-Medium.woff2",
+          "67adb05b109ea0ce63ca39aa_Satoshi-Bold.woff2",
+          "67adb0686f78a657729ffa02_Satoshi-Black.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Nibpro",
+        "files": [
+          "67b2e17c07efcd2d5d41efa3_NibPro-Regular.woff2",
+          "67b2e20bd6bd59e80efebcea_NibPro-SemiBoldItalic.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 20,
+        "value": ".75rem"
+      },
+      {
+        "count": 10,
+        "value": "1rem"
+      },
+      {
+        "count": 9,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "12px"
+      },
+      {
+        "count": 5,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "5.875rem"
+      },
+      {
+        "count": 2,
+        "value": "3.25rem"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "4rem"
+      },
+      {
+        "count": 2,
+        "value": "2.275rem"
+      },
+      {
+        "count": 2,
+        "value": "1.75rem"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 30,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "900"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 7,
+        "value": "-.04em"
+      },
+      {
+        "count": 5,
+        "value": "-.01em"
+      },
+      {
+        "count": 4,
+        "value": "-.02em"
+      },
+      {
+        "count": 3,
+        "value": "-.03em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1.2"
+      },
+      {
+        "count": 7,
+        "value": "1.3"
+      },
+      {
+        "count": 5,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 24,
+    "variable_font_axes": []
+  },
+  "url": "https://www.theoryofnext.com/"
+}

@@ -1,0 +1,540 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "rgba(0,0,0,.5)"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#868072"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#f9fafb"
+      },
+      {
+        "count": 1,
+        "value": "#72716d"
+      },
+      {
+        "count": 1,
+        "value": "#e9e9e9"
+      },
+      {
+        "count": 1,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "#00000026"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(49,49,49,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:42:36.509Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 81,
+        "value": "max-width:64em"
+      },
+      {
+        "count": 27,
+        "value": "max-width:80em"
+      },
+      {
+        "count": 23,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1921px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1025px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:960px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 22,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in D7_RlIN-.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in D7_RlIN-.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in D7_RlIN-.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"motion.dev\" in page HTML",
+      "name": "Motion / Framer Motion"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-3f62a63d\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 13,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 3,
+        "value": ".4s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "2.3s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".19s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.21,.6,.35,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "filter": 2,
+      "mask": 22,
+      "transform_3d": 3
+    },
+    "keyframes": [
+      "fadeIn",
+      "fadeOut",
+      "bgIn",
+      "openMenu",
+      "closeMenu",
+      "slideInRight",
+      "loading",
+      "bouncing",
+      "fadeUp",
+      "fadeDown",
+      "fadeInRight",
+      "fadeInLeft",
+      "fadeOutLeft",
+      "expandWidth",
+      "xyShow",
+      "xyHide",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 14,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 776 KB of JavaScript read, 52 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "36 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 513627,
+    "css_files": 8,
+    "inline_css_bytes": 0,
+    "js_bytes": 794462,
+    "js_files": 10,
+    "skipped": [
+      "https://www.skykapital.com/_nuxt/Title.AIvghCHS.css",
+      "https://www.skykapital.com/_nuxt/NavLink.ORoVp_O_.css",
+      "https://www.skykapital.com/_nuxt/Button.P9iL5k8V.css",
+      "https://www.skykapital.com/_nuxt/Picture.CrJRp0u8.css",
+      "https://www.skykapital.com/_nuxt/Spacer.BAQdsDI2.css",
+      "https://www.skykapital.com/_nuxt/Script.BwxacFVS.css",
+      "https://www.skykapital.com/_nuxt/Default.CMw3tPHq.css",
+      "https://www.skykapital.com/_nuxt/Paragraph.CYiQYpDK.css",
+      "https://www.skykapital.com/_nuxt/Image.BJvEW0Hg.css",
+      "https://www.skykapital.com/_nuxt/Squared.BwQFLwYY.css"
+    ]
+  },
+  "title": "Accueil | Skykapital™",
+  "typography": {
+    "families_used": [
+      {
+        "count": 3,
+        "value": "neue-haas-grotesk-text"
+      },
+      {
+        "count": 3,
+        "value": "neue-haas-unica"
+      },
+      {
+        "count": 2,
+        "value": "century-old-style-std"
+      },
+      {
+        "count": 2,
+        "value": "halyard-text"
+      },
+      {
+        "count": 2,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "auto",
+        "family": "century-old-style-std",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "halyard-text",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "neue-haas-grotesk-text",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "neue-haas-unica",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "400"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts",
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": ".813rem (--font-size-3)"
+      },
+      {
+        "count": 3,
+        "value": ".875rem (--font-size-4)"
+      },
+      {
+        "count": 1,
+        "value": "16px (--text-size)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1rem*1.475)"
+      },
+      {
+        "count": 1,
+        "value": "1.563rem (--font-size-7)"
+      },
+      {
+        "count": 1,
+        "value": "44px (--swiper-navigation-size)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.938rem (--font-size-9)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.938rem*.8476)"
+      },
+      {
+        "count": 1,
+        "value": "1rem (--font-size-0)"
+      },
+      {
+        "count": 1,
+        "value": "90px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "var(--text-regular)"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "var(--text-semi-bold)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.009rem (--letter-spacing-3)"
+      },
+      {
+        "count": 3,
+        "value": "-.01rem (--letter-spacing-4)"
+      },
+      {
+        "count": 1,
+        "value": "-.011rem (--text-letter-spacing)"
+      },
+      {
+        "count": 1,
+        "value": "-.045rem (--letter-spacing-7)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "-.065rem (--letter-spacing-9)"
+      },
+      {
+        "count": 1,
+        "value": "calc(-.065rem*.8476)"
+      },
+      {
+        "count": 1,
+        "value": "-.011rem (--letter-spacing-0)"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.2rem (--line-height-3)"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem (--line-height-4)"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.3125rem (--text-line-height)"
+      },
+      {
+        "count": 1,
+        "value": "calc(1.3125rem*1.475)"
+      },
+      {
+        "count": 1,
+        "value": "9.5px"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem (--line-height-7)"
+      },
+      {
+        "count": 1,
+        "value": "2.1rem (--line-height-9)"
+      },
+      {
+        "count": 1,
+        "value": "calc(2.1rem*.8476)"
+      },
+      {
+        "count": 1,
+        "value": "5rem (--line-height-12)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://www.skykapital.com/"
+}

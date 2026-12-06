@@ -1,0 +1,475 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--background": "#0000",
+      "--border": "#000",
+      "--color": "#000"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#fdfdfd"
+      },
+      {
+        "count": 3,
+        "value": "#fdfdfd33"
+      },
+      {
+        "count": 1,
+        "value": "#000c"
+      },
+      {
+        "count": 1,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "#fff6"
+      },
+      {
+        "count": 1,
+        "value": "#bbb7b7"
+      },
+      {
+        "count": 1,
+        "value": "#909090"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:18:51.758Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 35,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 31,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1820px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:374px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:375px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:435px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 12,
+    "grid_rules": 10,
+    "spacing_tokens": {
+      "--button-padding-offset": "0.7rem",
+      "--size": "14rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-64f1c9f8bd0fdbf0.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-64f1c9f8bd0fdbf0.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-64f1c9f8bd0fdbf0.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in _app-64f1c9f8bd0fdbf0.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-0fc59b8ee59ea6b8.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 1,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 5,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "0.8s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".667s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.075,.82,.165,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      }
+    ],
+    "effects": {},
+    "keyframes": [
+      "reveal-media",
+      "export-vars_reveal-media__2hvZG",
+      "AppAdmin_reveal-media__kopT_",
+      "Label_reveal-media__1cBL8",
+      "Paragraph_reveal-media__U_oQ5",
+      "BackButton_reveal-media__BkPzS",
+      "DebugGrid_reveal-media__5c2qs",
+      "SlotMachineCounter_reveal-media__X1oF4",
+      "Loader_reveal-media___mphA",
+      "NavLink_reveal-media__FKMdE",
+      "PillButton_reveal-media__BZ_Lh",
+      "Nav_reveal-media__eLmmg",
+      "Layout_reveal-media__qIRZz",
+      "BaseImage_reveal-media__fvebN",
+      "CtaLink_reveal-media__RtK03",
+      "Heading_reveal-media__FZCP_",
+      "PageHome_reveal-media__DGcT1"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 7,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 33342,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 802046,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Barbara Lopez — Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 20,
+        "value": "romie"
+      },
+      {
+        "count": 15,
+        "value": "neue-montreal"
+      },
+      {
+        "count": 1,
+        "value": "monospace"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 2
+    },
+    "font_faces": [
+      {
+        "display": "block",
+        "family": "neue-montreal",
+        "files": [
+          "PPNeueMontreal-Book.3199ee10.woff2",
+          "PPNeueMontreal-Medium.a19fcdb4.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400"
+        ]
+      },
+      {
+        "display": "auto",
+        "family": "romie",
+        "files": [
+          "Romie-Regular.e013e74c.woff2",
+          "Romie-Italic.4bbf3019.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "1.2rem"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "3.2rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "1.7rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "9.2rem"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(10px,.5494505495vw,21.0989010989px)"
+      },
+      {
+        "count": 1,
+        "value": "2.545vw"
+      },
+      {
+        "count": 1,
+        "value": "1.6rem"
+      },
+      {
+        "count": 1,
+        "value": ".4em"
+      },
+      {
+        "count": 1,
+        "value": "8.8rem"
+      },
+      {
+        "count": 1,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "14rem"
+      },
+      {
+        "count": 1,
+        "value": "4.2rem"
+      },
+      {
+        "count": 1,
+        "value": "3.8rem"
+      },
+      {
+        "count": 1,
+        "value": "4.8rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 34,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "900"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": ".03em"
+      },
+      {
+        "count": 8,
+        "value": ".02em"
+      },
+      {
+        "count": 4,
+        "value": "-.05em"
+      },
+      {
+        "count": 3,
+        "value": "-.03em"
+      },
+      {
+        "count": 3,
+        "value": "-.02em"
+      },
+      {
+        "count": 2,
+        "value": "-.06em"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "-.07em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1.3333333333"
+      },
+      {
+        "count": 6,
+        "value": "1.8"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1.4705882353"
+      },
+      {
+        "count": 2,
+        "value": "1.1428571429"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.375"
+      },
+      {
+        "count": 2,
+        "value": "1.0869565217"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 6,
+    "variable_font_axes": []
+  },
+  "url": "https://iambarbaralopez.com/"
+}

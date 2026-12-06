@@ -1,0 +1,518 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-footer-bg": "#ffffff",
+      "--color-footer-text": "#000000",
+      "--color-page-bg": "#ffffff",
+      "--color-page-text": "#000000",
+      "--f-button-active-bg": "rgba(90, 90, 93, .65)",
+      "--f-button-bg": "rgba(24, 24, 27, .65)",
+      "--f-button-color": "#fff",
+      "--f-button-hover-bg": "rgba(70, 70, 73, .65)",
+      "--f-button-hover-color": "#fff",
+      "--f-button-outline-color": "#000",
+      "--f-spinner-color-1": "rgba(255, 255, 255, .1)",
+      "--f-spinner-color-2": "#bbb",
+      "--f-thumb-outline-color": "#ededed",
+      "--fancybox-bg": "rgba(24, 24, 27, .98)",
+      "--fancybox-color": "#dbdbdb",
+      "--fancybox-hover-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#000"
+      },
+      {
+        "count": 13,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, .6)"
+      },
+      {
+        "count": 2,
+        "value": "#374151"
+      },
+      {
+        "count": 2,
+        "value": "#f8f8f8"
+      },
+      {
+        "count": 2,
+        "value": "rgba(24, 24, 27, .5)"
+      },
+      {
+        "count": 2,
+        "value": "#ededed"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff1a"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff0d"
+      },
+      {
+        "count": 2,
+        "value": "#ffffff"
+      },
+      {
+        "count": 2,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, .1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(17, 24, 28, .8)"
+      },
+      {
+        "count": 1,
+        "value": "#e0e0e0"
+      },
+      {
+        "count": 1,
+        "value": "#d0d0d0"
+      },
+      {
+        "count": 1,
+        "value": "#dbdbdb"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:40:10.753Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 62,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 58,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 49,
+        "value": "min-width:1500px"
+      },
+      {
+        "count": 47,
+        "value": "min-width:375px"
+      },
+      {
+        "count": 47,
+        "value": "min-width:550px"
+      },
+      {
+        "count": 47,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767.98px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:991.98px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 42,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--f-button-border-radius": "0",
+      "--f-thumb-border-radius": "2px",
+      "--f-thumb-extra-gap": "10px",
+      "--f-thumb-gap": "4px",
+      "--fancybox-slide-gap": "10px",
+      "--space-2xl": "clamp(3.125rem, 2.3438rem + 3.9063vw, 6.25rem)",
+      "--space-2xl-3xl": "clamp(3.125rem, 2.0313rem + 5.4688vw, 7.5rem)",
+      "--space-3xl": "clamp(3.75rem, 2.8125rem + 4.6875vw, 7.5rem)",
+      "--space-4xl": "clamp(4.375rem, 3.2813rem + 5.4688vw, 8.75rem)",
+      "--space-5xl": "clamp(5rem, 3.75rem + 6.25vw, 10rem)",
+      "--space-l": "clamp(1.875rem, 1.4063rem + 2.3438vw, 3.75rem)",
+      "--space-l-xl": "clamp(1.875rem, 1.0938rem + 3.9063vw, 5rem)",
+      "--space-m": "clamp(1.25rem, .9375rem + 1.5625vw, 2.5rem)",
+      "--space-m-l": "clamp(1.25rem, .625rem + 3.125vw, 3.75rem)",
+      "--space-s": "clamp(.625rem, .4688rem + .7813vw, 1.25rem)",
+      "--space-s-m": "clamp(.625rem, .1563rem + 2.3438vw, 2.5rem)",
+      "--space-xl": "clamp(2.5rem, 1.875rem + 3.125vw, 5rem)",
+      "--space-xl-2xl": "clamp(2.5rem, 1.5625rem + 4.6875vw, 6.25rem)",
+      "--space-xs": "clamp(.3125rem, .2344rem + .3906vw, .625rem)",
+      "--space-xs-s": "clamp(.3125rem, .0781rem + 1.1719vw, 1.25rem)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in Layout.astro_astro_type_script_index_0_lang.SgcA8iez.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in Layout.astro_astro_type_script_index_0_lang.SgcA8iez.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in Layout.astro_astro_type_script_index_0_lang.SgcA8iez.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in Swup.DalQCNc_.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"datocms-assets.com\" in page HTML",
+      "name": "DatoCMS"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 109,
+    "lottie_or_rive": false,
+    "svg_inline": 8,
+    "video": 0
+  },
+  "motion": {
+    "animations": 47,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".5s"
+      },
+      {
+        "count": 14,
+        "value": "1s"
+      },
+      {
+        "count": 13,
+        "value": ".8s"
+      },
+      {
+        "count": 9,
+        "value": ".2s"
+      },
+      {
+        "count": 8,
+        "value": ".85s"
+      },
+      {
+        "count": 6,
+        "value": ".15s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 4,
+        "value": ".7s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 4,
+        "value": "2.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "cubic-bezier(1,0,.47,1.01)"
+      },
+      {
+        "count": 17,
+        "value": "ease"
+      },
+      {
+        "count": 9,
+        "value": "ease-out"
+      },
+      {
+        "count": 8,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.645,.045,.355,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.23,1,.32,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.33,1,.68,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 18,
+      "filter": 3,
+      "transform_3d": 6,
+      "will_change": 8
+    },
+    "keyframes": [
+      "f-spinner-rotate",
+      "f-spinner-dash",
+      "f-throwOutUp",
+      "f-throwOutDown",
+      "f-zoomInUp",
+      "f-zoomOutDown",
+      "f-fadeIn",
+      "f-fadeOut",
+      "f-fadeFastIn",
+      "f-fadeFastOut",
+      "f-fadeSlowIn",
+      "f-fadeSlowOut",
+      "f-crossfadeIn",
+      "f-crossfadeOut",
+      "f-slideInPrev",
+      "f-slideInNext",
+      "f-slideOutNext",
+      "f-slideOutPrev",
+      "f-classicInNext",
+      "f-classicInPrev",
+      "f-classicOutNext",
+      "f-classicOutPrev",
+      "scroll",
+      "loaderAlbertoMobile",
+      "loaderAlberto",
+      "loaderOviedoMobile",
+      "loaderOviedo",
+      "loaderImageMobile",
+      "loaderImage2Mobile",
+      "loaderImage3Mobile",
+      "loaderImage4Mobile",
+      "loaderImage",
+      "loaderImage2",
+      "loaderImage3",
+      "loaderImage4",
+      "galleryCount",
+      "galleryTitle"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 49,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 99263,
+    "css_files": 2,
+    "inline_css_bytes": 32,
+    "js_bytes": 929475,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Still & Motion Images — Alberto Oviedo",
+  "typography": {
+    "families_used": [
+      {
+        "count": 9,
+        "value": "LD Alberto"
+      },
+      {
+        "count": 5,
+        "value": "ABC Diatype"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 37,
+      "viewport_units": 37
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "ABC Diatype",
+        "files": [
+          "ABCDiatype-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "LD Alberto",
+        "files": [
+          "LD_Alberto-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "clamp(1.125rem, 1.0547rem + .3516vw, 1.4063rem) (--type-1)"
+      },
+      {
+        "count": 6,
+        "value": "clamp(1rem, .9688rem + .1563vw, 1.125rem) (--type-0)"
+      },
+      {
+        "count": 6,
+        "value": "calc(clamp(2.2807rem, 1.5098rem + 3.8547vw, 5.3644rem)*3.2)"
+      },
+      {
+        "count": 5,
+        "value": "calc(clamp(2.2807rem, 1.5098rem + 3.8547vw, 5.3644rem)*3.3)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(1.6018rem, 1.3156rem + 1.431vw, 2.7466rem) (--type-4)"
+      },
+      {
+        "count": 2,
+        "value": "calc(clamp(2.2807rem, 1.5098rem + 3.8547vw, 5.3644rem)*1.5)"
+      },
+      {
+        "count": 1,
+        "value": "17px"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(2.2807rem, 1.5098rem + 3.8547vw, 5.3644rem)*5.3)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(2.2807rem, 1.5098rem + 3.8547vw, 5.3644rem)*7)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.4238rem, 1.2305rem + .9668vw, 2.1973rem) (--type-3)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(.72rem, .8077rem + -.0877vw, .7901rem) (--type--2)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 17,
+        "value": "0"
+      },
+      {
+        "count": 4,
+        "value": "-.44px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 17,
+        "value": "140%"
+      },
+      {
+        "count": 9,
+        "value": "100%"
+      },
+      {
+        "count": 4,
+        "value": "74%"
+      },
+      {
+        "count": 3,
+        "value": "105%"
+      },
+      {
+        "count": 3,
+        "value": "75%"
+      },
+      {
+        "count": 2,
+        "value": "120%"
+      },
+      {
+        "count": 1,
+        "value": "1.375"
+      },
+      {
+        "count": 1,
+        "value": "40px (--f-button-height)"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://albertooviedo.com/"
+}

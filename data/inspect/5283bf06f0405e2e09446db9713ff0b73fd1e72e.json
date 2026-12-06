@@ -1,0 +1,387 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000000",
+      "--blue": "#1100F0",
+      "--blue--darker": "#0e01b8",
+      "--page-background": "#fff",
+      "--sb-thumb-color": "#ffffff",
+      "--sb-track-color": "#ffffff",
+      "--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 3,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#1100f0"
+      },
+      {
+        "count": 1,
+        "value": "#0e01b8"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:29:27.069Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 6,
+        "value": "1/1"
+      },
+      {
+        "count": 3,
+        "value": "320/247"
+      },
+      {
+        "count": 2,
+        "value": "910/595"
+      },
+      {
+        "count": 1,
+        "value": "360/520"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1"
+      },
+      {
+        "count": 1,
+        "value": "910 / 595"
+      },
+      {
+        "count": 1,
+        "value": "900/693"
+      },
+      {
+        "count": 1,
+        "value": "910/1090"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 38,
+        "value": "max-width:860px"
+      },
+      {
+        "count": 9,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:640px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 14,
+    "grid_rules": 1,
+    "spacing_tokens": {
+      "--grille-gap": "calc(40vw / 1920 * 100)",
+      "--grille1col": "calc(116vw / 1920 * 100)",
+      "--pdlr-colbase": "1",
+      "--sb-size": "1px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in TweenMax.min.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in script.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in script.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in model-viewer.min.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in model-viewer.min.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 11,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 9,
+        "value": "0.5s"
+      },
+      {
+        "count": 8,
+        "value": "0.2s"
+      },
+      {
+        "count": 3,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".75s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": "1.2s"
+      }
+    ],
+    "easing_tokens": {
+      "--customease": "cubic-bezier(.3,0,.2,1)"
+    },
+    "easings": [
+      {
+        "count": 15,
+        "value": "cubic-bezier(.3,0,.2,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.74,-0.01,.3,.99)"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 4,
+      "filter": 1,
+      "transform_3d": 4
+    },
+    "keyframes": [
+      "fadeIn",
+      "fadeOut",
+      "projet"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 28919,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1195346,
+    "js_files": 4,
+    "skipped": []
+  },
+  "title": "Amandine Reynaud",
+  "typography": {
+    "families_used": [
+      {
+        "count": 1,
+        "value": "Switzer-Variable"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 17,
+      "viewport_units": 17
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Switzer-Variable",
+        "files": [
+          "Switzer-Variable.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "clamp(0.875rem, 0.7688rem + 0.4531vw, 1.3125rem)"
+      },
+      {
+        "count": 3,
+        "value": "clamp(0.75rem, 0.6135rem + 0.5825vw, 1.3125rem)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(1.125rem, 1.0795rem + 0.1942vw, 1.3125rem)"
+      },
+      {
+        "count": 1,
+        "value": "6em"
+      },
+      {
+        "count": 1,
+        "value": "4em"
+      },
+      {
+        "count": 1,
+        "value": "2.5em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, 0.9242rem + 0.3236vw, 1.3125rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.75rem, 0.6893rem + 0.2589vw, 1rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.875rem, 0.5109rem + 1.5534vw, 2.375rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.1875rem, 1.0206rem + 0.712vw, 1.875rem)"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.875rem, 0.6626rem + 0.9061vw, 1.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.75rem, 0.6438rem + 0.4531vw, 1.1875rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.375rem, 2.0261rem + 1.4887vw, 3.8125rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(0.75rem, 0.568rem + 0.7767vw, 1.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "0.85em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem, 1rem + 0vw, 1rem)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "300 (--light)"
+      },
+      {
+        "count": 2,
+        "value": "600 (--semibold)"
+      },
+      {
+        "count": 2,
+        "value": "400 (--regular)"
+      },
+      {
+        "count": 2,
+        "value": "500 (--medium)"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://amandinereynaud.fr/"
+}

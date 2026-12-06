@@ -1,0 +1,485 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "luminosity"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 33,
+        "value": "#242424"
+      },
+      {
+        "count": 28,
+        "value": "#63c514"
+      },
+      {
+        "count": 24,
+        "value": "#fff"
+      },
+      {
+        "count": 13,
+        "value": "#ffffff"
+      },
+      {
+        "count": 4,
+        "value": "#e4e4e4"
+      },
+      {
+        "count": 3,
+        "value": "#c0c0c0"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, 1)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0,0,0,0.12)"
+      },
+      {
+        "count": 2,
+        "value": "#ace47f"
+      },
+      {
+        "count": 2,
+        "value": "#4a9010"
+      },
+      {
+        "count": 2,
+        "value": "#fec71a"
+      },
+      {
+        "count": 2,
+        "value": "#1e159c"
+      },
+      {
+        "count": 2,
+        "value": "#41830b"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 255, 255, 0.9)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,255,0.13)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255,255,255,1)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:15:03.758Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1366px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1200px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1023px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:400px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 3,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in cursor.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in cursor.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in scripts.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in cursor.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in lotties.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"new Howl(\" in lotties.js",
+      "name": "Howler.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 19,
+    "images": 16,
+    "lottie_or_rive": true,
+    "svg_inline": 1,
+    "video": 2
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 11,
+        "value": "0.25s"
+      },
+      {
+        "count": 5,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": "0.5s"
+      },
+      {
+        "count": 2,
+        "value": "0.35s"
+      },
+      {
+        "count": 2,
+        "value": "0.45s"
+      },
+      {
+        "count": 2,
+        "value": "0.4s"
+      },
+      {
+        "count": 1,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "cubic-bezier(.38,.01,.25,.98)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.55,0,.09,.99)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.16,.59,.8,.99)"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 1,
+      "filter": 4,
+      "mask": 2
+    },
+    "keyframes": [
+      "scrollDownLineAnim"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 23,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 44588,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1071939,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "ICDS College",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "md"
+      },
+      {
+        "count": 25,
+        "value": "sat"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "md",
+        "files": [
+          "MDNichromeTest-Thin.otf",
+          "MDNichromeTest-Light.otf",
+          "MDNichromeTest-Bold.otf",
+          "MDNichromeTest-Black.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "700",
+          "900"
+        ]
+      },
+      {
+        "family": "sat",
+        "files": [
+          "Satoshi-Regular.otf",
+          "Satoshi-Bold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "2rem"
+      },
+      {
+        "count": 7,
+        "value": "10rem"
+      },
+      {
+        "count": 7,
+        "value": "2.25rem"
+      },
+      {
+        "count": 5,
+        "value": "8rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "12rem"
+      },
+      {
+        "count": 3,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "18.5rem"
+      },
+      {
+        "count": 2,
+        "value": "6rem"
+      },
+      {
+        "count": 2,
+        "value": "1.875rem"
+      },
+      {
+        "count": 2,
+        "value": "9rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "8px"
+      },
+      {
+        "count": 1,
+        "value": "13.25rem"
+      },
+      {
+        "count": 1,
+        "value": "1.625rem"
+      },
+      {
+        "count": 1,
+        "value": "7rem"
+      },
+      {
+        "count": 1,
+        "value": "30rem"
+      },
+      {
+        "count": 1,
+        "value": "13.5rem"
+      },
+      {
+        "count": 1,
+        "value": "6px"
+      },
+      {
+        "count": 1,
+        "value": "4px"
+      },
+      {
+        "count": 1,
+        "value": "13rem"
+      },
+      {
+        "count": 1,
+        "value": "7.25rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 18,
+        "value": "400"
+      },
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 13,
+        "value": "900"
+      },
+      {
+        "count": 7,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 19,
+        "value": "0.125rem"
+      },
+      {
+        "count": 11,
+        "value": "0.375rem"
+      },
+      {
+        "count": 9,
+        "value": "0.25rem"
+      },
+      {
+        "count": 2,
+        "value": "1px"
+      },
+      {
+        "count": 2,
+        "value": "0.75rem"
+      },
+      {
+        "count": 2,
+        "value": "0.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.625rem"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 1,
+        "value": "1.75rem"
+      },
+      {
+        "count": 1,
+        "value": "0.875rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 1,
+        "value": "2.75rem"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 15,
+    "variable_font_axes": []
+  },
+  "url": "https://en.college.icds.ai/"
+}

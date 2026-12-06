@@ -1,0 +1,546 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 29,
+        "value": "#ff4438"
+      },
+      {
+        "count": 20,
+        "value": "#181717"
+      },
+      {
+        "count": 10,
+        "value": "#fff"
+      },
+      {
+        "count": 10,
+        "value": "#262424"
+      },
+      {
+        "count": 8,
+        "value": "#f8f5ee"
+      },
+      {
+        "count": 3,
+        "value": "#2624241a"
+      },
+      {
+        "count": 2,
+        "value": "#f8f5ee80"
+      },
+      {
+        "count": 1,
+        "value": "#eee"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:47:57.637Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "8/3"
+      },
+      {
+        "count": 1,
+        "value": "1/1.09"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 21,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:998px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1230px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:650px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1276px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:575px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 27,
+    "grid_rules": 7,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in page HTML",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.min.356af8ca559167a2d0ecbd16f4eba3a68217cc88f8251f562a64debf9508747c.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in bolean-anims.min.ee39e2e8dc35e1ee5ca5f01ff2315897d0fb383aa0326a3cac1c1292bc657cf5.js",
+      "name": "Lenis"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 58,
+    "lottie_or_rive": false,
+    "svg_inline": 9,
+    "video": 1
+  },
+  "motion": {
+    "animations": 11,
+    "durations": [
+      {
+        "count": 16,
+        "value": "250ms"
+      },
+      {
+        "count": 13,
+        "value": ".25s"
+      },
+      {
+        "count": 9,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "2.5s"
+      },
+      {
+        "count": 1,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 33,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.4,0,.6,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.28,.84,.42,1)"
+      },
+      {
+        "count": 1,
+        "value": "steps(8)"
+      }
+    ],
+    "effects": {
+      "css_has_selector": 18
+    },
+    "keyframes": [
+      "fa-beat",
+      "fa-bounce",
+      "fa-fade",
+      "fa-beat-fade",
+      "fa-flip",
+      "fa-shake",
+      "fa-spin",
+      "fade-in",
+      "expand-width",
+      "expand-both"
+    ],
+    "reduced_motion_rules": 2,
+    "transitions": 34,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 129503,
+    "css_files": 6,
+    "inline_css_bytes": 1047,
+    "js_bytes": 125570,
+    "js_files": 5,
+    "skipped": []
+  },
+  "title": "Vincent & Dussault | Bâtisseurs de concessionnaires automobiles",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "objektiv-mk2"
+      },
+      {
+        "count": 4,
+        "value": "FontAwesome"
+      },
+      {
+        "count": 3,
+        "value": "Font Awesome 6 Free"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 6 Brands"
+      },
+      {
+        "count": 2,
+        "value": "Font Awesome 5 Free"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "objektiv-mk1"
+      },
+      {
+        "count": 1,
+        "value": "Font Awesome 5 Brands"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 1,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "display": "auto",
+        "family": "objektiv-mk2",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 6 Free",
+        "files": [
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf",
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "900"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Brands",
+        "files": [
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "Font Awesome 5 Free",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": [
+          "900",
+          "400"
+        ]
+      },
+      {
+        "display": "block",
+        "family": "FontAwesome",
+        "files": [
+          "fa-solid-900.woff2",
+          "fa-solid-900.ttf",
+          "fa-brands-400.woff2",
+          "fa-brands-400.ttf",
+          "fa-regular-400.woff2",
+          "fa-regular-400.ttf"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": ".8rem"
+      },
+      {
+        "count": 4,
+        "value": ".7rem"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "3em"
+      },
+      {
+        "count": 1,
+        "value": "4em"
+      },
+      {
+        "count": 1,
+        "value": "5em"
+      },
+      {
+        "count": 1,
+        "value": "6em"
+      },
+      {
+        "count": 1,
+        "value": "7em"
+      },
+      {
+        "count": 1,
+        "value": "8em"
+      },
+      {
+        "count": 1,
+        "value": "9em"
+      },
+      {
+        "count": 1,
+        "value": "10em"
+      },
+      {
+        "count": 1,
+        "value": ".625em"
+      },
+      {
+        "count": 1,
+        "value": ".75em"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "1.25em"
+      },
+      {
+        "count": 1,
+        "value": "1.5em"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "clamp(16px,calc(.8vw + 10px),24px)"
+      },
+      {
+        "count": 1,
+        "value": "3.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 12,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "900 (--fa-style)"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      },
+      {
+        "count": 1,
+        "value": ".08333em"
+      },
+      {
+        "count": 1,
+        "value": ".07143em"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": ".04167em"
+      },
+      {
+        "count": 1,
+        "value": ".03125em"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://vincentetdussault.com/"
+}

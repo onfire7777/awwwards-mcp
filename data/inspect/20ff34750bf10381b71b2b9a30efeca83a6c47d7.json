@@ -1,0 +1,289 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000000",
+      "--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 1,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#f53d01"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:36:45.256Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 1,
+        "value": "max-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1536px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 24,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--desktop-col": "calc(((100dvw - 60px) - 220px) / 12)",
+      "--mobile-col": "calc(((100dvw - 40px) - 50px) / 6)",
+      "--tablet-col": "calc(((100dvw - 40px) - 70px) / 8)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 5,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 1,
+        "value": "2.2s"
+      },
+      {
+        "count": 1,
+        "value": "340ms"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 1,
+        "value": "cubic-bezier(.22, .61, .36, 1)"
+      }
+    ],
+    "effects": {
+      "filter": 1,
+      "transform_3d": 3,
+      "will_change": 7
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 1,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "4 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 4
+  },
+  "sources": {
+    "css_bytes": 13856,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 160075,
+    "js_files": 5,
+    "skipped": [
+      "https://cdn.jsdelivr.net/npm/locomotive-scroll@beta/bundled/locomotive-scroll.min.js (Not found: /npm/locomotive-scroll@beta/bundled/locomotive-scroll.min.js. Check t)"
+    ]
+  },
+  "title": "Built for Archives - Agence Digitale Créative",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "TGH"
+      },
+      {
+        "count": 2,
+        "value": "Lastik"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "family": "TGH",
+        "files": [
+          "Tex\\ Gyre\\ Heros.otf"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Lastik",
+        "files": [
+          "Lastik.woff"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "48px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "64px"
+      },
+      {
+        "count": 1,
+        "value": "14px"
+      },
+      {
+        "count": 1,
+        "value": "28px"
+      }
+    ],
+    "font_weights": [],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": "-.96px"
+      },
+      {
+        "count": 2,
+        "value": "-.4px"
+      },
+      {
+        "count": 2,
+        "value": "-.64px"
+      },
+      {
+        "count": 2,
+        "value": "-.36px"
+      },
+      {
+        "count": 1,
+        "value": "-.48px"
+      },
+      {
+        "count": 1,
+        "value": "-1.28px"
+      },
+      {
+        "count": 1,
+        "value": "-.28px"
+      },
+      {
+        "count": 1,
+        "value": "-.56px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "120%"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://builtforarchives.com/"
+}

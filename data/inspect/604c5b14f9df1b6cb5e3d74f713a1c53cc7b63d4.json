@@ -1,0 +1,598 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--tw-ring-color": "rgb(59 130 246/0.5)",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 40,
+        "value": "hsl(var(--black)"
+      },
+      {
+        "count": 18,
+        "value": "hsl(var(--white)"
+      },
+      {
+        "count": 6,
+        "value": "rgb(0 0 0/0.1)"
+      },
+      {
+        "count": 5,
+        "value": "hsl(var(--theme-sand-50)"
+      },
+      {
+        "count": 4,
+        "value": "hsl(var(--green-pop)"
+      },
+      {
+        "count": 4,
+        "value": "hsl(var(--muted-foreground)"
+      },
+      {
+        "count": 4,
+        "value": "hsl(var(--theme-current-primary-text)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--border)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--background)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--ring)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--theme-blue-200)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--theme-blue-400)"
+      },
+      {
+        "count": 3,
+        "value": "hsl(var(--theme-green-400)"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "rgb(59 130 246/0.5)"
+      },
+      {
+        "count": 2,
+        "value": "#9ca3af"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:43:48.055Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 3,
+        "value": "var(--aspect-1-1)"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-16-9)"
+      },
+      {
+        "count": 2,
+        "value": "var(--aspect-4-5)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-2-1)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-3-2)"
+      },
+      {
+        "count": 1,
+        "value": "var(--aspect-3-4)"
+      },
+      {
+        "count": 1,
+        "value": ".56"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 11,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:64rem"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1536px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:20rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:48rem"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      }
+    ],
+    "container_queries": 22,
+    "flex_rules": 10,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--base-radius": "0.9375rem",
+      "--block-spacing": "5rem",
+      "--block-spacing-canvas-sm": "5rem",
+      "--grid-column": "calc(((min(var(--page-width), 100vw) - (2 * var(--grid-edge))) - (11 * var(--grid-gap-x))) / 12)",
+      "--grid-column-10": "calc(var(--grid-column) * 10 + var(--grid-gap-x) * 9)",
+      "--grid-column-11": "calc(var(--grid-column) * 11 + var(--grid-gap-x) * 10)",
+      "--grid-column-12": "calc(var(--grid-column) * 12 + var(--grid-gap-x) * 11)",
+      "--grid-column-2": "calc(var(--grid-column) * 2 + var(--grid-gap-x) * 1)",
+      "--grid-column-3": "calc(var(--grid-column) * 3 + var(--grid-gap-x) * 2)",
+      "--grid-column-4": "calc(var(--grid-column) * 4 + var(--grid-gap-x) * 3)",
+      "--grid-column-5": "calc(var(--grid-column) * 5 + var(--grid-gap-x) * 4)",
+      "--grid-column-6": "calc(var(--grid-column) * 6 + var(--grid-gap-x) * 5)",
+      "--grid-column-7": "calc(var(--grid-column) * 7 + var(--grid-gap-x) * 6)",
+      "--grid-column-8": "calc(var(--grid-column) * 8 + var(--grid-gap-x) * 7)",
+      "--grid-column-9": "calc(var(--grid-column) * 9 + var(--grid-gap-x) * 8)",
+      "--grid-edge": "0.75rem",
+      "--grid-edge-canvas-lg": "5rem",
+      "--grid-edge-canvas-sm": "1.25rem",
+      "--grid-gap-x": "0.75rem",
+      "--input-radius": "0.375rem",
+      "--tw-border-spacing-x": "0",
+      "--tw-border-spacing-y": "0",
+      "--tw-shadow-colored": "0 0 #0000",
+      "--typo-display-size": "2rem",
+      "--typo-heading-huge-size": "2.625rem",
+      "--typo-heading-lg-size": "2.625rem",
+      "--typo-heading-xl-size": "2.625rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in c15bf2b0-1aa55a72e643671c.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in c15bf2b0-1aa55a72e643671c.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in f5e865f6-ebf9826c36136b68.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-border-spacing-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in f5e865f6-ebf9826c36136b68.js",
+      "name": "React"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"data-framer-\" in 7603-6fe7cac501c6d916.js",
+      "name": "Framer"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 28,
+    "images": 28,
+    "lottie_or_rive": false,
+    "svg_inline": 58,
+    "video": 6
+  },
+  "motion": {
+    "animations": 6,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 4,
+        "value": ".2s"
+      },
+      {
+        "count": 4,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "1.5s"
+      },
+      {
+        "count": 2,
+        "value": ".7s"
+      },
+      {
+        "count": 1,
+        "value": "40s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 11,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.03,.98,.52,.99)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "filter": 2,
+      "transform_3d": 3,
+      "will_change": 4
+    },
+    "keyframes": [
+      "scroll",
+      "spin",
+      "enter",
+      "exit",
+      "accordion-up",
+      "accordion-down"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 9,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 1464 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "5 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 104956,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1499289,
+    "js_files": 10,
+    "skipped": [
+      "https://nortec.dk/_next/static/chunks/app/%5Blocale%5D/%5B%5B...slug%5D%5D/not-found-f422972c55de78a0.js",
+      "https://nortec.dk/_next/static/chunks/545-0d0ff87176aed35a.js",
+      "https://nortec.dk/_next/static/chunks/app/%5Blocale%5D/layout-786c416acab6e1e4.js",
+      "https://nortec.dk/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "https://nortec.dk/_next/static/chunks/webpack-c3195bfcf8148823.js"
+    ]
+  },
+  "title": "Nortec | Vaskeriløsninger, Ladestandere og Udeservice » | Nortec",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "PPMori"
+      },
+      {
+        "count": 1,
+        "value": "PPMori Fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PPMori",
+        "files": [
+          "b106d8fe4a084bdc-s.p.woff2",
+          "e55babdd83bf3d12-s.p.woff2",
+          "ab48fc0ef850de33-s.p.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "400",
+          "500",
+          "600"
+        ]
+      },
+      {
+        "family": "PPMori Fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 4,
+        "value": "1.125rem (--typo-heading-xxs-size)"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem (--typo-heading-sm-size)"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem (--typo-heading-xs-size)"
+      },
+      {
+        "count": 3,
+        "value": "1.0625rem (--typo-body-wysiwyg-size)"
+      },
+      {
+        "count": 2,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1.125rem"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 2,
+        "value": "0.9375rem (--typo-body-sm-size)"
+      },
+      {
+        "count": 2,
+        "value": "0.8125rem (--typo-body-tiny-semibold-size)"
+      },
+      {
+        "count": 2,
+        "value": "2.625rem (--typo-heading-lg-size)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "44px"
+      },
+      {
+        "count": 1,
+        "value": "0.8125rem"
+      },
+      {
+        "count": 1,
+        "value": "0.9375rem"
+      },
+      {
+        "count": 1,
+        "value": "1.0625rem (--typo-body-lg-size)"
+      },
+      {
+        "count": 1,
+        "value": "0.625rem (--typo-body-mini-size)"
+      },
+      {
+        "count": 1,
+        "value": "0.8125rem (--typo-body-tiny-size)"
+      },
+      {
+        "count": 1,
+        "value": "1.25rem (--typo-body-xl-size)"
+      },
+      {
+        "count": 1,
+        "value": "2rem (--typo-display-size)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "500"
+      },
+      {
+        "count": 4,
+        "value": "600 (--typo-heading-xxs-fontWeight)"
+      },
+      {
+        "count": 3,
+        "value": "600 (--typo-heading-sm-fontWeight)"
+      },
+      {
+        "count": 3,
+        "value": "600 (--typo-heading-xs-fontWeight)"
+      },
+      {
+        "count": 3,
+        "value": "500 (--typo-body-wysiwyg-fontWeight)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "500 (--typo-body-sm-fontWeight)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-1% (--typo-heading-xxs-letterSpacing)"
+      },
+      {
+        "count": 3,
+        "value": "-2% (--typo-heading-sm-letterSpacing)"
+      },
+      {
+        "count": 3,
+        "value": "-1% (--typo-heading-xs-letterSpacing)"
+      },
+      {
+        "count": 3,
+        "value": "0% (--typo-body-wysiwyg-letterSpacing)"
+      },
+      {
+        "count": 2,
+        "value": "0%"
+      },
+      {
+        "count": 2,
+        "value": "-2%"
+      },
+      {
+        "count": 2,
+        "value": "0% (--typo-body-sm-letterSpacing)"
+      },
+      {
+        "count": 2,
+        "value": "0% (--typo-body-tiny-semibold-letterSpacing)"
+      },
+      {
+        "count": 2,
+        "value": "-2% (--typo-heading-lg-letterSpacing)"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "110% (--typo-heading-xxs-lineHeight)"
+      },
+      {
+        "count": 3,
+        "value": "100%"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 3,
+        "value": "100% (--typo-heading-sm-lineHeight)"
+      },
+      {
+        "count": 3,
+        "value": "100% (--typo-heading-xs-lineHeight)"
+      },
+      {
+        "count": 3,
+        "value": "150% (--typo-body-wysiwyg-lineHeight)"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "110%"
+      },
+      {
+        "count": 2,
+        "value": "2rem"
+      },
+      {
+        "count": 2,
+        "value": "125% (--typo-body-sm-lineHeight)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://nortec.dk/"
+}

@@ -1,0 +1,364 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--plyr-range-fill-background": "#fff",
+      "--plyr-range-thumb-background": "#fff",
+      "--plyr-video-control-background-hover": "#000",
+      "--plyr-video-control-color": "#fff",
+      "--tw-ring-color": "rgba(59,130,246,.5)",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#fff"
+      },
+      {
+        "count": 4,
+        "value": "rgb(255 255 255/var(--tw-text-opacity)"
+      },
+      {
+        "count": 2,
+        "value": "#9ca3af"
+      },
+      {
+        "count": 2,
+        "value": "rgba(59,130,246,.5)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(252 227 0/var(--tw-text-opacity)"
+      },
+      {
+        "count": 2,
+        "value": "rgb(22 20 20/var(--tw-text-opacity)"
+      },
+      {
+        "count": 1,
+        "value": "rgb(255 0 0/var(--tw-bg-opacity)"
+      },
+      {
+        "count": 1,
+        "value": "#000"
+      },
+      {
+        "count": 1,
+        "value": "rgb(252 227 0/var(--tw-bg-opacity)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:40:41.697Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 28,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1536px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1280px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 18,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--plyr-control-radius": "0px",
+      "--plyr-tooltip-radius": "0px",
+      "--tw-border-spacing-x": "0",
+      "--tw-border-spacing-y": "0",
+      "--tw-shadow-colored": "0 0 #0000"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in _app-9e0d235891b970e9.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in _app-9e0d235891b970e9.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in _app-9e0d235891b970e9.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "typography",
+      "evidence": "\"SplitText\" in 757-a21ea02ca7390fae.js",
+      "name": "GSAP SplitText"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-content:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in framework-ca2040a1dbe08795.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 88,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 4,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "5000s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "cubic-bezier(.76,0,.24,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "filter": 1
+    },
+    "keyframes": [
+      "paint-stripes",
+      "Menu_paint-stripes__VMNhD"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 5,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 777 KB of JavaScript read, 3 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "3 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 22428,
+    "css_files": 2,
+    "inline_css_bytes": 75,
+    "js_bytes": 795480,
+    "js_files": 10,
+    "skipped": [
+      "https://www.spaziodipaolo.it/_next/static/chunks/pages/index-8024228262ad3442.js",
+      "https://www.spaziodipaolo.it/_next/static/9MhgQuwBVNaw44MO32clx/_buildManifest.js",
+      "https://www.spaziodipaolo.it/_next/static/9MhgQuwBVNaw44MO32clx/_ssgManifest.js"
+    ]
+  },
+  "title": "Spazio di Paolo",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "__helvetica_a41f50"
+      },
+      {
+        "count": 1,
+        "value": "__helvetica_Fallback_a41f50"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 10
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "__helvetica_a41f50",
+        "files": [
+          "9e0a7510e719bb23-s.p.woff2",
+          "8a159f2d2e14e2bb-s.p.woff2",
+          "534c534c520c9a98-s.p.woff2",
+          "07e285bbd07653a5-s.p.woff2",
+          "c4c91e8d9767dae4-s.p.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "500",
+          "400"
+        ]
+      },
+      {
+        "family": "__helvetica_Fallback_a41f50",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 2,
+        "value": "4vh"
+      },
+      {
+        "count": 2,
+        "value": "7.5vh"
+      },
+      {
+        "count": 2,
+        "value": "4.8vh"
+      },
+      {
+        "count": 2,
+        "value": "1.78vh"
+      },
+      {
+        "count": 2,
+        "value": "1.5vh"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.spaziodipaolo.it/"
+}

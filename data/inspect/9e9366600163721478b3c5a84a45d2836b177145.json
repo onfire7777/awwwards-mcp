@@ -1,0 +1,512 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color--background-23": "#1919193b",
+      "--color--background-30": "#1919194d",
+      "--color--background-40": "#19191966",
+      "--color--background-5": "#1919190d",
+      "--color--background-7": "#19191912",
+      "--color--gradient-80": "#f6f6f6b3",
+      "--color--red": "#b42318",
+      "--dark--background-23": "#f6f6f63b",
+      "--dark--background-30": "#f6f6f64d",
+      "--dark--background-40": "#f6f6f666",
+      "--dark--background-5": "#f6f6f60d",
+      "--dark--background-7": "#f6f6f612",
+      "--dark--gradient-80": "#191919d9",
+      "--dark--red": "#ff7568",
+      "--swatch--dark": "#191919",
+      "--swatch--light": "#f6f6f6",
+      "--swatch--transparent": "#fff0"
+    },
+    "top_colors": [
+      {
+        "count": 21,
+        "value": "#fff"
+      },
+      {
+        "count": 15,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#eee"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:05:27.815Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "1.7"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "2/3"
+      },
+      {
+        "count": 1,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "16/9"
+      },
+      {
+        "count": 1,
+        "value": "2.36/1.51"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 95,
+    "grid_rules": 21,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in gsap.min.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 18,
+    "images": 13,
+    "lottie_or_rive": false,
+    "svg_inline": 42,
+    "video": 0
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": "80s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 5,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 10,
+      "clip_path": 1,
+      "transform_3d": 27,
+      "will_change": 2
+    },
+    "keyframes": [
+      "marquee-horizontal",
+      "marquee-horizontal-alt",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 11,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 174709,
+    "css_files": 1,
+    "inline_css_bytes": 6242,
+    "js_bytes": 528653,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Irene Butenko – Award-Winning UI/UX Designer & Webflow Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "General Sans"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 1
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "General Sans",
+        "files": [
+          "668f7944c9ebf084247ca199_GeneralSans-Regular.otf",
+          "668f7944ccbb3f8e58bafbf7_GeneralSans-Medium.otf",
+          "6695f229a5ab307372d9baf3_GeneralSans-Light.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "500",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": ".938rem"
+      },
+      {
+        "count": 7,
+        "value": "1.25rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "1.375rem"
+      },
+      {
+        "count": 5,
+        "value": "1.125rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "1.75rem"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "3.7rem"
+      },
+      {
+        "count": 2,
+        "value": "2.8rem"
+      },
+      {
+        "count": 2,
+        "value": "1.25em"
+      },
+      {
+        "count": 2,
+        "value": ".875rem"
+      },
+      {
+        "count": 2,
+        "value": "8.5rem"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": "2.5rem"
+      },
+      {
+        "count": 2,
+        "value": "7rem"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 1,
+        "value": "1vw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 17,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "-.031rem"
+      },
+      {
+        "count": 5,
+        "value": "-.04rem"
+      },
+      {
+        "count": 3,
+        "value": "-.5rem"
+      },
+      {
+        "count": 3,
+        "value": "-.02rem"
+      },
+      {
+        "count": 2,
+        "value": "-.125rem"
+      },
+      {
+        "count": 2,
+        "value": "-.109rem"
+      },
+      {
+        "count": 2,
+        "value": "-.063rem"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.07rem"
+      },
+      {
+        "count": 2,
+        "value": "-.06rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 5,
+        "value": "1.08"
+      },
+      {
+        "count": 4,
+        "value": "1.25"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 2,
+    "variable_font_axes": []
+  },
+  "url": "https://www.irene-butenko.com/"
+}

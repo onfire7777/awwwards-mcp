@@ -1,0 +1,593 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--bg-body": "#e9e4da",
+      "--main-dark": "#231F1F",
+      "--main-font-color": "#423e1a"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#0000001a"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#bdbdbd"
+      },
+      {
+        "count": 2,
+        "value": "#fafaf9"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:36:22.976Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1512px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2500px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:2000px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1150px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 22,
+    "grid_rules": 7,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in page HTML",
+      "name": "Lenis"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"split-type\" in script URLs",
+      "name": "SplitType"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 4,
+    "images": 114,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 3,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77, 0, .175, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 8,
+      "filter": 11,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 10,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 86913,
+    "css_files": 1,
+    "inline_css_bytes": 3564,
+    "js_bytes": 383434,
+    "js_files": 7,
+    "skipped": []
+  },
+  "title": "30 Years of Commemorating the Rwandan Genocide | Ibuka",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "Cardinalfruitweb Trial"
+      },
+      {
+        "count": 8,
+        "value": "Cardinalfruit Trial"
+      },
+      {
+        "count": 3,
+        "value": "Thesignature"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Fontspring Demo Argentcf"
+      },
+      {
+        "count": 1,
+        "value": "Playfair Display"
+      },
+      {
+        "count": 1,
+        "value": "Lato"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 14
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cardinalfruitweb Trial",
+        "files": [
+          "661301507111780a6e339647_cardinalfruitweb-semibolditalic-TRIAL.eot",
+          "661301515902f9c02f72c19a_cardinalfruitweb-bold-TRIAL.woff",
+          "661301515164852602eace79_cardinalfruitweb-italic-TRIAL.woff",
+          "6613015169be1c5f5fc07375_cardinalfruitweb-semibold-TRIAL.woff",
+          "66130151fe3fd1c38f7d6619_cardinalfruitweb-regular-TRIAL.woff",
+          "6613015169be1c5f5fc0736f_cardinalfruitweb-bolditalic-TRIAL.woff"
+        ],
+        "styles": [
+          "italic",
+          "normal"
+        ],
+        "weights": [
+          "600",
+          "700",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Thesignature",
+        "files": [
+          "65eb0b28ae76c90fad059a92_Thesignature.ttf",
+          "65eb0b283a2211bce3296068_Thesignature.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cardinalfruit Trial",
+        "files": [
+          "66101d94ca0b049adc3d6914_cardinalfruit-semibold-TRIAL.otf",
+          "66101d933abac53bfea7d194_cardinalfruit-bold-TRIAL.otf",
+          "66101d93c0ac984689e0d9ba_cardinalfruit-italic-TRIAL.otf",
+          "66101d94b4c8ed777573e33d_cardinalfruit-medium-TRIAL.otf",
+          "66101d941efbc765246747dc_cardinalfruit-mediumitalic-TRIAL.otf",
+          "66101d994f6e006e093db28d_cardinalfruit-regular-TRIAL.otf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "600",
+          "700",
+          "400",
+          "500"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "2vw"
+      },
+      {
+        "count": 4,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "2em"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 3,
+        "value": "1.5rem"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 2,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": ".75em"
+      },
+      {
+        "count": 2,
+        "value": "1.25em"
+      },
+      {
+        "count": 2,
+        "value": "8.68em"
+      },
+      {
+        "count": 2,
+        "value": "3rem"
+      },
+      {
+        "count": 2,
+        "value": ".5rem"
+      },
+      {
+        "count": 2,
+        "value": ".8rem"
+      },
+      {
+        "count": 2,
+        "value": ".6rem"
+      },
+      {
+        "count": 1,
+        "value": "20.31746031746032px"
+      },
+      {
+        "count": 1,
+        "value": "0.8rem"
+      },
+      {
+        "count": 1,
+        "value": "50px"
+      },
+      {
+        "count": 1,
+        "value": "2.25em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "500"
+      },
+      {
+        "count": 9,
+        "value": "400"
+      },
+      {
+        "count": 8,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "100"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-4px"
+      },
+      {
+        "count": 4,
+        "value": "-2px"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".5px"
+      },
+      {
+        "count": 1,
+        "value": "-8px"
+      },
+      {
+        "count": 1,
+        "value": "-.6px"
+      },
+      {
+        "count": 1,
+        "value": "-6px"
+      },
+      {
+        "count": 1,
+        "value": "1px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.2"
+      },
+      {
+        "count": 4,
+        "value": ".9"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "44px"
+      },
+      {
+        "count": 2,
+        "value": "36px"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 5,
+    "variable_font_axes": []
+  },
+  "url": "https://30th-ibuka.webflow.io/"
+}

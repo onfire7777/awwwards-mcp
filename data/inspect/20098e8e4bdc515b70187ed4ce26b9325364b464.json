@@ -1,0 +1,549 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--surface--elevated": "#dedede",
+      "--surface--primary": "#ff6161",
+      "--surface--subtle": "#e8e8e8",
+      "--text--body": "#3d3d3d",
+      "--text--lighter": "#545454",
+      "--text--primary": "#ff1b1a",
+      "--text--subtitle": "#262626",
+      "--text--title": "#1a1a1a"
+    },
+    "top_colors": [
+      {
+        "count": 15,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 2,
+        "value": "#0003"
+      },
+      {
+        "count": 1,
+        "value": "rgb(26,26,26)"
+      }
+    ]
+  },
+  "generator": "Webflow",
+  "inspected_at": "2026-12-06T00:01:49.323Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 5,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "3 / 2"
+      },
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "1 / 1.3"
+      },
+      {
+        "count": 1,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 80,
+    "grid_rules": 4,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother"
+    },
+    {
+      "category": "animation",
+      "evidence": "\"bodymovin\" in webflow.schunk.f2efb3c5440a81cf.js",
+      "name": "Lottie"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 24,
+    "images": 11,
+    "lottie_or_rive": true,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 2,
+        "value": "0.3s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 4,
+      "clip_path": 1,
+      "custom_cursor": 10,
+      "filter": 4,
+      "text_stroke": 1,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 4,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with GSAP ScrollSmoother",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 91349,
+    "css_files": 1,
+    "inline_css_bytes": 855,
+    "js_bytes": 1344042,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Chinmay Inamdar | Product Designer | UX Designer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 28,
+        "value": "Clashdisplay"
+      },
+      {
+        "count": 7,
+        "value": "Inter"
+      },
+      {
+        "count": 5,
+        "value": "Helvetica"
+      },
+      {
+        "count": 3,
+        "value": "Permanent Marker"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Helvetica",
+        "files": [
+          "66b5b6a781e8771a3f17adca_Helvetica-Bold.ttf",
+          "66b5b6a70b318a5acf1f19e6_Helvetica-Oblique.ttf",
+          "66b5b6a71438e49f733cf4b7_Helvetica.ttf",
+          "66b5b6a72712abc113c8459c_Helvetica-BoldOblique.ttf"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Clashdisplay",
+        "files": [
+          "654d35c5a0f68cc19438a397_ClashDisplay-Regular.otf",
+          "654d35c5855de1fd9d32476b_ClashDisplay-Light.otf",
+          "654d35c5780ffea8e388c50d_ClashDisplay-Semibold.otf",
+          "654d35c5abf56e3906d76a72_ClashDisplay-Medium.otf",
+          "654d35c58960219e01286347_ClashDisplay-Bold.otf",
+          "654d35c5953220fd4c8efbc9_ClashDisplay-Extralight.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300",
+          "600",
+          "500",
+          "700",
+          "200"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 16,
+        "value": "16px"
+      },
+      {
+        "count": 12,
+        "value": "18px"
+      },
+      {
+        "count": 11,
+        "value": "24px"
+      },
+      {
+        "count": 10,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "20px"
+      },
+      {
+        "count": 6,
+        "value": "32px"
+      },
+      {
+        "count": 6,
+        "value": "7.4vw"
+      },
+      {
+        "count": 6,
+        "value": "8vw"
+      },
+      {
+        "count": 4,
+        "value": "7.01em"
+      },
+      {
+        "count": 4,
+        "value": "10vw"
+      },
+      {
+        "count": 4,
+        "value": "8.1vw"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "2em"
+      },
+      {
+        "count": 2,
+        "value": "40px"
+      },
+      {
+        "count": 2,
+        "value": "3.5em"
+      },
+      {
+        "count": 2,
+        "value": "1.59em"
+      },
+      {
+        "count": 2,
+        "value": "2.65em"
+      },
+      {
+        "count": 2,
+        "value": "6.35em"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 28,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 5,
+        "value": "600"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 18,
+        "value": ".04em"
+      },
+      {
+        "count": 9,
+        "value": ".02em"
+      },
+      {
+        "count": 2,
+        "value": ".015em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": ".01em"
+      },
+      {
+        "count": 1,
+        "value": "1.5px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 11,
+        "value": "1.1"
+      },
+      {
+        "count": 8,
+        "value": "1.5"
+      },
+      {
+        "count": 7,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "22px"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 24,
+    "variable_font_axes": []
+  },
+  "url": "https://www.chinmayinamdar.design/"
+}

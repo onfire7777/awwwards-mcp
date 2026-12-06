@@ -1,0 +1,588 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color": "#0583f2",
+      "--dark-violet": "#15151c",
+      "--grey": "#575558",
+      "--white": "#f0ebe5"
+    },
+    "top_colors": [
+      {
+        "count": 16,
+        "value": "#fff"
+      },
+      {
+        "count": 11,
+        "value": "#f0ebe5"
+      },
+      {
+        "count": 10,
+        "value": "#15151c"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 5,
+        "value": "#333"
+      },
+      {
+        "count": 5,
+        "value": "#f0ebe580"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 4,
+        "value": "#15151c80"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 3,
+        "value": "#575558"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:25:15.847Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 76,
+    "grid_rules": 2,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 64103732523ba652052e0223_lenis-bundled.txt",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"precision mediump float\" in unicornStudio.umd.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"prod.spline.design\" in page HTML",
+      "name": "Spline"
+    },
+    {
+      "category": "typography",
+      "evidence": "\"splitting.min.js\" in script URLs",
+      "name": "Splitting.js"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.min.js\" in script URLs",
+      "name": "Howler.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 4,
+    "images": 47,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 5,
+        "value": "0.7s"
+      },
+      {
+        "count": 3,
+        "value": "0.9s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 8,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 16,
+      "filter": 2,
+      "transform_3d": 25
+    },
+    "keyframes": [
+      "blink",
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 8,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "5 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 5
+  },
+  "sources": {
+    "css_bytes": 84191,
+    "css_files": 1,
+    "inline_css_bytes": 7123,
+    "js_bytes": 578184,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Chrono - Timeless Threads",
+  "typography": {
+    "families_used": [
+      {
+        "count": 14,
+        "value": "PP NeueBit"
+      },
+      {
+        "count": 6,
+        "value": "PP Mori"
+      },
+      {
+        "count": 4,
+        "value": "Sudo (Normal)"
+      },
+      {
+        "count": 3,
+        "value": "PP Mondwest"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 2,
+        "value": "Arial"
+      },
+      {
+        "count": 2,
+        "value": "Sudo"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 67
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sudo",
+        "files": [
+          "6665c73cf7f301ea64516d1c_SudoRegular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP NeueBit",
+        "files": [
+          "6665c73c57f4404973157257_PPNeueBit-Bold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Mori",
+        "files": [
+          "6665c73c123bec1e89fa0661_PPMori-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Mondwest",
+        "files": [
+          "6665c73c7f424698546f02e9_PPMondwest-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Sudo (Normal)",
+        "files": [
+          "66670969d30648d8e967997c_Sudo.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "2.5vw"
+      },
+      {
+        "count": 9,
+        "value": "3vw"
+      },
+      {
+        "count": 7,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": ".8vw"
+      },
+      {
+        "count": 6,
+        "value": "1.3vw"
+      },
+      {
+        "count": 5,
+        "value": ".9vw"
+      },
+      {
+        "count": 5,
+        "value": "1.1vw"
+      },
+      {
+        "count": 5,
+        "value": "1.2vw"
+      },
+      {
+        "count": 5,
+        "value": "1.4vw"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "10vw"
+      },
+      {
+        "count": 2,
+        "value": "2vw"
+      },
+      {
+        "count": 1,
+        "value": "1.8vw"
+      },
+      {
+        "count": 1,
+        "value": "2em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "38px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "400"
+      },
+      {
+        "count": 13,
+        "value": "700"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 5,
+        "value": ".01em"
+      },
+      {
+        "count": 5,
+        "value": ".15em"
+      },
+      {
+        "count": 5,
+        "value": ".18em"
+      },
+      {
+        "count": 4,
+        "value": ".03em"
+      },
+      {
+        "count": 3,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "-.035em"
+      },
+      {
+        "count": 1,
+        "value": ".1em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 13,
+        "value": "1.3vw"
+      },
+      {
+        "count": 11,
+        "value": "3vw"
+      },
+      {
+        "count": 10,
+        "value": "1.4vw"
+      },
+      {
+        "count": 6,
+        "value": "2.5vw"
+      },
+      {
+        "count": 5,
+        "value": "1.2vw"
+      },
+      {
+        "count": 5,
+        "value": ".9vw"
+      },
+      {
+        "count": 5,
+        "value": "2.8vw"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://www.chronothreads.com/"
+}

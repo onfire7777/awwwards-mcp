@@ -1,0 +1,518 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 43,
+        "value": "#fff"
+      },
+      {
+        "count": 37,
+        "value": "#000"
+      },
+      {
+        "count": 14,
+        "value": "#eafc73"
+      },
+      {
+        "count": 9,
+        "value": "#f0f1e5"
+      },
+      {
+        "count": 8,
+        "value": "rgba(0,0,0,.8)"
+      },
+      {
+        "count": 4,
+        "value": "#989595"
+      },
+      {
+        "count": 2,
+        "value": "#8c9745"
+      },
+      {
+        "count": 2,
+        "value": "#dab185"
+      },
+      {
+        "count": 2,
+        "value": "#007aff"
+      },
+      {
+        "count": 1,
+        "value": "#cad285"
+      },
+      {
+        "count": 1,
+        "value": "#a10"
+      },
+      {
+        "count": 1,
+        "value": "rgba(16,23,28,.15)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.25)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.15)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:31:30.835Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 4,
+        "value": "16/9"
+      },
+      {
+        "count": 2,
+        "value": "4/5"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 238,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 232,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 60,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in 0098e8f.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 0098e8f.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-scroll-container\" in page HTML",
+      "name": "Locomotive Scroll"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper.js\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 6,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 17,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 6
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 12,
+        "value": ".3s"
+      },
+      {
+        "count": 6,
+        "value": ".1s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".14s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".25s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 13,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 7,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.55,.055,.675,.19)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      }
+    ],
+    "effects": {
+      "custom_cursor": 1,
+      "transform_3d": 4,
+      "will_change": 3
+    },
+    "keyframes": [
+      "wave-animation",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 3,
+    "signals": [
+      "Smooth scrolling with Locomotive Scroll",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "2 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 0,
+    "css_files": 0,
+    "inline_css_bytes": 94089,
+    "js_bytes": 832133,
+    "js_files": 6,
+    "skipped": []
+  },
+  "title": "SEVN Agentur",
+  "typography": {
+    "families_used": [
+      {
+        "count": 23,
+        "value": "SuisseIntl"
+      },
+      {
+        "count": 3,
+        "value": "SuisseWorks"
+      },
+      {
+        "count": 1,
+        "value": "swiper-icons"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 81
+    },
+    "font_faces": [
+      {
+        "family": "SuisseIntl",
+        "files": [
+          "SuisseIntl-Ultralight-WebM.b383a1f.woff2",
+          "SuisseIntl-UltralightItalic-WebM.d288ad0.woff2",
+          "SuisseIntl-Thin-WebM.3ef35ba.woff2",
+          "SuisseIntl-ThinItalic-WebM.50ec6a0.woff2",
+          "SuisseIntl-Light-WebM.ca930ad.woff2",
+          "SuisseIntl-LightItalic-WebM.7a008d4.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      },
+      {
+        "family": "SuisseWorks",
+        "files": [
+          "SuisseWorks-Regular-WebS.6b472f4.woff2",
+          "SuisseWorks-RegularItalic-WebS.b7f2f46.woff2"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "family": "swiper-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.25rem"
+      },
+      {
+        "count": 9,
+        "value": "4.5vw"
+      },
+      {
+        "count": 7,
+        "value": "5vw"
+      },
+      {
+        "count": 6,
+        "value": "6vw"
+      },
+      {
+        "count": 5,
+        "value": "1.7vw"
+      },
+      {
+        "count": 5,
+        "value": "4vw"
+      },
+      {
+        "count": 4,
+        "value": "1.5vw"
+      },
+      {
+        "count": 3,
+        "value": "1.4vw"
+      },
+      {
+        "count": 3,
+        "value": "26.88px"
+      },
+      {
+        "count": 3,
+        "value": "1.2vw"
+      },
+      {
+        "count": 3,
+        "value": "23.04px"
+      },
+      {
+        "count": 3,
+        "value": "9vw"
+      },
+      {
+        "count": 3,
+        "value": "3vw"
+      },
+      {
+        "count": 3,
+        "value": "5.5vw"
+      },
+      {
+        "count": 3,
+        "value": "76.8px"
+      },
+      {
+        "count": 3,
+        "value": "2rem"
+      },
+      {
+        "count": 3,
+        "value": "57.6px"
+      },
+      {
+        "count": 3,
+        "value": "115.2px"
+      },
+      {
+        "count": 2,
+        "value": "3.5vw"
+      },
+      {
+        "count": 2,
+        "value": "12vw"
+      },
+      {
+        "count": 2,
+        "value": "127.68px"
+      },
+      {
+        "count": 2,
+        "value": "11.5vw"
+      },
+      {
+        "count": 2,
+        "value": "1.3vw"
+      },
+      {
+        "count": 2,
+        "value": "24.96px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 19,
+        "value": "300"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 7,
+        "value": "500"
+      },
+      {
+        "count": 5,
+        "value": "200"
+      },
+      {
+        "count": 3,
+        "value": "900"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "-.1vw"
+      },
+      {
+        "count": 2,
+        "value": "-1.92px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1.7"
+      },
+      {
+        "count": 6,
+        "value": "8vw"
+      },
+      {
+        "count": 4,
+        "value": "1.5"
+      },
+      {
+        "count": 4,
+        "value": "1.3"
+      },
+      {
+        "count": 4,
+        "value": "1.4"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 3,
+        "value": "6vw"
+      },
+      {
+        "count": 3,
+        "value": "7vw"
+      },
+      {
+        "count": 3,
+        "value": "5vw"
+      },
+      {
+        "count": 3,
+        "value": "96px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 1,
+    "variable_font_axes": []
+  },
+  "url": "https://www.sevn.de/"
+}

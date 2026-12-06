@@ -1,0 +1,350 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "exclusion"
+      },
+      {
+        "count": 1,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 6,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#ff9"
+      },
+      {
+        "count": 2,
+        "value": "#ff00cf"
+      },
+      {
+        "count": 1,
+        "value": "#ccc"
+      },
+      {
+        "count": 1,
+        "value": "#e1e5e6"
+      },
+      {
+        "count": 1,
+        "value": "#0aff00"
+      },
+      {
+        "count": 1,
+        "value": "#02ff64"
+      },
+      {
+        "count": 1,
+        "value": "#d4dadb"
+      },
+      {
+        "count": 1,
+        "value": "#0bff00"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:14:08.644Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 196,
+        "value": "min-width:769px"
+      },
+      {
+        "count": 186,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1500px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 10,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in app.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in app.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in app.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in app.js",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"three.min.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in three.min.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 1,
+    "css_background_images": 2,
+    "images": 99,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 10,
+        "value": "0.1s"
+      },
+      {
+        "count": 8,
+        "value": "0.3s"
+      },
+      {
+        "count": 7,
+        "value": "0.2s"
+      },
+      {
+        "count": 1,
+        "value": "4s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 18,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      }
+    ],
+    "effects": {},
+    "keyframes": [
+      "loopHormone",
+      "loop",
+      "fadeIn"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 92554,
+    "css_files": 3,
+    "inline_css_bytes": 0,
+    "js_bytes": 1283687,
+    "js_files": 3,
+    "skipped": []
+  },
+  "title": "脳よだれ展 2023",
+  "typography": {
+    "families_used": [
+      {
+        "count": 10,
+        "value": "YakuHanJP"
+      },
+      {
+        "count": 1,
+        "value": "Montserrat"
+      },
+      {
+        "count": 1,
+        "value": "Noto Sans JP"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 7
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Noto Sans JP",
+        "files": [
+          "-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj75s.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "YakuHanJP",
+        "files": [
+          "YakuHanJP-Thin.woff2",
+          "YakuHanJP-ExtraLight.woff2",
+          "YakuHanJP-Light.woff2",
+          "YakuHanJP-Regular.woff2",
+          "YakuHanJP-Medium.woff2",
+          "YakuHanJP-SemiBold.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100",
+          "200",
+          "300",
+          "400",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "1.111111111111111vw"
+      },
+      {
+        "count": 3,
+        "value": "3.2vw"
+      },
+      {
+        "count": 2,
+        "value": "100%"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "140px"
+      },
+      {
+        "count": 1,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "6vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 2,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bold"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 8,
+        "value": "0.072em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "0"
+      },
+      {
+        "count": 6,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://brain-drool.jp/2023/"
+}

@@ -1,0 +1,574 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-primary": "#fefae0",
+      "--color-secondary": "#010101"
+    },
+    "top_colors": [
+      {
+        "count": 19,
+        "value": "#fff"
+      },
+      {
+        "count": 7,
+        "value": "#000"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#ccc"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      },
+      {
+        "count": 2,
+        "value": "#3898ec"
+      },
+      {
+        "count": 2,
+        "value": "#0000001a"
+      },
+      {
+        "count": 2,
+        "value": "#999"
+      },
+      {
+        "count": 2,
+        "value": "#5d6c7b"
+      },
+      {
+        "count": 2,
+        "value": "#0082f3"
+      },
+      {
+        "count": 2,
+        "value": "#0006"
+      },
+      {
+        "count": 1,
+        "value": "rgb(1, 1, 1)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(1, 1, 1, 0.6)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:42:39.096Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "442 / 502"
+      },
+      {
+        "count": 1,
+        "value": "1920 / 1080"
+      },
+      {
+        "count": 1,
+        "value": "28 / 16"
+      },
+      {
+        "count": 1,
+        "value": "3 / 2"
+      },
+      {
+        "count": 1,
+        "value": "341 / 377"
+      },
+      {
+        "count": 1,
+        "value": "55 / 64"
+      },
+      {
+        "count": 1,
+        "value": "272 / 240"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 6,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:600px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 62,
+    "grid_rules": 20,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 3,
+    "images": 16,
+    "lottie_or_rive": false,
+    "svg_inline": 10,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 9,
+        "value": ".35s"
+      },
+      {
+        "count": 3,
+        "value": "0.7s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-default": "cubic-bezier(0.9, 0, 0.05, 1)",
+      "--ease-in-circ": "cubic-bezier(0.6, 0.04, 0.98, 0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95, 0.05, 0.795, 0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785, 0.135, 0.15, 0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645, 0.045, 0.355, 1)",
+      "--ease-in-out-expo": "cubic-bezier(1, 0, 0, 1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77, 0, 0.175, 1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86, 0, 0.07, 1)",
+      "--ease-in-quad": "cubic-bezier(0.55, 0.085, 0.68, 0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895, 0.03, 0.685, 0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755, 0.05, 0.855, 0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075, 0.82, 0.165, 1)",
+      "--ease-out-cubic": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "--ease-out-expo": "cubic-bezier(0.19, 1, 0.22, 1)",
+      "--ease-out-quad": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+      "--ease-out-quint": "cubic-bezier(0.23, 1, 0.32, 1)"
+    },
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 7,
+      "clip_path": 3,
+      "filter": 1,
+      "transform_3d": 1
+    },
+    "keyframes": [
+      "spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 15,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 35 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 1,
+    "scroll_snap": 0,
+    "signals": [
+      "3 position: sticky rules (pinned sections or headers)",
+      "1 parallax or speed data attributes in the HTML"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 3
+  },
+  "sources": {
+    "css_bytes": 85054,
+    "css_files": 1,
+    "inline_css_bytes": 16011,
+    "js_bytes": 35762,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Dondre Green",
+  "typography": {
+    "families_used": [
+      {
+        "count": 19,
+        "value": "Ivyoradisplay"
+      },
+      {
+        "count": 15,
+        "value": "Area"
+      },
+      {
+        "count": 11,
+        "value": "Area_Normal"
+      },
+      {
+        "count": 8,
+        "value": "Basebloom"
+      },
+      {
+        "count": 4,
+        "value": "Abide"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 5,
+      "viewport_units": 10
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "normal"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Basebloom",
+        "files": [
+          "670f75106cffa3066d9fc0da_BASEBLOOM-Regular.woff",
+          "670f7510e08e72b94dace274_BASEBLOOM-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Ivyoradisplay",
+        "files": [
+          "670f75100f3bca84f61308a9_IvyOraDisplay-RegularItalic.ttf",
+          "670f7510fce9bcf2d9e6fbd5_IvyOraDisplay-LightItalic.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Area",
+        "files": [
+          "670f75107bc27273f8217db4_Area_Normal_Regular.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Area_Normal",
+        "files": [
+          "670f7510c76c40e615769800_fonnts.com-Area_Normal_SemiBold.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Abide",
+        "files": [
+          "671a4d1650d2e6563d0e9255_Abide.otf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 19,
+        "value": "1.2rem"
+      },
+      {
+        "count": 10,
+        "value": "1.3rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 8,
+        "value": "1.1rem"
+      },
+      {
+        "count": 7,
+        "value": "1.6rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "4rem"
+      },
+      {
+        "count": 5,
+        "value": "3rem"
+      },
+      {
+        "count": 5,
+        "value": "2.4rem"
+      },
+      {
+        "count": 4,
+        "value": "1.5rem"
+      },
+      {
+        "count": 4,
+        "value": "1rem"
+      },
+      {
+        "count": 4,
+        "value": "18px"
+      },
+      {
+        "count": 4,
+        "value": "1.8rem"
+      },
+      {
+        "count": 4,
+        "value": "1.4rem"
+      },
+      {
+        "count": 3,
+        "value": "1.35rem"
+      },
+      {
+        "count": 3,
+        "value": "12px"
+      },
+      {
+        "count": 3,
+        "value": "5rem"
+      },
+      {
+        "count": 3,
+        "value": "2.8rem"
+      },
+      {
+        "count": 3,
+        "value": "6rem"
+      },
+      {
+        "count": 3,
+        "value": "4.8rem"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "6.4rem"
+      },
+      {
+        "count": 2,
+        "value": "8rem"
+      },
+      {
+        "count": 2,
+        "value": "3.2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 23,
+        "value": "400"
+      },
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "normal"
+      },
+      {
+        "count": 4,
+        "value": "bold"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "unset"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 8,
+        "value": "104%"
+      },
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "140%"
+      },
+      {
+        "count": 4,
+        "value": "130%"
+      },
+      {
+        "count": 2,
+        "value": "1.05"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 37,
+    "variable_font_axes": []
+  },
+  "url": "https://www.dondregreen.com/"
+}

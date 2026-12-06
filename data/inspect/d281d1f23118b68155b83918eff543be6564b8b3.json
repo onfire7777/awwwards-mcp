@@ -1,0 +1,330 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000",
+      "--theme-primary": "#000",
+      "--theme-primary-transparent": "hsla(0,0%,100%,0)",
+      "--theme-secondary": "#fff",
+      "--theme-secondary-transparent": "hsla(0,0%,100%,0)",
+      "--white": "#fff",
+      "--white-transparent": "hsla(0,0%,100%,0)"
+    },
+    "top_colors": [
+      {
+        "count": 5,
+        "value": "#000"
+      },
+      {
+        "count": 5,
+        "value": "#fff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:39:29.338Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 8,
+        "value": "min-width:800px"
+      },
+      {
+        "count": 7,
+        "value": "max-width:799px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 8,
+    "grid_rules": 3,
+    "spacing_tokens": {
+      "--layout-column-width": "calc((var(--layout-width) - ((var(--layout-columns-count) - 1) * var(--layout-columns-gap))) / var(--layout-columns-count))",
+      "--layout-columns-count": "12",
+      "--layout-columns-gap": "0.5555555556vw",
+      "--layout-margin": "2.3611111111vw"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in 94cf3c84-dc6ad85cd69e9385.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in 94cf3c84-dc6ad85cd69e9385.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in 461-8fb6a0b6769eb9d4.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "animation",
+      "evidence": "\"@theatre/\" in a3e9f44f-a645e5b318c644ed.js",
+      "name": "Theatre.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_next/static\" in script URLs",
+      "name": "Next.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__reactFiber\" in 46e97c64-034fb32ec443cbad.js",
+      "name": "React"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"storyblok.com\" in page HTML",
+      "name": "Storyblok"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-circ": "cubic-bezier(0.6,0.04,0.98,0.335)",
+      "--ease-in-cubic": "cubic-bezier(0.55,0.055,0.675,0.19)",
+      "--ease-in-expo": "cubic-bezier(0.95,0.05,0.795,0.035)",
+      "--ease-in-out-circ": "cubic-bezier(0.785,0.135,0.15,0.86)",
+      "--ease-in-out-cubic": "cubic-bezier(0.645,0.045,0.355,1)",
+      "--ease-in-out-expo": "cubic-bezier(1,0,0,1)",
+      "--ease-in-out-quad": "cubic-bezier(0.455,0.03,0.515,0.955)",
+      "--ease-in-out-quart": "cubic-bezier(0.77,0,0.175,1)",
+      "--ease-in-out-quint": "cubic-bezier(0.86,0,0.07,1)",
+      "--ease-in-quad": "cubic-bezier(0.55,0.085,0.68,0.53)",
+      "--ease-in-quart": "cubic-bezier(0.895,0.03,0.685,0.22)",
+      "--ease-in-quint": "cubic-bezier(0.755,0.05,0.855,0.06)",
+      "--ease-out-circ": "cubic-bezier(0.075,0.82,0.165,1)",
+      "--ease-out-cubic": "cubic-bezier(0.215,0.61,0.355,1)",
+      "--ease-out-expo": "cubic-bezier(0.19,1,0.22,1)",
+      "--ease-out-quad": "cubic-bezier(0.25,0.46,0.45,0.94)",
+      "--ease-out-quart": "cubic-bezier(0.165,0.84,0.44,1)",
+      "--ease-out-quint": "cubic-bezier(0.23,1,0.32,1)",
+      "--gleasing": "cubic-bezier(0.4,0,0,1)"
+    },
+    "easings": [
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.19,1,0.22,1)"
+      }
+    ],
+    "effects": {
+      "mask": 2,
+      "transform_3d": 1,
+      "will_change": 1
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 3,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 505 KB of JavaScript read, 9 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "9 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 14710,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 516944,
+    "js_files": 10,
+    "skipped": [
+      "https://lastingpetals.org/_next/static/chunks/02796d76-1fe612d0653b3a09.js",
+      "https://lastingpetals.org/_next/static/chunks/564-2a3171c346a95920.js",
+      "https://lastingpetals.org/_next/static/chunks/999-89ec8ee82fa4b58b.js",
+      "https://lastingpetals.org/_next/static/chunks/474-5b7da23e09af52ff.js",
+      "https://lastingpetals.org/_next/static/chunks/693-b6a431756b0db53b.js",
+      "https://lastingpetals.org/_next/static/chunks/968-3e1bafc5e903e919.js",
+      "https://lastingpetals.org/_next/static/chunks/app/(pages)/home/page-dfb8f594b50d006e.js",
+      "https://lastingpetals.org/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js",
+      "https://lastingpetals.org/_next/static/chunks/webpack-1cb7ef44e238b3ae.js"
+    ]
+  },
+  "title": "The Lasting Petals of Palestine",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "__timesNow_b45729"
+      },
+      {
+        "count": 2,
+        "value": "__zeyn_b9d4a9"
+      },
+      {
+        "count": 1,
+        "value": "__timesNow_Fallback_b45729"
+      },
+      {
+        "count": 1,
+        "value": "__zeyn_Fallback_b9d4a9"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 13
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "__timesNow_b45729",
+        "files": [
+          "f2f7fa62de916c2e-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "__timesNow_Fallback_b45729",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "display": "swap",
+        "family": "__zeyn_b9d4a9",
+        "files": [
+          "dee3a4a05761b223-s.p.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "family": "__zeyn_Fallback_b9d4a9",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 3,
+        "value": "3.4666666667vw"
+      },
+      {
+        "count": 2,
+        "value": ".9027777778vw"
+      },
+      {
+        "count": 2,
+        "value": "13px"
+      },
+      {
+        "count": 1,
+        "value": "6.4vw"
+      },
+      {
+        "count": 1,
+        "value": "2.2222222222vw"
+      },
+      {
+        "count": 1,
+        "value": "7.4666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "2.6388888889vw"
+      },
+      {
+        "count": 1,
+        "value": "1.2916666667vw"
+      },
+      {
+        "count": 1,
+        "value": "1.3888888889vw"
+      },
+      {
+        "count": 1,
+        "value": "4.2666666667vw"
+      },
+      {
+        "count": 1,
+        "value": "5.3333333333vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 6,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [],
+    "line_heights": [
+      {
+        "count": 3,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "15px"
+      },
+      {
+        "count": 1,
+        "value": "14.95px"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://lastingpetals.org/"
+}

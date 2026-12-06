@@ -1,0 +1,580 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-background": "#DBDBDB",
+      "--color-main": "#111111",
+      "--color-ui-text": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "#949494"
+      },
+      {
+        "count": 2,
+        "value": "#111111"
+      },
+      {
+        "count": 2,
+        "value": "#dbdbdb"
+      },
+      {
+        "count": 2,
+        "value": "#000"
+      }
+    ]
+  },
+  "generator": "Astro v4.15.3",
+  "inspected_at": "2026-12-06T01:12:12.604Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 67,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:360px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 19,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in hoisted.Bq0z7ZgG.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in hoisted.Bq0z7ZgG.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in hoisted.Bq0z7ZgG.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in hoisted.Bq0z7ZgG.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in hoisted.Bq0z7ZgG.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"data-barba\" in page HTML",
+      "name": "Barba.js"
+    },
+    {
+      "category": "audio",
+      "evidence": "\"howler.js\" in hoisted.Bq0z7ZgG.js",
+      "name": "Howler.js"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_astro/\" in script URLs",
+      "name": "Astro"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 9,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 1
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 16,
+        "value": ".4s"
+      },
+      {
+        "count": 7,
+        "value": ".5s"
+      },
+      {
+        "count": 2,
+        "value": ".7s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 25,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "clip_path": 4,
+      "filter": 2
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 25,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 22682,
+    "css_files": 1,
+    "inline_css_bytes": 8662,
+    "js_bytes": 695732,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "tomoyaokada - portfolio v5",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "GeneralSans-Regular"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-Extralight"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-ExtralightItalic"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-Light"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-LightItalic"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-Italic"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-Medium"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-MediumItalic"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-Semibold"
+      },
+      {
+        "count": 1,
+        "value": "GeneralSans-SemiboldItalic"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 4
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "GeneralSans-Regular",
+        "files": [
+          "GeneralSans-Regular.woff2",
+          "GeneralSans-Regular.woff",
+          "GeneralSans-Regular.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Extralight",
+        "files": [
+          "GeneralSans-Extralight.woff2",
+          "GeneralSans-Extralight.woff",
+          "GeneralSans-Extralight.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-ExtralightItalic",
+        "files": [
+          "GeneralSans-ExtralightItalic.woff2",
+          "GeneralSans-ExtralightItalic.woff",
+          "GeneralSans-ExtralightItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "200"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Light",
+        "files": [
+          "GeneralSans-Light.woff2",
+          "GeneralSans-Light.woff",
+          "GeneralSans-Light.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-LightItalic",
+        "files": [
+          "GeneralSans-LightItalic.woff2",
+          "GeneralSans-LightItalic.woff",
+          "GeneralSans-LightItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "300"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Italic",
+        "files": [
+          "GeneralSans-Italic.woff2",
+          "GeneralSans-Italic.woff",
+          "GeneralSans-Italic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Medium",
+        "files": [
+          "GeneralSans-Medium.woff2",
+          "GeneralSans-Medium.woff",
+          "GeneralSans-Medium.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-MediumItalic",
+        "files": [
+          "GeneralSans-MediumItalic.woff2",
+          "GeneralSans-MediumItalic.woff",
+          "GeneralSans-MediumItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Semibold",
+        "files": [
+          "GeneralSans-Semibold.woff2",
+          "GeneralSans-Semibold.woff",
+          "GeneralSans-Semibold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-SemiboldItalic",
+        "files": [
+          "GeneralSans-SemiboldItalic.woff2",
+          "GeneralSans-SemiboldItalic.woff",
+          "GeneralSans-SemiboldItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Bold",
+        "files": [
+          "GeneralSans-Bold.woff2",
+          "GeneralSans-Bold.woff",
+          "GeneralSans-Bold.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-BoldItalic",
+        "files": [
+          "GeneralSans-BoldItalic.woff2",
+          "GeneralSans-BoldItalic.woff",
+          "GeneralSans-BoldItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-Variable",
+        "files": [
+          "GeneralSans-Variable.woff2",
+          "GeneralSans-Variable.woff",
+          "GeneralSans-Variable.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "GeneralSans-VariableItalic",
+        "files": [
+          "GeneralSans-VariableItalic.woff2",
+          "GeneralSans-VariableItalic.woff",
+          "GeneralSans-VariableItalic.ttf"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "200 700"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 15,
+        "value": "12px"
+      },
+      {
+        "count": 10,
+        "value": "14px"
+      },
+      {
+        "count": 9,
+        "value": "10px"
+      },
+      {
+        "count": 6,
+        "value": "11px"
+      },
+      {
+        "count": 4,
+        "value": "inherit"
+      },
+      {
+        "count": 4,
+        "value": ".78125vw"
+      },
+      {
+        "count": 3,
+        "value": "13px"
+      },
+      {
+        "count": 2,
+        "value": "80%"
+      },
+      {
+        "count": 2,
+        "value": "62.5%"
+      },
+      {
+        "count": 2,
+        "value": "58%"
+      },
+      {
+        "count": 2,
+        "value": "8px"
+      },
+      {
+        "count": 2,
+        "value": "9px"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "52px"
+      },
+      {
+        "count": 1,
+        "value": "32px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 15,
+        "value": "600"
+      },
+      {
+        "count": 14,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "400"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "200 700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": ".02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 4,
+        "value": "1.6"
+      },
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 0,
+    "variable_font_axes": []
+  },
+  "url": "https://www.usestate.org/"
+}

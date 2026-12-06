@@ -1,0 +1,446 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#f9f9f9"
+      },
+      {
+        "count": 4,
+        "value": "#b4b4b4"
+      },
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000000b3"
+      },
+      {
+        "count": 2,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.6)"
+      },
+      {
+        "count": 1,
+        "value": "#525252"
+      },
+      {
+        "count": 1,
+        "value": "#191919"
+      },
+      {
+        "count": 1,
+        "value": "#aaa9a9"
+      },
+      {
+        "count": 1,
+        "value": "#000000a6"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:21:24.473Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 2,
+        "value": "667/1000"
+      },
+      {
+        "count": 2,
+        "value": "3/2"
+      },
+      {
+        "count": 1,
+        "value": "1/1"
+      },
+      {
+        "count": 1,
+        "value": "1.7/1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 7,
+        "value": "max-width:500px"
+      },
+      {
+        "count": 5,
+        "value": "min-width:1280px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:501px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:900px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:800px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:701px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:901px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:801px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1279px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1720px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1920px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:1024px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 24,
+    "grid_rules": 3,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in entry.rUp3-9yu.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in entry.rUp3-9yu.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in entry.rUp3-9yu.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in entry.rUp3-9yu.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-814d2ec9\" in CSS",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 7,
+        "value": ".3s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      },
+      {
+        "count": 2,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": ".85s"
+      },
+      {
+        "count": 1,
+        "value": ".4s"
+      },
+      {
+        "count": 1,
+        "value": ".35s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 9,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.16,1,.3,1)"
+      }
+    ],
+    "effects": {
+      "filter": 1,
+      "transform_3d": 2,
+      "will_change": 3
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 13,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 776 KB of JavaScript read, 1 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 24203,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 794140,
+    "js_files": 10,
+    "skipped": [
+      "https://leocrouzille.com/_nuxt/videos.LZiitD-W.js"
+    ]
+  },
+  "title": "Léo Crouzille - Photographe Indépendant BTP, Architecture, Corporate",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Switzer-Variable"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 24,
+      "viewport_units": 24
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Switzer-Variable",
+        "files": [
+          "Switzer-Variable.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "100 900"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "clamp(.875rem,.8536585366rem + .1219512195vw,1rem)"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 2,
+        "value": "calc(clamp(3.75rem,2.671759639rem + 2.4610336341vw,5.625rem)/2)"
+      },
+      {
+        "count": 2,
+        "value": "calc(clamp(3.75rem,2.671759639rem + 2.4610336341vw,5.625rem)*.85)"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(.875rem,.8536585366rem + .1219512195vw,1rem)*1.2)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(.875rem,.8536585366rem + .1219512195vw,1rem)*1.3)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(2.3125rem,1.3541666667rem + 5.4761904762vw,3.75rem)*.6)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(5.625rem,-.5818965517rem + 5.1724137931vw,7.5rem)/2)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1rem,.8rem + .7vw,1.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.3125rem,1.3541666667rem + 5.4761904762vw,3.75rem)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(5.625rem,-.5818965517rem + 5.1724137931vw,7.5rem)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(.875rem,.8536585366rem + .1219512195vw,1rem)*.9)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(.875rem,.8536585366rem + .1219512195vw,1rem)*1)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(.875rem,.8536585366rem + .1219512195vw,1rem)*.8)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "350"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "100 900"
+      },
+      {
+        "count": 1,
+        "value": "370"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 4,
+        "value": "-.1rem"
+      },
+      {
+        "count": 3,
+        "value": "-.2rem"
+      },
+      {
+        "count": 1,
+        "value": ".05em"
+      },
+      {
+        "count": 1,
+        "value": "-.01rem"
+      },
+      {
+        "count": 1,
+        "value": "-.02rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1.15"
+      },
+      {
+        "count": 2,
+        "value": "calc(clamp(3.75rem,2.671759639rem + 2.4610336341vw,5.625rem)/2)"
+      },
+      {
+        "count": 2,
+        "value": "clamp(3.75rem,2.671759639rem + 2.4610336341vw,5.625rem)"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "110%"
+      },
+      {
+        "count": 1,
+        "value": "90%"
+      },
+      {
+        "count": 1,
+        "value": "1.55"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(2.3125rem,1.3541666667rem + 5.4761904762vw,3.75rem)*.6)"
+      },
+      {
+        "count": 1,
+        "value": "calc(clamp(5.625rem,-.5818965517rem + 5.1724137931vw,7.5rem)/2)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(2.3125rem,1.3541666667rem + 5.4761904762vw,3.75rem)"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 3,
+    "variable_font_axes": []
+  },
+  "url": "https://leocrouzille.com/"
+}

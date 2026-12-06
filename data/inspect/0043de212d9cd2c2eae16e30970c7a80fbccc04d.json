@@ -1,0 +1,444 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#31302f",
+      "--light": "#f8f7f5",
+      "--white": "#ffffff"
+    },
+    "top_colors": [
+      {
+        "count": 8,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#31302f"
+      },
+      {
+        "count": 4,
+        "value": "#f8f7f5"
+      },
+      {
+        "count": 3,
+        "value": "#2a33461a"
+      },
+      {
+        "count": 3,
+        "value": "#2a334614"
+      },
+      {
+        "count": 2,
+        "value": "#00000008"
+      },
+      {
+        "count": 2,
+        "value": "#2a334629"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#2a33461f"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:02:32.923Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "384.1/274.3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 72,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 42,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 29,
+        "value": "max-width:844px"
+      },
+      {
+        "count": 27,
+        "value": "min-width:1441px"
+      },
+      {
+        "count": 18,
+        "value": "min-width:1920px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 10,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--grid": "0",
+      "--grid-05": "calc(var(--grid) * -.5)",
+      "--grid05": "calc(var(--grid) * .5)",
+      "--grid10": "calc(var(--grid) * 10)",
+      "--grid11": "calc(var(--grid) * 11)",
+      "--grid12": "calc(var(--grid) * 12)",
+      "--grid13": "calc(var(--grid) * 13)",
+      "--grid14": "calc(var(--grid) * 14)",
+      "--grid15": "calc(var(--grid) * 15)",
+      "--grid16": "calc(var(--grid) * 16)",
+      "--grid17": "calc(var(--grid) * 17)",
+      "--grid18": "calc(var(--grid) * 18)",
+      "--grid19": "calc(var(--grid) * 19)",
+      "--grid2": "calc(var(--grid) * 2)",
+      "--grid20": "calc(var(--grid) * 20)",
+      "--grid3": "calc(var(--grid) * 3)",
+      "--grid4": "calc(var(--grid) * 4)",
+      "--grid5": "calc(var(--grid) * 5)",
+      "--grid6": "calc(var(--grid) * 6)",
+      "--grid7": "calc(var(--grid) * 7)",
+      "--grid8": "calc(var(--grid) * 8)",
+      "--grid9": "calc(var(--grid) * 9)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in vendor-core.B-SmWqFC.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in vendor-core.B-SmWqFC.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in app.BmGN4seU.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in vendor-transitions.BB_mRNTZ.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"cdn.sanity.io\" in page HTML",
+      "name": "Sanity"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 15,
+        "value": ".48s"
+      },
+      {
+        "count": 6,
+        "value": ".88s"
+      },
+      {
+        "count": 6,
+        "value": "3.48s"
+      },
+      {
+        "count": 4,
+        "value": ".38s"
+      },
+      {
+        "count": 2,
+        "value": ".35s"
+      },
+      {
+        "count": 1,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {
+      "--transition_03": "cubic-bezier(.32, .181, .3, 1)"
+    },
+    "easings": [
+      {
+        "count": 12,
+        "value": "cubic-bezier(.32,.181,.3,1)"
+      },
+      {
+        "count": 12,
+        "value": "cubic-bezier(.32, .181, .3, 1)"
+      },
+      {
+        "count": 4,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      }
+    ],
+    "effects": {
+      "transform_3d": 3,
+      "will_change": 14
+    },
+    "keyframes": [
+      "hover-line"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 12,
+    "view_transitions": false
+  },
+  "notes": [
+    "1 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 28670,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 320154,
+    "js_files": 8,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Kei — Web Designer & Developer",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "Unica77"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 37,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Unica77",
+        "files": [],
+        "styles": [],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "max(10px,min(1rem,1rem))"
+      },
+      {
+        "count": 3,
+        "value": "max(12px,min(1.2rem,1.2rem))"
+      },
+      {
+        "count": 3,
+        "value": "max(11px,min(1.2rem,1.2rem))"
+      },
+      {
+        "count": 2,
+        "value": "1.2rem"
+      },
+      {
+        "count": 2,
+        "value": "max(12px,min(1.24rem,1.24rem))"
+      },
+      {
+        "count": 2,
+        "value": "max(13px,min(1rem,1rem))"
+      },
+      {
+        "count": 2,
+        "value": "max(12px,min(1.1rem,1.1rem))"
+      },
+      {
+        "count": 2,
+        "value": "max(80rem,min(120rem,100rem))"
+      },
+      {
+        "count": 1,
+        "value": "62.5%"
+      },
+      {
+        "count": 1,
+        "value": "calc(var(--vw)*.6667)"
+      },
+      {
+        "count": 1,
+        "value": "max(15rem,min(25rem,21rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(22rem,min(30rem,28rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(22rem,min(40rem,32rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(14px,min(2.2rem,2.2rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(1.6rem,min(3.2rem,3.2rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(1.8rem,min(2.6rem,2.6rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(1.8rem,min(2.4rem,2.4rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(16px,min(4.2rem,4.2rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(14px,min(3.2rem,3.2rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(11px,min(1.4rem,1.4rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(14px,min(1.5rem,1.5rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(14px,min(1.3rem,1.3rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(14px,min(1.1rem,1.1rem))"
+      },
+      {
+        "count": 1,
+        "value": "max(13px,min(3rem,1.6rem))"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 13,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": ".08rem"
+      },
+      {
+        "count": 2,
+        "value": ".03rem"
+      },
+      {
+        "count": 2,
+        "value": ".02rem"
+      },
+      {
+        "count": 2,
+        "value": ".06rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "-.1rem"
+      },
+      {
+        "count": 1,
+        "value": ".068rem"
+      },
+      {
+        "count": 1,
+        "value": ".1rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 6,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "1.2"
+      },
+      {
+        "count": 2,
+        "value": "1.7"
+      },
+      {
+        "count": 2,
+        "value": "2"
+      },
+      {
+        "count": 2,
+        "value": "1.88"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "1.77"
+      },
+      {
+        "count": 1,
+        "value": ".8"
+      },
+      {
+        "count": 1,
+        "value": ".88"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 8,
+    "variable_font_axes": []
+  },
+  "url": "https://kei.kyoto/"
+}

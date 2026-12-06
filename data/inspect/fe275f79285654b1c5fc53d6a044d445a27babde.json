@@ -1,0 +1,545 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "normal"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--crimson": "#ff1039",
+      "--dark-gray": "#c1c1c1",
+      "--light-gray": "#efefef",
+      "--midnight": "#17191b",
+      "--swiper-preloader-color": "#000",
+      "--swiper-theme-color": "#007aff"
+    },
+    "top_colors": [
+      {
+        "count": 37,
+        "value": "#fff"
+      },
+      {
+        "count": 12,
+        "value": "#000"
+      },
+      {
+        "count": 8,
+        "value": "#0000001a"
+      },
+      {
+        "count": 7,
+        "value": "#3898ec"
+      },
+      {
+        "count": 7,
+        "value": "#0003"
+      },
+      {
+        "count": 7,
+        "value": "#00000080"
+      },
+      {
+        "count": 6,
+        "value": "#ddd"
+      },
+      {
+        "count": 6,
+        "value": "#ccc"
+      },
+      {
+        "count": 6,
+        "value": "#222"
+      },
+      {
+        "count": 4,
+        "value": "#333"
+      },
+      {
+        "count": 4,
+        "value": "#fff6"
+      },
+      {
+        "count": 4,
+        "value": "#000000a6"
+      },
+      {
+        "count": 4,
+        "value": "#fff3"
+      },
+      {
+        "count": 3,
+        "value": "#fafafa"
+      },
+      {
+        "count": 3,
+        "value": "#0006"
+      },
+      {
+        "count": 3,
+        "value": "#c8c8c8"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T00:31:09.622Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "1"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 5,
+        "value": "max-width:991px"
+      },
+      {
+        "count": 5,
+        "value": "max-width:479px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:480px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:992px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:991px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 265,
+    "grid_rules": 14,
+    "spacing_tokens": {
+      "--swiper-navigation-size": "44px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in 64103732523ba652052e0223_lenis-bundled.txt",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-bundle.min.css\" in script URLs",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.prod.website-files.com\" in script URLs",
+      "name": "Webflow"
+    }
+  ],
+  "media": {
+    "autoplay_video": 2,
+    "canvas": 0,
+    "css_background_images": 17,
+    "images": 144,
+    "lottie_or_rive": false,
+    "svg_inline": 3,
+    "video": 2
+  },
+  "motion": {
+    "animations": 4,
+    "durations": [
+      {
+        "count": 21,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".1s"
+      },
+      {
+        "count": 1,
+        "value": "0.3s"
+      },
+      {
+        "count": 1,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": "40s"
+      },
+      {
+        "count": 1,
+        "value": "120s"
+      },
+      {
+        "count": 1,
+        "value": "1s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 3,
+        "value": "ease"
+      },
+      {
+        "count": 3,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "css_has_selector": 1,
+      "custom_cursor": 2,
+      "filter": 1,
+      "mask": 2,
+      "transform_3d": 233,
+      "will_change": 1
+    },
+    "keyframes": [
+      "logo-band-timeline",
+      "spin",
+      "swiper-preloader-spin"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 36,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 3,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "3 scroll-snap containers",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 163067,
+    "css_files": 2,
+    "inline_css_bytes": 11662,
+    "js_bytes": 1271291,
+    "js_files": 9,
+    "skipped": []
+  },
+  "title": "Arbeitskleidung, PSA & Werbeartikel Schweiz – andmore AG",
+  "typography": {
+    "families_used": [
+      {
+        "count": 6,
+        "value": "Suisse"
+      },
+      {
+        "count": 2,
+        "value": "webflow-icons"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Helvetica Neue"
+      },
+      {
+        "count": 1,
+        "value": "Exo"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 75
+    },
+    "font_faces": [
+      {
+        "family": "webflow-icons",
+        "files": [
+          "(inlined)"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Suisse",
+        "files": [
+          "672a359e2d2e20a904bd49bf_c446362802681bacaacbad0f39bfc1a5.ttf",
+          "672e16eded5f4ef838cb252c_SuisseIntl-Light.ttf"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "500",
+          "300"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "16px"
+      },
+      {
+        "count": 10,
+        "value": "12px"
+      },
+      {
+        "count": 8,
+        "value": "14px"
+      },
+      {
+        "count": 8,
+        "value": "18px"
+      },
+      {
+        "count": 6,
+        "value": "40px"
+      },
+      {
+        "count": 5,
+        "value": "32px"
+      },
+      {
+        "count": 5,
+        "value": "1vw"
+      },
+      {
+        "count": 5,
+        "value": "4vw"
+      },
+      {
+        "count": 5,
+        "value": "10vw"
+      },
+      {
+        "count": 5,
+        "value": "50px"
+      },
+      {
+        "count": 5,
+        "value": "70px"
+      },
+      {
+        "count": 4,
+        "value": ".9vw"
+      },
+      {
+        "count": 4,
+        "value": "3vw"
+      },
+      {
+        "count": 4,
+        "value": "7vw"
+      },
+      {
+        "count": 4,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "24px"
+      },
+      {
+        "count": 3,
+        "value": "5vw"
+      },
+      {
+        "count": 3,
+        "value": "9vw"
+      },
+      {
+        "count": 3,
+        "value": "2vw"
+      },
+      {
+        "count": 3,
+        "value": "6vw"
+      },
+      {
+        "count": 3,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "38px"
+      },
+      {
+        "count": 2,
+        "value": "15px"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 25,
+        "value": "500"
+      },
+      {
+        "count": 10,
+        "value": "700"
+      },
+      {
+        "count": 8,
+        "value": "400"
+      },
+      {
+        "count": 6,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "unset"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 10,
+        "value": "-1px"
+      },
+      {
+        "count": 3,
+        "value": "-.15vw"
+      },
+      {
+        "count": 3,
+        "value": "-.1vw"
+      },
+      {
+        "count": 3,
+        "value": "-.05vw"
+      },
+      {
+        "count": 3,
+        "value": "-3px"
+      },
+      {
+        "count": 3,
+        "value": "-2.5px"
+      },
+      {
+        "count": 2,
+        "value": "-.3vw"
+      },
+      {
+        "count": 2,
+        "value": "-1.3vw"
+      },
+      {
+        "count": 2,
+        "value": "-1.5vw"
+      },
+      {
+        "count": 2,
+        "value": "-2px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 20,
+        "value": "120%"
+      },
+      {
+        "count": 9,
+        "value": "100%"
+      },
+      {
+        "count": 8,
+        "value": "90%"
+      },
+      {
+        "count": 5,
+        "value": "160%"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 3,
+        "value": "20px"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "18px"
+      },
+      {
+        "count": 3,
+        "value": "22px"
+      },
+      {
+        "count": 3,
+        "value": "140%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 4,
+    "variable_font_axes": []
+  },
+  "url": "https://www.andmore.swiss/"
+}

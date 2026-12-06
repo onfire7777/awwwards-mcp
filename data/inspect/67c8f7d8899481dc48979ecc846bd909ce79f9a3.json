@@ -1,0 +1,608 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 3,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "multiply"
+      },
+      {
+        "count": 1,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--color-black": "#000",
+      "--color-dark": "#111",
+      "--color-dark-beige": "#d7cabc",
+      "--color-dark-gray": "#2b2b2b",
+      "--color-gray": "#898989",
+      "--color-green-500": "oklch(72.3% .219 149.579)",
+      "--color-light-beige": "#ded3c8",
+      "--color-light-orange": "#ece1d5",
+      "--color-orange": "#df5f24",
+      "--color-red-500": "oklch(63.7% .237 25.331)",
+      "--color-white": "#fff",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 12,
+        "value": "#0000001a"
+      },
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 6,
+        "value": "#000"
+      },
+      {
+        "count": 3,
+        "value": "#0003"
+      },
+      {
+        "count": 2,
+        "value": "#df5f24"
+      },
+      {
+        "count": 2,
+        "value": "#ded3c8"
+      },
+      {
+        "count": 2,
+        "value": "#89898980"
+      },
+      {
+        "count": 1,
+        "value": "oklch(63.7% .237 25.331)"
+      },
+      {
+        "count": 1,
+        "value": "oklch(72.3% .219 149.579)"
+      },
+      {
+        "count": 1,
+        "value": "#ece1d5"
+      },
+      {
+        "count": 1,
+        "value": "#d7cabc"
+      },
+      {
+        "count": 1,
+        "value": "#111"
+      },
+      {
+        "count": 1,
+        "value": "#2b2b2b"
+      },
+      {
+        "count": 1,
+        "value": "#898989"
+      },
+      {
+        "count": 1,
+        "value": "#11111140"
+      },
+      {
+        "count": 1,
+        "value": "#ffffffb3"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:54:15.981Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "var(--aspect-video)"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 17,
+    "grid_rules": 2,
+    "spacing_tokens": {
+      "--radius-2xl": "1rem",
+      "--radius-lg": ".5rem",
+      "--spacing": ".25rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "scroll",
+      "evidence": "\"data-lenis-prevent\" in CSS",
+      "name": "Lenis"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-translate-x:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_app/immutable/\" in script URLs",
+      "name": "SvelteKit"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 2,
+    "css_background_images": 1,
+    "images": 14,
+    "lottie_or_rive": false,
+    "svg_inline": 4,
+    "video": 0
+  },
+  "motion": {
+    "animations": 2,
+    "durations": [
+      {
+        "count": 18,
+        "value": ".5s"
+      },
+      {
+        "count": 6,
+        "value": ".3s"
+      },
+      {
+        "count": 5,
+        "value": ".4s"
+      },
+      {
+        "count": 3,
+        "value": ".7s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": ".15s"
+      },
+      {
+        "count": 2,
+        "value": ".01ms"
+      },
+      {
+        "count": 1,
+        "value": "1ms"
+      }
+    ],
+    "easing_tokens": {
+      "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)"
+    },
+    "easings": [
+      {
+        "count": 6,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 4,
+        "value": "ease"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 4,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.1,.5,.5,1)"
+      },
+      {
+        "count": 1,
+        "value": "ease-in"
+      },
+      {
+        "count": 1,
+        "value": "linear"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 2,
+      "clip_path": 6,
+      "css_has_selector": 1,
+      "css_nesting_or_layers": 5,
+      "filter": 5,
+      "gradient_text": 1,
+      "mask": 5,
+      "text_stroke": 6,
+      "will_change": 3
+    },
+    "keyframes": [
+      "scroller",
+      "spin"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 37,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 8 KB of JavaScript read. The site may load its code lazily; raise max_js_files or try render=true.",
+    "2 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "1 scroll-snap containers"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 75867,
+    "css_files": 2,
+    "inline_css_bytes": 0,
+    "js_bytes": 8559,
+    "js_files": 2,
+    "skipped": [
+      "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (Could not reach static.cloudflareinsights.com: fetch failed)",
+      "https://static.cloudflareinsights.com/beacon.min.js (Could not reach static.cloudflareinsights.com: fetch failed)"
+    ]
+  },
+  "title": "Online Portfolio // Nik Klemenc",
+  "typography": {
+    "families_used": [
+      {
+        "count": 11,
+        "value": "larken"
+      },
+      {
+        "count": 9,
+        "value": "condor"
+      },
+      {
+        "count": 3,
+        "value": "handsome-pro-classic"
+      },
+      {
+        "count": 1,
+        "value": "larken-fallback"
+      },
+      {
+        "count": 1,
+        "value": "condor-fallback"
+      },
+      {
+        "count": 1,
+        "value": "condor-fallback-arial"
+      },
+      {
+        "count": 1,
+        "value": "handsome-fallback"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 18,
+      "viewport_units": 21
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "condor",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "handsome-pro-classic",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "larken",
+        "files": [
+          "l",
+          "d",
+          "a"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "700",
+          "800",
+          "400",
+          "500"
+        ]
+      },
+      {
+        "family": "larken-fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "condor-fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "condor-fallback-arial",
+        "files": [],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "handsome-fallback",
+        "files": [],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [
+      "Adobe Fonts (Typekit)"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "1.5rem (--text-2xl)"
+      },
+      {
+        "count": 5,
+        "value": "2.25rem (--text-4xl)"
+      },
+      {
+        "count": 5,
+        "value": "1.25rem (--text-xl)"
+      },
+      {
+        "count": 4,
+        "value": "1.875rem (--text-3xl)"
+      },
+      {
+        "count": 4,
+        "value": "1rem (--text-base)"
+      },
+      {
+        "count": 3,
+        "value": "3rem (--text-5xl)"
+      },
+      {
+        "count": 3,
+        "value": "4.5rem (--text-7xl)"
+      },
+      {
+        "count": 3,
+        "value": "1.125rem (--text-lg)"
+      },
+      {
+        "count": 3,
+        "value": ".875rem (--text-sm)"
+      },
+      {
+        "count": 3,
+        "value": ".75rem (--text-xs)"
+      },
+      {
+        "count": 3,
+        "value": "10rem"
+      },
+      {
+        "count": 2,
+        "value": "3.75rem (--text-6xl)"
+      },
+      {
+        "count": 2,
+        "value": "6rem (--text-8xl)"
+      },
+      {
+        "count": 2,
+        "value": "5rem"
+      },
+      {
+        "count": 2,
+        "value": "7rem"
+      },
+      {
+        "count": 2,
+        "value": "9rem"
+      },
+      {
+        "count": 2,
+        "value": "8rem"
+      },
+      {
+        "count": 2,
+        "value": "12rem"
+      },
+      {
+        "count": 2,
+        "value": "14rem"
+      },
+      {
+        "count": 1,
+        "value": "inherit"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "80%"
+      },
+      {
+        "count": 1,
+        "value": "75%"
+      },
+      {
+        "count": 1,
+        "value": "2rem"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 4,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "700 (--font-weight-bold)"
+      },
+      {
+        "count": 4,
+        "value": "300 (--font-weight-light)"
+      },
+      {
+        "count": 3,
+        "value": "500"
+      },
+      {
+        "count": 3,
+        "value": "500 (--font-weight-medium)"
+      },
+      {
+        "count": 2,
+        "value": "700"
+      },
+      {
+        "count": 2,
+        "value": "bolder"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 3,
+        "value": ".05vh"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": ".25vh"
+      },
+      {
+        "count": 1,
+        "value": ".04rem"
+      },
+      {
+        "count": 1,
+        "value": "-.01em"
+      },
+      {
+        "count": 1,
+        "value": ".22em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 10,
+        "value": "var(--tw-leading,calc(2 / 1.5))"
+      },
+      {
+        "count": 10,
+        "value": "initial"
+      },
+      {
+        "count": 5,
+        "value": "var(--tw-leading,calc(2.5 / 2.25))"
+      },
+      {
+        "count": 4,
+        "value": "var(--tw-leading,calc(2.25 / 1.875))"
+      },
+      {
+        "count": 4,
+        "value": "var(--tw-leading,calc(1.75 / 1.25))"
+      },
+      {
+        "count": 3,
+        "value": "var(--tw-leading,calc(1.5 / 1))"
+      },
+      {
+        "count": 3,
+        "value": "var(--tw-leading,calc(1.75 / 1.125))"
+      },
+      {
+        "count": 3,
+        "value": "var(--tw-leading,calc(1.25 / .875))"
+      },
+      {
+        "count": 3,
+        "value": "var(--tw-leading,calc(1 / .75))"
+      },
+      {
+        "count": 3,
+        "value": "calc(.25rem * 8)"
+      }
+    ],
+    "opentype_features": [
+      {
+        "count": 1,
+        "value": "var(--default-font-feature-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-feature-settings,normal)"
+      }
+    ],
+    "uppercase_rules": 2,
+    "variable_font_axes": [
+      {
+        "count": 1,
+        "value": "var(--default-font-variation-settings,normal)"
+      },
+      {
+        "count": 1,
+        "value": "var(--default-mono-font-variation-settings,normal)"
+      }
+    ]
+  },
+  "url": "https://www.klemenc.si/"
+}

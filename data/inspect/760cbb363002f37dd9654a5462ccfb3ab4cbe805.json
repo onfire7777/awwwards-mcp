@@ -1,0 +1,619 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--black": "#000000",
+      "--button-bg": "#C29716",
+      "--button-bg-hover": "#D8A819",
+      "--button-font-color": "#fff",
+      "--font-color": "#000000",
+      "--golden-grass": "#D8A819",
+      "--golden-grass-10": "#F3E5B9",
+      "--golden-grass-20": "#EBD38B",
+      "--golden-grass-30": "#E3C25D",
+      "--golden-grass-40": "#DBB02F",
+      "--golden-grass-5": "#FBF6E7",
+      "--golden-grass-50": "#C29716",
+      "--golden-grass-60": "#917212",
+      "--golden-grass-70": "#6C540C",
+      "--golden-grass-80": "#413307",
+      "--golden-grass-90": "#161102",
+      "--golden-grass-transparent": "rgba(194, 151, 22, 0.23)",
+      "--gray": "#8C8C8C",
+      "--gray-10": "#E6E6E6",
+      "--gray-20": "#D9D9D9",
+      "--gray-30": "#B3B3B3",
+      "--gray-40": "#999999",
+      "--gray-5": "#FBFBFB",
+      "--gray-50": "#808080",
+      "--gray-60": "#666666",
+      "--gray-70": "#535353",
+      "--gray-80": "#333333",
+      "--gray-90": "#1A1A1A",
+      "--midnight-blue": "#001F61",
+      "--midnight-blue-10": "#B2BBCF",
+      "--midnight-blue-20": "#7F8EAF",
+      "--midnight-blue-30": "#4C6190",
+      "--midnight-blue-40": "#193470",
+      "--midnight-blue-5": "#E5E8EF",
+      "--midnight-blue-50": "#001B57",
+      "--midnight-blue-60": "#001544",
+      "--midnight-blue-70": "#000F30",
+      "--midnight-blue-80": "#00091D",
+      "--midnight-blue-90": "#00030A",
+      "--white": "#FFFFFF"
+    },
+    "top_colors": [
+      {
+        "count": 41,
+        "value": "#fff"
+      },
+      {
+        "count": 20,
+        "value": "#000"
+      },
+      {
+        "count": 16,
+        "value": "#fbf6e7"
+      },
+      {
+        "count": 13,
+        "value": "#e6e6e6"
+      },
+      {
+        "count": 7,
+        "value": "#001f61"
+      },
+      {
+        "count": 6,
+        "value": "#703f45"
+      },
+      {
+        "count": 5,
+        "value": "#535353"
+      },
+      {
+        "count": 5,
+        "value": "#c29716"
+      },
+      {
+        "count": 4,
+        "value": "#d5ccaf"
+      },
+      {
+        "count": 3,
+        "value": "#b3b3b3"
+      },
+      {
+        "count": 3,
+        "value": "#000f30"
+      },
+      {
+        "count": 3,
+        "value": "rgba(0, 0, 0, 1)"
+      },
+      {
+        "count": 3,
+        "value": "rgba(255, 255, 255, .2)"
+      },
+      {
+        "count": 2,
+        "value": "#000000"
+      },
+      {
+        "count": 2,
+        "value": "#d8a819"
+      },
+      {
+        "count": 2,
+        "value": "#fbfbfb"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:20:31.764Z",
+  "layout": {
+    "aspect_ratios": [],
+    "breakpoints": [
+      {
+        "count": 14,
+        "value": "max-width:960px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:961px"
+      },
+      {
+        "count": 8,
+        "value": "min-width:1241px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1150px"
+      },
+      {
+        "count": 4,
+        "value": "max-width:1600px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1200px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:1240px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1150px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:941px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1223px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:1200px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 75,
+    "grid_rules": 4,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.to(\" in parallax.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in parallax.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in parallax.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in page HTML",
+      "name": "Swiper"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"/wp-content/\" in script URLs",
+      "name": "WordPress"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 6,
+    "images": 60,
+    "lottie_or_rive": false,
+    "svg_inline": 75,
+    "video": 0
+  },
+  "motion": {
+    "animations": 1,
+    "durations": [
+      {
+        "count": 20,
+        "value": ".25s"
+      },
+      {
+        "count": 16,
+        "value": ".5s"
+      },
+      {
+        "count": 13,
+        "value": ".2s"
+      },
+      {
+        "count": 10,
+        "value": "300ms"
+      },
+      {
+        "count": 7,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": "180ms"
+      },
+      {
+        "count": 4,
+        "value": "120ms"
+      },
+      {
+        "count": 3,
+        "value": "0.35s"
+      },
+      {
+        "count": 2,
+        "value": "220ms"
+      },
+      {
+        "count": 2,
+        "value": "9999s"
+      }
+    ],
+    "easing_tokens": {
+      "--mega-ease": "cubic-bezier(.2, .7, .2, 1)"
+    },
+    "easings": [
+      {
+        "count": 37,
+        "value": "ease"
+      },
+      {
+        "count": 11,
+        "value": "cubic-bezier(.2, .7, .2, 1)"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "ease-out"
+      },
+      {
+        "count": 2,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.2, .9, .2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0, 0.2, 0.8, 1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 3,
+      "css_has_selector": 3,
+      "filter": 2,
+      "mask": 4,
+      "transform_3d": 4,
+      "will_change": 4
+    },
+    "keyframes": [
+      "lds-ripple"
+    ],
+    "reduced_motion_rules": 1,
+    "transitions": 69,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 81 KB of JavaScript read, 5 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "13 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 2,
+    "scroll_snap": 1,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "1 position: sticky rules (pinned sections or headers)",
+      "1 scroll-snap containers",
+      "2 parallax or speed data attributes in the HTML",
+      "scroll-behavior: smooth in CSS",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": true,
+    "sticky": 1
+  },
+  "sources": {
+    "css_bytes": 118271,
+    "css_files": 8,
+    "inline_css_bytes": 1658,
+    "js_bytes": 82512,
+    "js_files": 10,
+    "skipped": [
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/video.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/tooltip.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/hotspots.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/keen-slider.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/tour-content.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/difference.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/parallax.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/swiper-custom.min.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/themes/pom-theme-v2/assets/css/components/swiper-carousel.css?ver=3.5.23",
+      "https://www.prideofmaui.com/wp-content/plugins/yikes-inc-easy-mailchimp-extender-master/public/css/yikes-inc-easy-mailchimp-extender-public.min.css?ver=7.1.4"
+    ]
+  },
+  "title": "Pride of Maui | Molokini Snorkel Tours & Maui Boat Tours",
+  "typography": {
+    "families_used": [
+      {
+        "count": 4,
+        "value": "Outfit"
+      },
+      {
+        "count": 2,
+        "value": "Cardo"
+      },
+      {
+        "count": 1,
+        "value": "Allison"
+      },
+      {
+        "count": 1,
+        "value": "Courier 10 Pitch"
+      },
+      {
+        "count": 1,
+        "value": "monaco"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 6,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Outfit",
+        "files": [
+          "Outfit-Regular.woff2",
+          "Outfit-600.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Cardo",
+        "files": [
+          "Cardo.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Allison",
+        "files": [
+          "Allison-Regular.woff2"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [
+      "Google Fonts"
+    ],
+    "font_sizes": [
+      {
+        "count": 10,
+        "value": "16px"
+      },
+      {
+        "count": 8,
+        "value": "1.5rem (--body-text-l)"
+      },
+      {
+        "count": 7,
+        "value": "15px"
+      },
+      {
+        "count": 7,
+        "value": "1.125rem (--body-text-s)"
+      },
+      {
+        "count": 6,
+        "value": "1.125rem"
+      },
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 6,
+        "value": "0.9375rem (--body-text-xs)"
+      },
+      {
+        "count": 4,
+        "value": "1.25rem (--body-text)"
+      },
+      {
+        "count": 3,
+        "value": "1.25rem"
+      },
+      {
+        "count": 2,
+        "value": "28px"
+      },
+      {
+        "count": 2,
+        "value": "27px"
+      },
+      {
+        "count": 2,
+        "value": "20px"
+      },
+      {
+        "count": 2,
+        "value": "0.9em"
+      },
+      {
+        "count": 2,
+        "value": "91px"
+      },
+      {
+        "count": 2,
+        "value": "62px"
+      },
+      {
+        "count": 2,
+        "value": "43px"
+      },
+      {
+        "count": 2,
+        "value": "30px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 2,
+        "value": "18px"
+      },
+      {
+        "count": 1,
+        "value": ".875em"
+      },
+      {
+        "count": 1,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "2.25em"
+      },
+      {
+        "count": 1,
+        "value": "3em"
+      },
+      {
+        "count": 1,
+        "value": "8.4em"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "600"
+      },
+      {
+        "count": 6,
+        "value": "bold"
+      },
+      {
+        "count": 5,
+        "value": "400"
+      },
+      {
+        "count": 3,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      },
+      {
+        "count": 1,
+        "value": "700"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-0.03em"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 1,
+        "value": "-0.026em"
+      },
+      {
+        "count": 1,
+        "value": "-0.023em"
+      },
+      {
+        "count": 1,
+        "value": "-0.02em"
+      },
+      {
+        "count": 1,
+        "value": "-0.033em"
+      },
+      {
+        "count": 1,
+        "value": "0.035em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 9,
+        "value": "1"
+      },
+      {
+        "count": 5,
+        "value": "1.6"
+      },
+      {
+        "count": 4,
+        "value": "1.555556"
+      },
+      {
+        "count": 3,
+        "value": "1.25"
+      },
+      {
+        "count": 3,
+        "value": "1.5"
+      },
+      {
+        "count": 2,
+        "value": "1.35"
+      },
+      {
+        "count": 1,
+        "value": ".68"
+      },
+      {
+        "count": 1,
+        "value": "1.1"
+      },
+      {
+        "count": 1,
+        "value": "36px"
+      },
+      {
+        "count": 1,
+        "value": "1.3"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 12,
+    "variable_font_axes": []
+  },
+  "url": "https://www.prideofmaui.com/"
+}

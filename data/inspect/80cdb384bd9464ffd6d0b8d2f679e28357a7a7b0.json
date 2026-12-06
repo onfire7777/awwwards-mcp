@@ -1,0 +1,414 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 1,
+        "value": "difference"
+      },
+      {
+        "count": 1,
+        "value": "lighten"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--beige": "#ffffff",
+      "--black": "#000",
+      "--diffpink": "#00b881",
+      "--pink": "#ff477e"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "rgba(0, 0, 0, 0.5)"
+      },
+      {
+        "count": 3,
+        "value": "#ff477e"
+      },
+      {
+        "count": 2,
+        "value": "rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "count": 2,
+        "value": "#fff"
+      },
+      {
+        "count": 2,
+        "value": "rgb(255, 71, 126)"
+      },
+      {
+        "count": 2,
+        "value": "rgba(255, 71, 126, 1)"
+      },
+      {
+        "count": 1,
+        "value": "#ffffff"
+      },
+      {
+        "count": 1,
+        "value": "#00b881"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "count": 1,
+        "value": "#00000051"
+      },
+      {
+        "count": 1,
+        "value": "rgba(255, 255, 255, 0.2)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:32:44.375Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "16 / 9"
+      },
+      {
+        "count": 1,
+        "value": "2 / 3"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 2,
+        "value": "min-width:30px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 36,
+    "grid_rules": 0,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.min.js\" in script URLs",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in script URLs",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in ScrollTrigger.min.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"new Lenis(\" in script.js",
+      "name": "Lenis"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"@barba/\" in script URLs",
+      "name": "Barba.js"
+    },
+    {
+      "category": "physics",
+      "evidence": "\"matter.min.js\" in script URLs",
+      "name": "Matter.js"
+    },
+    {
+      "category": "carousel",
+      "evidence": "\"swiper-wrapper\" in CSS",
+      "name": "Swiper"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 8,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 0
+  },
+  "motion": {
+    "animations": 16,
+    "durations": [
+      {
+        "count": 16,
+        "value": "0.5s"
+      },
+      {
+        "count": 16,
+        "value": "1s"
+      },
+      {
+        "count": 12,
+        "value": "0.3s"
+      },
+      {
+        "count": 6,
+        "value": "0.6s"
+      },
+      {
+        "count": 3,
+        "value": "0.2s"
+      },
+      {
+        "count": 3,
+        "value": "0.8s"
+      },
+      {
+        "count": 3,
+        "value": "0.4s"
+      },
+      {
+        "count": 3,
+        "value": "2s"
+      },
+      {
+        "count": 1,
+        "value": "2.5s"
+      },
+      {
+        "count": 1,
+        "value": "0.9s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 16,
+        "value": "ease"
+      },
+      {
+        "count": 15,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 3,
+        "value": "ease-in"
+      },
+      {
+        "count": 3,
+        "value": "ease-out"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.85, 0, 0.15, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1, -0.1, 0.79, 0.58)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(1, 0.055, 0.32, 1)"
+      }
+    ],
+    "effects": {
+      "will_change": 4
+    },
+    "keyframes": [
+      "slide-in",
+      "slide-out",
+      "slideUpAndFadeIn",
+      "fadeInSlide",
+      "opacity",
+      "slideUp",
+      "fadeInHr",
+      "fadeOutHr",
+      "fadeIn",
+      "fadeInContent",
+      "contentAbout",
+      "contentAboutRemove",
+      "slideInText",
+      "expandRight",
+      "opacitybutton",
+      "fadeInAnimation"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 38,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "Smooth scrolling with Lenis (native scroll position, eased)",
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 45460,
+    "css_files": 2,
+    "inline_css_bytes": 46,
+    "js_bytes": 336563,
+    "js_files": 8,
+    "skipped": []
+  },
+  "title": "Félix Hieronimus",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Ridley Grotesk"
+      },
+      {
+        "count": 1,
+        "value": "Arial"
+      },
+      {
+        "count": 1,
+        "value": "Courier New"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 4,
+      "viewport_units": 6
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Ridley Grotesk",
+        "files": [
+          "ridleygrotesk-light-webfont.woff2",
+          "ridleygrotesk-light-webfont.woff",
+          "ridleygrotesk-regular-webfont.woff2",
+          "ridleygrotesk-regular-webfont.woff",
+          "ridleygrotesk-medium-webfont.woff2",
+          "ridleygrotesk-medium-webfont.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "300",
+          "normal",
+          "500",
+          "600"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 6,
+        "value": "14px"
+      },
+      {
+        "count": 5,
+        "value": "11px"
+      },
+      {
+        "count": 5,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "24px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(14px, 1.1vw, 18px)"
+      },
+      {
+        "count": 1,
+        "value": "30px"
+      },
+      {
+        "count": 1,
+        "value": "clamp(40px, 3vw, 80px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(30px, 5vw, 60px)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(30px, 11vw, 110px)"
+      },
+      {
+        "count": 1,
+        "value": "10px"
+      },
+      {
+        "count": 1,
+        "value": "3vw"
+      },
+      {
+        "count": 1,
+        "value": "2vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 8,
+        "value": "500"
+      },
+      {
+        "count": 2,
+        "value": "normal"
+      },
+      {
+        "count": 2,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "100"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "0.5px"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.4"
+      },
+      {
+        "count": 1,
+        "value": "20px"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 23,
+    "variable_font_axes": []
+  },
+  "url": "https://felixhieronimus.com/"
+}

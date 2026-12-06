@@ -1,0 +1,551 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 2,
+        "value": "exclusion"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {},
+    "top_colors": [
+      {
+        "count": 55,
+        "value": "#fff"
+      },
+      {
+        "count": 25,
+        "value": "#000"
+      },
+      {
+        "count": 4,
+        "value": "#4cd137"
+      },
+      {
+        "count": 3,
+        "value": "#7d7d7d"
+      },
+      {
+        "count": 3,
+        "value": "#e5e5e5"
+      },
+      {
+        "count": 2,
+        "value": "#222"
+      },
+      {
+        "count": 2,
+        "value": "#37384c"
+      },
+      {
+        "count": 2,
+        "value": "#00000080"
+      },
+      {
+        "count": 1,
+        "value": "#e2e2e2"
+      },
+      {
+        "count": 1,
+        "value": "#1f1f1f"
+      },
+      {
+        "count": 1,
+        "value": "#fff9"
+      },
+      {
+        "count": 1,
+        "value": "#007bff"
+      },
+      {
+        "count": 1,
+        "value": "#1a1a1a"
+      },
+      {
+        "count": 1,
+        "value": "#0002"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.1333333333)"
+      },
+      {
+        "count": 1,
+        "value": "rgba(0,0,0,.5)"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T01:19:03.539Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 1,
+        "value": "20/13"
+      },
+      {
+        "count": 1,
+        "value": "16/10"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 77,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 15,
+        "value": "min-width:2001px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 84,
+    "grid_rules": 2,
+    "spacing_tokens": {}
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in index-6bfd2679.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in index-6bfd2679.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in index-6bfd2679.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in index-6bfd2679.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"react-three-fiber\" in index-6bfd2679.js",
+      "name": "React Three Fiber"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in index-6bfd2679.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"react-dom\" in index-6bfd2679.js",
+      "name": "React"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 1,
+    "images": 0,
+    "lottie_or_rive": false,
+    "svg_inline": 0,
+    "video": 0
+  },
+  "motion": {
+    "animations": 7,
+    "durations": [
+      {
+        "count": 17,
+        "value": "1s"
+      },
+      {
+        "count": 5,
+        "value": "2s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": ".9s"
+      },
+      {
+        "count": 2,
+        "value": ".25s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": "1.5s"
+      },
+      {
+        "count": 1,
+        "value": "3s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      },
+      {
+        "count": 8,
+        "value": "ease"
+      },
+      {
+        "count": 6,
+        "value": "linear"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      }
+    ],
+    "effects": {
+      "clip_path": 1,
+      "custom_cursor": 1,
+      "filter": 4,
+      "gradient_text": 2,
+      "mask": 6,
+      "transform_3d": 11,
+      "will_change": 1
+    },
+    "keyframes": [
+      "scrollTipAnimate",
+      "workScrollTipAnimate",
+      "blink",
+      "_marquee_1tzf2_1",
+      "_marquee-inverted_1tzf2_1"
+    ],
+    "reduced_motion_rules": 0,
+    "transitions": 22,
+    "view_transitions": false
+  },
+  "notes": [
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 55375,
+    "css_files": 1,
+    "inline_css_bytes": 0,
+    "js_bytes": 1507309,
+    "js_files": 1,
+    "skipped": []
+  },
+  "title": "Lewis Zhang | Building your digital vision",
+  "typography": {
+    "families_used": [
+      {
+        "count": 35,
+        "value": "George"
+      },
+      {
+        "count": 17,
+        "value": "Canela"
+      },
+      {
+        "count": 10,
+        "value": "Reckless Neue"
+      },
+      {
+        "count": 6,
+        "value": "Inter"
+      },
+      {
+        "count": 1,
+        "value": "Reckless"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 3
+    },
+    "font_faces": [
+      {
+        "family": "George",
+        "files": [
+          "george.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Canela",
+        "files": [
+          "Canela-Light.otf",
+          "Canela-Regular.otf"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "Reckless",
+        "files": [
+          "Reckless-Regular.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "Reckless Neue",
+        "files": [
+          "RecklessNeue-Regular.woff2",
+          "RecklessNeue-Medium.woff2"
+        ],
+        "styles": [],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "Inter",
+        "files": [
+          "Inter.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 12,
+        "value": "2.4rem"
+      },
+      {
+        "count": 12,
+        "value": "4rem"
+      },
+      {
+        "count": 11,
+        "value": "3rem"
+      },
+      {
+        "count": 9,
+        "value": "6rem"
+      },
+      {
+        "count": 9,
+        "value": "2rem"
+      },
+      {
+        "count": 9,
+        "value": "5rem"
+      },
+      {
+        "count": 6,
+        "value": "3.6rem"
+      },
+      {
+        "count": 6,
+        "value": "8rem"
+      },
+      {
+        "count": 4,
+        "value": "1.8rem"
+      },
+      {
+        "count": 4,
+        "value": "1.2rem"
+      },
+      {
+        "count": 3,
+        "value": "3.2rem"
+      },
+      {
+        "count": 3,
+        "value": "12rem"
+      },
+      {
+        "count": 3,
+        "value": "4.2rem"
+      },
+      {
+        "count": 3,
+        "value": "2.8rem"
+      },
+      {
+        "count": 2,
+        "value": "1.4rem"
+      },
+      {
+        "count": 2,
+        "value": "20rem"
+      },
+      {
+        "count": 2,
+        "value": "14rem"
+      },
+      {
+        "count": 1,
+        "value": "100%"
+      },
+      {
+        "count": 1,
+        "value": "3.8rem"
+      },
+      {
+        "count": 1,
+        "value": "7.5rem"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5rem"
+      },
+      {
+        "count": 1,
+        "value": "2.2rem"
+      },
+      {
+        "count": 1,
+        "value": ".5208333333vw"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 10,
+        "value": "400"
+      },
+      {
+        "count": 9,
+        "value": "700"
+      },
+      {
+        "count": 5,
+        "value": "300"
+      },
+      {
+        "count": 5,
+        "value": "100"
+      },
+      {
+        "count": 3,
+        "value": "800"
+      },
+      {
+        "count": 3,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "500"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 6,
+        "value": "1px"
+      },
+      {
+        "count": 5,
+        "value": "2px"
+      },
+      {
+        "count": 4,
+        "value": ".5rem"
+      },
+      {
+        "count": 3,
+        "value": "1rem"
+      },
+      {
+        "count": 2,
+        "value": ".05em"
+      },
+      {
+        "count": 2,
+        "value": ".2rem"
+      },
+      {
+        "count": 1,
+        "value": ".1rem"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 5,
+        "value": "6rem"
+      },
+      {
+        "count": 4,
+        "value": "1"
+      },
+      {
+        "count": 4,
+        "value": "3.6rem"
+      },
+      {
+        "count": 4,
+        "value": "1.1"
+      },
+      {
+        "count": 3,
+        "value": "7.2rem"
+      },
+      {
+        "count": 3,
+        "value": "2.7rem"
+      },
+      {
+        "count": 3,
+        "value": "8rem"
+      },
+      {
+        "count": 2,
+        "value": "2.4rem"
+      },
+      {
+        "count": 2,
+        "value": "1.35rem"
+      },
+      {
+        "count": 2,
+        "value": "1.3em"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 17,
+    "variable_font_axes": []
+  },
+  "url": "https://lewiszhang.dev/"
+}

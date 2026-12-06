@@ -1,0 +1,460 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 4,
+        "value": "difference"
+      },
+      {
+        "count": 4,
+        "value": "color"
+      },
+      {
+        "count": 2,
+        "value": "multiply"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-accent": "#0f0",
+      "--c-dark": "#1c1c1c",
+      "--c-gray": "#a4a4a4",
+      "--c-light": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 4,
+        "value": "#00000040"
+      },
+      {
+        "count": 3,
+        "value": "#ffffff4d"
+      },
+      {
+        "count": 2,
+        "value": "#d9d9d9"
+      },
+      {
+        "count": 2,
+        "value": "#0f09"
+      },
+      {
+        "count": 2,
+        "value": "#eee"
+      },
+      {
+        "count": 2,
+        "value": "hsla(0,0%,100%,.5)"
+      },
+      {
+        "count": 1,
+        "value": "#fff"
+      },
+      {
+        "count": 1,
+        "value": "#1c1c1c"
+      },
+      {
+        "count": 1,
+        "value": "#a4a4a4"
+      },
+      {
+        "count": 1,
+        "value": "#0f0"
+      },
+      {
+        "count": 1,
+        "value": "#00000026"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:49:48.102Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 8,
+        "value": "1/1"
+      },
+      {
+        "count": 2,
+        "value": "1920/1080"
+      },
+      {
+        "count": 1,
+        "value": "1250/825"
+      },
+      {
+        "count": 1,
+        "value": "1564/1006"
+      },
+      {
+        "count": 1,
+        "value": "1920/3000"
+      },
+      {
+        "count": 1,
+        "value": "455/696"
+      },
+      {
+        "count": 1,
+        "value": "1089/696"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 29,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 19,
+        "value": "min-width:960px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:1024px"
+      },
+      {
+        "count": 4,
+        "value": "min-width:450px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:1440px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 28,
+    "grid_rules": 6,
+    "spacing_tokens": {
+      "--grid-columns": "12",
+      "--grid-gutter": "clamp(.625rem,1000/(var(--fluid-max) - var(--fluid-min)) * 1vw + (var(--fluid-min) * 20 - var(--fluid-max) * 10)/(var(--fluid-min) - var(--fluid-max))/16 * 1rem,1.25rem)",
+      "--grid-margin": "1.25rem",
+      "--grid-max-width": "calc(var(--container-max-width) - var(--grid-margin)*2)"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"GreenSock\" in CLySZ0Dn.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in CLySZ0Dn.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in CLySZ0Dn.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in page HTML",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"THREE.WebGLRenderer\" in H8f19k7q.js",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in H8f19k7q.js",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in CLySZ0Dn.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"data-v-02098061\" in page HTML",
+      "name": "Vue"
+    },
+    {
+      "category": "cms",
+      "evidence": "\"prismic.io\" in page HTML",
+      "name": "Prismic"
+    }
+  ],
+  "media": {
+    "autoplay_video": 1,
+    "canvas": 1,
+    "css_background_images": 2,
+    "images": 3,
+    "lottie_or_rive": false,
+    "svg_inline": 2,
+    "video": 2
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 22,
+        "value": ".8s"
+      },
+      {
+        "count": 13,
+        "value": "1s"
+      },
+      {
+        "count": 11,
+        "value": ".3s"
+      },
+      {
+        "count": 4,
+        "value": ".6s"
+      },
+      {
+        "count": 3,
+        "value": ".5s"
+      },
+      {
+        "count": 3,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": ".4s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-out-custom": "cubic-bezier(.4,0,.2,1)",
+      "--ease-in-out-quart": "cubic-bezier(.76,0,.24,1)"
+    },
+    "easings": [
+      {
+        "count": 43,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 6,
+      "clip_path": 2,
+      "filter": 4,
+      "transform_3d": 4
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 46,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 838 KB of JavaScript read, 26 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "7 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 0
+  },
+  "sources": {
+    "css_bytes": 14051,
+    "css_files": 5,
+    "inline_css_bytes": 35183,
+    "js_bytes": 858214,
+    "js_files": 10,
+    "skipped": [
+      "https://adrian-wilhelm.de/_nuxt/PYwmWXBX.js",
+      "https://adrian-wilhelm.de/_nuxt/bBSdfcob.js",
+      "https://adrian-wilhelm.de/_nuxt/DV_T4yWh.js",
+      "https://adrian-wilhelm.de/_nuxt/CqLSRlrY.js",
+      "https://adrian-wilhelm.de/_nuxt/eicaXh_J.js",
+      "https://adrian-wilhelm.de/_nuxt/VXRrQW0K.js",
+      "https://adrian-wilhelm.de/_nuxt/CIfg88vZ.js"
+    ]
+  },
+  "title": "STUDIO.WILHELM — ART DIRECTION & DESIGN",
+  "typography": {
+    "families_used": [
+      {
+        "count": 2,
+        "value": "PP Mori"
+      },
+      {
+        "count": 1,
+        "value": "PP Eiko"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 19,
+      "viewport_units": 19
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "PP Mori",
+        "files": [
+          "pp-mori-regular.woff2",
+          "pp-mori-regular.woff",
+          "pp-mori-semibold.woff2",
+          "pp-mori-semibold.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400",
+          "600"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "PP Eiko",
+        "files": [
+          "pp-eiko-light-italic.woff2",
+          "pp-eiko-light-italic.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "300"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 14,
+        "value": ".9375rem"
+      },
+      {
+        "count": 8,
+        "value": "clamp(.9375rem,1000/(1720 - 375) * 1vw + (375 * 25 - 1720 * 15)/(375 - 1720)/16 * 1rem,1.5625rem) (--fs-xs)"
+      },
+      {
+        "count": 4,
+        "value": "clamp(.8125rem,200/(1720 - 375) * 1vw + (375 * 15 - 1720 * 13)/(375 - 1720)/16 * 1rem,.9375rem) (--fs-xxs)"
+      },
+      {
+        "count": 2,
+        "value": ".1875rem"
+      },
+      {
+        "count": 2,
+        "value": "3.75rem"
+      },
+      {
+        "count": 2,
+        "value": "3.125rem"
+      },
+      {
+        "count": 2,
+        "value": ".2em"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5625rem,2500/(1720 - 375) * 1vw + (375 * 50 - 1720 * 25)/(375 - 1720)/16 * 1rem,3.125rem) (--fs-base)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.75rem,16000/(1720 - 375) * 1vw + (375 * 220 - 1720 * 60)/(375 - 1720)/16 * 1rem,13.75rem) (--fs-1)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.125rem,13000/(1720 - 375) * 1vw + (375 * 180 - 1720 * 50)/(375 - 1720)/16 * 1rem,11.25rem) (--fs-2)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.125rem,7000/(1720 - 375) * 1vw + (375 * 120 - 1720 * 50)/(375 - 1720)/16 * 1rem,7.5rem) (--fs-3)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(3.125rem,3000/(1720 - 375) * 1vw + (375 * 80 - 1720 * 50)/(375 - 1720)/16 * 1rem,5rem) (--fs-4)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.5625rem,2500/(1720 - 375) * 1vw + (375 * 50 - 1720 * 25)/(375 - 1720)/16 * 1rem,3.125rem) (--fs-5)"
+      },
+      {
+        "count": 1,
+        "value": "clamp(1.25rem,500/(1720 - 375) * 1vw + (375 * 25 - 1720 * 20)/(375 - 1720)/16 * 1rem,1.5625rem) (--fs-6)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 5,
+        "value": "400 (--fw-regular)"
+      },
+      {
+        "count": 3,
+        "value": "600 (--fw-semibold)"
+      },
+      {
+        "count": 1,
+        "value": "400"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "300"
+      },
+      {
+        "count": 1,
+        "value": "300 (--fw-light)"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 1,
+        "value": "-.02em"
+      },
+      {
+        "count": 1,
+        "value": "-.03em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 7,
+        "value": "1"
+      },
+      {
+        "count": 6,
+        "value": "1.4"
+      },
+      {
+        "count": 3,
+        "value": ".8"
+      },
+      {
+        "count": 3,
+        "value": "1.3"
+      },
+      {
+        "count": 2,
+        "value": "1.2"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 16,
+    "variable_font_axes": []
+  },
+  "url": "https://adrian-wilhelm.de/"
+}

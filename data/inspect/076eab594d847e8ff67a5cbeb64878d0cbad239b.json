@@ -1,0 +1,656 @@
+{
+  "color": {
+    "blend_modes": [],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--broccoli": "#459043",
+      "--bud": "#EBDFAF",
+      "--caramel": "#CC8F2F",
+      "--cherry": "#FC602A",
+      "--icey": "#C8D2FD",
+      "--indica-blue": "#4A83C6",
+      "--plummy": "#E5B6C8",
+      "--puff": "#E6DFCC",
+      "--resin": "#0A0909",
+      "--sativa-sunrise": "#F5DA6C",
+      "--swab": "#FFFCED",
+      "--treehugger": "#6C540E",
+      "--tw-ring-color": "rgb(59 130 246 / .5)",
+      "--tw-ring-offset-color": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 20,
+        "value": "rgba(var(--color-scheme-text)"
+      },
+      {
+        "count": 9,
+        "value": "rgb(var(--color-button-border)"
+      },
+      {
+        "count": 6,
+        "value": "rgba(var(--color-scheme-accent-1)"
+      },
+      {
+        "count": 5,
+        "value": "#e6dfcc"
+      },
+      {
+        "count": 5,
+        "value": "#c8d2fd"
+      },
+      {
+        "count": 4,
+        "value": "#fc602a"
+      },
+      {
+        "count": 4,
+        "value": "rgb(var(--color-scheme-text)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--color-scheme-background)"
+      },
+      {
+        "count": 4,
+        "value": "rgba(var(--color-scheme-card)"
+      },
+      {
+        "count": 4,
+        "value": "rgb(var(--color-media-border)"
+      },
+      {
+        "count": 3,
+        "value": "#f5da6c"
+      },
+      {
+        "count": 3,
+        "value": "#459043"
+      },
+      {
+        "count": 3,
+        "value": "#4a83c6"
+      },
+      {
+        "count": 3,
+        "value": "#cc8f2f"
+      },
+      {
+        "count": 3,
+        "value": "#e5b6c8"
+      },
+      {
+        "count": 3,
+        "value": "#fff"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:35:51.314Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 13,
+        "value": "var(--tw-aspect-w) / var(--tw-aspect-h)"
+      },
+      {
+        "count": 2,
+        "value": "auto"
+      }
+    ],
+    "breakpoints": [
+      {
+        "count": 31,
+        "value": "min-width:990px"
+      },
+      {
+        "count": 13,
+        "value": "min-width:768px"
+      },
+      {
+        "count": 12,
+        "value": "max-width:767px"
+      },
+      {
+        "count": 3,
+        "value": "max-width:499px"
+      },
+      {
+        "count": 3,
+        "value": "min-width:1600px"
+      },
+      {
+        "count": 2,
+        "value": "max-width:768px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:640px"
+      },
+      {
+        "count": 2,
+        "value": "min-width:1400px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:749px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:750px"
+      },
+      {
+        "count": 1,
+        "value": "max-width:375px"
+      },
+      {
+        "count": 1,
+        "value": "min-width:375px"
+      }
+    ],
+    "container_queries": 0,
+    "flex_rules": 25,
+    "grid_rules": 5,
+    "spacing_tokens": {
+      "--color-primary-accent-1": "204, 143, 47",
+      "--color-primary-accent-1-overlay": "28, 28, 29",
+      "--color-primary-accent-2": "69, 144, 67",
+      "--color-primary-accent-2-overlay": "255, 255, 255",
+      "--color-primary-background": "235, 223, 175",
+      "--color-primary-card": "235, 223, 175",
+      "--color-primary-card-text-overlay": "235, 223, 175",
+      "--color-primary-text": "28, 28, 29",
+      "--color-primary-text-overlay": "235, 223, 175",
+      "--color-secondary-accent-1": "204, 143, 47",
+      "--color-secondary-accent-1-overlay": "16, 17, 18",
+      "--color-secondary-accent-2": "252, 96, 42",
+      "--color-secondary-accent-2-overlay": "16, 17, 18",
+      "--color-secondary-background": "230, 223, 204",
+      "--color-secondary-card": "230, 223, 204",
+      "--color-secondary-card-text-overlay": "230, 223, 204",
+      "--color-secondary-text": "16, 17, 18",
+      "--color-secondary-text-overlay": "230, 223, 204",
+      "--color-tertiary-accent-1": "230, 223, 204",
+      "--color-tertiary-accent-1-overlay": "16, 17, 18",
+      "--color-tertiary-accent-2": "235, 223, 175",
+      "--color-tertiary-accent-2-overlay": "16, 17, 18",
+      "--color-tertiary-background": "235, 223, 175",
+      "--color-tertiary-card": "255, 252, 237",
+      "--color-tertiary-card-text-overlay": "255, 252, 237",
+      "--color-tertiary-text": "16, 17, 18",
+      "--color-tertiary-text-overlay": "235, 223, 175",
+      "--grid-gap": "1.25rem",
+      "--heading-letterspacing": "0.0",
+      "--section-x-padding": "1.25rem"
+    }
+  },
+  "libraries": [
+    {
+      "category": "webgl",
+      "evidence": "\"three.min.js\" in script URLs",
+      "name": "Three.js"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"ogl.min.js\" in script URLs",
+      "name": "OGL"
+    },
+    {
+      "category": "webgl",
+      "evidence": "\"gl_Position\" in page HTML",
+      "name": "Custom GLSL shaders"
+    },
+    {
+      "category": "css",
+      "evidence": "\"--tw-content:\" in CSS",
+      "name": "Tailwind CSS"
+    },
+    {
+      "category": "platform",
+      "evidence": "\"cdn.shopify.com\" in script URLs",
+      "name": "Shopify"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 2,
+    "images": 49,
+    "lottie_or_rive": false,
+    "svg_inline": 18,
+    "video": 0
+  },
+  "motion": {
+    "animations": 5,
+    "durations": [
+      {
+        "count": 10,
+        "value": ".15s"
+      },
+      {
+        "count": 5,
+        "value": "0.5s"
+      },
+      {
+        "count": 4,
+        "value": ".1s"
+      },
+      {
+        "count": 3,
+        "value": "5s"
+      },
+      {
+        "count": 2,
+        "value": "0.2s"
+      },
+      {
+        "count": 2,
+        "value": ".3s"
+      },
+      {
+        "count": 1,
+        "value": ".2s"
+      },
+      {
+        "count": 1,
+        "value": ".5s"
+      },
+      {
+        "count": 1,
+        "value": "50ms"
+      },
+      {
+        "count": 1,
+        "value": "0.6s"
+      }
+    ],
+    "easing_tokens": {},
+    "easings": [
+      {
+        "count": 10,
+        "value": "cubic-bezier(.4,0,.2,1)"
+      },
+      {
+        "count": 5,
+        "value": "linear"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.215,.61,.355,1)"
+      },
+      {
+        "count": 2,
+        "value": "ease"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(.4,0,1,1)"
+      },
+      {
+        "count": 1,
+        "value": "cubic-bezier(0,0,.2,1)"
+      }
+    ],
+    "effects": {
+      "backdrop_filter": 1,
+      "clip_path": 16,
+      "css_has_selector": 1,
+      "filter": 2,
+      "mask": 6,
+      "text_stroke": 1,
+      "will_change": 2
+    },
+    "keyframes": [
+      "colorChange",
+      "loading",
+      "rotate",
+      "splide-loading",
+      "marquee",
+      "shift"
+    ],
+    "reduced_motion_rules": 4,
+    "transitions": 44,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 825 KB of JavaScript read, 34 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "18 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 12,
+    "scroll_snap": 0,
+    "signals": [
+      "2 position: sticky rules (pinned sections or headers)",
+      "12 parallax or speed data attributes in the HTML",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 108343,
+    "css_files": 6,
+    "inline_css_bytes": 37243,
+    "js_bytes": 844866,
+    "js_files": 10,
+    "skipped": [
+      "https://cdn.usefathom.com/script.js (Could not reach cdn.usefathom.com: fetch failed)",
+      "https://www.shopgardenparty.com/cdn/shop/t/24/assets/cart-note.js?v=175945663109345311611743000256",
+      "https://www.shopgardenparty.com/cdn/shop/t/24/assets/alpine-extensions.js?v=95811398729610723851743000256",
+      "https://cdn.shopify.com/extensions/01a23c08-1aa1-756d-8fff-5f7f0721ed46/essential-announcement-bar-128/assets/announcement-bar-essential-apps.js",
+      "https://cdn.shopify.com/extensions/01a23ab4-2bb1-75ab-9965-d4b9bc1f2097/lb-upsell-478/assets/lb-selleasy.js",
+      "https://cdn.shopify.com/extensions/01a20826-16ae-75ee-85fe-d7af884ce28b/announcement-bar-maker-by-apphero-10/assets/attrac-embed-bars.js",
+      "https://www.shopgardenparty.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "https://www.shopgardenparty.com/cdn/shop/t/24/assets/header.js?v=36849506637616900911743000256",
+      "https://www.shopgardenparty.com/cdn/shop/t/24/assets/cart-count.js?v=51561485870383068741743000256",
+      "https://www.shopgardenparty.com/cdn/shop/t/24/assets/shapes-animations.js?v=145058273761181697531743000256"
+    ]
+  },
+  "title": "Garden Party",
+  "typography": {
+    "families_used": [
+      {
+        "count": 21,
+        "value": "sub"
+      },
+      {
+        "count": 11,
+        "value": "super"
+      },
+      {
+        "count": 9,
+        "value": "body"
+      },
+      {
+        "count": 8,
+        "value": "heading"
+      },
+      {
+        "count": 5,
+        "value": "Libre Franklin"
+      },
+      {
+        "count": 1,
+        "value": "Playfair Display"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Libre Franklin",
+        "files": [
+          "librefranklin_n3.8cafdf02f3a4e5567b74224f139d214e665e34e1.woff2",
+          "librefranklin_n3.cdf6db8de35eb51473c109b271bf04f2b0561d68.woff",
+          "librefranklin_n7.6739620624550b8695d0cc23f92ffd46eb51c7a3.woff2",
+          "librefranklin_n7.7cebc205621b23b061b803310af0ad39921ae57d.woff",
+          "librefranklin_i3.27165bbc51c81ac815a3253a3cb85fa882967f30.woff2",
+          "librefranklin_i3.9c035b1243bfce781830852fea08b140fdc7e703.woff"
+        ],
+        "styles": [
+          "normal",
+          "italic"
+        ],
+        "weights": [
+          "300",
+          "700",
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Playfair Display",
+        "files": [
+          "playfairdisplay_n7.592b3435e0fff3f50b26d410c73ae7ec893f6910.woff2",
+          "playfairdisplay_n7.998b1417dec711058cce2abb61a0b8c59066498f.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "700"
+        ]
+      },
+      {
+        "family": "super",
+        "files": [
+          "Perfora-W10XH25.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "heading",
+        "files": [
+          "Windsor-Elongated.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "sub",
+        "files": [
+          "BNAxelGrotesk-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      },
+      {
+        "family": "body",
+        "files": [
+          "PPFraktionMono-Bold.woff2"
+        ],
+        "styles": [],
+        "weights": []
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 11,
+        "value": "calc(1 * 1rem) (--font-size-base)"
+      },
+      {
+        "count": 8,
+        "value": "0.875rem"
+      },
+      {
+        "count": 6,
+        "value": "2rem"
+      },
+      {
+        "count": 6,
+        "value": "1.1rem"
+      },
+      {
+        "count": 6,
+        "value": "1rem"
+      },
+      {
+        "count": 6,
+        "value": "5rem"
+      },
+      {
+        "count": 5,
+        "value": "calc(0.8908985 * 1rem) (--font-size-sm)"
+      },
+      {
+        "count": 5,
+        "value": "calc(1.498307 * 1rem) (--font-size-xl)"
+      },
+      {
+        "count": 5,
+        "value": "1.3rem"
+      },
+      {
+        "count": 4,
+        "value": "1.563rem"
+      },
+      {
+        "count": 4,
+        "value": ".8rem"
+      },
+      {
+        "count": 4,
+        "value": "calc(1.681793 * 1rem) (--font-size-2xl)"
+      },
+      {
+        "count": 4,
+        "value": "calc(2 * 1rem) (--font-size-3xl)"
+      },
+      {
+        "count": 4,
+        "value": "4rem"
+      },
+      {
+        "count": 3,
+        "value": "3.5rem"
+      },
+      {
+        "count": 3,
+        "value": "calc(2.66968 * 1rem) (--font-size-4xl)"
+      },
+      {
+        "count": 3,
+        "value": "calc(1.33484 * 1rem) (--font-size-lg)"
+      },
+      {
+        "count": 3,
+        "value": "calc(0.7491535 * 1rem) (--font-size-xs)"
+      },
+      {
+        "count": 2,
+        "value": "calc(var(--font-size-ratio-3xl) * 1rem)"
+      },
+      {
+        "count": 2,
+        "value": "2.3rem"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "calc(2.996614 * 1rem) (--font-size-5xl)"
+      },
+      {
+        "count": 2,
+        "value": "calc(3.563594 * 1rem) (--font-size-6xl)"
+      },
+      {
+        "count": 2,
+        "value": "calc(4 * 1rem) (--font-size-7xl)"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 9,
+        "value": "700 (--heading-font-weight)"
+      },
+      {
+        "count": 7,
+        "value": "400"
+      },
+      {
+        "count": 4,
+        "value": "700"
+      },
+      {
+        "count": 3,
+        "value": "inherit"
+      },
+      {
+        "count": 3,
+        "value": "300 (--main-font-weight)"
+      },
+      {
+        "count": 2,
+        "value": "300"
+      },
+      {
+        "count": 2,
+        "value": "200"
+      },
+      {
+        "count": 1,
+        "value": "bolder"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 9,
+        "value": "0.0 (--heading-letterspacing)"
+      },
+      {
+        "count": 3,
+        "value": "0em"
+      },
+      {
+        "count": 1,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": ".3em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 28,
+        "value": "1.1 (--line-height-heading)"
+      },
+      {
+        "count": 28,
+        "value": "1.2 (--base-line-height)"
+      },
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 7,
+        "value": "1.1"
+      },
+      {
+        "count": 4,
+        "value": "1.4"
+      },
+      {
+        "count": 2,
+        "value": "inherit"
+      },
+      {
+        "count": 2,
+        "value": "0"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "1.375"
+      },
+      {
+        "count": 1,
+        "value": "1.25"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 32,
+    "variable_font_axes": []
+  },
+  "url": "https://www.shopgardenparty.com/"
+}

@@ -1,0 +1,368 @@
+{
+  "color": {
+    "blend_modes": [
+      {
+        "count": 10,
+        "value": "difference"
+      }
+    ],
+    "color_scheme_dark": false,
+    "color_tokens": {
+      "--c-black": "#000",
+      "--c-light": "#fafafa",
+      "--c-white": "#fff"
+    },
+    "top_colors": [
+      {
+        "count": 7,
+        "value": "#fff"
+      },
+      {
+        "count": 3,
+        "value": "#000"
+      },
+      {
+        "count": 2,
+        "value": "#fff6"
+      },
+      {
+        "count": 2,
+        "value": "#ffffffb3"
+      },
+      {
+        "count": 2,
+        "value": "#fffc"
+      },
+      {
+        "count": 1,
+        "value": "#fafafa"
+      }
+    ]
+  },
+  "inspected_at": "2026-12-06T02:02:26.785Z",
+  "layout": {
+    "aspect_ratios": [
+      {
+        "count": 8,
+        "value": "var(--ratio,.8)"
+      }
+    ],
+    "breakpoints": [],
+    "container_queries": 0,
+    "flex_rules": 20,
+    "grid_rules": 0,
+    "spacing_tokens": {
+      "--gap": "12px"
+    }
+  },
+  "libraries": [
+    {
+      "category": "animation",
+      "evidence": "\"gsap.registerPlugin\" in CvLjGsAA.js",
+      "name": "GSAP"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollTrigger\" in CvLjGsAA.js",
+      "name": "GSAP ScrollTrigger"
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"ScrollSmoother\" in YLgZDKFa.js",
+      "name": "GSAP ScrollSmoother",
+      "unconfirmed": true
+    },
+    {
+      "category": "scroll",
+      "evidence": "\"lenis-smooth\" in CSS",
+      "name": "Lenis",
+      "unconfirmed": true
+    },
+    {
+      "category": "page-transitions",
+      "evidence": "\"startViewTransition\" in CvLjGsAA.js",
+      "name": "View Transitions API"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"/_nuxt/\" in script URLs",
+      "name": "Nuxt"
+    },
+    {
+      "category": "framework",
+      "evidence": "\"__VUE__\" in CvLjGsAA.js",
+      "name": "Vue"
+    }
+  ],
+  "media": {
+    "autoplay_video": 0,
+    "canvas": 0,
+    "css_background_images": 0,
+    "images": 102,
+    "lottie_or_rive": false,
+    "svg_inline": 1,
+    "video": 12
+  },
+  "motion": {
+    "animations": 0,
+    "durations": [
+      {
+        "count": 14,
+        "value": ".3s"
+      },
+      {
+        "count": 10,
+        "value": ".5s"
+      },
+      {
+        "count": 10,
+        "value": "1.5s"
+      },
+      {
+        "count": 8,
+        "value": "1s"
+      },
+      {
+        "count": 4,
+        "value": "50ms"
+      },
+      {
+        "count": 2,
+        "value": ".2s"
+      },
+      {
+        "count": 2,
+        "value": "1.14s"
+      },
+      {
+        "count": 2,
+        "value": ".68s"
+      },
+      {
+        "count": 2,
+        "value": ".8s"
+      },
+      {
+        "count": 2,
+        "value": ".6s"
+      }
+    ],
+    "easing_tokens": {
+      "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+      "--ease-in-out-simple": "cubic-bezier(.4, 0, .2, 1)"
+    },
+    "easings": [
+      {
+        "count": 13,
+        "value": "linear"
+      },
+      {
+        "count": 6,
+        "value": "ease-in-out"
+      },
+      {
+        "count": 6,
+        "value": "ease-out"
+      },
+      {
+        "count": 6,
+        "value": "cubic-bezier(.455,.03,.515,.955)"
+      },
+      {
+        "count": 4,
+        "value": "cubic-bezier(.19,1,.22,1)"
+      },
+      {
+        "count": 3,
+        "value": "cubic-bezier(.4, 0, .2, 1)"
+      },
+      {
+        "count": 2,
+        "value": "cubic-bezier(.77,0,.175,1)"
+      }
+    ],
+    "effects": {
+      "filter": 2,
+      "transform_3d": 4,
+      "will_change": 11
+    },
+    "keyframes": [],
+    "reduced_motion_rules": 0,
+    "transitions": 41,
+    "view_transitions": false
+  },
+  "notes": [
+    "Library detection is likely incomplete: 437 KB of JavaScript read, 27 script(s) or import(s) left unread because of max_js_files. The site may load its code lazily; raise max_js_files or try render=true.",
+    "Libraries marked 'bundled, use unconfirmed' were found only by name in a bundle next to a competing library; treat them as possibly unused.",
+    "27 asset(s) were skipped (file cap, robots.txt or fetch error)."
+  ],
+  "scroll": {
+    "css_scroll_timelines": 0,
+    "parallax_attributes": 0,
+    "scroll_snap": 0,
+    "signals": [
+      "GSAP ScrollSmoother is bundled, but nothing shows it is started",
+      "Lenis is bundled, but nothing shows it is started",
+      "Scroll-linked animation with GSAP ScrollTrigger (pinning, scrubbing or reveal triggers)",
+      "2 position: sticky rules (pinned sections or headers)",
+      "IntersectionObserver in use (reveal-on-enter is likely)"
+    ],
+    "smooth_scroll_css": false,
+    "sticky": 2
+  },
+  "sources": {
+    "css_bytes": 15200,
+    "css_files": 4,
+    "inline_css_bytes": 11613,
+    "js_bytes": 447782,
+    "js_files": 10,
+    "skipped": [
+      "https://leonardoliviero.com/_nuxt/DCYYL13S.js",
+      "https://leonardoliviero.com/_nuxt/Dthk75oJ.js",
+      "https://leonardoliviero.com/_nuxt/zEjqoVz5.js",
+      "https://leonardoliviero.com/_nuxt/COHlpjyM.js",
+      "https://leonardoliviero.com/_nuxt/DAaWCBVW.js",
+      "https://leonardoliviero.com/_nuxt/DBR4cVqg.js",
+      "https://leonardoliviero.com/_nuxt/DrcLOl6O.js",
+      "https://leonardoliviero.com/_nuxt/G76iK_XJ.js",
+      "https://leonardoliviero.com/_nuxt/C5OFcj3x.js",
+      "https://leonardoliviero.com/_nuxt/SaT1r2b6.js"
+    ]
+  },
+  "title": "Léonard Oliviéro — Still Life Photographer in Paris",
+  "typography": {
+    "families_used": [
+      {
+        "count": 5,
+        "value": "Apoc-Revelations"
+      },
+      {
+        "count": 1,
+        "value": "Apoc-Revelations-Italic"
+      },
+      {
+        "count": 1,
+        "value": "Knif-Mono"
+      },
+      {
+        "count": 1,
+        "value": "Knif-Mono-Italic"
+      }
+    ],
+    "fluid_type": {
+      "clamp": 0,
+      "viewport_units": 0
+    },
+    "font_faces": [
+      {
+        "display": "swap",
+        "family": "Apoc-Revelations",
+        "files": [
+          "Apoc-Revelations.woff2",
+          "Apoc-Revelations.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Apoc-Revelations-Italic",
+        "files": [
+          "Apoc-Revelations-Italic.woff2",
+          "Apoc-Revelations-Italic.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Knif-Mono",
+        "files": [
+          "Knif-Mono.woff2",
+          "Knif-Mono.woff"
+        ],
+        "styles": [
+          "normal"
+        ],
+        "weights": [
+          "400"
+        ]
+      },
+      {
+        "display": "swap",
+        "family": "Knif-Mono-Italic",
+        "files": [
+          "Knif-Mono-Italic.woff2",
+          "Knif-Mono-Italic.woff"
+        ],
+        "styles": [
+          "italic"
+        ],
+        "weights": [
+          "400"
+        ]
+      }
+    ],
+    "font_services": [],
+    "font_sizes": [
+      {
+        "count": 8,
+        "value": "12px"
+      },
+      {
+        "count": 4,
+        "value": "27px"
+      },
+      {
+        "count": 2,
+        "value": "35px"
+      },
+      {
+        "count": 2,
+        "value": "11px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 11,
+        "value": "400"
+      }
+    ],
+    "letter_spacing": [
+      {
+        "count": 2,
+        "value": "-.02em"
+      }
+    ],
+    "line_heights": [
+      {
+        "count": 2,
+        "value": "12px"
+      },
+      {
+        "count": 2,
+        "value": "1em"
+      },
+      {
+        "count": 1,
+        "value": "1.5"
+      },
+      {
+        "count": 1,
+        "value": "130%"
+      }
+    ],
+    "opentype_features": [],
+    "uppercase_rules": 7,
+    "variable_font_axes": []
+  },
+  "url": "https://leonardoliviero.com/"
+}
